@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1795908746821-fgmy5",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/kamijo_aoto/articles/windows-claude-code-silent-map",
+    "published_at": "2026-11-28T14:16:31.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--jQVoRKoM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Windows%2520%25E3%2581%25A7%2520Claude%2520Code%25E3%2583%25BBCodex%2520CLI%2520%25E3%2581%258C%25E9%25BB%2599%25E3%2581%25A3%25E3%2581%25A6%25E5%25A3%258A%25E3%2582%258C%25E3%2582%258B40%25E3%2581%258B%25E6%2589%2580%25E3%2581%25AE%25E5%259C%25B0%25E5%259B%25B3%25E3%2581%25A8%25E3%2580%2581PC%2520%25E3%2582%2592%25E8%25AA%25BF%25E3%2581%25B9%25E3%2582%258B1%25E8%25A1%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25B8%258A%25E6%259D%25A1%25E7%25A2%25A7%25E6%2596%2597%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UwNjY3ZGViNGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Windows版Claude Code/Codex CLIで発生する「サイレントエラー」40選：文字化けや終了コード異常の原因を可視化する地図",
+    "summary_ja": "Windows環境でClaude CodeやCodex CLIを利用する際、エラーログを残さずに挙動が異常になる「サイレントエラー」の事例が40箇所特定された。 PowerShellやPythonの環境差異に起因する文字化けや終了コードの不一致、フック機能の誤作動などが主な原因だ。 開発者はこの「障害地図」を参照し、自身のPC環境が予期せぬ挙動を引き起こす設定になっていないかを診断すべきだ。",
+    "translations": {
+      "ja": {
+        "title": "Windows版Claude Code/Codex CLIで発生する「サイレントエラー」40選：文字化けや終了コード異常の原因を可視化する地図",
+        "summary": "Windows環境でClaude CodeやCodex CLIを利用する際、エラーログを残さずに挙動が異常になる「サイレントエラー」の事例が40箇所特定された。 PowerShellやPythonの環境差異に起因する文字化けや終了コードの不一致、フック機能の誤作動などが主な原因だ。 開発者はこの「障害地図」を参照し、自身のPC環境が予期せぬ挙動を引き起こす設定になっていないかを診断すべきだ。"
+      },
+      "en": {
+        "title": "Mapping 40 Windows-specific silent failures in Claude Code and Codex CLI: Why your CLI tools break without error logs",
+        "summary": "Researchers have identified 40 distinct 'silent failure' points when running Claude Code or Codex CLI on Windows, where tools misbehave without triggering standard error logs. These issues, often stemming from PowerShell or Python environmental mismatches, cause critical bugs like garbled Japanese character encoding, inconsistent exit codes, and hooks failing to properly block forbidden writes. This comprehensive guide maps these failure states, helping developers diagnose if their local setup is susceptible to these invisible errors. By executing a simple diagnostic one-liner provided in the report, builders can verify if their Windows machine is prone to these specific execution traps. Understanding these idiosyncrasies is vital for maintaining robust AI agent workflows in Windows-based development environments without encountering phantom bugs."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-11-28T23:32:26.821Z"
+  },
+  {
+    "id": "art-1795908739917-96c1i",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://lmwarden.com/leanprompt/audits/",
+    "published_at": "2026-11-28T22:36:44.000Z",
+    "og_image_url": "https://lmwarden.com/leanprompt/assets/og-image.png",
+    "title_ja": "オープンソースAIアプリ32選の監査で判明した無駄なトークン消費問題、26アプリがLLM APIコストを過剰支払する原因と対策",
+    "summary_ja": "LM Warden開発チームが、GitHub上の人気AIアプリ32個を独自ツールで監査した結果、約8割にあたる26個が不要なLLMトークンを消費し、コストを浪費していることが判明した。 NextChatやGPT Researcherなど高スター獲得プロジェクトでも、不適切なプロンプト管理やAPI呼び出しの設計ミスが散見される。 開発者はモデルへの入力を「leanprompt」等のツールで最適化し、API料金を削減する運用体制を早急に構築する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "オープンソースAIアプリ32選の監査で判明した無駄なトークン消費問題、26アプリがLLM APIコストを過剰支払する原因と対策",
+        "summary": "LM Warden開発チームが、GitHub上の人気AIアプリ32個を独自ツールで監査した結果、約8割にあたる26個が不要なLLMトークンを消費し、コストを浪費していることが判明した。 NextChatやGPT Researcherなど高スター獲得プロジェクトでも、不適切なプロンプト管理やAPI呼び出しの設計ミスが散見される。 開発者はモデルへの入力を「leanprompt」等のツールで最適化し、API料金を削減する運用体制を早急に構築する必要がある。"
+      },
+      "en": {
+        "title": "Auditing 32 popular open-source AI applications reveals 26 are wasting money on unnecessary LLM API token consumption",
+        "summary": "The team behind LM Warden audited 32 popular open-source AI projects, including high-traffic repositories like NextChat and GPT Researcher, finding that 26 of them leak budget through inefficient API usage. These apps frequently send redundant data, poorly structured prompts, or unnecessary context to LLMs, resulting in significant, avoidable token inflation. The authors synthesized these findings into leanprompt, an automated tool designed to catch common API inefficiencies during code review. For builders relying on external model providers, the lesson is clear: treating LLM calls as 'fire and forget' operations without strictly validating inputs leads to silent financial drain. Proactive token optimization is no longer optional for maintaining sustainable margins in AI-powered product development."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-11-28T23:32:19.917Z"
+  },
+  {
+    "id": "art-1795908733379-nildt",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/joyous_acacia594/n/n62cb05bf5177",
+    "published_at": "2026-11-28T22:53:06.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/341927910/rectangle_large_type_2_163acbb168132cbf560efcba15cfa470.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "AI運用15日目にXで起きたアカウント制限：「自動化ラベル」付与の真相と、直後に運営が下した停止判断",
+    "summary_ja": "AIを活用した副業プロジェクト「SATELUX」の運営開始15日目、X（旧Twitter）のアカウントに「自動化アカウント」を示すラベルが付与された。 過度なAI投稿がプラットフォームの検知システムに抵触した可能性が高い。 著者はこの事態を受け、アカウント凍結リスクを回避するため、直ちに自動投稿の運用スタイルを見直す決断を下した。",
+    "translations": {
+      "ja": {
+        "title": "AI運用15日目にXで起きたアカウント制限：「自動化ラベル」付与の真相と、直後に運営が下した停止判断",
+        "summary": "AIを活用した副業プロジェクト「SATELUX」の運営開始15日目、X（旧Twitter）のアカウントに「自動化アカウント」を示すラベルが付与された。 過度なAI投稿がプラットフォームの検知システムに抵触した可能性が高い。 著者はこの事態を受け、アカウント凍結リスクを回避するため、直ちに自動投稿の運用スタイルを見直す決断を下した。"
+      },
+      "en": {
+        "title": "Day 15 of AI-driven side hustle: How automated posting triggered an 'Automation Label' on X and forced a strategy pivot",
+        "summary": "Fifteen days into launching the AI-powered side hustle project 'SATELUX,' the account was flagged by X with an automated account label. This sudden restriction highlights how aggressive AI-driven content scheduling can quickly trip platform detection systems. Following this, the operator decided to immediately halt certain automated posting behaviors to mitigate the risk of a full account ban. While leveraging AI for high-volume content production offers significant efficiency gains, this incident demonstrates that disregarding platform guidelines and algorithmic sensitivity creates severe, long-term brand risks. For solo developers, the lesson is clear: scaling content via automation must be balanced with strict adherence to platform behavior policies to ensure sustainability rather than just short-term visibility."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "マーケ・集客・ASO"
+    ],
+    "created_at": "2026-11-28T23:32:13.379Z"
+  },
+  {
+    "id": "art-1795908722650-pdj1p",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/joinclass/items/6d007ba08a8eced23abf",
+    "published_at": "2026-11-28T23:30:08.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjA2ODkxJTJGNzhmNWJiNzA1YjdlZjlkYWVjZWRhOGI2ODdlNTU5ZjA5YzI1YmYzZSUyRnhfbGFyZ2UucG5nJTNGMTc3NDUxODE0Nz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9M2ZhMWQ1NDMyODQzNzkzNTIyNzRiMzk2ZDdmYmJmMTk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd9c2258cfe819f9c4489a1d86672b88f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QWdlbnQlMjBTREslRTMlODMlOTUlRTMlODMlODMlRTMlODIlQUYlRTMlODElQTclRTclQTQlQkUlRTUlQTQlOTYlRTklODAlODElRTQlQkYlQTElRTMlODElQUUlRTUlODklOEQlRTMlODElQUIlRTYlODklQkYlRTglQUElOEQlRTMlODIlQUQlRTMlODMlQTUlRTMlODMlQkMlRTMlODElQjglRTUlOUIlOUUlRTMlODElOTklMjAlRTIlODAlOTQlMjBkcmFmdCVFMiU4NiU5MiVFNiU4OSVCRiVFOCVBQSU4RCVFMiU4NiU5MiVFNSVBRSU5RiVFOCVBMSU4QyVFMyU4MiU5MiVFNSVBRSU5RiVFOCVBMyU4NSVFMyU4MSU5OSVFMyU4MiU4QiVFMyU4MyU4RiVFMyU4MyVCMyVFMyU4MiVCQSVFMyU4MiVBQSVFMyU4MyVCMyZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTg3MGJlMGZkYTRkYmZhYzJlYjUxY2RlOTRmY2E2MmE3&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBqb2luY2xhc3MmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02MTk0ZGNhMTQxZGVmYmVkMzIyZTJlNjgwN2VlNDI0ZQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a714880e6401e8ac176bcd0abbf411c2",
+    "title_ja": "AIエージェントの誤送信を防ぐ：Agent SDKフックを活用した「承認キュー」実装による人間介在型の安全なワークフロー構築手法",
+    "summary_ja": "AIエージェントに営業メール送信まで任せていたところ、誤字や不適切な表現がそのまま取引先に送られるトラブルが発生。 合同会社ジョインクラスは、Agent SDKのフック機能を活用し、AIの生成物を一旦「承認キュー」へ保留させ、人間が確認してから実行する安全なワークフローを構築した。 AIを実務に組み込む際は、自律性とリスク管理を両立させるために、人間が介在する承認プロセスを標準設計として組み込むことが不可欠である。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの誤送信を防ぐ：Agent SDKフックを活用した「承認キュー」実装による人間介在型の安全なワークフロー構築手法",
+        "summary": "AIエージェントに営業メール送信まで任せていたところ、誤字や不適切な表現がそのまま取引先に送られるトラブルが発生。 合同会社ジョインクラスは、Agent SDKのフック機能を活用し、AIの生成物を一旦「承認キュー」へ保留させ、人間が確認してから実行する安全なワークフローを構築した。 AIを実務に組み込む際は、自律性とリスク管理を両立させるために、人間が介在する承認プロセスを標準設計として組み込むことが不可欠である。"
+      },
+      "en": {
+        "title": "Building Human-in-the-Loop Safeguards for AI Agents by Routing SDK Hooks Through Approval Queues for Safe Execution",
+        "summary": "After an autonomous AI agent inadvertently sent poorly phrased emails to clients, JoinClass LLC re-engineered their workflow to prevent similar reputational damage. By hooking into their Agent SDK, they implemented a \"Draft-to-Approval-to-Execution\" pipeline, forcing all AI-generated actions into a manual queue for human verification before external dispatch. This architecture effectively mitigates the risks associated with fully autonomous agents while maintaining operational efficiency. For developers deploying AI systems in professional environments, the lesson is clear: treating AI output as final is a production anti-pattern. Building robust human-in-the-loop approval gates directly into your agent runtime is the only way to scale automation without sacrificing reliability, accuracy, or professional safety standards."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス",
+      "セキュリティ"
+    ],
+    "created_at": "2026-11-28T23:32:02.650Z"
+  },
+  {
     "id": "art-1795907933835-l22mn",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -5323,33 +5428,6 @@
     "created_at": "2026-11-28T09:46:51.098Z"
   },
   {
-    "id": "art-1795858383344-j6j8n",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/kitamoto_app/n/n6dafdf93a8be",
-    "published_at": "2026-11-28T09:28:29.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/1249d6990e5b0e5ee65d3da74ae6edfd8f379486.png",
-    "title_ja": "顔写真非表示の恋活アプリ「Sukina」開発の裏側：個人の好きを軸にしたマッチング体験がもたらす新しい出会いの形",
-    "summary_ja": "恋活アプリ「Sukina」は、プロフィールから顔写真を排除し、ユーザーの「好きなもの」とその理由のみを軸にマッチングを行う特異なコンセプトを持つ。 見た目による判断を避け、価値観や趣味の深さを優先することで、既存のアプリに疲弊した層へ深い繋がりを提供することを目指している。 個人開発において、特定の市場課題に対してあえて逆張りのアプローチをとることで、ニッチなファン層を掘り起こすプロダクト戦略の好例である。",
-    "translations": {
-      "ja": {
-        "title": "顔写真非表示の恋活アプリ「Sukina」開発の裏側：個人の好きを軸にしたマッチング体験がもたらす新しい出会いの形",
-        "summary": "恋活アプリ「Sukina」は、プロフィールから顔写真を排除し、ユーザーの「好きなもの」とその理由のみを軸にマッチングを行う特異なコンセプトを持つ。 見た目による判断を避け、価値観や趣味の深さを優先することで、既存のアプリに疲弊した層へ深い繋がりを提供することを目指している。 個人開発において、特定の市場課題に対してあえて逆張りのアプローチをとることで、ニッチなファン層を掘り起こすプロダクト戦略の好例である。"
-      },
-      "en": {
-        "title": "Why Sukina, a new dating app, explicitly bans profile face photos to prioritize shared passions over looks",
-        "summary": "The dating app Sukina introduces a refreshing, contrarian model by explicitly banning profile face photos, forcing users to connect solely through their shared interests and the reasons behind them. By removing physical appearance from the initial screening process, the platform aims to foster deeper, value-driven relationships, specifically targeting users burned out by the superficiality of traditional swipe-based apps. For solo builders, this project serves as a compelling case study on how identifying a clear market frustration—in this case, superficial matching fatigue—and taking an unconventional product stance can successfully attract a dedicated, niche user base. It demonstrates that prioritizing core values over visual data can effectively reshape the user experience in saturated, commoditized markets."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-28T09:33:03.344Z"
-  },
-  {
     "id": "art-1795858341387-mtqdm",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7158,32 +7236,6 @@
     "created_at": "2026-11-28T02:47:10.811Z"
   },
   {
-    "id": "art-1795833122145-yduy0",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://x.com/i/trending/2126468075058811175",
-    "published_at": "2026-11-28T01:38:09.000Z",
-    "og_image_url": "https://pbs.twimg.com/media/HYKOkJSXMAALb8O?format=jpg&name=medium",
-    "title_ja": "Claudeのモデル性能低下を主張する開発者が急増中、Gemini Neonへの移行トレンドがHacker Newsで話題に",
-    "summary_ja": "一部の開発者コミュニティで、Claudeの最新モデルが以前と比較して特定のAIプロジェクトや複雑なタスクにおいて「阻害要因」となっているとの指摘が相次いでいる。 これに伴い、より安定した出力を求める層がGemini Neon（Geminiの新世代モデル）へ開発基盤をシフトする動きが加速している。 AIモデルの選定においては、単なるベンチマークスコア以上に、特定のワークフローや長文コンテキスト処理における一貫性がプロダクト開発の成否を分ける重要指標となっている。",
-    "translations": {
-      "ja": {
-        "title": "Claudeのモデル性能低下を主張する開発者が急増中、Gemini Neonへの移行トレンドがHacker Newsで話題に",
-        "summary": "一部の開発者コミュニティで、Claudeの最新モデルが以前と比較して特定のAIプロジェクトや複雑なタスクにおいて「阻害要因」となっているとの指摘が相次いでいる。 これに伴い、より安定した出力を求める層がGemini Neon（Geminiの新世代モデル）へ開発基盤をシフトする動きが加速している。 AIモデルの選定においては、単なるベンチマークスコア以上に、特定のワークフローや長文コンテキスト処理における一貫性がプロダクト開発の成否を分ける重要指標となっている。"
-      },
-      "en": {
-        "title": "Developers report stalling Claude performance, triggering a migration trend toward Gemini Neon on Hacker News",
-        "summary": "A growing chorus of developers is voicing concerns that recent iterations of Claude models are becoming a bottleneck for complex AI projects, leading to reported regressions in specific coding and reasoning workflows. This frustration is driving a notable migration trend as builders look toward Gemini Neon to maintain project velocity and output reliability. The discourse highlights a critical shift in how engineering teams evaluate LLMs: beyond raw benchmark rankings, developers are increasingly prioritizing model consistency and long-context stability as the primary determinants for infrastructure choices. For builders managing production-grade AI agents, this trend underscores the necessity of maintaining flexible model-switching capabilities within their backends to mitigate unexpected performance drops or behavioral drifts in third-party API dependencies."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-28T02:32:02.145Z"
-  },
-  {
     "id": "art-1795833107917-p27r2",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -8599,33 +8651,6 @@
     "created_at": "2026-11-27T20:16:59.859Z"
   },
   {
-    "id": "art-1795809828821-c9w9x",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/yoxi957/articles/174c799a7962d3",
-    "published_at": "2026-11-27T14:01:47.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--1JRBALUI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Nano%2520Banana%25203.0%25E5%25AE%259F%25E8%25B7%25B5%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25EF%25BC%259A%25E8%25A4%2587%25E6%2595%25B0%25E5%258F%2582%25E7%2585%25A7%25E7%2594%25BB%25E5%2583%258F%25E3%2581%25A7%25E7%2585%25A7%25E6%2598%258E%25E3%2583%25BB%25E6%25A7%258B%25E5%259B%25B3%25E3%2582%2592%25E5%25A3%258A%25E3%2581%2595%25E3%2581%259A%25E3%2581%25AB4K%25E5%2595%2586%25E5%2593%2581%25E3%2583%25BB%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2595%25E3%2582%25B9%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25AB%25E5%2586%2599%25E7%259C%259F%25E3%2582%2592%25E7%25B7%25A8%25E9%259B%2586%25E3%2581%2599%25E3%2582%258B%25E6%2596%25B9%25E6%25B3%2595%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%2520Visual%2520Notes%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUdpYlBBMkNsQnJvM3RPQnFlTUI0ZTBoSk00dWNSRzIwVzlRMzhWWkdRTmd4VVRZaz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Nano Banana 3.0徹底解説：照明とボケ味を維持したまま4K商品画像を編集するマルチリファレンス手法の全貌",
-    "summary_ja": "AIによる商品写真編集の最大の課題は、要素変更時のライティングや背景ボケの崩壊です。 Nano Banana 3.0は、複数参照画像を活用するマルチリファレンス4Kパイプラインを採用し、被写体のジオメトリと光学的なシャドウを固定したまま、ラベルや小道具などの特定レイヤーを非破壊で更新可能です。",
-    "translations": {
-      "ja": {
-        "title": "Nano Banana 3.0徹底解説：照明とボケ味を維持したまま4K商品画像を編集するマルチリファレンス手法の全貌",
-        "summary": "AIによる商品写真編集の最大の課題は、要素変更時のライティングや背景ボケの崩壊です。 Nano Banana 3.0は、複数参照画像を活用するマルチリファレンス4Kパイプラインを採用し、被写体のジオメトリと光学的なシャドウを固定したまま、ラベルや小道具などの特定レイヤーを非破壊で更新可能です。"
-      },
-      "en": {
-        "title": "Nano Banana 3.0 Guide: Maintaining Lighting and Depth in 4K Product Photography via Multi-Reference AI Editing Pipelines",
-        "summary": "AI-driven product editing often fails when modification ruins lighting consistency and background depth of field. Nano Banana 3.0 addresses this by utilizing a multi-reference 4K pipeline that anchors original geometric data and optical shadows, allowing builders to perform non-destructive swaps of specific layers like text labels, props, or background environments. This technique enables marketers to scale single master shots into diverse seasonal or regional ad variations without manually re-rendering the scene. For teams managing high-volume e-commerce creative production, shifting to this geometry-preserving architecture significantly reduces expensive re-shoots while maintaining the high-fidelity realism required for premium ad performance. It is a critical evolution for teams automating realistic visual assets at scale."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "マーケ・集客・ASO",
-      "画像生成"
-    ],
-    "created_at": "2026-11-27T20:03:48.821Z"
-  },
-  {
     "id": "art-1795809811445-jcckd",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -9506,32 +9531,6 @@
       "開発"
     ],
     "created_at": "2026-11-27T13:46:40.867Z"
-  },
-  {
-    "id": "art-1795786342503-qzmxj",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/kirancom1011/items/e7a7acd49a8371e20eb7",
-    "published_at": "2026-11-27T13:30:09.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSkJZWVFkT0J0RVBadzFWRlBPUFpmNTQtN3k3U084SFhCUnk3OXBMb2hrc2Nkang4d2olM0RzOTYtYz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Mjk4MzY3ZDAwODNiNmM0YzIzMGU3YTIxYTdmYzlmODY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd440fe0c8118309b1de16d9b3e7dc7f4?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QXV0b0dQVCVFMyU4MSVBOCVFMyU4MSVBRiVFRiVCQyU5RiUyMCVFMyU4MSU4RiVFMyU4MiU4QSVFOCVCRiU5NCVFMyU4MSU5NyVFMyU4MSVBRSVFNCVCQiU5NSVFNCVCQSU4QiVFMyU4MiU5MkFJJUUzJTgxJUFFJUUzJTgwJThDJUU1JUIwJTgyJUU5JTk2JTgwJUU1JUFFJUI2JUUzJTgwJThEJUUzJTgxJUFCJUU0JUJCJUJCJUUzJTgxJTlCJUUzJTgyJThCJUUzJTgwJTgxJUUzJTgyJUJEJUUzJTgzJUJDJUUzJTgyJUI5JUUzJTgyJUIzJUUzJTgzJUJDJUUzJTgzJTg5JUUzJTgxJThDJUU1JTg1JUFDJUU5JTk2JThCJUUzJTgxJTk1JUUzJTgyJThDJUUzJTgxJTlGJUUzJTgzJTg0JUUzJTgzJUJDJUUzJTgzJUFCJUUzJTgyJTkyJUUzJTgwJTgxJUUzJTgyJTg0JUUzJTgxJTk1JUUzJTgxJTk3JUUzJTgxJThGJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MTE3OGExNTA5MDg5OGEzYTVmMTQzMjFlZjA0OTQwYjc&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBraXJhbmNvbTEwMTEmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05NTYyZmExMjY4MmZkNGRmM2Q4OTljNjA5ZTI1MDBjYg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=5758715bd3ac5b29e18f272089fe000b",
-    "title_ja": "自律型AIエージェント「AutoGPT」入門：反復タスクを自動化し、AIを『専門家』として活用するための仕組みと活用術を徹底解説",
-    "summary_ja": "AutoGPTは、タスクを自律的に分割・実行し、調べ物や営業の下調べといった反復業務を自動化するオープンソースのAIエージェントだ。 指示を与えるとAIが目標達成のために必要な手順を推論し、Web検索やコード実行を繰り返して完遂する。 個人開発者やビジネス現場において、定型作業をAIにオフロードし、本質的なクリエイティブ業務にリソースを集中させるための強力な武器となる。",
-    "translations": {
-      "ja": {
-        "title": "自律型AIエージェント「AutoGPT」入門：反復タスクを自動化し、AIを『専門家』として活用するための仕組みと活用術を徹底解説",
-        "summary": "AutoGPTは、タスクを自律的に分割・実行し、調べ物や営業の下調べといった反復業務を自動化するオープンソースのAIエージェントだ。 指示を与えるとAIが目標達成のために必要な手順を推論し、Web検索やコード実行を繰り返して完遂する。 個人開発者やビジネス現場において、定型作業をAIにオフロードし、本質的なクリエイティブ業務にリソースを集中させるための強力な武器となる。"
-      },
-      "en": {
-        "title": "Understanding AutoGPT: A guide to leveraging autonomous AI agents for automating repetitive workflows and delegating specialized professional tasks",
-        "summary": "AutoGPT is an open-source autonomous AI agent framework designed to decompose complex objectives into actionable steps, effectively automating repetitive workflows like market research, sales outreach, and document generation. By delegating iterative execution—such as continuous web searches and script iterations—to the AI, users can transition from manual task management to overseeing goal-oriented results. For independent developers and business operators, AutoGPT represents a shift in paradigm, allowing users to offload tedious operations to specialized AI agents. Mastering this tool enables builders to reclaim hours previously lost to manual data collection and synthesis, effectively focusing human effort on high-level strategic problem-solving rather than executing basic, predictable commands. Adopting such autonomous agents is essential for scaling productivity without increasing operational overhead."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-27T13:32:22.503Z"
   },
   {
     "id": "art-1795786309601-zd5ky",
