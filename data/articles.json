@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1795898853057-tldnt",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://arxiv.org/abs/2611.29982",
+    "published_at": "2026-11-28T18:29:01.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "GPU補助電源ケーブルの電流変動からAIの学習・推論を判別するサイドチャネル攻撃手法、その電力シグネチャ分析技術",
+    "summary_ja": "GPUの補助電源ケーブルを流れる電流の微細な変動を解析することで、そのプロセスがAIの「学習」であるか「推論」であるかを高精度に識別できる新しいサイドチャネル攻撃手法が提案された。 電力供給ラインの物理特性を監視するだけで、モデルの挙動や内部演算負荷を外部から推定できるリスクが浮き彫りになった。 ハードウェアセキュリティの観点から、大規模計算環境における物理的な電力管理と、このような電力サイドチャネルに対する防御策の再構築が求められる。",
+    "translations": {
+      "ja": {
+        "title": "GPU補助電源ケーブルの電流変動からAIの学習・推論を判別するサイドチャネル攻撃手法、その電力シグネチャ分析技術",
+        "summary": "GPUの補助電源ケーブルを流れる電流の微細な変動を解析することで、そのプロセスがAIの「学習」であるか「推論」であるかを高精度に識別できる新しいサイドチャネル攻撃手法が提案された。 電力供給ラインの物理特性を監視するだけで、モデルの挙動や内部演算負荷を外部から推定できるリスクが浮き彫りになった。 ハードウェアセキュリティの観点から、大規模計算環境における物理的な電力管理と、このような電力サイドチャネルに対する防御策の再構築が求められる。"
+      },
+      "en": {
+        "title": "New side-channel attack distinguishes AI training from inference by analyzing GPU auxiliary power cable current signatures",
+        "summary": "Researchers have unveiled a novel side-channel attack technique that can accurately distinguish between AI model training and inference workloads by analyzing minute fluctuations in the current flowing through a GPU’s auxiliary power cables. This method highlights a significant security vulnerability: external observers can infer specific computational tasks and internal model behaviors simply by monitoring the physical power draw characteristics of the supply lines. The paper demonstrates that electrical signature analysis can bypass software-level protections to expose sensitive compute patterns. For builders and infrastructure architects, this underscores the critical need for hardware-level power security and isolation in shared computing environments, as current leakage offers a surprisingly high-fidelity window into proprietary AI processes and intensive GPU workloads."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "セキュリティ",
+      "開発"
+    ],
+    "created_at": "2026-11-28T20:47:33.057Z"
+  },
+  {
+    "id": "art-1795898838646-0n9qx",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/zeuslab/articles/8fa152e19e3edc",
+    "published_at": "2026-11-28T15:19:51.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--pKmzz1fj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BB%2596%25E4%25BA%25BA%25E3%2581%25AE%2520SKILL.md%2520%25E3%2582%2584%2520MCP%2520%25E8%25A8%25AD%25E5%25AE%259A%25E3%2582%2592%25E5%2585%25A5%25E3%2582%258C%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E8%25A6%258B%25E3%2582%258B4%25E3%2581%25A4%25E3%2581%25AE%25E5%25BD%25A2%25E3%2581%25A8%25E3%2580%2581%25E6%25AD%25A3%25E8%25A6%258F%25E8%25A1%25A8%25E7%258F%25BE%25E3%2581%25A7%25E3%2581%25AF%25E8%25A6%258B%25E3%2581%2588%25E3%2581%25AA%25E3%2581%2584%25E3%2582%2582%25E3%2581%25AE%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ZEUS%2520LAB%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzUxNWUwYmUyNWIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "他人のSKILL.mdとMCP設定を安全に導入する4つのチェックポイント：正規表現で潜むリスクを自動検知して実行前にコードを監査する手法",
+    "summary_ja": "他人のSKILL.mdやMCP設定を精読せずに導入するのは、知らないシェルスクリプトを実行するのと同等のセキュリティリスクがある。 本稿では、エージェントの挙動や端末のコマンド実行権限を制御する4つの重要箇所を正規表現で自動抽出する検知手法を解説。 29行の設定ファイルから12行の要警戒箇所を瞬時に特定する具体例を示し、AIエージェント開発において安全に外部設定を取り込むための現実的な防衛策を提示する。",
+    "translations": {
+      "ja": {
+        "title": "他人のSKILL.mdとMCP設定を安全に導入する4つのチェックポイント：正規表現で潜むリスクを自動検知して実行前にコードを監査する手法",
+        "summary": "他人のSKILL.mdやMCP設定を精読せずに導入するのは、知らないシェルスクリプトを実行するのと同等のセキュリティリスクがある。 本稿では、エージェントの挙動や端末のコマンド実行権限を制御する4つの重要箇所を正規表現で自動抽出する検知手法を解説。 29行の設定ファイルから12行の要警戒箇所を瞬時に特定する具体例を示し、AIエージェント開発において安全に外部設定を取り込むための現実的な防衛策を提示する。"
+      },
+      "en": {
+        "title": "Four key checks for safely importing third-party SKILL.md and MCP configs before your AI agent executes unknown code",
+        "summary": "Copying someone else's SKILL.md or MCP configuration without inspection is essentially akin to running a stranger's shell script on your machine, posing significant security risks to your environment. This article outlines a defensive workflow using regex-based pattern matching to audit four critical areas where agents gain behavioral influence or local execution permissions. By running these checks against a sample 29-line configuration, the author demonstrates how to instantly isolate 12 sensitive lines that require manual review. For developers building AI agents, the lesson is clear: never blindly trust external configuration files. Implementing a quick, automated pre-flight audit of your MCP settings is a crucial step to prevent unauthorized local command execution and maintain system security."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-11-28T20:47:18.646Z"
+  },
+  {
+    "id": "art-1795898831649-af567",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/fair_violet7894/n/n294e5371e048",
+    "published_at": "2026-11-28T20:04:55.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/342086785/rectangle_large_type_2_5d3cd481fd3ee962b55f95e7a0677f3d.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "名作ゲームの「仕掛け」だけを抽出する100日開発：『メトロイド』のカウンター成功体験を再現するミニWebゲーム制作の全貌",
+    "summary_ja": "「100日で3DSリメイク」企画の12日目は、『メトロイド サムスリターンズ』のカウンターシステムに着目。 敵の突進直前に表示される「！ 」の瞬間に合わせ、反撃して隙を作る一連のタイミングゲームをWebアプリとして実装した。 デモプレイにはあえて「ニアミス」を含めることで、ゲームの緊張感と手応えを伝える工夫を凝らしている。",
+    "translations": {
+      "ja": {
+        "title": "名作ゲームの「仕掛け」だけを抽出する100日開発：『メトロイド』のカウンター成功体験を再現するミニWebゲーム制作の全貌",
+        "summary": "「100日で3DSリメイク」企画の12日目は、『メトロイド サムスリターンズ』のカウンターシステムに着目。 敵の突進直前に表示される「！ 」の瞬間に合わせ、反撃して隙を作る一連のタイミングゲームをWebアプリとして実装した。 デモプレイにはあえて「ニアミス」を含めることで、ゲームの緊張感と手応えを伝える工夫を凝らしている。"
+      },
+      "en": {
+        "title": "Building a '100-Day 3DS Remake' Challenge: Recreating Metroid's Counter-Attack Mechanic in a Rapidly Developed Web Mini-Game",
+        "summary": "Day 12 of a 100-day project focusing on extracting single mechanics from classic 3DS titles involves replicating the parry system from 'Metroid: Samus Returns.' The developer distilled the core interaction—waiting for an exclamation mark signal before striking a lunging enemy—into a standalone, timing-based web game. By choosing to showcase 'near-miss' gameplay rather than perfection, the demo highlights the underlying tension and reward cycle of the combat loop. This methodical approach of isolating a singular, addictive mechanic and re-skinning it into a new context is a potent strategy for indie developers. It serves as a rapid prototyping blueprint for testing whether a specific game feel can engage users before committing to a full production cycle."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-11-28T20:47:11.649Z"
+  },
+  {
+    "id": "art-1795898825075-tvnhc",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+    "published_at": "2026-11-28T20:10:36.000Z",
+    "og_image_url": "https://www.chosun.com/resizer/v2/EAGNNTCN4NG5XPIGBL5DPRPAOM.png?auth=3cb1a4deedde378d28be73f73910ab2c3864f59640828b3cb8873a569019c8a4&width=1200&height=630&smart=true",
+    "title_ja": "破産手続き中のCharacter.ai、2100万人分のユーザープライベート会話ログを競売へ─深刻なプライバシー懸念が浮上",
+    "summary_ja": "破産手続きを進めるCharacter.aiが、2100万人を超える全ユーザーのプライベートな会話ログを資産として競売にかけ、大きな波紋を呼んでいる。 企業買収に伴うユーザーデータの扱いは、これまでも懸念されてきたが、AI学習済みモデルとセットで個人の対話ログが売却される今回の事例は、プライバシー保護のあり方に新たな問いを投げかけている。 開発者やプラットフォーム運営者は、データ所有権と買収時の取り扱いについて明確な規約を設ける必要がある。",
+    "translations": {
+      "ja": {
+        "title": "破産手続き中のCharacter.ai、2100万人分のユーザープライベート会話ログを競売へ─深刻なプライバシー懸念が浮上",
+        "summary": "破産手続きを進めるCharacter.aiが、2100万人を超える全ユーザーのプライベートな会話ログを資産として競売にかけ、大きな波紋を呼んでいる。 企業買収に伴うユーザーデータの扱いは、これまでも懸念されてきたが、AI学習済みモデルとセットで個人の対話ログが売却される今回の事例は、プライバシー保護のあり方に新たな問いを投げかけている。 開発者やプラットフォーム運営者は、データ所有権と買収時の取り扱いについて明確な規約を設ける必要がある。"
+      },
+      "en": {
+        "title": "Bankrupt Character.ai auctions 21M users' private conversation logs, sparking severe ethical concerns over AI data privacy",
+        "summary": "As Character.ai moves through bankruptcy proceedings, the platform has listed 21 million users' private conversation logs as corporate assets for sale in an auction. This alarming development brings the intersection of AI model training and user data ownership to the forefront, as the transaction involves selling raw, intimate chat histories alongside the core technology. The move has ignited significant backlash, forcing a re-evaluation of how user privacy guarantees hold up during insolvency events. For builders and platform owners, this highlights a critical imperative: establishing explicit terms regarding data ownership and insolvency protections is no longer optional, but a foundational requirement to maintain user trust and avoid catastrophic reputational damage when exits or wind-downs eventually occur."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "ビジネス",
+      "セキュリティ"
+    ],
+    "created_at": "2026-11-28T20:47:05.075Z"
+  },
+  {
     "id": "art-1795897930480-r32qx",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -5687,32 +5792,6 @@
     "created_at": "2026-11-28T06:02:07.415Z"
   },
   {
-    "id": "art-1795845719961-1tnvx",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/takid/n/nd98c287bd4bd",
-    "published_at": "2026-11-28T05:59:06.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/341820401/rectangle_large_type_2_39683637cce72842469c20994682febc.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "Mac画像ツール「Pastray」v1.4.2公開：スクショの自動機密マスク機能とCursor/Claude連携、ローカルMCP対応で開発効率を最大化",
-    "summary_ja": "100%ローカル動作のMac用スクリーンショット・画像ユーティリティ「Pastray」がv1.4.2へアップデート。 新たに撮影画像の自動機密マスク機能や、CursorやClaudeへ直接画像を渡せる機能を実装し、ローカルMCPにも対応した。 iPhone連係カメラにも対応し、AI開発環境とのシームレスな統合が実現する。 機密情報をローカルで処理できる利点は、セキュリティを重視するAI開発者にとって大きな武器となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "Mac画像ツール「Pastray」v1.4.2公開：スクショの自動機密マスク機能とCursor/Claude連携、ローカルMCP対応で開発効率を最大化",
-        "summary": "100%ローカル動作のMac用スクリーンショット・画像ユーティリティ「Pastray」がv1.4.2へアップデート。 新たに撮影画像の自動機密マスク機能や、CursorやClaudeへ直接画像を渡せる機能を実装し、ローカルMCPにも対応した。 iPhone連係カメラにも対応し、AI開発環境とのシームレスな統合が実現する。 機密情報をローカルで処理できる利点は、セキュリティを重視するAI開発者にとって大きな武器となるだろう。"
-      },
-      "en": {
-        "title": "Pastray v1.4.2 Adds Local Redaction, Cursor/Claude Integration, and MCP Support to Streamline AI Development Workflows on macOS",
-        "summary": "Pastray, the privacy-first, 100% local screenshot utility for macOS, just pushed v1.4.2, bringing essential upgrades for modern AI workflows. The new release introduces automatic redaction for sensitive data and direct integration with Claude and Cursor, alongside support for local Model Context Protocol (MCP) servers. By adding iPhone Continuity Camera support, the app ensures that capturing and refining assets is frictionless without ever leaving your local machine. For developers juggling heavy AI context, this update shifts the workflow from manual drag-and-drop to a unified pipeline, ensuring sensitive data remains secure while significantly cutting the friction of feeding visual context into your models."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-28T06:01:59.961Z"
-  },
-  {
     "id": "art-1795844838141-78v6l",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -7003,33 +7082,6 @@
     "created_at": "2026-11-28T01:02:27.516Z"
   },
   {
-    "id": "art-1795827741029-bsp57",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.wsj.com/tech/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-53492e2c",
-    "published_at": "2026-11-28T00:38:56.000Z",
-    "og_image_url": null,
-    "title_ja": "米政府の対中AI半導体規制とNVIDIAの輸出戦略：次世代GPU制限がもたらす米国の技術的優位性と長期的リスク",
-    "summary_ja": "米国政府による高性能AI半導体への対中輸出規制は、NVIDIAの中国向け特注GPUの制限を通じて、中国のAI開発競争力を大きく減速させる効果を生んだ。 この措置は米国の計算資源の優位性を一時的に確固たるものにしたが、同時に中国国内での代替チップ開発や半導体自給自足の動きを加速させる諸刃の剣でもある。 開発者は地政学リスクが供給網に与える影響と、それに伴う開発環境の劇的な変化を注視し、特定のハードウェア依存を避ける柔軟なアーキテクチャ設計が不可欠となる。",
-    "translations": {
-      "ja": {
-        "title": "米政府の対中AI半導体規制とNVIDIAの輸出戦略：次世代GPU制限がもたらす米国の技術的優位性と長期的リスク",
-        "summary": "米国政府による高性能AI半導体への対中輸出規制は、NVIDIAの中国向け特注GPUの制限を通じて、中国のAI開発競争力を大きく減速させる効果を生んだ。 この措置は米国の計算資源の優位性を一時的に確固たるものにしたが、同時に中国国内での代替チップ開発や半導体自給自足の動きを加速させる諸刃の剣でもある。 開発者は地政学リスクが供給網に与える影響と、それに伴う開発環境の劇的な変化を注視し、特定のハードウェア依存を避ける柔軟なアーキテクチャ設計が不可欠となる。"
-      },
-      "en": {
-        "title": "WSJ analysis reveals how new US restrictions on AI chip exports to China are reshaping the global AI computing landscape",
-        "summary": "A pivotal Wall Street Journal analysis highlights how US government restrictions on high-performance AI chip exports to China have significantly hampered China's ability to train state-of-the-art models. By restricting NVIDIA’s ability to sell customized GPUs, the US has effectively widened the technological lead in raw compute power. While these geopolitical maneuvers aim to throttle an adversary’s AI progress, they simultaneously force China to accelerate indigenous chip development, potentially leading to long-term fragmentation of the global semiconductor supply chain. For AI builders and engineers, the strategic lesson here is clear: reliance on specific high-end, export-restricted hardware is a fragile foundation, and software-level portability across varying hardware backends is becoming a critical insurance policy against shifting geopolitical realities."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-11-28T01:02:21.029Z"
-  },
-  {
     "id": "art-1795827712310-lta7v",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -7080,32 +7132,6 @@
       "開発"
     ],
     "created_at": "2026-11-28T00:47:34.043Z"
-  },
-  {
-    "id": "art-1795826847272-tp3fc",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://news.ycombinator.com/item?id=50672873",
-    "published_at": "2026-11-27T23:58:00.000Z",
-    "og_image_url": null,
-    "title_ja": "人間とAIエージェントの共生を目指すメッセージボード用通信規格「OpenMessageBoard」が公開",
-    "summary_ja": "「OpenMessageBoard」は、人間だけでなくAIエージェントも直接参加・対話可能な掲示板を実現するためのオープンな通信プロトコルである。 従来のような人間専用のUIに依存せず、構造化されたデータ形式でやり取りを行うため、APIを介したボットによる自動書き込みや情報抽出が容易になる。 開発者はこの規格を採用することで、AIがシームレスにコミュニティに参加し、情報の集約や応答を行う次世代のデジタル掲示板を構築できる。",
-    "translations": {
-      "ja": {
-        "title": "人間とAIエージェントの共生を目指すメッセージボード用通信規格「OpenMessageBoard」が公開",
-        "summary": "「OpenMessageBoard」は、人間だけでなくAIエージェントも直接参加・対話可能な掲示板を実現するためのオープンな通信プロトコルである。 従来のような人間専用のUIに依存せず、構造化されたデータ形式でやり取りを行うため、APIを介したボットによる自動書き込みや情報抽出が容易になる。 開発者はこの規格を採用することで、AIがシームレスにコミュニティに参加し、情報の集約や応答を行う次世代のデジタル掲示板を構築できる。"
-      },
-      "en": {
-        "title": "OpenMessageBoard introduces an open communication protocol designed to integrate both human users and AI agents",
-        "summary": "OpenMessageBoard is a new open communication protocol specifically designed to let both human users and AI agents participate in online message boards on equal footing. By moving away from traditional, UI-dependent forum structures and utilizing a standardized, machine-readable data format, this spec enables bots to read, post, and engage in threads without complex scraping or custom API integrations. For developers building the next generation of social platforms, this protocol solves the fragmentation problem by creating a shared language for agents to join communities and automate interactions. Adopting this standard allows for more robust agent interoperability, effectively turning static message boards into active hubs where AI participants are first-class citizens rather than just guests."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-28T00:47:27.272Z"
   },
   {
     "id": "art-1795825940456-2extx",
@@ -8852,33 +8878,6 @@
       "アップデート"
     ],
     "created_at": "2026-11-27T17:01:36.283Z"
-  },
-  {
-    "id": "art-1795798078916-rt5z2",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-    "published_at": "2026-11-27T16:15:44.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--72Al507j--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258F%25A4%25E3%2581%2584%2520PHP%2520%252F%2520Laravel%2520%25E3%2581%25AE%25E8%2584%2586%25E5%25BC%25B1%25E6%2580%25A7%25E5%25AF%25BE%25E5%25BF%259C%25E3%2581%25AF%25E3%2580%2581Rector%2520%25E3%2581%25A8%2520AI%2520%25E3%2581%25A7%25E3%2581%25A0%25E3%2581%2584%25E3%2581%259F%25E3%2581%2584%25E7%25B0%25A1%25E5%258D%2598%25E3%2581%25AB%25E7%25B5%2582%25E3%2582%258F%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kenichi%2520Yoshida%2Cx_90%2Cy_121/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "古いPHP/Laravel環境の脆弱性対策：Rectorによる機械的なコード変換とAIの併用で、バージョンアップ作業を大幅に効率化する手法",
-    "summary_ja": "PHPやLaravelのサポート切れシステムにおける脆弱性対応の要諦は、パッチ適用ではなくサポート対象バージョンへの引き上げにある。 Rectorを活用してコードを機械的に書き換え、残存する差異をAIで修正するフローを組めば、大規模な改修も想像以上に短期間で完了する。 レガシーシステムの現代化はもはや人力のみに頼る作業ではなく、適切な自動化ツールチェーンの導入でコストを劇的に下げることが可能だ。",
-    "translations": {
-      "ja": {
-        "title": "古いPHP/Laravel環境の脆弱性対策：Rectorによる機械的なコード変換とAIの併用で、バージョンアップ作業を大幅に効率化する手法",
-        "summary": "PHPやLaravelのサポート切れシステムにおける脆弱性対応の要諦は、パッチ適用ではなくサポート対象バージョンへの引き上げにある。 Rectorを活用してコードを機械的に書き換え、残存する差異をAIで修正するフローを組めば、大規模な改修も想像以上に短期間で完了する。 レガシーシステムの現代化はもはや人力のみに頼る作業ではなく、適切な自動化ツールチェーンの導入でコストを劇的に下げることが可能だ。"
-      },
-      "en": {
-        "title": "Modernizing legacy PHP and Laravel apps: Streamlining version upgrades using automated Rector transformations combined with AI-assisted code refactoring",
-        "summary": "Addressing vulnerabilities in unsupported PHP or Laravel systems requires upgrading to active versions rather than applying stop-gap patches. By deploying Rector for automated code transformations and leveraging AI to handle residual refactoring, developers can complete complex migrations with significantly less manual intervention than traditionally expected. This workflow shifts the burden of legacy modernization from tedious manual labor to a streamlined automated pipeline. For builders managing technical debt, the takeaway is that modernizing legacy infrastructure is no longer a monolith of manual effort; strategically chaining automation tools and LLMs allows for efficient, cost-effective lifecycle management of aging codebases that would otherwise remain stuck in unmaintained, insecure versions for years."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ",
-      "アップデート"
-    ],
-    "created_at": "2026-11-27T16:47:58.916Z"
   },
   {
     "id": "art-1795798058331-0ayj5",
