@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1795970980330-88qjk",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/a1221/articles/tailwind-4-cascade-layers-migration",
+    "published_at": "2026-11-29T06:57:50.000Z",
+    "og_image_url": null,
+    "title_ja": "Tailwind CSS 3.4から4.3への移行で発生したダークモード崩れ──@layer優先順位が原因のレイアウト不具合を解説",
+    "summary_ja": "開発者向けツール集「DevToolKits」のTailwind CSSを3.4から4.3へアップデートした際、ダークモードと余白表示が崩れる現象が発生した。 調査の結果、CSSの「@layer」の読み込み順序と優先順位の仕様変更が主原因であることが判明した。 移行作業中の開発者に向けて、この優先順位の落とし穴を回避し、約500ページにおよぶ大規模サイトでスタイルを適切に継承・上書きする手順を共有する。",
+    "translations": {
+      "ja": {
+        "title": "Tailwind CSS 3.4から4.3への移行で発生したダークモード崩れ──@layer優先順位が原因のレイアウト不具合を解説",
+        "summary": "開発者向けツール集「DevToolKits」のTailwind CSSを3.4から4.3へアップデートした際、ダークモードと余白表示が崩れる現象が発生した。 調査の結果、CSSの「@layer」の読み込み順序と優先順位の仕様変更が主原因であることが判明した。 移行作業中の開発者に向けて、この優先順位の落とし穴を回避し、約500ページにおよぶ大規模サイトでスタイルを適切に継承・上書きする手順を共有する。"
+      },
+      "en": {
+        "title": "Fixing Dark Mode and Layout Issues When Upgrading Tailwind CSS from 3.4 to 4.3: Understanding @layer Priority Shifts",
+        "summary": "During a migration of DevToolKits—an Astro-based project containing roughly 500 pages—from Tailwind CSS 3.4 to 4.3, the UI unexpectedly broke, causing dark mode and spacing issues. The root cause was identified as a subtle shift in how Tailwind 4 handles CSS @layer priorities, which superseded existing utility overrides. This piece walks through how to debug these layer-specific regressions and ensure style inheritance remains intact across a large-scale codebase. For builders planning their own migration, the practical lesson is that the automated upgrade tool handles the build, but strictly verifying style specificity at the layer level is necessary to prevent production visual bugs in complex layouts."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-11-29T16:49:40.330Z"
+  },
+  {
+    "id": "art-1795970973154-pzcfi",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/skillselion/articles/8330bc925bc65a",
+    "published_at": "2026-11-29T07:05:27.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--36yv-H0s--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:agent-browser%2520%25E3%2581%25AE%2520ref%2520%25E3%2581%25AF%25E3%2581%2584%25E3%2581%25A4%25E7%2584%25A1%25E5%258A%25B9%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%253A%2520%25E6%259B%2596%25E6%2598%25A7%25E3%2581%25AA%25E3%2582%2589%25E6%258A%25BC%25E3%2581%2595%25E3%2581%25AA%25E3%2581%2584%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25A8%25E3%2580%2581sleep%2520%25E3%2582%2592%25E4%25BD%25BF...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Skillselion%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "agent-browserのref無効化と待機処理：曖昧な操作を回避するフォールバックとsleepを使わない待機の実装戦略",
+    "summary_ja": "vercel-labs/agent-browserのソースコード解析に基づき、DOMの更新に伴うref無効化リスクへの対処法を解説する。 エージェントが操作対象を失うケースを回避するため、ターゲットが曖昧な場合はクリックを避けるフォールバック機構と、sleepに頼らずDOM状態の変化を待機する最適化パターンを紹介。 動的なUI構築において、エージェントの安定性を損なわないための堅牢な待機設計が重要となる。",
+    "translations": {
+      "ja": {
+        "title": "agent-browserのref無効化と待機処理：曖昧な操作を回避するフォールバックとsleepを使わない待機の実装戦略",
+        "summary": "vercel-labs/agent-browserのソースコード解析に基づき、DOMの更新に伴うref無効化リスクへの対処法を解説する。 エージェントが操作対象を失うケースを回避するため、ターゲットが曖昧な場合はクリックを避けるフォールバック機構と、sleepに頼らずDOM状態の変化を待機する最適化パターンを紹介。 動的なUI構築において、エージェントの安定性を損なわないための堅牢な待機設計が重要となる。"
+      },
+      "en": {
+        "title": "Agent-browser ref invalidation and waiting: Implementing fallback strategies for ambiguous UI interactions and sleep-free synchronization",
+        "summary": "Based on a deep dive into the vercel-labs/agent-browser repository, this analysis explores how to handle DOM updates that invalidate component references during agent operation. To prevent failures when the target UI shifts unexpectedly, the author proposes a fallback mechanism that skips interaction if the target is ambiguous, rather than attempting a risky action. Furthermore, the article details how to implement reliable waiting patterns that avoid naive sleep calls by monitoring DOM state changes directly. For developers building autonomous browser agents, this pattern is essential to ensure operational stability; relying on arbitrary delays makes agents brittle, while state-aware synchronization maintains robust workflows in dynamic, modern web applications where the DOM is constantly in flux."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-11-29T16:49:33.154Z"
+  },
+  {
+    "id": "art-1795970919006-l4cer",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/rossy_laboratory/n/nf601b017da06",
+    "published_at": "2026-11-29T16:20:46.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/342522779/rectangle_large_type_2_1b3dd322804ff5d65313e6d757eb5346.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "GitHub Copilot「Skills」でAIへの指示を永続化する：毎回同じ手順説明を不要にするプロンプト再利用術",
+    "summary_ja": "GitHub CopilotやAIコーディング支援ツールに対して、毎日同じ手順や制約事項をプロンプトで繰り返し入力していませんか？ 「Skills」という概念を取り入れることで、特定のタスクに対する手順やチェックリストをAIのコンテキストとして永続化・再利用できるため、毎回の指示コストを劇的に削減できます。 単なる使い捨てのプロンプトではなく、ワークフローを「スキル」として定義し、AIに学習させるこのアプローチは、AIエージェントを活用した開発効率化における次のステップです。",
+    "translations": {
+      "ja": {
+        "title": "GitHub Copilot「Skills」でAIへの指示を永続化する：毎回同じ手順説明を不要にするプロンプト再利用術",
+        "summary": "GitHub CopilotやAIコーディング支援ツールに対して、毎日同じ手順や制約事項をプロンプトで繰り返し入力していませんか？ 「Skills」という概念を取り入れることで、特定のタスクに対する手順やチェックリストをAIのコンテキストとして永続化・再利用できるため、毎回の指示コストを劇的に削減できます。 単なる使い捨てのプロンプトではなく、ワークフローを「スキル」として定義し、AIに学習させるこのアプローチは、AIエージェントを活用した開発効率化における次のステップです。"
+      },
+      "en": {
+        "title": "Stop repeating instructions to GitHub Copilot: How to use 'Skills' to persist and reuse your AI workflows",
+        "summary": "Do you find yourself typing the same tedious setup, test, and reporting instructions to your AI coding assistant every single day? By adopting a 'Skills' framework, you can codify these repetitive routines, checklists, and guardrails directly into your persistent AI context rather than treating every prompt as a blank slate. This approach treats your specific coding style and project constraints as reusable modules, slashing the cognitive load and token waste required to get consistent outputs. Shifting from ad-hoc prompting to building a library of reusable skills is the critical next step for any builder looking to move beyond simple chat queries and start truly leveraging AI agents as efficient, standardized members of their development workflow."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-11-29T16:48:39.006Z"
+  },
+  {
+    "id": "art-1795970907875-9l174",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/alkhatibdev/dpolens",
+    "published_at": "2026-11-29T16:43:34.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/1380998341/877d5495-3671-4df2-ad53-9c67db5f8a73",
+    "title_ja": "AIコーディング支援の法務リスクを自動検知：MCPサーバー「DPOLens」がGDPRやCCPA準拠をリアルタイムで検証",
+    "summary_ja": "「DPOLens」は、ClaudeやCursorなどのAIコーディングアシスタントに接続可能なMCPサーバーであり、コードベース内の個人情報取り扱いがGDPRやCCPAなどのプライバシー法に抵触していないかをリアルタイムで検証するツールだ。 AIによるコード生成が常態化する中で、開発者は法規制の遵守を個別に意識せざるを得ないが、本ツールはプロンプトのコンテキストとして法務チェックを組み込むことで、意図しない規約違反を未然に防ぐことが可能だ。",
+    "translations": {
+      "ja": {
+        "title": "AIコーディング支援の法務リスクを自動検知：MCPサーバー「DPOLens」がGDPRやCCPA準拠をリアルタイムで検証",
+        "summary": "「DPOLens」は、ClaudeやCursorなどのAIコーディングアシスタントに接続可能なMCPサーバーであり、コードベース内の個人情報取り扱いがGDPRやCCPAなどのプライバシー法に抵触していないかをリアルタイムで検証するツールだ。 AIによるコード生成が常態化する中で、開発者は法規制の遵守を個別に意識せざるを得ないが、本ツールはプロンプトのコンテキストとして法務チェックを組み込むことで、意図しない規約違反を未然に防ぐことが可能だ。"
+      },
+      "en": {
+        "title": "DPOLens: An MCP server that audits AI-generated code for GDPR and CCPA privacy law compliance",
+        "summary": "DPOLens is a new Model Context Protocol (MCP) server designed to audit AI-generated code against strict privacy regulations like GDPR and CCPA. By integrating directly with AI coding assistants such as Claude or Cursor, it automatically flags potential privacy violations within the codebase during development. As AI adoption creates new risks regarding how personal data is handled in generated snippets, DPOLens shifts legal compliance left by embedding privacy checks directly into the IDE context. This tool allows engineers to move faster without worrying about accidental non-compliance, providing a robust guardrail for teams deploying AI-assisted software in regulated environments. For builders, this represents a crucial step toward operationalizing legal safety within modern AI-driven development workflows."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-11-29T16:48:27.875Z"
+  },
+  {
     "id": "art-1795969976167-dzqkz",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9327,32 +9431,6 @@
     "created_at": "2026-11-28T10:47:05.121Z"
   },
   {
-    "id": "art-1795862008185-b4i07",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/circularuins/articles/reproducible-ai-env-lead-operation",
-    "published_at": "2026-11-28T03:18:55.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--CChW4GeH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2586%258D%25E7%258F%25BE%25E6%2580%25A7%25E3%2581%25AE%25E3%2581%2582%25E3%2582%258BAI%25E9%2596%258B%25E7%2599%25BA%25E7%2592%25B0%25E5%25A2%2583%25E6%25A7%258B%25E7%25AF%2589%2520%25233%2520%25E2%2580%2595%25E2%2580%2595%2520%25E6%25AE%25B5%25E5%258F%2596%25E3%2582%258A%25E5%25BD%25B9%25E3%2581%25AE%2520Claude%2520Code%2520%25E3%2581%25AB%25E3%2580%2581%25E8%2581%259E%25E3%2581%258F%25E3%2583%25BB%25E9%2580%25B2%25E3%2582%2581%25E3%2582%258B%25E3%2583%25BB%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2582%258B%25E3%2581%25AE%25E7%25B7%259A%25E3%2582%2592%25E5%25BC%2595%25E3%2581%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:circularuins%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyZTFiNGVjOWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "再現性のあるAI開発環境構築術：Claude Codeを「段取り役」と「作業役」に分断・整理し、LLMエージェントの自律運用効率を最大化する設計論",
-    "summary_ja": "AI開発環境構築の第3弾として、Claude Codeを用いた開発フローの最適化手法を解説する。 1つのセッションを人間と対話する「段取り役（Lead）」、もう1つを実作業を行う「作業役（Worker）」として分離し、責任範囲を明確に定義する運用設計を提唱。 この「分離戦略」を導入することで、LLMのトークン効率を高めつつ、人間がAIに指示を出す判断基準が明確になり、複雑な開発プロジェクトの再現性が劇的に向上する。",
-    "translations": {
-      "ja": {
-        "title": "再現性のあるAI開発環境構築術：Claude Codeを「段取り役」と「作業役」に分断・整理し、LLMエージェントの自律運用効率を最大化する設計論",
-        "summary": "AI開発環境構築の第3弾として、Claude Codeを用いた開発フローの最適化手法を解説する。 1つのセッションを人間と対話する「段取り役（Lead）」、もう1つを実作業を行う「作業役（Worker）」として分離し、責任範囲を明確に定義する運用設計を提唱。 この「分離戦略」を導入することで、LLMのトークン効率を高めつつ、人間がAIに指示を出す判断基準が明確になり、複雑な開発プロジェクトの再現性が劇的に向上する。"
-      },
-      "en": {
-        "title": "Architecting Reproducible AI Workflows: Separating Claude Code into 'Lead' and 'Worker' Sessions for Optimized Autonomous Development",
-        "summary": "This guide details an advanced architectural pattern for reproducible AI development using Claude Code. By assigning one dedicated session to act as the 'Lead'—the interface for human instructions—and spawning separate 'Worker' sessions only when necessary for specific tasks, developers can dramatically improve operational control. The strategy involves rigorous segmentation where the Lead handles the strategic reasoning while delegating execution, preventing context bloat. Analysis of 59 development sessions confirms that this separation keeps the workflow organized, significantly reducing the noise in LLM interactions. For builders, this approach proves that structuring the command hierarchy between human and agent is more effective than allowing a single agent session to handle everything, ultimately maximizing productivity and consistency in AI-driven coding."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-28T10:33:28.185Z"
-  },
-  {
     "id": "art-1795861926125-j6hze",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -9404,32 +9482,6 @@
       "開発"
     ],
     "created_at": "2026-11-28T10:31:58.324Z"
-  },
-  {
-    "id": "art-1795861100852-j17e2",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/circularuins/articles/reproducible-ai-env-safety-hooks",
-    "published_at": "2026-11-28T03:18:57.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ZfwZRsfZ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2586%258D%25E7%258F%25BE%25E6%2580%25A7%25E3%2581%25AE%25E3%2581%2582%25E3%2582%258BAI%25E9%2596%258B%25E7%2599%25BA%25E7%2592%25B0%25E5%25A2%2583%25E6%25A7%258B%25E7%25AF%2589%2520%25232%2520%25E2%2580%2595%25E2%2580%2595%2520Claude%2520Code%2520%25E3%2581%25AB%25E6%259C%25AA%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2582%2592%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%2595%25E3%2581%259B%25E3%2581%25AA%25E3%2581%2584%2520hook%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:circularuins%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyZTFiNGVjOWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeの自律実行を安全に制御する「検証フック」構築術――10週間で24回の誤操作を防いだ実践手法",
-    "summary_ja": "Claude Codeを長時間の自律的な開発作業に活用する際、未検証コードの実行や設定ファイルの意図せぬ書き換えを防止する「フック」の実装が不可欠です。 本稿では、指定した制約に違反した場合に即座に処理を中断し人間に確認を求める防衛メカニズムを解説します。 運用開始からの10週間で、実際に24回の停止を記録。 攻撃的な動作を未然に防ぎつつ、誤検知時も即座にエラーを返して作業プロセスを停止させない堅牢なアーキテクチャの設計手法を。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeの自律実行を安全に制御する「検証フック」構築術――10週間で24回の誤操作を防いだ実践手法",
-        "summary": "Claude Codeを長時間の自律的な開発作業に活用する際、未検証コードの実行や設定ファイルの意図せぬ書き換えを防止する「フック」の実装が不可欠です。 本稿では、指定した制約に違反した場合に即座に処理を中断し人間に確認を求める防衛メカニズムを解説します。 運用開始からの10週間で、実際に24回の停止を記録。 攻撃的な動作を未然に防ぎつつ、誤検知時も即座にエラーを返して作業プロセスを停止させない堅牢なアーキテクチャの設計手法を。"
-      },
-      "en": {
-        "title": "Building verification hooks for Claude Code: A practical guide to preventing unauthorized autonomous execution and config changes",
-        "summary": "When using Claude Code for long-running autonomous development, implementing hooks to prevent unverified code execution and accidental config changes is critical for safety. This guide details how to construct custom defensive hooks that immediately halt execution and alert a human developer if specified constraints are violated. Over a ten-week testing period, this implementation successfully triggered 24 interruptions. While many were false positives, the design ensures the agent errors out safely rather than hanging, maintaining workflow continuity even when intervention is required. By treating these hooks as a programmable firewall, developers can confidently let agents tackle large tasks without the fear of unauthorized modifications or unintended execution loops. The approach balances safety and productivity for automated AI engineering environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-28T10:18:20.852Z"
   },
   {
     "id": "art-1795859211098-oqk69",
@@ -54208,62 +54260,5 @@
       "ビジネス"
     ],
     "created_at": "2026-10-30T17:01:48.817Z"
-  },
-  {
-    "id": "art-1793378795609-7gksn",
-    "source_id": "source-supabase",
-    "source_name": "Supabase Blog",
-    "url": "https://supabase.com/blog/explorer-and-notebooks-investigations-your-team-can-rerun",
-    "published_at": "2026-10-30T07:00:00.000Z",
-    "og_image_url": "https://supabase.com/images/blog/2026-10-30-explorer-and-notebooks-investigations-your-team-can-rerun/og.png",
-    "title_ja": "Supabaseがデータベースとログを一元管理する「Explorer」を発表、クエリ調査をチームで再利用可能な「Notebooks」も提供開始",
-    "summary_ja": "Supabaseは、データベース管理とログ分析を一元化する新ツール「Explorer」をリリースした。 さらに調査結果をNotebooksとして保存し、チームメンバーと共有して再実行できる機能も搭載。 クエリ調査のプロセスをドキュメント化し資産として共有することで、障害対応やデータ分析の属人化を防ぎ、チーム全体の運用効率を大幅に向上させる。",
-    "translations": {
-      "ja": {
-        "title": "Supabaseがデータベースとログを一元管理する「Explorer」を発表、クエリ調査をチームで再利用可能な「Notebooks」も提供開始",
-        "summary": "Supabaseは、データベース管理とログ分析を一元化する新ツール「Explorer」をリリースした。 さらに調査結果をNotebooksとして保存し、チームメンバーと共有して再実行できる機能も搭載。 クエリ調査のプロセスをドキュメント化し資産として共有することで、障害対応やデータ分析の属人化を防ぎ、チーム全体の運用効率を大幅に向上させる。"
-      },
-      "en": {
-        "title": "Supabase Launches Explorer to Unify Database and Log Management with Shareable Notebooks for Team Workflows",
-        "summary": "Supabase has officially launched Explorer, an all-in-one editor that bridges the gap between database management and log analysis, allowing developers to perform complex investigations without switching tools. By introducing Notebooks, the platform now enables users to save these investigative queries and visual insights as sharable assets that any team member can execute again. This shifts debugging from a siloed, manual effort into a repeatable, collaborative workflow, effectively eliminating the common friction of replicating production issues. For backend teams scaling their database operations, this update is critical because it embeds institutional knowledge directly into the database toolchain, ensuring that complex troubleshooting isn't lost but instead preserved as a reusable, living documentation layer."
-      }
-    },
-    "tool_tags": [
-      "Supabase"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-10-30T16:46:35.609Z"
-  },
-  {
-    "id": "art-1793378787170-hnvag",
-    "source_id": "source-xai",
-    "source_name": "xAI / Grok Release Notes",
-    "url": "https://docs.x.ai/developers/release-notes#october-grok-voice-transcribe-1-0-end-of-life",
-    "published_at": "2026-10-28T16:00:00.000Z",
-    "og_image_url": "https://docs.x.ai/api/og?t=eyJ0aXRsZSI6IlJlbGVhc2UgTm90ZXMiLCJ2IjoiNyIsInNjb3BlIjoiZGV2ZWxvcGVycyIsInNlY3Rpb24iOiJEZXZlbG9wZXJzIn0.UOuwQ0E7fr20uDDdbCdzOFhiGE9dGykBsL1U1gJuhMA",
-    "title_ja": "xAI、音声文字起こしモデル「grok-voice-transcribe-1.0」を2026年10月2日に終了、精度向上した「2.0」へ完全移行",
-    "summary_ja": "xAIは音声文字起こしモデル「grok-voice-transcribe-1.0」の提供を2026年10月2日に終了する。 全リクエストは自動的に後継の「grok-voice-transcribe-2.0」へルーティングされ、価格はそのままで認識精度が向上する仕様だ。 現行のAPI実装に依存している開発者は、移行期間中にドキュメントを確認し、モデルの挙動変化に対するテストを早めに計画しておく必要がある。",
-    "translations": {
-      "ja": {
-        "title": "xAI、音声文字起こしモデル「grok-voice-transcribe-1.0」を2026年10月2日に終了、精度向上した「2.0」へ完全移行",
-        "summary": "xAIは音声文字起こしモデル「grok-voice-transcribe-1.0」の提供を2026年10月2日に終了する。 全リクエストは自動的に後継の「grok-voice-transcribe-2.0」へルーティングされ、価格はそのままで認識精度が向上する仕様だ。 現行のAPI実装に依存している開発者は、移行期間中にドキュメントを確認し、モデルの挙動変化に対するテストを早めに計画しておく必要がある。"
-      },
-      "en": {
-        "title": "xAI deprecates grok-voice-transcribe-1.0; complete migration to higher-accuracy 2.0 version scheduled for October 2, 2026",
-        "summary": "xAI has announced the end-of-life for the grok-voice-transcribe-1.0 model, officially setting the shutdown date for October 2, 2026. Starting on that date, all API calls pointing to the legacy slug will be automatically routed to the superior grok-voice-transcribe-2.0 model, which offers better transcription accuracy at the exact same pricing tier as its predecessor. While the seamless backend rerouting reduces immediate breaking changes for existing integrations, builders should prioritize testing their audio processing pipelines against the new model's output quality before the cutover date. Auditing your API request slugs now ensures that you fully leverage the improved performance of the 2.0 architecture while avoiding any unforeseen behavioral differences in your speech-to-text workflows as the sunset date approaches."
-      }
-    },
-    "tool_tags": [
-      "Grok"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "音声"
-    ],
-    "created_at": "2026-10-30T16:46:27.170Z"
   }
 ]
