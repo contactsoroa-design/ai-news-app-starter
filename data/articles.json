@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1795921335876-cpnfi",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/systemdesignsim/articles/how-search-skips-96-percent-of-vectors",
+    "published_at": "2026-11-28T22:25:45.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--HXx6xqjK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:HNSW%25E3%2583%2599%25E3%2582%25AF%25E3%2583%2588%25E3%2583%25AB%25E6%25A4%259C%25E7%25B4%25A2%253A%252020%252C000%25E6%259C%25AC%25E3%2581%25AE%25E3%2581%2586%25E3%2581%25A196%2525%25E3%2582%2592%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2597%25E3%2581%2599%25E3%2582%258B%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:System%2520Design%2520Simple%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY4YzUyNWE2MDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "HNSWベクトル検索の裏側：2万本のデータから96%を効率的にスキップして検索速度を最大化する仕組みを解説",
+    "summary_ja": "HNSW（階層型ナビゲーション可能スモールワールド）は、全データを走査せず、グラフ構造を探索することで高速な近傍探索を実現する。 クエリ時に最良候補が保持リストの最悪値より遠くなると探索を停止するため、2万本のデータセットでも大部分をスキップ可能だ。 recall（再現率）と計算コストのトレードオフを適切に調整することで、近似解の精度を維持しながら検索クエリの負荷を大幅に軽減できる。 これが大規模なAIアプリケーションの検索バックエンドを構築する際の要諦となる。",
+    "translations": {
+      "ja": {
+        "title": "HNSWベクトル検索の裏側：2万本のデータから96%を効率的にスキップして検索速度を最大化する仕組みを解説",
+        "summary": "HNSW（階層型ナビゲーション可能スモールワールド）は、全データを走査せず、グラフ構造を探索することで高速な近傍探索を実現する。 クエリ時に最良候補が保持リストの最悪値より遠くなると探索を停止するため、2万本のデータセットでも大部分をスキップ可能だ。 recall（再現率）と計算コストのトレードオフを適切に調整することで、近似解の精度を維持しながら検索クエリの負荷を大幅に軽減できる。 これが大規模なAIアプリケーションの検索バックエンドを構築する際の要諦となる。"
+      },
+      "en": {
+        "title": "Decoding HNSW Vector Search: How to Efficiently Skip 96% of 20,000 Embeddings for High-Performance Queries",
+        "summary": "HNSW (Hierarchical Navigable Small World) enables high-speed vector search by traversing layered graph structures rather than performing brute-force comparisons against every record. By terminating the search once the closest candidate is worse than the current worst result in the list, the algorithm can effectively ignore 96% of a 20,000-vector dataset. While HNSW delivers only approximate results, tuning the recall versus computational workload allows developers to strike a precise balance for their specific application. In our testing, moving recall from 0.750 to 0.944 increased workload from 145 to 776 operations per query. For backend engineers, understanding this trade-off is critical when designing vector databases that must scale efficiently while maintaining acceptable search relevance for production workloads."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-11-29T03:02:15.876Z"
+  },
+  {
+    "id": "art-1795921323774-5cat3",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/aakan/items/529cea072a173a752eb2",
+    "published_at": "2026-11-29T02:54:09.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDQwNDEyMSUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc3ODA3MjY3ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTI1NGNkNzA1NjExMDNjZGE4MjVlMGM5MmM0MTM4MjA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D4ac52d34f7a0cc5509164774d8b64542?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTk2QUklMjBOZXdzJTIwJUUzJTgxJUJFJUUzJTgxJUE4JUUzJTgyJTgxJUUzJTgwJTk3JUU3JTk0JTlGJUU2JTg4JTkwQUklMjAlRTMlODMlOEIlRTMlODMlQTUlRTMlODMlQkMlRTMlODIlQjklRTMlODMlQUMlRTMlODMlOUQlRTMlODMlQkMlRTMlODMlODglMjAlRTIlODAlOTQlMjAyMDI2LTExLTI5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MDg5OTYxOWE0NjNkMTJiNjc0MTFmMGY5YmEwMmYyZDA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhYWthbiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTQyYjM3ZjBmMTEwODUwNDFhNjRmYTlkODhlNGU3NmQx&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=2f29e712959fcb3588d55914b40de952",
+    "title_ja": "Datadog、AIエージェントの可観測性に「本番環境実験」機能を導入。ブラックボックス化する推論プロセスの監視と品質向上を支援",
+    "summary_ja": "DatadogがAIエージェントの可観測性を高める新機能を発表した。 本番環境で実際に稼働するAIエージェントに対して安全なテスト実験を可能にすることで、ブラックボックス化しがちな推論プロセスや意思決定のログを可視化する。 エージェントの誤動作や意図せぬハルシネーションを本番投入前に検知・制御できるため、LLMアプリケーションを構築する開発者にとって実用的な信頼性向上の手段となる。",
+    "translations": {
+      "ja": {
+        "title": "Datadog、AIエージェントの可観測性に「本番環境実験」機能を導入。ブラックボックス化する推論プロセスの監視と品質向上を支援",
+        "summary": "DatadogがAIエージェントの可観測性を高める新機能を発表した。 本番環境で実際に稼働するAIエージェントに対して安全なテスト実験を可能にすることで、ブラックボックス化しがちな推論プロセスや意思決定のログを可視化する。 エージェントの誤動作や意図せぬハルシネーションを本番投入前に検知・制御できるため、LLMアプリケーションを構築する開発者にとって実用的な信頼性向上の手段となる。"
+      },
+      "en": {
+        "title": "Datadog introduces production experimentation for AI agent observability to debug opaque reasoning chains and agent decision-making logic",
+        "summary": "Datadog has launched a significant observability update for AI agents, allowing developers to conduct controlled experiments directly within production environments. This feature aims to demystify the increasingly opaque reasoning chains and decision-making logic inherent in modern LLM-driven architectures. By enabling teams to safely simulate and monitor agent behavior against live traffic, Datadog helps surface hidden hallucinations or unintended actions before they impact users. For developers shipping autonomous AI systems, this shift from passive monitoring to active, safe production testing is a critical step toward ensuring reliability. It provides the necessary visibility into the 'why' behind agent responses, effectively turning black-box inferencing into verifiable, observable engineering workflows that maintain stability at scale."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-11-29T03:02:03.774Z"
+  },
+  {
+    "id": "art-1795921316706-pr0k0",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/butterflyhead/n/nd33694eb8c1a",
+    "published_at": "2026-11-29T03:01:32.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/341672109/rectangle_large_type_2_95db4ffaf36109f5779971cb0c0416e3.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "AIブラウザ「Muse」の仮想環境で拡張機能8種を検証：バックグラウンド型は動作するがUI操作を伴うアドオンは全滅",
+    "summary_ja": "AIエージェント「Muse」がクラウド仮想マシンで利用するブラウザに対し、主要な拡張機能8種を導入して実動作を検証した。 結果、シークレットモードや広告ブロックなどバックグラウンドで完結するタイプは動作したが、ブラウザのUIを直接操作する必要がある拡張機能は一つも起動しなかった。 仮想環境でのAIブラウジングにおける制約として、UI描画やDOM介入を伴うアドオンは将来的な課題となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "AIブラウザ「Muse」の仮想環境で拡張機能8種を検証：バックグラウンド型は動作するがUI操作を伴うアドオンは全滅",
+        "summary": "AIエージェント「Muse」がクラウド仮想マシンで利用するブラウザに対し、主要な拡張機能8種を導入して実動作を検証した。 結果、シークレットモードや広告ブロックなどバックグラウンドで完結するタイプは動作したが、ブラウザのUIを直接操作する必要がある拡張機能は一つも起動しなかった。 仮想環境でのAIブラウジングにおける制約として、UI描画やDOM介入を伴うアドオンは将来的な課題となるだろう。"
+      },
+      "en": {
+        "title": "Testing 8 browser extensions in the Muse AI agent’s virtual cloud environment: background addons work, but UI-dependent tools fail",
+        "summary": "The author tested whether eight common browser extensions would function within the virtual cloud environment used by the Muse AI assistant. While all eight extensions could be successfully registered, only those running strictly in the background—such as simple ad blockers or privacy tools—actually executed their core logic. Every extension requiring a visible user interface or direct DOM manipulation failed to launch, effectively rendering screen-dependent browser automation impossible under the current Muse architecture. For builders developing AI agents that interact with modern web interfaces, this highlights a critical technical constraint: browser-based AI environments often lack the rendering support necessary to interface with complex extensions that rely on specific UI hooks rather than silent background scripts."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-11-29T03:01:56.706Z"
+  },
+  {
+    "id": "art-1795921309855-eu8cp",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/andyailab/articles/8dd03d9410102f",
+    "published_at": "2026-11-28T22:44:35.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--NRdYO3em--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25A7%25E6%25A5%25AD%25E5%258B%2599%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%25E9%2580%25B2%25E3%2582%2581%25E6%2596%25B9%25EF%25BC%259A%25E8%25A8%25AD%25E8%25A8%2588%25E2%2586%2592%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E2%2586%2592%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%25A8%25E3%2580%2581AI%25E3%2581%25AE%25E5%25AE%2589%25E5%2585%25A8%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%25A7%25E6%25AD%25A2%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F3%25E3%2581%25A4%25E3%2581%25AE%25E6%2593%258D%25E4%25BD%259C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A2%25E3%2583%25B3%25E3%2583%2587%25E3%2582%25A3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFiMGRmNzc4ZGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeで業務効率化ツールを高速開発する実践ガイド：設計と安全なテスト運用、AIの操作拒否を乗り越えるプロンプト設計術",
+    "summary_ja": "Claude Codeを活用し、原稿作成や画像生成などの業務ツールを1〜2日で構築する実践記録。 単にコードを書かせるだけでなく、意図しない外部API呼び出しやファイル削除を防止するための設計とテスト手順が重要になる。 AIが安全性確認で操作を停止する場面を事前に想定し、ファイル構成やモジュール設計を工夫することで、手戻りを減らし、実務環境で安全に自動化スクリプトを運用するコツを解説する。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeで業務効率化ツールを高速開発する実践ガイド：設計と安全なテスト運用、AIの操作拒否を乗り越えるプロンプト設計術",
+        "summary": "Claude Codeを活用し、原稿作成や画像生成などの業務ツールを1〜2日で構築する実践記録。 単にコードを書かせるだけでなく、意図しない外部API呼び出しやファイル削除を防止するための設計とテスト手順が重要になる。 AIが安全性確認で操作を停止する場面を事前に想定し、ファイル構成やモジュール設計を工夫することで、手戻りを減らし、実務環境で安全に自動化スクリプトを運用するコツを解説する。"
+      },
+      "en": {
+        "title": "A Practical Guide to Building Business Automation Tools with Claude Code: Managing Safety, Testing, and AI Operation Stops",
+        "summary": "This article documents a successful attempt to build internal business tools—such as content generators and image creation scripts—using Claude Code within just two days. The developer details the workflow of design, testing, and execution, specifically addressing the frustration of unintended external API calls even when local tests pass. A critical part of the process involved navigating the AI’s built-in safety checkpoints, such as when Claude halts execution to confirm file deletion. By refactoring code structures and refining the interaction loop to account for these safety prompts, the developer shares how to reduce rework and build automation scripts that are both reliable and safe enough for real-world business environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-11-29T03:01:49.855Z"
+  },
+  {
     "id": "art-1795920441438-od6xp",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -4878,32 +4983,6 @@
     "created_at": "2026-11-28T14:17:22.396Z"
   },
   {
-    "id": "art-1795875435531-97e74",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/temoto/n/n4ebd4cc56d79",
-    "published_at": "2026-11-28T14:13:38.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/340504656/rectangle_large_type_2_bc3e53b159eb18fd6c16e61693cdca78.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "26個のAIエージェントで運用する日本株自動売買システムの構築論：設計思想と実発注における技術的リスクを徹底解説",
-    "summary_ja": "日本株の自動売買を実現するため、26の役割を持つAIエージェントを組み合わせた無人システムの設計手法を解説する。 単なるアルゴリズム構築にとどまらず、証券会社のAPI連携や発注実行時に直面する特有の落とし穴まで網羅した。 投資・開発の自動化を目指すエンジニアにとって、システム全体の整合性とリスク管理の両立が成功を左右する重要な分岐点となる。",
-    "translations": {
-      "ja": {
-        "title": "26個のAIエージェントで運用する日本株自動売買システムの構築論：設計思想と実発注における技術的リスクを徹底解説",
-        "summary": "日本株の自動売買を実現するため、26の役割を持つAIエージェントを組み合わせた無人システムの設計手法を解説する。 単なるアルゴリズム構築にとどまらず、証券会社のAPI連携や発注実行時に直面する特有の落とし穴まで網羅した。 投資・開発の自動化を目指すエンジニアにとって、システム全体の整合性とリスク管理の両立が成功を左右する重要な分岐点となる。"
-      },
-      "en": {
-        "title": "Building an Autonomous Japanese Stock Trading System with 26 AI Agents: Architectural Design and Real-World Execution Pitfalls",
-        "summary": "This guide details the architecture of an autonomous Japanese stock trading system, leveraging a coordinated network of 26 specialized AI agents to handle investment decisions. Beyond algorithm development, it provides a comprehensive breakdown of technical pitfalls associated with securities API integration and the complexities of executing live market orders. For engineers building automated investment stacks, the lesson is clear: robust system integrity and meticulous risk management during the transaction lifecycle are far more critical than raw predictive accuracy. Bridging the gap between a theoretical model and a reliable, production-ready trading engine requires rigorous handling of edge cases and execution reliability in high-stakes financial environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-28T14:17:15.531Z"
-  },
-  {
     "id": "art-1795875425299-qirck",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -8337,32 +8416,6 @@
     "created_at": "2026-11-28T00:32:20.456Z"
   },
   {
-    "id": "art-1795825934321-e70h4",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/kentaro36/articles/ai-agent-foundation-papers",
-    "published_at": "2026-11-27T23:07:24.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--pGDdqAP2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E5%258E%259F%25E5%259E%258B%25E3%2581%25AF3%25E6%259C%25AC%25E3%2581%25AE%25E8%25AB%2596%25E6%2596%2587%25E3%2581%25AB%25E3%2581%2582%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%259AReAct%25E3%2580%2581SWE-bench%25E3%2580%2581SWE-agent%25E3%2582%2592%25E8%25AA%25AD%25E3%2581%25BF%25E8%25A7%25A3%25E3%2581%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:SeaOtter%2520%2520%2528Kentaro...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzUzNjRkZTA1NTMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIエージェントの現在地を形作った3本の論文：ReAct、SWE-bench、SWE-agentの進化と歴史的意義を紐解く",
-    "summary_ja": "Claude Codeなどの現代的なコーディングAIは、2022年から2024年にかけて発表された3本の論文の技術的蓄積によって形作られている。 ReActは思考と行動を交互に繰り返すループ構造を確立し、SWE-benchは実務的な開発課題をベンチマークとして定義、SWE-agentはそれらを統合して自律的な解決を可能にした。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントの現在地を形作った3本の論文：ReAct、SWE-bench、SWE-agentの進化と歴史的意義を紐解く",
-        "summary": "Claude Codeなどの現代的なコーディングAIは、2022年から2024年にかけて発表された3本の論文の技術的蓄積によって形作られている。 ReActは思考と行動を交互に繰り返すループ構造を確立し、SWE-benchは実務的な開発課題をベンチマークとして定義、SWE-agentはそれらを統合して自律的な解決を可能にした。"
-      },
-      "en": {
-        "title": "The Three Seminal Papers That Defined Modern AI Coding Agents: ReAct, SWE-bench, and SWE-agent Explained",
-        "summary": "Modern coding agents like Claude Code are not arbitrary inventions; they are the direct evolution of three critical research papers published between 2022 and 2024. ReAct first established the paradigm of interleaving reasoning and action loops, transforming AI from a simple text generator into a decision-making entity. SWE-bench redefined the standard by introducing real-world coding tasks as rigorous benchmarks, while SWE-agent successfully operationalized those requirements into autonomous problem-solving flows. Understanding these papers is vital for builders as they offer the structural blueprint behind how these systems navigate, test, and fix code. Mastering this historical progression helps developers better anticipate how agentic workflows will continue to shift from simple assistance toward robust, self-correcting engineering autonomy."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-28T00:32:14.321Z"
-  },
-  {
     "id": "art-1795825918885-m722n",
     "source_id": "source-simonwillison",
     "source_name": "Simon Willison's Weblog",
@@ -8736,32 +8789,6 @@
       "研究"
     ],
     "created_at": "2026-11-27T22:46:39.672Z"
-  },
-  {
-    "id": "art-1795819328871-k0fai",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/Git_Dayori/items/fbd342d5ad92c7552e29",
-    "published_at": "2026-11-27T22:32:35.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDE0MTQwJTJGZWNhZmNiZjMyMzkwOGQ3ODlmNzkyZDUxNTZmZDZlNTVkY2EzNjM0MSUyRnhfbGFyZ2UucG5nJTNGMTc3NjkyMzE3Mj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTk0ZjU5ZmZjNDczOGQ2ZDUzNDI4Yjc3ZTc2YWFhMGQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D454c3a9a5e0968be2f7a10c3c9f8eb49?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwR2l0SHViJUU2JTk3JUE1JUU1JUEwJUIxJUUzJTgwJTkxJUU1JTg4JTlEJUU3JTk5JUJCJUU1JUEwJUI0JUUzJTgyJUJDJUUzJTgzJUFEJUUzJTgxJThDOCVFNiU5NyVBNSVFOSU4MCVBMyVFNyVCNiU5QSVFMyU4MCU4MXNwZWMta2l0JUUzJTgxJThDJUU1JTg2JThEJUUzJTgzJUE5JUUzJTgzJUIzJUUzJTgyJUFGJUUzJTgyJUE0JUUzJTgzJUIzJTIwJUUyJTgwJTk0JTIwMjAyNi0xMS0yOCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWFmZDJhNGVkNjZjYTYwZmJjNDdjY2IzMTdlNzJjODMw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBHaXRfRGF5b3JpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZjI4YjlmMWRhMWM3MjMyODkxYjlmNGVjZDU1N2Q0ZWM&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=200ea5d223580c74dc46ebecea42f916",
-    "title_ja": "GitHubトレンド日報：8日連続で「初登場ゼロ」という異例の事態、再ランクインした「spec-kit」など技術トレンドの停滞を分析",
-    "summary_ja": "GitHubトレンドで8日間連続して新規リポジトリがランクインしない異例の停滞が発生している。 この状況下で、一度ランク外となった「spec-kit」が再浮上するなど、既存の人気ツールへの注目が固定化している。 開発者コミュニティにおいて新たなOSSの爆発的拡散が止まっている背景を理解し、現在のランキング構造が示唆する「成熟期」のトレンドを読み解くことが重要だ。",
-    "translations": {
-      "ja": {
-        "title": "GitHubトレンド日報：8日連続で「初登場ゼロ」という異例の事態、再ランクインした「spec-kit」など技術トレンドの停滞を分析",
-        "summary": "GitHubトレンドで8日間連続して新規リポジトリがランクインしない異例の停滞が発生している。 この状況下で、一度ランク外となった「spec-kit」が再浮上するなど、既存の人気ツールへの注目が固定化している。 開発者コミュニティにおいて新たなOSSの爆発的拡散が止まっている背景を理解し、現在のランキング構造が示唆する「成熟期」のトレンドを読み解くことが重要だ。"
-      },
-      "en": {
-        "title": "GitHub Trending Daily Report: Zero new entries for 8 consecutive days as existing tools like spec-kit dominate",
-        "summary": "The GitHub Trending ecosystem has hit an unusual stalemate, recording eight straight days without a single new repository breaking into the leaderboard. In this stagnant environment, established projects like spec-kit have resurfaced, highlighting how developer attention is currently locked on existing tooling rather than fresh open-source discoveries. This lack of new, high-velocity entries suggests the current trend landscape has entered a maturity phase where community focus is hyper-concentrated on stability rather than experimentation. For builders looking to stay ahead, this shift mandates a closer look at the sustained growth of existing frameworks instead of waiting for the next viral breakout. Understanding these stagnant patterns helps developers prioritize their time on battle-tested tools that continue to command the current market share."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-27T22:42:08.871Z"
   },
   {
     "id": "art-1795818716710-anzmw",
@@ -54308,33 +54335,5 @@
       "開発"
     ],
     "created_at": "2026-10-30T03:02:25.444Z"
-  },
-  {
-    "id": "art-1793329323039-gnt8t",
-    "source_id": "source-openrouter",
-    "source_name": "OpenRouter Announcements",
-    "url": "https://openrouter.ai/blog/insights/claude-opus-vs-sonnet-vs-haiku/",
-    "published_at": "2026-10-30T00:00:00.000Z",
-    "og_image_url": "https://openrouter.ai/blog/images/claude-opus-vs-sonnet-vs-haiku.png",
-    "title_ja": "OpenRouterがClaude 3.5モデル群を比較検証、開発用途別「Sonnet」「Haiku」「Opus」の最適解を提示",
-    "summary_ja": "OpenRouterはClaude 3.5の各モデルを価格・ベンチマーク・コーディング性能で比較検証した。 日常のデフォルトにはSonnet、大量処理やサブエージェントにはHaiku、ミスが許されない長尺タスクにはOpusを推奨する。 11種類のコーディングタスクとバグ修正検証ですべてのモデルが高い合格率を示したことから、今後は純粋なコストパフォーマンスとタスクの重要度でモデルを選別する運用が求められる。",
-    "translations": {
-      "ja": {
-        "title": "OpenRouterがClaude 3.5モデル群を比較検証、開発用途別「Sonnet」「Haiku」「Opus」の最適解を提示",
-        "summary": "OpenRouterはClaude 3.5の各モデルを価格・ベンチマーク・コーディング性能で比較検証した。 日常のデフォルトにはSonnet、大量処理やサブエージェントにはHaiku、ミスが許されない長尺タスクにはOpusを推奨する。 11種類のコーディングタスクとバグ修正検証ですべてのモデルが高い合格率を示したことから、今後は純粋なコストパフォーマンスとタスクの重要度でモデルを選別する運用が求められる。"
-      },
-      "en": {
-        "title": "OpenRouter benchmarks Claude 3.5 models and defines the optimal use cases for Opus, Sonnet, and Haiku",
-        "summary": "OpenRouter published a comparative breakdown of the Claude 3.5 model family, evaluating Opus, Sonnet, and Haiku across pricing, benchmarks, and real-world coding performance. After running 11 distinct coding tasks and bug-fix scenarios, the team confirmed that all three models successfully cleared every test, meaning the primary differentiator is cost efficiency rather than raw capability. Their recommendation is clear: stick to Sonnet as a default, deploy Haiku for high-volume sub-agent tasks, and reserve Opus for critical, long-form work where errors are prohibitively costly. For builders, this implies a strategy shift—prioritizing model selection based strictly on the financial impact of latency and accuracy per task rather than assuming top-tier models are always necessary for every code generation endpoint."
-      }
-    },
-    "tool_tags": [
-      "OpenRouter"
-    ],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-10-30T03:02:03.039Z"
   }
 ]
