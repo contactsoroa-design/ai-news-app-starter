@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1795961043286-sd1vf",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/shinsei99/n/n716750b9f39b",
+    "published_at": "2026-11-29T14:00:23.000Z",
+    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/7aee39b2aaf5529783c045f7907f77128b924882.png",
+    "title_ja": "Excel帳票作成ツールで「=」から始まる名前が計算式と誤判定されるバグ、入力値のサニタイズ不足が原因で発生",
+    "summary_ja": "不動産管理の退去精算書や請求書を生成する社内ツールにて、「=」で始まる名前がExcel上で計算式として誤認識されるバグが発覚した。 Excelは先頭文字が「=」「+」「-」「@」の場合、関数と判断して実行するため、名前欄に意図せずコードが埋め込まれる事故につながった。 開発者は入力値の先頭にアポストロフィを付与する等のサニタイズ処理を徹底し、クライアント側のExcel挙動を考慮した出力設計の重要性を再確認する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "Excel帳票作成ツールで「=」から始まる名前が計算式と誤判定されるバグ、入力値のサニタイズ不足が原因で発生",
+        "summary": "不動産管理の退去精算書や請求書を生成する社内ツールにて、「=」で始まる名前がExcel上で計算式として誤認識されるバグが発覚した。 Excelは先頭文字が「=」「+」「-」「@」の場合、関数と判断して実行するため、名前欄に意図せずコードが埋め込まれる事故につながった。 開発者は入力値の先頭にアポストロフィを付与する等のサニタイズ処理を徹底し、クライアント側のExcel挙動を考慮した出力設計の重要性を再確認する必要がある。"
+      },
+      "en": {
+        "title": "Excel reporting tools suffer code injection bugs when user names starting with '=' are parsed as formulas",
+        "summary": "A critical bug in a property management reporting tool caused names starting with '=' to be interpreted as Excel formulas, leading to broken documents and potential code execution risks. Because Excel automatically treats cells starting with '=', '+', '-', or '@' as executable formulas, unvalidated user input resulted in erroneous spreadsheet behavior. This highlights a common oversight in automated reporting systems: failing to sanitize input strings for common spreadsheet syntax. Builders must ensure that all string-based inputs destined for CSV or Excel export are properly prefixed with an apostrophe or otherwise escaped to prevent unintended formula parsing. Relying on default library behavior without testing edge-case characters remains a dangerous anti-pattern for internal enterprise tooling."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-11-29T14:04:03.286Z"
+  },
+  {
+    "id": "art-1795961030846-x9lx2",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/bankstatementconverter",
+    "published_at": "2026-11-28T15:52:58+00:00",
+    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/b5n3hknyccvzgi16k0l7b8z221ev",
+    "title_ja": "銀行取引明細書を自動変換するSaaS「Bankstatementconverter」が、開発者主導のニッチな課題解決で月間収益2,000ドルを達成した戦略",
+    "summary_ja": "「Bankstatementconverter」は、PDFの銀行取引明細書をCSVやExcel形式へ自動変換するWebツールとして、経理業務の煩雑さを解消するニッチなソリューションを提供している。 開発者は自身の痛みを解消するためにツールを構築し、SEOと実用性を重視した設計で、マーケティングコストを抑えながら安定した月間収益2,000ドルを確立した。",
+    "translations": {
+      "ja": {
+        "title": "銀行取引明細書を自動変換するSaaS「Bankstatementconverter」が、開発者主導のニッチな課題解決で月間収益2,000ドルを達成した戦略",
+        "summary": "「Bankstatementconverter」は、PDFの銀行取引明細書をCSVやExcel形式へ自動変換するWebツールとして、経理業務の煩雑さを解消するニッチなソリューションを提供している。 開発者は自身の痛みを解消するためにツールを構築し、SEOと実用性を重視した設計で、マーケティングコストを抑えながら安定した月間収益2,000ドルを確立した。"
+      },
+      "en": {
+        "title": "How the SaaS tool Bankstatementconverter solved a specific accounting pain point to reach $2,000 in monthly recurring revenue",
+        "summary": "Bankstatementconverter has carved out a profitable niche by solving the tedious manual labor of transforming PDF bank statements into structured CSV or Excel formats for accounting reconciliation. By identifying a friction point that large enterprise software often misses, the developer built a minimalist web tool that serves as a highly effective utility for accountants and small business owners. The founder focused on organic search traffic and core functionality, proving that you do not need expensive acquisition channels when your product solves a direct, recurring problem for professional users. This case study highlights why prioritizing specific, boring business tasks is often more viable for solo developers than chasing trendy consumer apps, ultimately generating a stable $2,000 monthly income."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-11-29T14:03:50.846Z"
+  },
+  {
+    "id": "art-1795961017594-qnyfn",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/akisawa_takashi/articles/c6e108b48eb8a8",
+    "published_at": "2026-11-29T08:01:46.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--IEwutV1H--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A7%25A3%25E8%25AA%25AC%25E3%2582%2592%2520HTML%2520%25E3%2581%25A7%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%258F%25E3%2580%258C%25E9%2583%25A8%25E5%2593%2581%25E3%2581%25AE%25E4%25B8%25A6%25E3%2581%25B3%25E3%2580%258D%25E3%2581%25A7%25E6%258C%2581%25E3%2581%25A4%25EF%25BC%259AReact%2520%25E3%2581%25A7%25E8%25A1%25A8%25E3%2581%25A8%25E5%259B%25B3%25E3%2582%2592%25E5%25AE%2589%25E5%2585%25A8%25E3%2581%25AB%25E6%258F%258F%25E3%2581%258D%25E3%2580%2581439%25E5%2595%258F%25E3%2582%2592%2520AI%2520%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A7...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Akisawa%2520Takashi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzJ1Zjd1RUQ2Wkw1VnZJLTBzMVBHM2QyVGlCUWc3VEx3VGkwZ09YUzRFNm5qNGVHbz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Reactでの学習コンテンツ再設計：解説をHTMLから「JSON部品」へ移行し、AIエージェントで439問を自動最適化する手法",
+    "summary_ja": "個人開発者が、資格試験サイト「スタディしけん」の解説データをHTMLから構造化された「JSON部品」へ移行した事例を解説。 表や図もテキストデータとしてJSONで持ち、レンダリングをReactコンポーネントに委任することで、柔軟なUI表示と管理を実現した。 さらに、この構造化データを活用し、AIエージェントに439問分の解説を自動書き換えさせるプロセスを導入。 コンテンツを「文章」ではなく「再利用可能なデータ構造」として捉えることで、保守性と表現力が劇的に向上する。",
+    "translations": {
+      "ja": {
+        "title": "Reactでの学習コンテンツ再設計：解説をHTMLから「JSON部品」へ移行し、AIエージェントで439問を自動最適化する手法",
+        "summary": "個人開発者が、資格試験サイト「スタディしけん」の解説データをHTMLから構造化された「JSON部品」へ移行した事例を解説。 表や図もテキストデータとしてJSONで持ち、レンダリングをReactコンポーネントに委任することで、柔軟なUI表示と管理を実現した。 さらに、この構造化データを活用し、AIエージェントに439問分の解説を自動書き換えさせるプロセスを導入。 コンテンツを「文章」ではなく「再利用可能なデータ構造」として捉えることで、保守性と表現力が劇的に向上する。"
+      },
+      "en": {
+        "title": "Refactoring EdTech content: Moving from HTML to structured JSON blocks and AI-driven automation for 439 exam questions",
+        "summary": "A solo developer transformed their exam preparation site, 'Study Shiken,' by migrating content from rigid HTML strings to structured JSON components. By defining charts and tables as granular data instead of static markup, the site uses React components to render UI dynamically, drastically improving maintainability and design consistency. The author then leveraged this new schema to task an AI agent with rewriting 439 complex explanations, effectively automating the content transformation process. This architectural shift proves that treating educational content as modular data rather than monolithic blocks allows for scalable, programmatically generated learning experiences. For developers building content-heavy apps, adopting a block-based data model over HTML is essential for long-term flexibility and seamless AI-assisted updates."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-11-29T14:03:37.594Z"
+  },
+  {
     "id": "art-1795960079452-kb2yj",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -4035,32 +4113,6 @@
       "マーケ・集客・ASO"
     ],
     "created_at": "2026-11-29T03:32:39.852Z"
-  },
-  {
-    "id": "art-1795923146025-ftswm",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/kobakoya_dev/n/n4c9c2fb25b5c",
-    "published_at": "2026-11-29T03:28:36.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/342218939/rectangle_large_type_2_cf29b64b63e24534603e837ad6dca5ab.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "個人開発で挑む「解法不明な無限パズル」：倉庫番ゲーム『Animal Sokoban Endless』Steamページ公開までの舞台裏",
-    "summary_ja": "個人開発者のKobakoya氏は、開発者自身も解き方を知らないレベルを生成する倉庫番パズルゲーム『Animal Sokoban Endless』を制作中だ。 2027年3月のリリースを目指して開発を進めており、10月末にSteamストアページを公開した。 あえて解法が不明な難題を生成する仕組みを取り入れることで、プレイヤーに唯一無二の試行錯誤体験を提供することを目指している。 個人開発において、アルゴリズムによる未知のコンテンツ生成は、リプレイ性を高める強力な武器となる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発で挑む「解法不明な無限パズル」：倉庫番ゲーム『Animal Sokoban Endless』Steamページ公開までの舞台裏",
-        "summary": "個人開発者のKobakoya氏は、開発者自身も解き方を知らないレベルを生成する倉庫番パズルゲーム『Animal Sokoban Endless』を制作中だ。 2027年3月のリリースを目指して開発を進めており、10月末にSteamストアページを公開した。 あえて解法が不明な難題を生成する仕組みを取り入れることで、プレイヤーに唯一無二の試行錯誤体験を提供することを目指している。 個人開発において、アルゴリズムによる未知のコンテンツ生成は、リプレイ性を高める強力な武器となる。"
-      },
-      "en": {
-        "title": "Solo Developer Tackles Unsolvable Puzzles: Behind the Creation of Procedurally Generated 'Animal Sokoban Endless' Now on Steam",
-        "summary": "Solo developer Kobakoya is building 'Animal Sokoban Endless,' a warehouse-pushing puzzle game where even the creator does not know the solution to the generated levels. Targeting a March 2027 launch, the developer recently published the Steam store page in late October. By intentionally designing puzzles with unknown outcomes, the project aims to offer players a unique experience where trial and error is the only way forward. For indie builders, this approach highlights how algorithmic content generation serves as a powerful lever for replayability. The project demonstrates that stepping away from handcrafted levels allows solo creators to scale their scope significantly, offering fresh, infinite challenges while managing production constraints in a long-term development roadmap."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-11-29T03:32:26.025Z"
   },
   {
     "id": "art-1795923136586-2dm20",
@@ -24958,33 +25010,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-11-20T06:02:07.221Z"
-  },
-  {
-    "id": "art-1795153638429-nnuxc",
-    "source_id": "source-starterstory",
-    "source_name": "Starter Story (Solo Developer)",
-    "url": "https://www.starterstory.com/stories/the-milk-road-breakdown",
-    "published_at": "2026-11-19T11:57:17+00:00",
-    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/9cusfxrjka4l79fuhvwjx7nncvue",
-    "title_ja": "ニュースレター「The Milk Road」の事例分析：購読者25万人突破の裏側と、収益化を加速させた独自の成長戦略を徹底解剖",
-    "summary_ja": "暗号資産ニュースレター「The Milk Road」は、わずか13ヶ月で購読者25万人を抱えるメディアへと成長し、その後に売却を果たした。 成功の鍵は、難解な仮想通貨情報を毎日シンプルかつエンタメ性の高いトーンで発信し続け、読者の習慣化を促した点にある。 個人開発者がニッチな市場で勝つためには、独自の声（Voice）を確立し、初期段階から購読リストの価値を最大化する一貫したコンテンツ戦略が不可欠である。",
-    "translations": {
-      "ja": {
-        "title": "ニュースレター「The Milk Road」の事例分析：購読者25万人突破の裏側と、収益化を加速させた独自の成長戦略を徹底解剖",
-        "summary": "暗号資産ニュースレター「The Milk Road」は、わずか13ヶ月で購読者25万人を抱えるメディアへと成長し、その後に売却を果たした。 成功の鍵は、難解な仮想通貨情報を毎日シンプルかつエンタメ性の高いトーンで発信し続け、読者の習慣化を促した点にある。 個人開発者がニッチな市場で勝つためには、独自の声（Voice）を確立し、初期段階から購読リストの価値を最大化する一貫したコンテンツ戦略が不可欠である。"
-      },
-      "en": {
-        "title": "The Milk Road breakdown: How a niche crypto newsletter scaled to 250,000 subscribers and achieved a successful exit",
-        "summary": "The crypto newsletter 'The Milk Road' scaled from zero to 250,000 subscribers in just 13 months, eventually leading to a successful acquisition. The core strategy centered on simplifying complex cryptocurrency updates into an entertaining, daily read that established a powerful habit loop for its audience. For solo builders and content entrepreneurs, the case study demonstrates that success in crowded niches isn't about covering everything, but about defining a unique brand voice and consistently delivering value to your email list. The takeaway is that building a sellable media asset requires relentless focus on audience engagement metrics rather than just traffic volume, proving that newsletters remain a highly viable, high-margin business model for independent creators."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "ビジネス",
-      "マーケ・集客・ASO"
-    ],
-    "created_at": "2026-11-20T05:47:18.429Z"
   },
   {
     "id": "art-1795153624927-6zl93",
@@ -54282,33 +54307,5 @@
       "開発"
     ],
     "created_at": "2026-10-30T14:16:32.610Z"
-  },
-  {
-    "id": "art-1793368913594-ogks0",
-    "source_id": "source-framer",
-    "source_name": "Framer Blog (AI LP制作)",
-    "url": "https://www.framer.com/blog/how-we-use-framer-mcp/",
-    "published_at": "2026-10-30T14:01:53.594Z",
-    "og_image_url": "https://framerusercontent.com/images/sodbnuKiEWk40ZzfukWN1TQ24oc.jpg?width=1400&height=800",
-    "title_ja": "FramerがMCP対応を発表、AIエージェントから直接デザインを操作可能に。開発フローが加速する「Framer MCP」活用の仕組みを解説",
-    "summary_ja": "Framerは新たにModel Context Protocol (MCP) に対応し、AIエージェントがFramerプロジェクトを直接認識・編集できる環境を公開した。 これにより、CursorやClaudeなどのAIツールからFramerのプロジェクトへ、デザイン構造のクエリやコンテンツの更新を直接実行可能になる。 UI構築をAIに依存する開発者にとって、手作業の転記を排除し、AIとの対話だけでデプロイまで完結させるための重要なアップデートだ。",
-    "translations": {
-      "ja": {
-        "title": "FramerがMCP対応を発表、AIエージェントから直接デザインを操作可能に。開発フローが加速する「Framer MCP」活用の仕組みを解説",
-        "summary": "Framerは新たにModel Context Protocol (MCP) に対応し、AIエージェントがFramerプロジェクトを直接認識・編集できる環境を公開した。 これにより、CursorやClaudeなどのAIツールからFramerのプロジェクトへ、デザイン構造のクエリやコンテンツの更新を直接実行可能になる。 UI構築をAIに依存する開発者にとって、手作業の転記を排除し、AIとの対話だけでデプロイまで完結させるための重要なアップデートだ。"
-      },
-      "en": {
-        "title": "Framer launches official MCP support, enabling AI agents to query and modify design projects directly within their IDEs",
-        "summary": "Framer has officially adopted the Model Context Protocol (MCP), a major leap that allows AI agents to read and write directly to Framer projects without leaving an AI code editor. By exposing design structures as data that LLMs can manipulate, developers can now query specific components, update text content, and push layout adjustments using tools like Cursor or Claude. This integration removes the traditional friction of manual hand-offs between code and visual design. For builders leveraging AI to accelerate landing page assembly, this standardizes the workflow: rather than copying and pasting AI-generated snippets, your agent can now perform the design work programmatically, significantly reducing the gap between an AI prompt and a live, deployed production site."
-      }
-    },
-    "tool_tags": [
-      "Framer"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-10-30T14:01:53.594Z"
   }
 ]
