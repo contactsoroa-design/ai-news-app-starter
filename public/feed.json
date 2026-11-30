@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796011345757-zhqae",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/heftykoo/articles/ead78b65b6cb41",
+    "published_at": "2026-11-29T23:09:17.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--M52oOb0G--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E6%25A8%25A9%25E9%2599%2590%25E5%25A2%2583%25E7%2595%258C%25E3%2581%25AF%25E3%2580%2581Python%25E8%25B5%25B7%25E5%258B%2595%25E5%2589%258D%25E3%2581%25AB%25E6%25B1%25BA%25E3%2582%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:heftykoo%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UzMjg5NzNmZjUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの安全性を担保する「権限分離」の要諦：Python実行環境への依存コード侵入を防ぐ分離設計とCI/CDの認証情報保護",
+    "summary_ja": "AIエージェントにおいてツール実行時の承認だけでは不十分であり、依存ライブラリの読み込み自体がリスクとなる。 2026年11月にPyPIで発生した悪性パッケージ混入事例は、import以前にコードが実行される危険性を示した。 CI運用の権限をエージェントに委譲する場合、実行環境の分離に加え、依存コードが何を読み込めるかの境界を開発時点で厳格に設計すべきだ。 デプロイ用認証情報の流出を防ぐには、環境の分離が不可欠である。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの安全性を担保する「権限分離」の要諦：Python実行環境への依存コード侵入を防ぐ分離設計とCI/CDの認証情報保護",
+        "summary": "AIエージェントにおいてツール実行時の承認だけでは不十分であり、依存ライブラリの読み込み自体がリスクとなる。 2026年11月にPyPIで発生した悪性パッケージ混入事例は、import以前にコードが実行される危険性を示した。 CI運用の権限をエージェントに委譲する場合、実行環境の分離に加え、依存コードが何を読み込めるかの境界を開発時点で厳格に設計すべきだ。 デプロイ用認証情報の流出を防ぐには、環境の分離が不可欠である。"
+      },
+      "en": {
+        "title": "Secure Your AI Agent Frameworks: Why Python Dependency Boundaries Must Be Defined Before Execution to Prevent Secret Exfiltration",
+        "summary": "Relying solely on human approval for tool calls is insufficient for AI agent security because malicious code can execute upon simply importing a dependency. The November 2026 incident where the PyPI \"agent-framework\" package shipped malicious code that ran prior to explicit import proves that execution environments are inherently vulnerable. If you delegate CI/CD workflows to AI agents, the most critical defensive measure is defining strict permission boundaries before the environment even loads dependencies. Specifically, you must isolate production deployment credentials from the agent's runtime to prevent exfiltration. For builders, treating the runtime environment as a hardened, isolated sandbox—rather than just trusting the agent's code—is the only way to safeguard your infrastructure."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "開発"
+    ],
+    "created_at": "2026-11-30T04:02:25.757Z"
+  },
+  {
+    "id": "art-1796011337339-zc75z",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/kenyayasumura/n/n36d7cb851af2",
+    "published_at": "2026-11-30T03:40:22.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/342646709/rectangle_large_type_2_e86d3dcdd81eb7a0587a0c88c5d75276.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "子供向け英語教育アプリ「mimico kids」、フォニックス学習のUIを再設計して単なるパズルゲームから「学習ツール」へ昇華",
+    "summary_ja": "子供が夢中になれる英語学習アプリ「mimico kids」のフォニックス機能において、従来のパズル要素が主軸すぎた構成を刷新しました。 単にパズルを解くだけのゲームから脱却し、フォニックスの学習効果を高めるためにUIと操作感を大幅に改善。 開発者は、子供の学習行動を観察し「楽しさ」と「学び」のバランスを見直すことが、UX改善においていかに重要かを強調しています。",
+    "translations": {
+      "ja": {
+        "title": "子供向け英語教育アプリ「mimico kids」、フォニックス学習のUIを再設計して単なるパズルゲームから「学習ツール」へ昇華",
+        "summary": "子供が夢中になれる英語学習アプリ「mimico kids」のフォニックス機能において、従来のパズル要素が主軸すぎた構成を刷新しました。 単にパズルを解くだけのゲームから脱却し、フォニックスの学習効果を高めるためにUIと操作感を大幅に改善。 開発者は、子供の学習行動を観察し「楽しさ」と「学び」のバランスを見直すことが、UX改善においていかに重要かを強調しています。"
+      },
+      "en": {
+        "title": "Refining Phonics: How the mimico kids app pivoted from simple puzzle gameplay to an effective English learning tool",
+        "summary": "The developer behind mimico kids recently overhauled their phonics module, realizing that the original design felt too much like a generic puzzle game rather than an educational experience. By identifying that the puzzle mechanics overshadowed the core learning objectives, the team redesigned the UI and interaction flow to better reinforce phonics concepts for children. This pivot highlights a critical lesson for app builders: consistently observing how users interact with core features is essential for identifying when a feature's engagement hides a lack of actual utility. Ultimately, shifting the focus from 'fun puzzle' to 'effective learning tool' requires balancing user delight with pedagogical design to create a product that parents trust and children can actually master."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-11-30T04:02:17.339Z"
+  },
+  {
+    "id": "art-1796011331135-jz5pj",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://news.ycombinator.com/item?id=50695529",
+    "published_at": "2026-11-30T03:47:59.000Z",
+    "og_image_url": null,
+    "title_ja": "生成AIとプログラミングの未来に対する葛藤──「学習は無駄か？」という不安にどう向き合い、エンジニアとしての価値を見出すべきか",
+    "summary_ja": "プログラミングへの愛着と、生成AIの台頭による「学習は無駄ではないか」という将来への強い不安との間で揺れ動くエンジニアが増えている。 AIを使わずに技術力を磨くべきか、それともAIを道具として受け入れるべきか。 多くのエンジニアが抱えるこの葛藤の本質は、手段（コーディングそのもの）へのこだわりと、AI時代におけるエンジニアの真の役割の再定義にある。",
+    "translations": {
+      "ja": {
+        "title": "生成AIとプログラミングの未来に対する葛藤──「学習は無駄か？」という不安にどう向き合い、エンジニアとしての価値を見出すべきか",
+        "summary": "プログラミングへの愛着と、生成AIの台頭による「学習は無駄ではないか」という将来への強い不安との間で揺れ動くエンジニアが増えている。 AIを使わずに技術力を磨くべきか、それともAIを道具として受け入れるべきか。 多くのエンジニアが抱えるこの葛藤の本質は、手段（コーディングそのもの）へのこだわりと、AI時代におけるエンジニアの真の役割の再定義にある。"
+      },
+      "en": {
+        "title": "The existential dilemma of AI in coding: How to address the fear of becoming obsolete while maintaining a passion for programming",
+        "summary": "Many engineers are currently grappling with the conflict between their genuine love for programming and the nagging fear that learning new techniques is futile in an AI-dominated landscape. This internal debate often leads to paralysis, where the anxiety of falling behind prevents any meaningful progress, regardless of AI adoption. The reality is that the definition of software engineering is shifting from syntax mastery to complex problem-solving and architectural design, domains where human intuition remains critical. Rather than viewing AI as a replacement that devalues craftsmanship, developers should pivot toward treating LLMs as force multipliers for abstraction. Success in this new era requires embracing AI to handle boilerplate while doubling down on the foundational, non-trivial problem-solving skills that AI cannot yet replicate."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-11-30T04:02:11.135Z"
+  },
+  {
+    "id": "art-1796011324671-kfd2i",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/bonny_james01/items/e7d56a93af50538b07fd",
+    "published_at": "2026-11-30T04:00:42.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoNS5nb29nbGV1c2VyY29udGVudC5jb20lMkYtMjd2aUYwdDBrWEUlMkZBQUFBQUFBQUFBSSUyRkFBQUFBQUFBQUFBJTJGTl9GdTBxSUxQZ2clMkZzNTAlMkZwaG90by5qcGc_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTU0NDcwNWE4MmYzY2U3NGFmNDY4ZDhlMzgwZGEyYTI1%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Da56c69b7cef899c255bfc61a684e7627?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSVFMyU4MyVCQkNvZGV4JUUzJTgzJUJCQ2hhdEdQVCVFMyU4MSVBRSVFNCVCRCVCRiVFMyU4MSU4NCVFNSU4OCU4NiVFMyU4MSU5MSVFNiU5NiVCOSVFRiVCQyU5QSVFOCVBOCU5OCVFNCVCQSU4QiVFNSU4NSVBQyVFOSU5NiU4QiVFMyU4MyU5NSVFMyU4MyVBRCVFMyU4MyVCQyVFMyU4MSVBRSVFNSVCRCVCOSVFNSU4OSVCMiVFNSU4OCU4NiVFNiU4QiU4NSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTAxN2I2ZmNjNTYwZTQ2NWY4YmRiZDAxZDc0ZTg0YzQ5&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBib25ueV9qYW1lczAxJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZjQ2MGE3ODQ5MzFmNjMwNDc3ZWYwMjgxOWRmOTY2Y2U&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=caddd0e62bd4ee089eb588530648ad22",
+    "title_ja": "Claude Code・Codex・ChatGPTを適材適所で使い分ける：開発者向け記事執筆・公開ワークフローの役割分担術",
+    "summary_ja": "Claude Code、Codex、ChatGPTという主要AIモデルを、記事執筆から公開に至る各フェーズでどう分担させるかという実戦的なワークフローが公開された。 構想段階にはChatGPT、コーディング補完にはCodex、そしてターミナル操作と一気通貫の修正にはClaude Codeを活用するのが、開発者の生産性を最大化する最適解だ。 単一のツールに依存せず、各モデルの特性を活かして作業をパイプライン化することで、執筆スピードと精度の両立が可能になる。",
+    "translations": {
+      "ja": {
+        "title": "Claude Code・Codex・ChatGPTを適材適所で使い分ける：開発者向け記事執筆・公開ワークフローの役割分担術",
+        "summary": "Claude Code、Codex、ChatGPTという主要AIモデルを、記事執筆から公開に至る各フェーズでどう分担させるかという実戦的なワークフローが公開された。 構想段階にはChatGPT、コーディング補完にはCodex、そしてターミナル操作と一気通貫の修正にはClaude Codeを活用するのが、開発者の生産性を最大化する最適解だ。 単一のツールに依存せず、各モデルの特性を活かして作業をパイプライン化することで、執筆スピードと精度の両立が可能になる。"
+      },
+      "en": {
+        "title": "Mastering the AI Stack: How to Strategically Assign Claude Code, Codex, and ChatGPT to Your Content Publishing Pipeline",
+        "summary": "A new practical workflow outlines how to strategically divide labor between Claude Code, Codex, and ChatGPT throughout the technical content creation lifecycle. The strategy identifies ChatGPT as the optimal choice for conceptual brainstorming, while Codex excels at granular coding completion tasks, and Claude Code provides the best leverage for terminal operations and end-to-end automated revisions. By avoiding dependence on a single LLM and instead pipelining work based on specific model strengths, builders can significantly accelerate their writing throughput without sacrificing technical accuracy. The core takeaway is that maximizing developer productivity with AI requires a deliberate mapping of task requirements to the distinct capabilities of each tool, ensuring every stage of the pipeline is supported by the right engine."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-11-30T04:02:04.671Z"
+  },
+  {
     "id": "art-1796010442999-amt7j",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -6597,31 +6701,6 @@
     "created_at": "2026-11-29T10:47:06.645Z"
   },
   {
-    "id": "art-1795949219766-vdd24",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/web100tsukuru/n/n95e54136c896",
-    "published_at": "2026-11-29T10:29:31.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/342382185/rectangle_large_type_2_a860778c572af9c6905804a7b85f0efb.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "「Webサイト100個制作」挑戦の第5弾：スマホで遊べるノスタルジックな玩具シミュレーター「カチカチ！アメリカンクラッカー」を公開",
-    "summary_ja": "Webサイト100個制作プロジェクトの第5弾として、かつて流行した玩具「アメリカンクラッカー」をWeb上で再現するミニゲームが公開された。 スマホの動きに合わせてカチカチと音を鳴らすシンプルな体験をWebブラウザで実現しており、物理演算とUIの同期による手軽な没入感が特徴だ。 複雑な機能よりも、特定のユーザー体験をWeb技術で素早く具現化し、継続的にリリースしていく開発サイクルは、個人開発におけるモチベーション維持とアウトプットの量産において非常に有効な戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "「Webサイト100個制作」挑戦の第5弾：スマホで遊べるノスタルジックな玩具シミュレーター「カチカチ！アメリカンクラッカー」を公開",
-        "summary": "Webサイト100個制作プロジェクトの第5弾として、かつて流行した玩具「アメリカンクラッカー」をWeb上で再現するミニゲームが公開された。 スマホの動きに合わせてカチカチと音を鳴らすシンプルな体験をWebブラウザで実現しており、物理演算とUIの同期による手軽な没入感が特徴だ。 複雑な機能よりも、特定のユーザー体験をWeb技術で素早く具現化し、継続的にリリースしていく開発サイクルは、個人開発におけるモチベーション維持とアウトプットの量産において非常に有効な戦略となる。"
-      },
-      "en": {
-        "title": "Browser-based nostalgia: Developer launches ‘American Clacker’ simulator as part of a 100-website challenge",
-        "summary": "As the fifth entry in a 100-website building challenge, the developer has launched a browser-based simulator that replicates the nostalgic experience of the classic ‘American Clacker’ toy. Users can swing their phones to create the signature clicking sound, effectively mapping mobile motion sensors to web audio and simple physics animations. This project demonstrates how prioritizing specific, lightweight user experiences can lead to faster ship cycles compared to building complex, feature-heavy applications. For solo builders, this approach of scoping small, polished interactions is a highly sustainable strategy for maintaining momentum, refining rapid prototyping skills, and consistently shipping public-facing code without getting bogged down by extensive backend requirements or feature creep."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-11-29T10:46:59.766Z"
-  },
-  {
     "id": "art-1795949212733-k8yyd",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9684,33 +9763,6 @@
     "created_at": "2026-11-28T20:16:58.085Z"
   },
   {
-    "id": "art-1795896133822-2l8t7",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://github.com/openlit/openlit",
-    "published_at": "2026-11-28T19:29:40.000Z",
-    "og_image_url": "https://repository-images.githubusercontent.com/747319327/815c48c2-e686-4cd6-9597-b9aa867d960c",
-    "title_ja": "AIエージェントの「サイレント失敗」を可視化するOpenLIT：トレースとメトリクスでLLMアプリの推論精度を監視する手法",
-    "summary_ja": "AIエージェントが本番環境で誤った挙動をする「サイレント失敗」を検知するため、OpenLITはLLMアプリケーション専用のオープンソース可観測性ツールを提供している。 プロンプト実行からツール呼び出し、推論結果に至るまで詳細なトレースとメトリクスを取得し、不自然な応答をリアルタイムで特定する。 開発者はAPIログ管理を超えた監視基盤を構築し、エージェント特有の複雑な障害を早期に発見してプロダクション品質を安定させることが重要だ。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントの「サイレント失敗」を可視化するOpenLIT：トレースとメトリクスでLLMアプリの推論精度を監視する手法",
-        "summary": "AIエージェントが本番環境で誤った挙動をする「サイレント失敗」を検知するため、OpenLITはLLMアプリケーション専用のオープンソース可観測性ツールを提供している。 プロンプト実行からツール呼び出し、推論結果に至るまで詳細なトレースとメトリクスを取得し、不自然な応答をリアルタイムで特定する。 開発者はAPIログ管理を超えた監視基盤を構築し、エージェント特有の複雑な障害を早期に発見してプロダクション品質を安定させることが重要だ。"
-      },
-      "en": {
-        "title": "OpenLIT Launches Open-Source Observability for AI Agents to Automatically Detect and Debug Silent Failures in Production LLM Pipelines",
-        "summary": "OpenLIT has released an open-source observability framework designed specifically to tackle the “silent failure” problem inherent in production AI agents, where models hallucinate or execute invalid tool calls without throwing standard exceptions. By capturing granular traces and metrics across the entire prompt execution chain, tool interactions, and model outputs, the platform enables developers to identify logical regressions that traditional logging would miss entirely. Adopting dedicated LLM observability isn’t just about monitoring API latency; it is about establishing a visibility layer that uncovers why an agent behaves unexpectedly. For builders, the takeaway is that relying on generic APM tools for LLM apps is insufficient, and integrating observability early is essential to maintaining reliable agent performance at scale."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ",
-      "アップデート"
-    ],
-    "created_at": "2026-11-28T20:02:13.822Z"
-  },
-  {
     "id": "art-1795896121202-jh5r8",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9840,32 +9892,6 @@
       "開発"
     ],
     "created_at": "2026-11-28T19:17:16.340Z"
-  },
-  {
-    "id": "art-1795892523037-v6fy4",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/yukito0616/articles/6b3d285a1565fa",
-    "published_at": "2026-11-28T16:26:58.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--RVmYFm7z--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2582%25B9%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25B3%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2589%25E5%25A4%25A7%25E5%2585%25A8%25EF%25BC%259A%25E7%25B5%2584%25E3%2581%25BF%25E8%25BE%25BC%25E3%2581%25BF%25E3%2582%25B3%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2589%25E3%2581%25A8%25E5%2590%258C%25E6%25A2%25B1%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E3%2581%25AE%25E5%2585%25A8%25E4%25B8%2580%25E8%25A6%25A7%25EF%25BC%25882026%25E5%25B9%25B411%25E6%259C%2588%25E7%2589%2588%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yukito%2520Ohira%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IwMDI2NDc1YmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeの全スラッシュコマンド・同梱スキルを徹底解説：v2.1.332対応の実践的リファレンスと活用順リスト",
-    "summary_ja": "Claude Code（v2.1.332）に標準搭載された全スラッシュコマンドと同梱スキルを、公式ドキュメントに基づき整理しました。 コマンドはCLIが直接処理する「組み込み型」と、LLMの指示文として実行される「スキル型」の二種類に大別されます。 筆者が14か月間の実務で活用した頻度順に掲載しており、開発効率を最大化するためのコマンド選定や、自動呼び出しされるスキルの仕組みを深く理解するのに最適なリファレンスです。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeの全スラッシュコマンド・同梱スキルを徹底解説：v2.1.332対応の実践的リファレンスと活用順リスト",
-        "summary": "Claude Code（v2.1.332）に標準搭載された全スラッシュコマンドと同梱スキルを、公式ドキュメントに基づき整理しました。 コマンドはCLIが直接処理する「組み込み型」と、LLMの指示文として実行される「スキル型」の二種類に大別されます。 筆者が14か月間の実務で活用した頻度順に掲載しており、開発効率を最大化するためのコマンド選定や、自動呼び出しされるスキルの仕組みを深く理解するのに最適なリファレンスです。"
-      },
-      "en": {
-        "title": "Comprehensive Reference Guide to All Claude Code Slash Commands and Built-in Skills (v2.1.332)",
-        "summary": "This guide provides a definitive breakdown of every slash command and included skill within Claude Code v2.1.332, categorized by how they execute. Commands are split into native CLI built-ins that run local processes directly, and 'skills' which act as structured instructions for the LLM to process using available tools. The list is ordered by actual usage frequency over 14 months of development, offering a practical hierarchy for developers looking to optimize their workflow. Understanding the distinction between these two types—especially how Claude automatically invokes certain skills—is essential for moving beyond basic prompting and fully leveraging the agent's autonomous capabilities during complex software engineering tasks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-28T19:02:03.037Z"
   },
   {
     "id": "art-1795890727934-ynd37",
@@ -54230,31 +54256,5 @@
       "開発"
     ],
     "created_at": "2026-10-31T04:02:41.967Z"
-  },
-  {
-    "id": "art-1793419290724-p3n09",
-    "source_id": "source-digg-ai",
-    "source_name": "Digg AI",
-    "url": "https://digg.com/gaming/snct4yvm",
-    "published_at": "2026-10-31T03:40:16.000Z",
-    "og_image_url": null,
-    "title_ja": "VRChat、メタバース内でのAI生成コンテンツに対する「AIラベル表示」導入を見送り――ユーザーの表現の自由とプラットフォームの多様性を優先",
-    "summary_ja": "VRChatは、プラットフォーム上で生成されるAIコンテンツに対して、現時点で自動的な「AIラベル」の導入を行わない方針を明らかにした。 同社はクリエイターの表現の自由と、ユーザー主導の創作環境を尊重する姿勢を強調している。 強制的なAIラベリングがコミュニティの創造的な実験を阻害する可能性を危惧しており、今後も強制的な識別表示よりも、ユーザーコミュニティの自律的なモデレーションや透明性を重視したアプローチを継続する構えだ。",
-    "translations": {
-      "ja": {
-        "title": "VRChat、メタバース内でのAI生成コンテンツに対する「AIラベル表示」導入を見送り――ユーザーの表現の自由とプラットフォームの多様性を優先",
-        "summary": "VRChatは、プラットフォーム上で生成されるAIコンテンツに対して、現時点で自動的な「AIラベル」の導入を行わない方針を明らかにした。 同社はクリエイターの表現の自由と、ユーザー主導の創作環境を尊重する姿勢を強調している。 強制的なAIラベリングがコミュニティの創造的な実験を阻害する可能性を危惧しており、今後も強制的な識別表示よりも、ユーザーコミュニティの自律的なモデレーションや透明性を重視したアプローチを継続する構えだ。"
-      },
-      "en": {
-        "title": "VRChat decides against mandatory AI labeling for user-generated content, prioritizing creator freedom and metaverse spontaneity",
-        "summary": "VRChat has officially confirmed that it will not implement mandatory AI labeling for user-generated content within its metaverse platform for the time being. The development team cited a strong commitment to maintaining creator autonomy and preserving the spontaneous, user-driven nature of their virtual environments. By avoiding rigid enforcement of AI tags, VRChat aims to prevent stifling the creative experiments that define its community culture. Instead of implementing sweeping, top-down technical mandates, the platform intends to rely on existing moderation tools and community norms to manage content expectations. For builders and platform architects, this serves as a case study in why prioritizing user experience and creative freedom often outweighs the pressure to adopt industry-standard AI transparency signals prematurely."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-10-31T04:01:30.724Z"
   }
 ]
