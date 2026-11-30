@@ -1,5 +1,87 @@
 [
   {
+    "id": "art-1796075246662-qql49",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/neloqir/articles/e06f743ced474c",
+    "published_at": "2026-11-30T18:54:02.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--sg1wxiXp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25AA%25E3%2583%2586%25E3%2582%25A3%25E3%2581%25AB%25E3%2582%2582%25E6%25B0%2597%25E3%2582%2592%25E3%2581%25A4%25E3%2581%2591%25E3%2581%25A6%25E3%2580%258D%25E3%2581%25AE%25E4%25B8%2580%25E8%25A8%2580%25E3%2581%25A7%25E3%2580%2581AI%25E3%2581%258C%25E4%25BD%259C%25E3%2582%258BSupabase%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AF%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Neloqir%2520Labs%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvbi5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude CodeでSupabaseアプリ10本を構築：プロンプトに「セキュリティに気をつけて」と一言加えても重大な脆弱性は防げないのか",
+    "summary_ja": "Claude Code (Sonnet 3.5) を用い、Supabaseアプリ10本を「一言追加」の有無で比較検証した。 結果、RLSによる権限管理は共通して堅牢だったが、アプリケーションレベルの重大な脆弱性は一言のプロンプトでは減少しなかった。 変化したのはSQLの記述量やチェック制約の複雑さなど、コードの冗長性のみである。 AIコード生成にセキュリティを委ねず、開発者はデータアクセス制御の設計と検証を自ら行うことが不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "Claude CodeでSupabaseアプリ10本を構築：プロンプトに「セキュリティに気をつけて」と一言加えても重大な脆弱性は防げないのか",
+        "summary": "Claude Code (Sonnet 3.5) を用い、Supabaseアプリ10本を「一言追加」の有無で比較検証した。 結果、RLSによる権限管理は共通して堅牢だったが、アプリケーションレベルの重大な脆弱性は一言のプロンプトでは減少しなかった。 変化したのはSQLの記述量やチェック制約の複雑さなど、コードの冗長性のみである。 AIコード生成にセキュリティを委ねず、開発者はデータアクセス制御の設計と検証を自ら行うことが不可欠だ。"
+      },
+      "en": {
+        "title": "Can a Single Security Prompt Save Your App? Testing Claude Code and Supabase Vulnerabilities Across 10 Generated Projects",
+        "summary": "We tested whether adding \"be careful with security\" to Claude Code prompts actually impacts the security posture of generated Supabase applications. After analyzing ten generated projects, we found that while Supabase's Row Level Security effectively blocked unauthorized data access in all cases, the specific instruction failed to reduce or mitigate application-level vulnerabilities. Instead, the only measurable difference was more verbose SQL, such as redundant column-level checks and complex migrations. For builders, this confirms that relying on generic security prompts is insufficient for production-grade safety. Developers must treat AI code as a baseline and perform rigorous, manual audits of database access patterns and logic rather than assuming an extra sentence in the prompt provides meaningful defense."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-11-30T21:47:26.662Z"
+  },
+  {
+    "id": "art-1796075238668-owbpa",
+    "source_id": "source-firecrawl",
+    "source_name": "Firecrawl Releases / Blog",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.885",
+    "published_at": "2026-11-30T21:43:47.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+    "title_ja": "Firecrawl、APIイメージv2.11.885を公開。最新バージョンでの画像処理パフォーマンスと安定性の向上を確認",
+    "summary_ja": "FirecrawlがAPIイメージの最新版v2.11.885をリリースしました。 今回のアップデートでは、Webクローリング時の画像処理パイプラインが強化され、データ抽出の精度とシステム全体の安定性が向上しています。 WebサイトをLLM用の構造化データへ変換する際、より信頼性の高い出力を求める開発者は、速やかにこのバージョンへ更新して動作検証を行うことが推奨されます。 安定したデータ収集基盤を維持するため、定期的なバージョン追従が欠かせません。",
+    "translations": {
+      "ja": {
+        "title": "Firecrawl、APIイメージv2.11.885を公開。最新バージョンでの画像処理パフォーマンスと安定性の向上を確認",
+        "summary": "FirecrawlがAPIイメージの最新版v2.11.885をリリースしました。 今回のアップデートでは、Webクローリング時の画像処理パイプラインが強化され、データ抽出の精度とシステム全体の安定性が向上しています。 WebサイトをLLM用の構造化データへ変換する際、より信頼性の高い出力を求める開発者は、速やかにこのバージョンへ更新して動作検証を行うことが推奨されます。 安定したデータ収集基盤を維持するため、定期的なバージョン追従が欠かせません。"
+      },
+      "en": {
+        "title": "Firecrawl releases API image v2.11.885, bringing improved image processing performance and system stability for web scraping",
+        "summary": "Firecrawl has officially rolled out API image version v2.11.885, a technical update focused on enhancing the robustness of its core scraping infrastructure. This release refines the image processing pipeline, specifically improving how visual elements are handled during complex web crawling tasks, which directly boosts the accuracy of structured data extraction. For builders currently leveraging Firecrawl to transform live web content into LLM-ready datasets, this update is critical for maintaining high-fidelity output and long-term system stability. We recommend integrating this new image version into your existing CI/CD workflows immediately to capitalize on these reliability improvements. Ensuring your infrastructure stays updated with the latest API releases remains a non-negotiable best practice for production-grade agentic data pipelines."
+      }
+    },
+    "tool_tags": [
+      "Firecrawl"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-11-30T21:47:18.668Z"
+  },
+  {
+    "id": "art-1796075223585-5sl6l",
+    "source_id": "source-claude-platform",
+    "source_name": "Claude Platform Release Notes",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal",
+    "published_at": "2026-11-30T00:00:00.000Z",
+    "og_image_url": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+    "title_ja": "Anthropic、Claude Opus 4.8の「高速モード」を廃止へ。APIリクエストの修正およびOpus 5.5への移行を必須化",
+    "summary_ja": "AnthropicはClaude Opus 4.8における「高速モード」の提供を終了した。 これにより、speed: \"fast\"を指定したリクエストはエラーとなるため、高速モードを継続するにはOpus 5.5への移行が必要だ。 Opus 4.8を維持する場合は、APIリクエストからspeedパラメータを削除する修正が求められる。",
+    "translations": {
+      "ja": {
+        "title": "Anthropic、Claude Opus 4.8の「高速モード」を廃止へ。APIリクエストの修正およびOpus 5.5への移行を必須化",
+        "summary": "AnthropicはClaude Opus 4.8における「高速モード」の提供を終了した。 これにより、speed: \"fast\"を指定したリクエストはエラーとなるため、高速モードを継続するにはOpus 5.5への移行が必要だ。 Opus 4.8を維持する場合は、APIリクエストからspeedパラメータを削除する修正が求められる。"
+      },
+      "en": {
+        "title": "Anthropic deprecates fast mode for Claude Opus 4.8, forcing migration to Opus 5.5 or API parameter updates",
+        "summary": "Anthropic has officially discontinued support for the \"fast mode\" execution parameter within the Claude Opus 4.8 model. Any API requests still containing speed: \"fast\" for this specific version will now trigger errors, necessitating an immediate transition to Claude Opus 5.5 if high-speed inference remains a project requirement. For developers choosing to stick with Opus 4.8, codebases must be updated to strip the speed parameter entirely. Users managing deployed Agents must also perform these updates by rolling out new agent versions to ensure compatibility. This update underscores the critical importance of monitoring model availability and parameter depreciation closely, as shifting dependencies between model versions can easily break production pipelines if API handling isn't robustly managed."
+      }
+    },
+    "tool_tags": [
+      "Claude"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-11-30T21:47:03.585Z"
+  },
+  {
     "id": "art-1796074356416-zys2e",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -7464,32 +7546,6 @@
     "created_at": "2026-11-30T02:32:08.839Z"
   },
   {
-    "id": "art-1796005920446-v52zf",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/vivid_snipe1775/n/nde141bf8ca02",
-    "published_at": "2026-11-30T02:12:19.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/342636888/rectangle_large_type_2_ccd61657943cbdb3bdf7c8f1b6bc424f.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "ゲーム開発で陥る「画面に入れたらダサい」現象、忍術カードゲームの攻撃演出と煙エフェクトを直感からロジックへ変える試行錯誤",
-    "summary_ja": "カードゲーム開発中、手元で選んだはずの「朱色の斬り筋」がゲーム画面に入れると途端にダサく見えるという失敗に直面した開発者の事例。 エフェクトの静的な見た目だけでなく、ゲームの盤面全体におけるスピード感や視覚的なノイズとの調和を重視する設計へと舵を切った。 直感的な「カッコよさ」だけで実装を決めず、実際に動かして盤面上で確認し、テンポを最優先に調整することがゲームの面白さを左右する。",
-    "translations": {
-      "ja": {
-        "title": "ゲーム開発で陥る「画面に入れたらダサい」現象、忍術カードゲームの攻撃演出と煙エフェクトを直感からロジックへ変える試行錯誤",
-        "summary": "カードゲーム開発中、手元で選んだはずの「朱色の斬り筋」がゲーム画面に入れると途端にダサく見えるという失敗に直面した開発者の事例。 エフェクトの静的な見た目だけでなく、ゲームの盤面全体におけるスピード感や視覚的なノイズとの調和を重視する設計へと舵を切った。 直感的な「カッコよさ」だけで実装を決めず、実際に動かして盤面上で確認し、テンポを最優先に調整することがゲームの面白さを左右する。"
-      },
-      "en": {
-        "title": "Why game VFX look 'cheesy' once implemented: A developer’s journey fixing ninja combat visuals for better pacing",
-        "summary": "A developer working on a ninja card game realized that flashy sword effects, which looked impressive in isolation, felt amateurish and cluttered when finally placed on the game board. This disconnect highlights the danger of static design choices; what works as a concept art piece often fails during active gameplay. The developer shifted their focus from merely adding detail to optimizing visual rhythm and screen clarity, ensuring combat feedback enhances rather than distracts from the core loop. For game builders, the lesson is clear: do not trust early aesthetic judgment. Implement the effect in-context immediately, test the pacing, and prioritize the clean flow of the game board over individual visual flourishes that inevitably degrade the player’s experience."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-11-30T02:32:00.446Z"
-  },
-  {
     "id": "art-1796005913881-i36y4",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -11330,58 +11386,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-11-29T10:01:52.368Z"
-  },
-  {
-    "id": "art-1795945611751-zr6ma",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/circularuins/articles/reproducible-ai-env-memory",
-    "published_at": "2026-11-29T03:25:41.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--4f09NajB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2586%258D%25E7%258F%25BE%25E6%2580%25A7%25E3%2581%25AE%25E3%2581%2582%25E3%2582%258BAI%25E9%2596%258B%25E7%2599%25BA%25E7%2592%25B0%25E5%25A2%2583%25E6%25A7%258B%25E7%25AF%2589%2520%25235%2520%25E2%2580%2595%25E2%2580%2595%2520%25E5%258F%25B1%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%25E3%2582%2592%25E8%25A6%259A%25E3%2581%2588%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%253A%2520Claude%2520Code%2520%25E3%2581%25AE%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%25AA%25E3%2581%25AE%25E8%2582%25B2%25E3%2581%25A6%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:circularuins%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyZTFiNGVjOWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeのメモリ機能を最適化：同じ指示を繰り返さないための設定と個人開発で使える「最強のプロンプト」テンプレート",
-    "summary_ja": "Claude Codeには会話を跨いで指示を記憶させるメモリ機能があり、5ヶ月間の運用で得た知見を整理することで、繰り返しの指示を大幅に削減できる。 公式ドキュメントで定義された形式に従いつつ、不要な情報を断捨離し、個人開発でそのまま再利用可能な「最適化されたCLAUDE.md」を定義するのがコツだ。 新しい環境への移行時やPCのセットアップ時に、この知見を資産として持ち込むことで、AI開発環境の再現性と効率を最大化できる。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeのメモリ機能を最適化：同じ指示を繰り返さないための設定と個人開発で使える「最強のプロンプト」テンプレート",
-        "summary": "Claude Codeには会話を跨いで指示を記憶させるメモリ機能があり、5ヶ月間の運用で得た知見を整理することで、繰り返しの指示を大幅に削減できる。 公式ドキュメントで定義された形式に従いつつ、不要な情報を断捨離し、個人開発でそのまま再利用可能な「最適化されたCLAUDE.md」を定義するのがコツだ。 新しい環境への移行時やPCのセットアップ時に、この知見を資産として持ち込むことで、AI開発環境の再現性と効率を最大化できる。"
-      },
-      "en": {
-        "title": "Optimizing Claude Code Memory: A Practical Guide to Avoiding Repetitive Prompts and Creating Portable Developer Knowledge Bases",
-        "summary": "Claude Code includes a built-in memory system designed to persist developer preferences across different chat sessions, effectively eliminating the need for repetitive instructions. Drawing on five months of rigorous operation, this guide explores how to curate that memory layer by organizing the official CLAUDE.md file format to keep only the most effective, reusable constraints. By cleaning up redundant history and distilling interaction patterns into a generalized template, you can turn your AI assistant into a portable asset that maintains developer context across new environments or PC setups. This methodical approach to pruning and refining memory not only boosts development speed but also ensures that your unique coding standards and project rules remain consistent, reproducible, and ready for any future machine."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-29T09:46:51.751Z"
-  },
-  {
-    "id": "art-1795943825563-0qux8",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/circularuins/articles/reproducible-ai-env-token-budget",
-    "published_at": "2026-11-29T03:25:42.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--OoZHgYpV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2586%258D%25E7%258F%25BE%25E6%2580%25A7%25E3%2581%25AE%25E3%2581%2582%25E3%2582%258BAI%25E9%2596%258B%25E7%2599%25BA%25E7%2592%25B0%25E5%25A2%2583%25E6%25A7%258B%25E7%25AF%2589%2520%25234%2520%25E2%2580%2595%25E2%2580%2595%2520%25E4%25BC%259A%25E8%25A9%25B1%25E3%2582%2592%25E7%259F%25AD%25E3%2581%258F%25E5%2588%2587%25E3%2582%258A%25E3%2580%2581%25E8%25B5%25B7%25E5%258B%2595%25E6%2599%2582%25E3%2581%25AB%25E8%25AA%25AD%25E3%2582%2580%25E9%2587%258F%25E3%2582%2592%25E5%2589%258A%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:circularuins%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyZTFiNGVjOWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Code運用の最適化：会話履歴のリセットと起動時コンテキストの削減で1日の消費トークン量を約80%削減",
-    "summary_ja": "Claude Codeで開発を続ける際、コンテキスト肥大化とトークン消費の限界に直面した開発者向けの最適化手法。 作業単位で「/clear」コマンドを用いて会話履歴をリセットする運用と、起動時に読み込むコンテキストの棚卸しを実施した。 その結果、起動時のコンテキストは50.6kから43.8kトークンへ減少し、1日のトークン消費量も中央値で約208Mから44Mへと大幅に削減された。",
-    "translations": {
-      "ja": {
-        "title": "Claude Code運用の最適化：会話履歴のリセットと起動時コンテキストの削減で1日の消費トークン量を約80%削減",
-        "summary": "Claude Codeで開発を続ける際、コンテキスト肥大化とトークン消費の限界に直面した開発者向けの最適化手法。 作業単位で「/clear」コマンドを用いて会話履歴をリセットする運用と、起動時に読み込むコンテキストの棚卸しを実施した。 その結果、起動時のコンテキストは50.6kから43.8kトークンへ減少し、1日のトークン消費量も中央値で約208Mから44Mへと大幅に削減された。"
-      },
-      "en": {
-        "title": "Optimizing Claude Code: Reducing daily token usage by 80% through context pruning and proactive conversation resets",
-        "summary": "Developers relying on Claude Code often hit token limits as context windows bloat during extended coding sessions. This guide outlines two practical optimization tactics: proactively resetting conversation history using the '/clear' command between tasks and auditing the context read at startup. By systematically pruning unnecessary files and state information, the author reduced startup context from 50.6k to 43.8k tokens. Furthermore, the operational change of clearing history reduced the daily median token consumption from 208M to 44M. For builders integrating AI agents into their primary workflows, these techniques are essential to maintain response quality and prevent runaway costs, proving that aggressive context management is as critical as the code generation itself."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-11-29T09:17:05.563Z"
   },
   {
     "id": "art-1795942932593-rnw7h",
