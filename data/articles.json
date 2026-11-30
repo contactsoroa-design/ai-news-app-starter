@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1796028444226-so0pm",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/sktt_panda/articles/csv-cleansing-normalize-mask-browser",
+    "published_at": "2026-11-30T02:59:38.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--T5opfKks--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:CSV%25E3%2581%25AE%25E8%25A1%25A8%25E8%25A8%2598%25E3%2582%2586%25E3%2582%258C%25E7%25B5%25B1%25E4%25B8%2580%25E3%2581%25A8%25E5%2580%258B%25E4%25BA%25BA%25E6%2583%2585%25E5%25A0%25B1%25E3%2583%259E%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%2592%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2581%25A7%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%2599%25E3%2582%258B%25E2%2580%2594%25E2%2580%2594%25E9%259B%25BB%25E8%25A9%25B1%25E7%2595%25AA%25E5%258F%25B7%25E3%2583%25BB%25E5%2592%258C%25E6%259A%25A6%25E3%2583%25BB%25E9%2583%25B5%25E4%25BE%25BF%25E7%2595%25AA%25E5%258F%25B7%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B5%25E3%2582%25AF%25E3%2583%2583%25E3%2581%25A8%25E3%2581%25B1%25E3%2582%2593%25E3%2581%25A0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MzZmQ3ZjA3ZjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "CSVデータの表記ゆれ統一と個人情報マスキングをブラウザ上で安全に完結させる純粋関数による実装",
+    "summary_ja": "CSVの電話番号や日付の表記ゆれ修正、および個人情報のマスキング処理をブラウザ上のJavaScriptのみで完結させる手法が公開された。 サーバーにデータを送信せずローカル処理することでプライバシーを保護しつつ、整形失敗時の挙動やマスキング漏れを防ぐための「失敗許容の非対称性」を意識した設計が肝となる。",
+    "translations": {
+      "ja": {
+        "title": "CSVデータの表記ゆれ統一と個人情報マスキングをブラウザ上で安全に完結させる純粋関数による実装",
+        "summary": "CSVの電話番号や日付の表記ゆれ修正、および個人情報のマスキング処理をブラウザ上のJavaScriptのみで完結させる手法が公開された。 サーバーにデータを送信せずローカル処理することでプライバシーを保護しつつ、整形失敗時の挙動やマスキング漏れを防ぐための「失敗許容の非対称性」を意識した設計が肝となる。"
+      },
+      "en": {
+        "title": "Building secure browser-based CSV processing for standardization and PII masking using pure functions",
+        "summary": "This guide details a pure function implementation for normalizing CSV data—such as phone numbers, postal codes, and Japanese calendar dates—while masking PII directly within the browser. By processing data locally, developers ensure sensitive information never leaves the user's machine. A critical takeaway is the design philosophy regarding error handling: formatting failures return null to preserve the original value, whereas masking failures default to total redaction to prevent leaks. This asymmetry in error handling is essential for security. The implementation also covers handling edge cases, such as mixed name-and-phone strings or invalid dates, providing a robust pattern for developers building data-processing utilities that must strictly prioritize user privacy and data integrity over complex server-side operations."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-11-30T08:47:24.226Z"
+  },
+  {
+    "id": "art-1796028437347-lbuu3",
+    "source_id": "source-producthunt-ai",
+    "source_name": "Product Hunt (AI Category)",
+    "url": "https://www.producthunt.com/products/not24get",
+    "published_at": "2026-11-29T19:26:07.000Z",
+    "og_image_url": null,
+    "title_ja": "Web知識管理ツール「not24get.me」が大型アップデート：ページ保存、リンク切れ検知、AI検索機能の実装で情報資産の永続性を確保",
+    "summary_ja": "not24get.meは、収集したWebページのアーカイブ機能を強化し、ページのスナップショット保存と自動リンク切れチェックに対応した。 これに加えてAI検索機能を統合することで、過去に保存した情報の検索精度を高め、消失リスクを抑えた確実な知識管理を実現している。 頻繁に情報が変動するWeb空間において、個人の知識ベースを長期的に維持したいエンジニアやクリエイターにとって、信頼性の高いアーカイブ手法となる。",
+    "translations": {
+      "ja": {
+        "title": "Web知識管理ツール「not24get.me」が大型アップデート：ページ保存、リンク切れ検知、AI検索機能の実装で情報資産の永続性を確保",
+        "summary": "not24get.meは、収集したWebページのアーカイブ機能を強化し、ページのスナップショット保存と自動リンク切れチェックに対応した。 これに加えてAI検索機能を統合することで、過去に保存した情報の検索精度を高め、消失リスクを抑えた確実な知識管理を実現している。 頻繁に情報が変動するWeb空間において、個人の知識ベースを長期的に維持したいエンジニアやクリエイターにとって、信頼性の高いアーカイブ手法となる。"
+      },
+      "en": {
+        "title": "Not24get.me launches major update featuring page snapshots, broken link detection, and semantic AI search for persistent knowledge management",
+        "summary": "The link-archiving platform not24get.me has rolled out a significant update to solve the problem of digital rot by introducing full-page snapshots and automated dead-link detection. Beyond basic storage, the service now integrates AI-powered semantic search, allowing users to query their saved knowledge base with natural language rather than relying on exact keywords or titles. This combination of persistence and intelligent retrieval transforms a simple bookmarking tool into a reliable personal archive for research and development. For builders and researchers who frequently curate technical documentation or volatile web content, these features provide a robust insurance policy against disappearing online resources, ensuring that essential context remains accessible long after the original host servers or site structures change."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-11-30T08:47:17.347Z"
+  },
+  {
+    "id": "art-1796028428584-6h2zn",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2611.35158",
+    "published_at": "2026-11-30T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "大規模言語モデルの類推推論能力を調査：GPT-5.4やDeepSeek-V4-Proなど5モデルの「アルファベット列」タスク性能比較",
+    "summary_ja": "最新のAIモデルが持つ類推推論能力が、特定のモデルに依存せず汎用的かを探るため、研究チームは5つの先端モデルに対し、6つの変換タスクと2つの間隔設定からなる計1,200問の「アルファベット列の類推」テストを実施した。 検証の結果、GPT-5.4が高い推論レベルで99%超の最高精度を記録し、Kimi-K3やDeepSeek-V4-Proがこれに続いた。 モデル間の推論能力はタスクの複雑さが増しても安定した順位を維持しており、AIの推論性能を評価する際の重要なベンチマークとなる。",
+    "translations": {
+      "ja": {
+        "title": "大規模言語モデルの類推推論能力を調査：GPT-5.4やDeepSeek-V4-Proなど5モデルの「アルファベット列」タスク性能比較",
+        "summary": "最新のAIモデルが持つ類推推論能力が、特定のモデルに依存せず汎用的かを探るため、研究チームは5つの先端モデルに対し、6つの変換タスクと2つの間隔設定からなる計1,200問の「アルファベット列の類推」テストを実施した。 検証の結果、GPT-5.4が高い推論レベルで99%超の最高精度を記録し、Kimi-K3やDeepSeek-V4-Proがこれに続いた。 モデル間の推論能力はタスクの複雑さが増しても安定した順位を維持しており、AIの推論性能を評価する際の重要なベンチマークとなる。"
+      },
+      "en": {
+        "title": "Benchmarking Analogical Reasoning: GPT-5.4, DeepSeek-V4-Pro, and Three Other Frontier Models Tested on Alphabet-Sequence Tasks",
+        "summary": "To determine if analogical reasoning generalizes across architectures or remains model-specific, researchers evaluated five frontier LLMs on 1,200 scrambled alphabet-string analogy problems covering six distinct transformation tasks. GPT-5.4 emerged as the top performer, achieving an impressive 99.17% accuracy at high reasoning effort, followed by Kimi-K3 and DeepSeek-V4-Pro. Interestingly, the relative performance ranking remained remarkably stable even when researchers increased the task's interval size, suggesting these models possess consistent logical capabilities rather than luck-based patterns. For developers relying on LLMs for complex reasoning chains, this study confirms that current frontier models maintain reliable hierarchies in analogical tasks, making it easier to select the right model for heavy cognitive workloads based on these clear, benchmarked differences."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-11-30T08:47:08.584Z"
+  },
+  {
     "id": "art-1796027541267-gwbvn",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -6054,32 +6132,6 @@
     "created_at": "2026-11-29T17:16:54.186Z"
   },
   {
-    "id": "art-1795971741482-oiqeu",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/tooyotta/n/n59b2d2d36c6e",
-    "published_at": "2026-11-29T16:18:33.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/342523086/rectangle_large_type_2_a6a3a3de7ececf43c4811930240058ad.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "「バイブコーディング」で100個のアプリ開発を経験して分かった、個人開発におけるAI実装の真髄と効率化の境界線",
-    "summary_ja": "「バイブコーディング」を活用し、自身で100本ものツールやアプリを開発してきた実体験を共有する。 制作物の約8割は個人や職場向けの業務効率化ツールだが、この手法によりプロトタイプ制作の速度が劇的に向上した。 AI駆動の開発手法を使いこなすには、完璧なコードよりも目的達成を優先する意識が重要であり、一般公開用とプライベートツールで開発の熱量を使い分ける「割り切り」こそが個人開発を継続するコツとなる。",
-    "translations": {
-      "ja": {
-        "title": "「バイブコーディング」で100個のアプリ開発を経験して分かった、個人開発におけるAI実装の真髄と効率化の境界線",
-        "summary": "「バイブコーディング」を活用し、自身で100本ものツールやアプリを開発してきた実体験を共有する。 制作物の約8割は個人や職場向けの業務効率化ツールだが、この手法によりプロトタイプ制作の速度が劇的に向上した。 AI駆動の開発手法を使いこなすには、完璧なコードよりも目的達成を優先する意識が重要であり、一般公開用とプライベートツールで開発の熱量を使い分ける「割り切り」こそが個人開発を継続するコツとなる。"
-      },
-      "en": {
-        "title": "I built 100 apps with 'vibe coding': Here is what actually works for rapid AI-powered development",
-        "summary": "Having shipped 100 different apps and tools using 'vibe coding'—a workflow centered on AI-assisted iteration—I have gained clear insights into the limits and strengths of this approach. Roughly 80% of my creations are internal efficiency tools, while only a small fraction reach public app stores. The real power of vibe coding lies not in writing perfect syntax, but in radically lowering the friction to prototype and ship. I found that success depends on pragmatically balancing your energy; you shouldn't treat every minor internal utility with the same rigor as a consumer-facing product. For independent builders, adopting this 'get it done' mindset is the single most effective way to scale your output while maintaining momentum."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-11-29T17:02:21.482Z"
-  },
-  {
     "id": "art-1795971734830-m91z1",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9958,32 +10010,6 @@
     "created_at": "2026-11-28T23:32:19.917Z"
   },
   {
-    "id": "art-1795907832631-hp8q7",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
-    "published_at": "2026-11-28T22:58:04.000Z",
-    "og_image_url": null,
-    "title_ja": "計算機科学の巨匠ドナルド・クヌース氏、LLMによる低品質なバグ報告の急増を受け、自身のバグ報奨金プログラムを一時停止",
-    "summary_ja": "計算機科学の権威であるドナルド・クヌース氏は、自身の著作に見つかった誤字脱字などに対するバグ報奨金プログラムを一時停止すると発表した。 理由は、LLM（大規模言語モデル）を使って自動生成されたと見られる、内容の不正確な報告が大量に寄せられ、本来の対応が困難になったためである。 生成AIによる自動化ツールが、人間による真摯な検証やコミュニティの貢献活動を圧迫するという、現代特有の弊害が浮き彫りとなった。",
-    "translations": {
-      "ja": {
-        "title": "計算機科学の巨匠ドナルド・クヌース氏、LLMによる低品質なバグ報告の急増を受け、自身のバグ報奨金プログラムを一時停止",
-        "summary": "計算機科学の権威であるドナルド・クヌース氏は、自身の著作に見つかった誤字脱字などに対するバグ報奨金プログラムを一時停止すると発表した。 理由は、LLM（大規模言語モデル）を使って自動生成されたと見られる、内容の不正確な報告が大量に寄せられ、本来の対応が困難になったためである。 生成AIによる自動化ツールが、人間による真摯な検証やコミュニティの貢献活動を圧迫するという、現代特有の弊害が浮き彫りとなった。"
-      },
-      "en": {
-        "title": "Computer science legend Donald Knuth suspends his long-running bug bounty program due to an influx of LLM-generated submissions",
-        "summary": "Donald Knuth, the author of 'The Art of Computer Programming,' has officially paused his famous bug bounty program for errors in his books. The decision follows a flood of poor-quality, hallucinated error reports likely generated by LLMs, which have overwhelmed his ability to verify genuine submissions. This incident highlights a growing friction point for maintainers: automated generation tools are now scaling faster than human review, effectively drowning out legitimate community feedback in noise. For developers managing open-source projects, the lesson is clear: public feedback loops, even those designed to foster high-quality corrections, must now implement robust anti-spam and verification mechanisms to filter out AI-driven pollution that prioritizes volume over factual accuracy."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-28T23:17:12.631Z"
-  },
-  {
     "id": "art-1795906927989-9dc73",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -12330,32 +12356,6 @@
       "研究"
     ],
     "created_at": "2026-11-27T17:16:39.699Z"
-  },
-  {
-    "id": "art-1795798905120-vmvyk",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/hygeoworks/articles/8cc3f6e2b1599b",
-    "published_at": "2026-11-27T16:48:44.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--1f2RAW5R--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25A8%25E3%2582%25AF%25E3%2582%25BB%25E3%2583%25AB%25E4%25B8%258D%25E8%25A6%2581%25E3%2583%25BB%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E5%25AE%258C%25E7%25B5%2590%25E3%2581%25A7%25E8%25A9%25A6%25E7%25AE%2597%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E6%25B6%25B2%25E7%258A%25B6%25E5%258C%2596%25E5%2588%25A4%25E5%25AE%259A%25EF%25BC%2588%25E9%2581%2593%25E7%25A4%25BAV%25EF%25BC%2589%25E3%2583%25BB%25E9%2580%258F%25E9%2581%258E%25E5%259E%258B%25E7%25A0%2582%25E9%2598%25B2%25E5%25A0%25B0%25E5%25A0%25A4%25EF%25BC%2588%25E5%259B%25BD%25E7%25B7%258F%25E7%25A0%2594905%25E5%258F%25B7%25EF%25BC%2589%25E3%2581%25A8%25E7%259B%259B%25E5%259C%259F%25E8%25A6%258F%25E5%2588%25B6%25E6%25B3%2595%25E3%2581%25AE%25E6%259C%2580%25E6%2596%25B0%25E5%25AF%25BE%25E5%25BF%259C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:HyGeoWorks%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNkYzIyYjIwOTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "建設エンジニア向け：脱ExcelのWeb計算ツール「HyGeoWorks」、Rust/Wasmで液状化判定や盛土規制法対応をブラウザ完結で実現",
-    "summary_ja": "建設コンサル業界では古いExcelファイルやVBAマクロの互換性・セキュリティ問題が常態化している。 これに対し、RustとWebAssemblyを活用した「HyGeoWorks」は、液状化判定（道示V）や透過型砂防堰堤（国総研905号）などの計算をブラウザ上で完結させる。 入力データがサーバーに送信されないためセキュリティ要件も満たせる。 レガシーなスプレッドシート依存から脱却し、現代的なWeb開発スタックで土木計算の信頼性とポータビリティを両立するモデルケースとなる。",
-    "translations": {
-      "ja": {
-        "title": "建設エンジニア向け：脱ExcelのWeb計算ツール「HyGeoWorks」、Rust/Wasmで液状化判定や盛土規制法対応をブラウザ完結で実現",
-        "summary": "建設コンサル業界では古いExcelファイルやVBAマクロの互換性・セキュリティ問題が常態化している。 これに対し、RustとWebAssemblyを活用した「HyGeoWorks」は、液状化判定（道示V）や透過型砂防堰堤（国総研905号）などの計算をブラウザ上で完結させる。 入力データがサーバーに送信されないためセキュリティ要件も満たせる。 レガシーなスプレッドシート依存から脱却し、現代的なWeb開発スタックで土木計算の信頼性とポータビリティを両立するモデルケースとなる。"
-      },
-      "en": {
-        "title": "HyGeoWorks replaces fragile legacy Excel tools with Rust-based browser-side civil engineering calculations for geotechnical compliance and safety",
-        "summary": "Construction consulting firms are increasingly crippled by outdated Excel sheets and incompatible VBA macros that trigger security blocks in modern Microsoft 365 environments. HyGeoWorks addresses this by porting essential civil engineering workflows—such as soil liquefaction assessment (Road Bridge Specs V) and permeable sabo dam design (NILIM 905)—directly into the browser using Rust and WebAssembly. Crucially, the system ensures zero data transmission to external servers, satisfying strict client privacy and security compliance while guaranteeing consistent output across Mac and Windows platforms. This shift from spreadsheet-dependent workflows to localized browser-based computation shows how developers can modernize technical legacy stacks, delivering robust, platform-agnostic tools that maintain the speed and trust required for critical geotechnical and safety regulatory design tasks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-27T17:01:45.121Z"
   },
   {
     "id": "art-1795798896283-q6bj2",
