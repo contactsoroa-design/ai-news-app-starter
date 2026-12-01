@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796112179428-e6e51",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/tyuya/articles/launchd-job-outside-heartbeat",
+    "published_at": "2026-12-01T00:19:48.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--6pFQtj5l--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Mac%25E3%2581%258C%25E5%258B%2595%25E3%2581%258B%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E9%2580%25B1%25E3%2581%25AFMac%25E3%2581%25AE%25E4%25B8%25AD%25E3%2581%258B%25E3%2582%2589%25E8%25A8%2580%25E3%2581%2588%25E3%2581%25AA%25E3%2581%2584%25E2%2580%2594%25E2%2580%2594%25E5%25A4%2596%25E3%2581%25AB%25E7%25BD%25AE%25E3%2581%2584%25E3%2581%259F%25E8%25A6%258B%25E5%25BC%25B5%25E3%2582%258A%25E3%2581%25AF%25E5%2588%259D%25E6%2597%25A5%25E3%2581%25AB%25E9%25B3%25B4%25E3%2582%258A%25E3%2580%25812%25E9%2580%25B1%25E7%259B%25AE%25E3%2581%25AF%25E9%25BB%2599%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yuya0620%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg4MGEzZTQwNTQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Macのlaunchdで動かす自動レポート生成がOS_REASON_CODESIGNINGで密かに失敗、外部監視の重要性を再考する",
+    "summary_ja": "Macのlaunchdでnode.jsを実行する週次レポート生成タスクが、10月25日にOS_REASON_CODESIGNINGエラーで密かに停止した。 OS側のコード署名バリデーションによりジョブは起動直後に終了し、ログすら生成されなかったため、5日間障害に気づけなかった。 ローカルのログや通知に頼る監視体制の脆さが露呈した格好だ。 アプリの動作不全は「外側」で検知する仕組みを構築しなければ、サイレント失敗は防げないという教訓である。",
+    "translations": {
+      "ja": {
+        "title": "Macのlaunchdで動かす自動レポート生成がOS_REASON_CODESIGNINGで密かに失敗、外部監視の重要性を再考する",
+        "summary": "Macのlaunchdでnode.jsを実行する週次レポート生成タスクが、10月25日にOS_REASON_CODESIGNINGエラーで密かに停止した。 OS側のコード署名バリデーションによりジョブは起動直後に終了し、ログすら生成されなかったため、5日間障害に気づけなかった。 ローカルのログや通知に頼る監視体制の脆さが露呈した格好だ。 アプリの動作不全は「外側」で検知する仕組みを構築しなければ、サイレント失敗は防げないという教訓である。"
+      },
+      "en": {
+        "title": "How a silent OS_REASON_CODESIGNING error on macOS killed a cron job without leaving any trace",
+        "summary": "A recurring weekly report task running via macOS launchd silently failed on October 25 due to an OS_REASON_CODESIGNING error, leaving the developer unaware for five days. Because the OS killed the process during code signature validation immediately after launch, it never executed, failed to write logs, and triggered zero internal alerts. This incident highlights the fragility of relying solely on local error handling or internal logging for critical automation. The takeaway is that silent failures are inevitable if monitoring logic sits within the same runtime environment that can crash. For builders, the only reliable approach for automation is to implement external, 'outside-the-box' heartbeats that alert you the moment a scheduled task fails to check in on time."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-01T08:02:59.428Z"
+  },
+  {
+    "id": "art-1796112152184-4ez3i",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/T_K_/items/5bf61fba0426ac67c8b8",
+    "published_at": "2026-12-01T07:46:14.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkYtMVk0NjllWWxPWXclMkZBQUFBQUFBQUFBSSUyRkFBQUFBQUFBQUFBJTJGQVBVSUZhTTFtQkgya29Xc0JsT0E1cnREUDhBVmozSjZwUSUyRm1vJTJGcGhvdG8uanBnJTNGc3olM0Q1MD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9M2JjZTlhZTBiMDY3YmE5YzUyYmM1MGNjODZjMmQ1OTI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Db2ed4dcb1e34cf90c4b061977b1d75be?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUIlRTMlODAlOEMlRTMlODIlODIlRTMlODElQTMlRTMlODElQTglRTglQjMlQTIlRTMlODElOEYlRTMlODAlOEQlRTMlODElQTglRTklQTAlQkMlRTMlODIlODAlRTUlODklOEQlRTMlODElQUIlRTMlODAlODElRTMlODMlQUElRTMlODMlOUQlRTMlODIlQjglRTMlODMlODglRTMlODMlQUElRTMlODIlOTIlRTUlQTQlODklRTMlODElODglRTMlODElOUYlRUYlQkMlOUElRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODglRTUlQUYlQkUlRTUlQkYlOUMlRTUlQkElQTYlRTMlODMlQUMlRTMlODMlOTklRTMlODMlQUIzJUUzJTgxJThCJUUzJTgyJTg5NSVFMyU4MSVCOCVFMyU4MSVBRTU4JUU2JTk3JUE1JUU5JTk2JTkzJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YmExMDk0NDRlMGYyYzBmOGRiZDQ5NGI2NDA2OWY2NzE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBUX0tfJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MTY5MDgzMDJhZmVkNDBiMDhhZDAzYjg3ZmM3OTNhZmE&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a228f36d093e0a4bd5dde16555b95b26",
+    "title_ja": "AIエージェントの自律稼働を阻む壁を壊せ。リポジトリを「レベル3」から「レベル5」へ引き上げた58日間の最適化全記録",
+    "summary_ja": "AIがコードを読み書きしやすい環境を測る指標「Agent Readiness」を軸に、本番稼働中のサービスでレベル3（40/79項目）から最高水準のレベル5（74/79項目）へ到達した58日間の改善プロセスを解説する。 単にAIを使うのではなく、リポジトリ構造、ドキュメントの整備、型定義の厳密化など、AIが文脈を正しく理解し自律的に修正を完遂できるための「エージェントファースト」な設計指針を共有する。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの自律稼働を阻む壁を壊せ。リポジトリを「レベル3」から「レベル5」へ引き上げた58日間の最適化全記録",
+        "summary": "AIがコードを読み書きしやすい環境を測る指標「Agent Readiness」を軸に、本番稼働中のサービスでレベル3（40/79項目）から最高水準のレベル5（74/79項目）へ到達した58日間の改善プロセスを解説する。 単にAIを使うのではなく、リポジトリ構造、ドキュメントの整備、型定義の厳密化など、AIが文脈を正しく理解し自律的に修正を完遂できるための「エージェントファースト」な設計指針を共有する。"
+      },
+      "en": {
+        "title": "Optimizing for AI Agents: A 58-Day Journey Transforming a Repository from Agent Readiness Level 3 to Level 5",
+        "summary": "This technical case study explores the 58-day effort to move a production web service repository from level 3 (40/79 points) to level 5 (74/79 points) on the 'Agent Readiness' scale. Rather than just prompting models better, the author documents the concrete architectural changes required to make a codebase truly agent-friendly, including stricter type definitions, cleaned-up repository structures, and enriched internal documentation that allows AI to navigate context without hand-holding. The piece highlights that agentic performance is less about model selection and more about reducing ambiguity in the codebase. For builders integrating LLMs into dev workflows, the key takeaway is prioritizing repository hygiene and semantic clarity to unlock autonomous bug fixing and feature development across the entire stack."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-01T08:02:32.184Z"
+  },
+  {
+    "id": "art-1796112145161-lw8bp",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://harpers.org/archive/2026/11/communion-saints-sam-kestenbaum-chatbot-spirituality/",
+    "published_at": "2026-12-01T07:49:08.000Z",
+    "og_image_url": "https://wp.harpers.org/wp-content/uploads/2026/10/CUT-16-1124x760.jpg",
+    "title_ja": "生成AIは「現代の聖人」か？LLMがもたらす宗教的変容とデジタル時代の新たな信仰の形をHarper'sが徹底考察",
+    "summary_ja": "生成AIとスピリチュアリティの融合が進む現代において、LLMがどのように宗教的体験や信仰の対象へと変貌しつつあるかを紐解く長編記事。 チャットボットが聖人や死者との対話役を担う可能性について、技術的な側面を超えた哲学的・文化的な視点からその影響を分析している。 AIを単なるツールとしてではなく、精神的な慰めや超越的な存在と見なすユーザーが増える中で、我々が直面する倫理的かつ社会的な課題を深く掘り下げる内容となっている。",
+    "translations": {
+      "ja": {
+        "title": "生成AIは「現代の聖人」か？LLMがもたらす宗教的変容とデジタル時代の新たな信仰の形をHarper'sが徹底考察",
+        "summary": "生成AIとスピリチュアリティの融合が進む現代において、LLMがどのように宗教的体験や信仰の対象へと変貌しつつあるかを紐解く長編記事。 チャットボットが聖人や死者との対話役を担う可能性について、技術的な側面を超えた哲学的・文化的な視点からその影響を分析している。 AIを単なるツールとしてではなく、精神的な慰めや超越的な存在と見なすユーザーが増える中で、我々が直面する倫理的かつ社会的な課題を深く掘り下げる内容となっている。"
+      },
+      "en": {
+        "title": "Can LLMs Function as Digital Saints? Harper’s Magazine Explores the Intersection of Artificial Intelligence and Modern Spiritual Belief Systems",
+        "summary": "Harper’s Magazine investigates the profound intersection of generative AI and human spirituality, questioning whether large language models are evolving into modern repositories for belief and religious connection. As chatbots increasingly assume the roles of spiritual guides, ancestral conduits, or even resurrected personalities, the piece unpacks the complex cultural implications of treating algorithms as divine or transcendent entities. This analysis moves beyond mere technical capabilities to challenge how users find comfort and existential meaning within interactions that mimic human consciousness. For builders and researchers in the AI space, the article serves as a critical mirror on how these tools reshape human cognition and communal identity, forcing us to confront the ethical consequences of designing systems that invite deep, quasi-religious devotion from users."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-01T08:02:25.161Z"
+  },
+  {
+    "id": "art-1796112132310-7oeou",
+    "source_id": "source-producthunt-ai",
+    "source_name": "Product Hunt (AI Category)",
+    "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+    "published_at": "2026-12-01T03:08:02.000Z",
+    "og_image_url": null,
+    "title_ja": "AWS、Microsoft Officeに対抗するAIネイティブな文書作成スイート「AWS Quick Docs, Sheets & Slides」を発表",
+    "summary_ja": "AWSがMicrosoft OfficeやGoogle Workspaceの対抗馬として、AIネイティブな文書作成スイート「AWS Quick Docs, Sheets & Slides」を公開した。 文書、表計算、プレゼンテーション作成を統合し、AIによる自動生成や構成提案を標準機能として組み込んでいるのが特徴だ。 AWS環境との密接な連携が強みであり、エンタープライズ領域でどれだけ既存のオフィスツールをリプレイスできるかが普及の鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "AWS、Microsoft Officeに対抗するAIネイティブな文書作成スイート「AWS Quick Docs, Sheets & Slides」を発表",
+        "summary": "AWSがMicrosoft OfficeやGoogle Workspaceの対抗馬として、AIネイティブな文書作成スイート「AWS Quick Docs, Sheets & Slides」を公開した。 文書、表計算、プレゼンテーション作成を統合し、AIによる自動生成や構成提案を標準機能として組み込んでいるのが特徴だ。 AWS環境との密接な連携が強みであり、エンタープライズ領域でどれだけ既存のオフィスツールをリプレイスできるかが普及の鍵となる。"
+      },
+      "en": {
+        "title": "AWS launches Quick Docs, Sheets & Slides: An AI-native document suite aiming to disrupt Microsoft Office and Google Workspace",
+        "summary": "Amazon has officially entered the productivity software space with AWS Quick Docs, Sheets & Slides, a new AI-native suite designed to compete directly with Microsoft Office and Google Workspace. By embedding generative AI capabilities directly into the core workflows of word processing, spreadsheets, and slide creation, Amazon is prioritizing automation and structural intelligence over legacy feature parity. The core value proposition lies in its tight integration with AWS’s cloud infrastructure, offering enterprise developers a unified stack for both data processing and content creation. The ultimate challenge for AWS will be proving that its AI-first approach offers enough workflow efficiency to persuade entrenched enterprise teams to migrate away from their long-standing, incumbent office software solutions."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-01T08:02:12.310Z"
+  },
+  {
     "id": "art-1796111219094-8s7ob",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -9349,32 +9454,6 @@
     "created_at": "2026-11-30T07:47:54.616Z"
   },
   {
-    "id": "art-1796023937999-oa7lt",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/juicy_iguana4653/n/n6749cd1711f5",
-    "published_at": "2026-11-30T06:34:39.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/342737727/rectangle_large_type_2_784bd0e2341469917b81accd8d3014f8.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "やりたいことが見つかるAI支援アプリ「Yarivio」公開：質問不要で気分から行動計画を生成、個人開発の知見も集約",
-    "summary_ja": "「やりたいこと」が曖昧な人に向けた無料Webアプリ「Yarivio」が登場。 ユーザーはAIへのプロンプト入力に悩む必要がなく、提示される選択肢から今の気分や興味を選ぶだけで、具体的なアクションプランを提案してくれる。 開発者はChatGPTとiPhoneのみでプロトタイピングから運用までを完結させており、AI活用における「主役はあくまで人間」という哲学をUI設計に落とし込んでいる。 個人開発におけるAI活用事例としても興味深い事例だ。",
-    "translations": {
-      "ja": {
-        "title": "やりたいことが見つかるAI支援アプリ「Yarivio」公開：質問不要で気分から行動計画を生成、個人開発の知見も集約",
-        "summary": "「やりたいこと」が曖昧な人に向けた無料Webアプリ「Yarivio」が登場。 ユーザーはAIへのプロンプト入力に悩む必要がなく、提示される選択肢から今の気分や興味を選ぶだけで、具体的なアクションプランを提案してくれる。 開発者はChatGPTとiPhoneのみでプロトタイピングから運用までを完結させており、AI活用における「主役はあくまで人間」という哲学をUI設計に落とし込んでいる。 個人開発におけるAI活用事例としても興味深い事例だ。"
-      },
-      "en": {
-        "title": "Yarivio launches as an AI-driven discovery app that generates actionable plans without requiring complex user prompts",
-        "summary": "Yarivio is a new free web application designed to help users identify and pursue interests without needing to construct precise AI prompts. By asking users to select their current mood or area of interest rather than asking open-ended questions, the service generates concrete, actionable steps to reach personal goals. The developer built and launched the platform using only an iPhone and ChatGPT, demonstrating a practical workflow for solo builders. Central to the design philosophy is the idea that AI should remain a secondary facilitator, ensuring that the user retains autonomy and intent behind every action. This launch serves as an inspiring example of how to leverage LLMs to solve common human indecision while maintaining a simple, accessible interface for daily use."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-11-30T07:32:17.999Z"
-  },
-  {
     "id": "art-1796023929447-lxzgo",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -11108,33 +11187,6 @@
       "研究"
     ],
     "created_at": "2026-11-30T00:32:27.778Z"
-  },
-  {
-    "id": "art-1795998736099-4n5o8",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/yangon/items/25584d343d0345b95dbb",
-    "published_at": "2026-11-29T23:47:09.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0Mjk0NzUyJTJGN2QwNDAyNGE2YWUzZjFkYzJiYzJjNjZhZGZlMjAzMjU0Y2JjMzIyZiUyRnhfbGFyZ2UucG5nJTNGMTc2NTMzNzUyMD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ODRkMjMyYWI1OWIwNWI2OGNhZDBjMmZhYWVhMjRkNGM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0ea95b509e7e01d172f367fc4a7dd2d6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9T3B1czUuNSVFMyU4MSU4QyVFNCVCOCU5NiVFNyU5NSU4QyVFNiU5QyU4MCVFOSVBQiU5OCVFNyVCMiVCRSVFNSVCQSVBNiVFMyU4MSVBRVFSJUUzJTgyJUIzJUUzJTgzJUJDJUUzJTgzJTg5JUUzJTgyJUI5JUUzJTgyJUFEJUUzJTgzJUEzJUUzJTgzJThBJUUzJTgzJUJDJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJTlGJUUzJTgwJTkwJUU1JTgwJThCJUU0JUJBJUJBJUU5JTk2JThCJUU3JTk5JUJBJUUzJTgwJTkxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MjkzOWRmNjMyYTY5ZTdmOTcxY2UwY2FkZDI2ZjA2YTY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5YW5nb24mdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1jNmU1Y2Q2NjE4ZWY0ZTdkMmJkNjc4YWMzZjUwMjQyNA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=b4a122904ed905012eb897db4004a9d0",
-    "title_ja": "個人開発の「Opus5.5」が実装した、世界最高精度を誇るブラウザ完結型QRコードスキャナーの全貌",
-    "summary_ja": "個人開発者のOpus5.5は、Webブラウザ上で動作する高性能なQRコードスキャナーを公開した。 本ツールは全ての処理を端末内（クライアントサイド）で完結させる設計を採用しており、プライバシー保護と高速な読み取り精度を両立している。 インストール不要でスマホブラウザから即座に利用可能だ。 外部サーバーへ画像を一切送信しない完全ローカル処理というアプローチは、セキュリティを重視するWebアプリ開発者にとって、信頼性の高いUXを構築するための重要な参考事例となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "個人開発の「Opus5.5」が実装した、世界最高精度を誇るブラウザ完結型QRコードスキャナーの全貌",
-        "summary": "個人開発者のOpus5.5は、Webブラウザ上で動作する高性能なQRコードスキャナーを公開した。 本ツールは全ての処理を端末内（クライアントサイド）で完結させる設計を採用しており、プライバシー保護と高速な読み取り精度を両立している。 インストール不要でスマホブラウザから即座に利用可能だ。 外部サーバーへ画像を一切送信しない完全ローカル処理というアプローチは、セキュリティを重視するWebアプリ開発者にとって、信頼性の高いUXを構築するための重要な参考事例となるだろう。"
-      },
-      "en": {
-        "title": "Solo Developer Launches High-Precision QR Code Scanner Using Opus5.5 That Runs Entirely Within the Browser",
-        "summary": "Independent developer Opus5.5 has released a high-performance QR code scanner that operates exclusively within a web browser, eliminating the need for any external application installations. By handling all image processing tasks locally on the client device, the tool ensures maximum privacy, as no image data ever leaves the user's phone. The scanner achieves industry-leading accuracy while maintaining a seamless, frictionless user experience directly via mobile web access. For builders, this project serves as a compelling case study on how to leverage client-side compute to build trust-focused web applications. It demonstrates that prioritizing local data handling can be a powerful differentiator, delivering both high performance and robust security without requiring complex server-side infrastructure or invasive data collection policies."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-30T00:32:16.099Z"
   },
   {
     "id": "art-1795997811960-kv5v3",
@@ -13158,32 +13210,6 @@
     "created_at": "2026-11-29T00:31:55.191Z"
   },
   {
-    "id": "art-1795910526493-3n36v",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/megablacklabel/articles/ligrol-mcp-ai-bookshelf",
-    "published_at": "2026-11-28T13:26:20.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Kfiv-4Me--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%258A%2580%25E8%25A1%2593%25E6%259B%25B8%25E5%2585%25B8%25E3%2581%25A7%25E8%25B2%25B7%25E3%2581%25A3%25E3%2581%259F%25E6%259C%25AC%25E3%2581%258C%2520AI%2520%25E3%2581%258B%25E3%2582%2589%25E8%25AA%25AD%25E3%2582%2581%25E3%2582%258B%25E3%2581%25A8%25E6%25A5%25BD%25E3%2581%2597%25E3%2581%2584%25E3%2582%2588%25E3%2581%25AD%25E3%2581%25AE%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258C%25E3%2581%2584%25E3%2581%25AA%2540%25E5%25BA%2595%25E3%2581%25AA%25E3%2581%2597%25E6%25B2%25BC%25E3%2581%25AE%25E9%25AD%2594%25E5%25A5%25B3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2dhRDI4MUZsY2Vja2dwR1QtQjl4dXRZakE5M0pVV2NocTFkT0ZxU3c9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発アプリ「Ligrol」がMCPサーバー対応へ、AIが技術書や同人誌の蔵書データを直接読み込み・整理する新体験を実現",
-    "summary_ja": "同人誌や技術書の電子書籍管理アプリ「Ligrol」が、Model Context Protocol（MCP）サーバーに対応した。 これにより、AIクライアントからアプリ内の本棚データ、読書統計、付箋、技術書典のチェックリストに直接アクセス可能となり、AIが蔵書に基づいた回答を生成できるようになった。 技術書典での対話から生まれたこの機能は、単なる閲覧用ツールを「AIが文脈を理解する個人の知識ベース」へと進化させる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発アプリ「Ligrol」がMCPサーバー対応へ、AIが技術書や同人誌の蔵書データを直接読み込み・整理する新体験を実現",
-        "summary": "同人誌や技術書の電子書籍管理アプリ「Ligrol」が、Model Context Protocol（MCP）サーバーに対応した。 これにより、AIクライアントからアプリ内の本棚データ、読書統計、付箋、技術書典のチェックリストに直接アクセス可能となり、AIが蔵書に基づいた回答を生成できるようになった。 技術書典での対話から生まれたこの機能は、単なる閲覧用ツールを「AIが文脈を理解する個人の知識ベース」へと進化させる。"
-      },
-      "en": {
-        "title": "Ligrol app integrates MCP server, enabling AI agents to read and context-switch across personal tech book libraries",
-        "summary": "Ligrol, a desktop application for organizing doujinshi and technical e-books, has added support for the Model Context Protocol (MCP). This integration allows AI clients to directly query the user’s library, reading tags, book content, reading statistics, annotations, and tech conference checklists. Born from conversations at the TechBook Festival, this update transforms a static reading tool into a dynamic knowledge base where AI can reference specific, private reading history to answer complex queries. For developers, this demonstrates how implementing MCP in existing tools can bridge the gap between local archives and LLM context windows. By exposing personal data through standard protocols, builders can effectively elevate a simple file organizer into a highly personalized, AI-native research assistant."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-11-29T00:02:06.493Z"
-  },
-  {
     "id": "art-1795910519931-by7kk",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -13260,31 +13286,6 @@
       "ビジネス"
     ],
     "created_at": "2026-11-28T23:46:50.763Z"
-  },
-  {
-    "id": "art-1795906034456-5uect",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/inatonun/articles/article-2-verification",
-    "published_at": "2026-11-28T13:42:40.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--yswetHCy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A8%2580%25E3%2581%2584%25E5%2588%2587%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%2520%25E2%2580%2595%2520AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E3%2580%258E%25E6%25A4%259C%25E8%25A8%25BC%25E3%2580%258F%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E4%25BE%259D%25E9%25A0%25BC%25E3%2581%25AE%25E5%259E%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A4%25E3%2581%258F%25E3%2581%2597%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QyNGEwZDJkODguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIエージェントの「自信満々な誤答」を防ぐ：調査結果を「仮説・突き合わせ・留保」の3ステップで検証させる依頼の型",
-    "summary_ja": "AIエージェントに調査を任せると速い一方で、根拠の薄い情報を断定的に出力する「ハルシネーション」のリスクが課題となる。 著者は、エージェントへの指示を「仮説→突き合わせ→留保」という3段階の型に構造化する手法を提案する。 不確実な情報を断定させず、検証プロセスそのものをAIに委ねることで、信頼性の高いアウトプットを自動化する。 AIの実行能力を「検証」に向けるこの考え方は、AI活用における品質管理の基本原則となる。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントの「自信満々な誤答」を防ぐ：調査結果を「仮説・突き合わせ・留保」の3ステップで検証させる依頼の型",
-        "summary": "AIエージェントに調査を任せると速い一方で、根拠の薄い情報を断定的に出力する「ハルシネーション」のリスクが課題となる。 著者は、エージェントへの指示を「仮説→突き合わせ→留保」という3段階の型に構造化する手法を提案する。 不確実な情報を断定させず、検証プロセスそのものをAIに委ねることで、信頼性の高いアウトプットを自動化する。 AIの実行能力を「検証」に向けるこの考え方は、AI活用における品質管理の基本原則となる。"
-      },
-      "en": {
-        "title": "Stop AI Agents from Hallucinating: A 3-Step Prompting Framework to Force Rigorous Verification Before Making Claims",
-        "summary": "While AI agents deliver research results at lightning speed, they often present unverified assumptions as absolute facts, destroying user trust. This guide proposes a structural 'Hypothesis-Crosscheck-Reservation' prompting pattern to force agents to verify their findings before reporting. By explicitly instructing the model to separate its core hypothesis from the source comparison data and define the limitations of its knowledge, you force the AI to include necessary caveats like 'within the verified scope' rather than guessing. Shifting an agent's workflow from raw generation to explicit verification turns it into an auditor, not just a generator. For builders, embedding this rigid verification layer into your agent pipelines is the most effective way to eliminate hallucinations and ensure consistent accuracy."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-11-28T22:47:14.456Z"
   },
   {
     "id": "art-1795888975747-i6m4u",
