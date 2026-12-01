@@ -1,5 +1,113 @@
 [
   {
+    "id": "art-1796133275693-kq5co",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2611.38220",
+    "published_at": "2026-12-01T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "大規模言語モデルの推論を高速化する「TesseraKV」、KVキャッシュのページ分割と検索を最適化してメモリ帯域のボトルネックを解消",
+    "summary_ja": "エージェント型AIの長文脈処理ではKVキャッシュが増大し、メモリ帯域が生成速度のボトルネックとなる。 提案手法「TesseraKV」は、ページ分割と検索スコアリングを個別に扱う既存手法の課題を克服し、共通の目的関数に基づいて「一緒に取得される可能性の高いキー」を同じページにまとめるアプローチを採用した。 この最適化により、推論時の不要なメモリ読み取りを削減し、長大なコンテキストを扱うAIアプリケーションの応答性能を大幅に向上させる。",
+    "translations": {
+      "ja": {
+        "title": "大規模言語モデルの推論を高速化する「TesseraKV」、KVキャッシュのページ分割と検索を最適化してメモリ帯域のボトルネックを解消",
+        "summary": "エージェント型AIの長文脈処理ではKVキャッシュが増大し、メモリ帯域が生成速度のボトルネックとなる。 提案手法「TesseraKV」は、ページ分割と検索スコアリングを個別に扱う既存手法の課題を克服し、共通の目的関数に基づいて「一緒に取得される可能性の高いキー」を同じページにまとめるアプローチを採用した。 この最適化により、推論時の不要なメモリ読み取りを削減し、長大なコンテキストを扱うAIアプリケーションの応答性能を大幅に向上させる。"
+      },
+      "en": {
+        "title": "TesseraKV optimizes KV cache paging and retrieval to break memory bandwidth bottlenecks in LLM inference",
+        "summary": "As agentic workloads scale to longer contexts, the sheer size of the KV cache creates a severe memory bandwidth bottleneck during token generation. Traditional KV paging systems often rely on disjoint heuristics for grouping keys into pages and scoring them for retrieval, leading to suboptimal memory access patterns. TesseraKV introduces a unified objective that aligns page construction with retrieval logic, ensuring that keys likely to be accessed together reside within the same page. This approach drastically reduces redundant memory reads and improves throughput for memory-intensive AI tasks. For engineers building large-scale LLM infrastructure, this research demonstrates that cache efficiency depends less on raw capacity and more on strategically co-locating data based on actual retrieval patterns during the decoding process."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-01T13:54:35.693Z"
+  },
+  {
+    "id": "art-1796133261108-4p2zg",
+    "source_id": "source-pytorch",
+    "source_name": "PyTorch Blog",
+    "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/",
+    "published_at": "2026-12-01T13:45:53.000Z",
+    "og_image_url": null,
+    "title_ja": "PyTorchが「TLX.ops」を公開、GPUカーネルの研究成果を実環境のパフォーマンスへ橋渡しする新フレームワークの狙い",
+    "summary_ja": "PyTorchは、GPUカーネルの研究開発を実際の運用環境へスムーズに移行させるための新フレームワーク「TLX.ops」を発表した。 GPUアーキテクチャやテンソル形状の変化に合わせ、最適なカーネル選択を自動化・抽象化することで、最新の研究成果を迅速に実環境の推論速度向上へ反映できる。 カーネル最適化の断片化という長年の課題を解決し、研究とプロダクションのギャップを埋めることで、AIエンジニアは特定のハードウェアに縛られず、より柔軟なハイパフォーマンス実装が可能になる。",
+    "translations": {
+      "ja": {
+        "title": "PyTorchが「TLX.ops」を公開、GPUカーネルの研究成果を実環境のパフォーマンスへ橋渡しする新フレームワークの狙い",
+        "summary": "PyTorchは、GPUカーネルの研究開発を実際の運用環境へスムーズに移行させるための新フレームワーク「TLX.ops」を発表した。 GPUアーキテクチャやテンソル形状の変化に合わせ、最適なカーネル選択を自動化・抽象化することで、最新の研究成果を迅速に実環境の推論速度向上へ反映できる。 カーネル最適化の断片化という長年の課題を解決し、研究とプロダクションのギャップを埋めることで、AIエンジニアは特定のハードウェアに縛られず、より柔軟なハイパフォーマンス実装が可能になる。"
+      },
+      "en": {
+        "title": "PyTorch introduces TLX.ops to bridge the gap between GPU kernel research and production-grade performance optimization",
+        "summary": "PyTorch has officially unveiled TLX.ops, a new framework designed to bridge the persistent gap between cutting-edge GPU kernel research and real-world production deployment. By abstracting the complexity of kernel selection and tuning, the tool dynamically adapts to varying GPU architectures and tensor shapes, allowing developers to immediately capitalize on state-of-the-art research for tangible performance gains. This initiative tackles the problem of fragmented kernel optimization strategies that often hinder scalability in production environments. For AI engineers and builders, TLX.ops offers a modular path to achieve high-performance inference across diverse hardware setups without the burden of manually rewriting kernels for every specific workload, essentially commoditizing the specialized expertise previously required for high-performance computing in deep learning pipelines."
+      }
+    },
+    "tool_tags": [
+      "PyTorch"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-01T13:54:21.108Z"
+  },
+  {
+    "id": "art-1796133110194-krucr",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/invintory-com",
+    "published_at": "2026-11-30T19:58:10+00:00",
+    "og_image_url": null,
+    "title_ja": "Invintory.com：個人開発者がMagic: The Gatheringのカード収集管理ツールで月収1万ドル超えを実現した製品開発と成長の軌跡",
+    "summary_ja": "Invintory.comは、Magic: The Gatheringのカード収集家向けに、リアルタイムの市場価格トラッキングとポートフォリオ管理機能を提供するSaaSプラットフォームだ。 個人開発者がニッチな需要を特定し、精度の高いデータ連携とユーザーの要望を迅速に取り入れるUXを追求することで、月収1万ドル規模の収益化に成功した。",
+    "translations": {
+      "ja": {
+        "title": "Invintory.com：個人開発者がMagic: The Gatheringのカード収集管理ツールで月収1万ドル超えを実現した製品開発と成長の軌跡",
+        "summary": "Invintory.comは、Magic: The Gatheringのカード収集家向けに、リアルタイムの市場価格トラッキングとポートフォリオ管理機能を提供するSaaSプラットフォームだ。 個人開発者がニッチな需要を特定し、精度の高いデータ連携とユーザーの要望を迅速に取り入れるUXを追求することで、月収1万ドル規模の収益化に成功した。"
+      },
+      "en": {
+        "title": "Building Invintory.com: How a solo developer scaled an MTG collection tracker to over $10k in monthly revenue",
+        "summary": "Invintory.com solves a specific problem for Magic: The Gathering collectors by offering real-time market value tracking and portfolio management within a seamless web interface. The solo developer behind the project reached over $10,000 in monthly revenue by identifying a niche need for accurate price data and iterating quickly based on user feedback. By focusing heavily on the collector experience and building robust data integrations that larger, broader apps often overlook, the founder proved that deep domain expertise is a formidable moat. The takeaway for independent builders is that targeting a passionate, underserved niche with high-value data tools creates a sustainable subscription business model that competes effectively against larger, more generic market players."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "ビジネス",
+      "開発"
+    ],
+    "created_at": "2026-12-01T13:51:50.194Z"
+  },
+  {
+    "id": "art-1796133045819-508p7",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/stmtverify/articles/cf26661b8e29cf",
+    "published_at": "2026-12-01T11:03:22.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--V1QnTqY8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25B5%25B7%25E5%25A4%2596SaaS%25E3%2581%25AE%25E8%258B%25B1%25E8%25AA%259EPDF%25E9%25A0%2598%25E5%258F%258E%25E6%259B%25B8%25E3%2581%25A8%25E5%25A4%2596%25E8%25B2%25A8%25E3%2582%25AF%25E3%2583%25AC%25E3%2582%25AB%25E6%2598%258E%25E7%25B4%25B0%25E3%2582%2592%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%25E3%2583%25BB%25E9%259B%25BB%25E5%25B8%25B3%25E6%25B3%2595%25E5%25AF%25BE%25E5%25BF%259CCSV%25E3%2581%25B81%25E5%2586%2586%25E6%25A4%259C%25E7%25AE%2597%25E3%2581%25A7%25E4%25B8%2580%25E6%258B%25AC%25E6%2595%25B4%25E7%2590%2586%25E3%2581%2599%25E3%2582%258B%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:StatementVerified%2520...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0I4aTZaY1Job2pJRUMwU3cwcnNDdEFVS3NYZ0VPX0JXbzVsbUdicnFiMWl2bUd3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "海外SaaSの英語領収書と外貨明細を1円単位で自動照合する確定申告・電帳法対応ワークフローの設計",
+    "summary_ja": "海外SaaS利用時に発生する「英語PDF領収書」と「外貨クレジットカード明細」の突合は、個人開発者にとって確定申告時の最大の難所だ。 電帳法の検索要件（取引年月日・金額・取引先の保持）を満たしつつ、1円単位の検算を自動化する仕組みには、OCRとLLMを組み合わせたデータ抽出と、CSV正規化による照合パイプラインの構築が不可欠となる。 手作業を排除し、税務当局の要件をクリアしながら経費精算を省力化する具体的設計手法を解説する。",
+    "translations": {
+      "ja": {
+        "title": "海外SaaSの英語領収書と外貨明細を1円単位で自動照合する確定申告・電帳法対応ワークフローの設計",
+        "summary": "海外SaaS利用時に発生する「英語PDF領収書」と「外貨クレジットカード明細」の突合は、個人開発者にとって確定申告時の最大の難所だ。 電帳法の検索要件（取引年月日・金額・取引先の保持）を満たしつつ、1円単位の検算を自動化する仕組みには、OCRとLLMを組み合わせたデータ抽出と、CSV正規化による照合パイプラインの構築が不可欠となる。 手作業を排除し、税務当局の要件をクリアしながら経費精算を省力化する具体的設計手法を解説する。"
+      },
+      "en": {
+        "title": "Automating Tax Compliance: An Engineering Workflow to Reconcile Foreign SaaS Invoices and Credit Card Statements",
+        "summary": "Reconciling English PDF receipts from SaaS providers like OpenAI or AWS against foreign credit card statements is a notorious bottleneck for solo developers during tax season. Meeting strict regulatory requirements—such as searchable electronic transaction data including dates, amounts, and vendors—demands a robust pipeline. The proposed solution leverages OCR and LLMs to extract raw data, followed by automated CSV normalization to verify every single yen/cent against the statement. By bypassing manual entry and utilizing scripts to enforce audit trails, developers can satisfy local tax authority standards while eliminating errors. This technical breakdown provides a practical template for building your own automated reconciliation engine, turning a recurring accounting headache into a reliable, code-driven tax compliance asset."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-01T13:50:45.819Z"
+  },
+  {
     "id": "art-1796132030458-lsus5",
     "source_id": "source-arxiv",
     "source_name": "arXiv (cs.AI / cs.CL)",
@@ -13788,33 +13896,6 @@
     "created_at": "2026-11-29T02:16:56.382Z"
   },
   {
-    "id": "art-1795916800656-4tldf",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/takotaro/articles/f6bf9be4e567a9",
-    "published_at": "2026-11-29T01:38:52.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--MGPsaWmI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2589%258B%25E5%2585%2583AI%25E6%258E%25A5%25E7%25B6%259A%25E3%2581%258C%25E6%259C%25AC%25E7%2595%25AA%25E3%2581%25A7%25E5%258B%2595%25E3%2581%2584%25E3%2581%259F%2520%25E2%2580%2594%2520G3%25E3%2581%25AE%25E9%2580%259A%25E3%2581%2597%25E6%2596%25B9%25E3%2581%25A8%25E3%2580%2581%25E6%259C%2580%25E5%2588%259D%25E3%2581%25AE%25E6%25B6%2588%25E8%25B2%25BB%25E8%2580%2585%25E3%2581%258C%25E6%2595%2599%25E3%2581%2588%25E3%2581%25A6%25E3%2581%258F%25E3%2582%258C%25E3%2581%259F%25E9%2599%2590%25E7%2595%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BF%25E3%2582%25B3%25E5%25A4%25AA%25E9%2583%258E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RmYjc5YTMxZDYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "MCPを活用した手元AI接続の本番実装：Claudeから個人学習データをリアルタイム取得する手順と直面した限界",
-    "summary_ja": "Model Context Protocol（MCP）を用いた学習支援サービスのAI接続が本番稼働を開始した。 読み取り専用のMCPエンドポイントを実装し、今日のアクティビティや復習タスクをClaudeから直接参照できるようにしたことで、AIがパーソナライズされたアドバイスを提示可能になった。 本番導入で重要だったのは機能の実装順序とデータの公開範囲の設計だ。",
-    "translations": {
-      "ja": {
-        "title": "MCPを活用した手元AI接続の本番実装：Claudeから個人学習データをリアルタイム取得する手順と直面した限界",
-        "summary": "Model Context Protocol（MCP）を用いた学習支援サービスのAI接続が本番稼働を開始した。 読み取り専用のMCPエンドポイントを実装し、今日のアクティビティや復習タスクをClaudeから直接参照できるようにしたことで、AIがパーソナライズされたアドバイスを提示可能になった。 本番導入で重要だったのは機能の実装順序とデータの公開範囲の設計だ。"
-      },
-      "en": {
-        "title": "Deploying MCP for production: Connecting local learning data to Claude to enable real-time personalized AI feedback",
-        "summary": "The integration of Model Context Protocol (MCP) into a personal learning platform has moved to production, allowing Claude to pull live user data like daily task counts, streaks, and pending reviews. By exposing a read-only MCP endpoint, the AI can now provide context-aware feedback based on the user's actual progress, moving beyond generic advice. The deployment process emphasized that the sequence of implementation and strict control over data exposure are vital for stability. For solo developers, this case study underscores that the primary challenge when connecting agents to proprietary data is not just the connection itself, but designing an abstraction layer that ensures security while maintaining a high signal-to-noise ratio for the AI model."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "アップデート"
-    ],
-    "created_at": "2026-11-29T01:46:40.656Z"
-  },
-  {
     "id": "art-1795910519931-by7kk",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -26371,33 +26452,6 @@
     "created_at": "2026-11-22T08:46:45.339Z"
   },
   {
-    "id": "art-1795335417124-yxaxk",
-    "source_id": "source-starterstory",
-    "source_name": "Starter Story (Solo Developer)",
-    "url": "https://www.starterstory.com/stories/boot-dev",
-    "published_at": "2026-11-21T11:49:10+00:00",
-    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/6yjauh6dk04b9id98vyl702iv60v",
-    "title_ja": "バックエンド学習プラットフォーム「Boot.dev」が語る、個人開発でARR 100万ドルを達成するまでの成長戦略と収益モデル",
-    "summary_ja": "バックエンド開発に特化した学習サイト「Boot.dev」が、当初の苦境を乗り越えARR 100万ドルに到達した軌跡を公開。 同社は、複雑な概念をゲーム感覚で学べるゲーミフィケーションと、実践的なプロジェクト重視のカリキュラムを組み合わせることで、有料会員の継続率を維持している。 単なる教材販売ではなく、就職やスキルアップという明確な成果をユーザーに提供するモデルへ転換したことが、スケーリングの決定打となった。",
-    "translations": {
-      "ja": {
-        "title": "バックエンド学習プラットフォーム「Boot.dev」が語る、個人開発でARR 100万ドルを達成するまでの成長戦略と収益モデル",
-        "summary": "バックエンド開発に特化した学習サイト「Boot.dev」が、当初の苦境を乗り越えARR 100万ドルに到達した軌跡を公開。 同社は、複雑な概念をゲーム感覚で学べるゲーミフィケーションと、実践的なプロジェクト重視のカリキュラムを組み合わせることで、有料会員の継続率を維持している。 単なる教材販売ではなく、就職やスキルアップという明確な成果をユーザーに提供するモデルへ転換したことが、スケーリングの決定打となった。"
-      },
-      "en": {
-        "title": "Boot.dev: How the backend learning platform scaled to $1M ARR by prioritizing practical coding outcomes",
-        "summary": "Backend development learning platform Boot.dev has shared its journey from a struggling side project to reaching $1M in annual recurring revenue. The founders explain that their breakthrough stemmed from replacing generic tutorials with a gamified, project-based curriculum that treats coding as an interactive challenge rather than passive consumption. By focusing strictly on actionable career outcomes for developers, they shifted from a simple content site to a high-retention subscription engine. This success highlights a crucial lesson for indie developers: you must deeply integrate engagement mechanics into the core product to justify a subscription model. For builders, the takeaway is clear: focusing on measurable user progression and specific learning milestones is far more profitable than creating broad, unopinionated educational material."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-11-22T08:16:57.124Z"
-  },
-  {
     "id": "art-1795334529362-mef0b",
     "source_id": "source-benchlm",
     "source_name": "BenchLM（モデル動向）",
@@ -30583,32 +30637,6 @@
       "開発"
     ],
     "created_at": "2026-11-19T08:01:57.734Z"
-  },
-  {
-    "id": "art-1795072614382-jrwft",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2611.23476",
-    "published_at": "2026-11-19T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "AIエージェントの再帰的自己改善を安定化させる新フレームワーク「GUARD」：環境フィードバックによるスキル忘却の防止手法",
-    "summary_ja": "自律型AIエージェントの「再帰的自己改善（RSI）」はプロンプトやスキルの過学習や忘却を招きやすいが、arXivで公開された「GUARD」はこの問題を解決する。 外部評価者を不要とし、タスクを事前実行チェックと事後評価に分解して「後悔ガイダンス（Regret Guidance）」を活用することで、ハネスの修正を適正化する。 これにより、メモリ肥大化やスキル低下を防ぎつつ自律的な進化を継続可能にする。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントの再帰的自己改善を安定化させる新フレームワーク「GUARD」：環境フィードバックによるスキル忘却の防止手法",
-        "summary": "自律型AIエージェントの「再帰的自己改善（RSI）」はプロンプトやスキルの過学習や忘却を招きやすいが、arXivで公開された「GUARD」はこの問題を解決する。 外部評価者を不要とし、タスクを事前実行チェックと事後評価に分解して「後悔ガイダンス（Regret Guidance）」を活用することで、ハネスの修正を適正化する。 これにより、メモリ肥大化やスキル低下を防ぎつつ自律的な進化を継続可能にする。"
-      },
-      "en": {
-        "title": "GUARD Framework Stabilizes Recursive Self-Improvement in AI Agents via Regret Guidance and Environment-Based Evolution",
-        "summary": "Recursive self-improvement (RSI) for autonomous AI agents often leads to skill regression, memory bloat, and prompt degradation. The GUARD (Grader-free Unsupervised Environment Design) framework addresses this by introducing a reference-free, closed-loop system that evolves agent harnesses without external graders. By decomposing tasks into pre-execution checks and post-execution evaluations, GUARD utilizes 'regret guidance' to verify edits, effectively distinguishing between new errors and unresolved legacy issues. This approach prevents the catastrophic forgetting typically seen in self-editing cycles. For builders focused on long-running agents, the key takeaway is that incorporating environment-based feedback loops directly into the harness update process—rather than relying on naive reflection—is essential for maintaining agent stability as capabilities grow over time."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-19T07:16:54.382Z"
   },
   {
     "id": "art-1795072596976-za1dx",
@@ -54259,32 +54287,5 @@
       "動画"
     ],
     "created_at": "2026-11-01T16:46:29.836Z"
-  },
-  {
-    "id": "art-1793540796425-bnk77",
-    "source_id": "source-ai-unraveled",
-    "source_name": "AI Unraveled",
-    "url": "https://rss.com/podcasts/djamgatech/3283567",
-    "published_at": "2026-10-31T22:57:30.000Z",
-    "og_image_url": "https://img.rss.com/djamgatech/900/ep_cover_20261031_224242_7f3a3e91ac7a3e1fca1b1d22dc7a0703.jpg",
-    "title_ja": "AnthropicがIPO申請で明らかにしたAI収益の急拡大と800億ドル超の赤字、巨大テック5社のAI投資は3兆ドル規模へ",
-    "summary_ja": "AnthropicのIPO公開資料によると、同社の収益は前年比約14倍へ急増する一方、800億ドル規模の巨額損失を計上していることが判明した。 さらにブルームバーグは主要テック5社によるAI関連のコミットメント総額が3兆ドルを超えたと報じた。 AI分野の競争は「Gemini 4 Carbon」の登場や、国防総省ネットワークで稼働するClaudeエージェントの事例など、開発・実装の両面で熾烈を極めている。",
-    "translations": {
-      "ja": {
-        "title": "AnthropicがIPO申請で明らかにしたAI収益の急拡大と800億ドル超の赤字、巨大テック5社のAI投資は3兆ドル規模へ",
-        "summary": "AnthropicのIPO公開資料によると、同社の収益は前年比約14倍へ急増する一方、800億ドル規模の巨額損失を計上していることが判明した。 さらにブルームバーグは主要テック5社によるAI関連のコミットメント総額が3兆ドルを超えたと報じた。 AI分野の競争は「Gemini 4 Carbon」の登場や、国防総省ネットワークで稼働するClaudeエージェントの事例など、開発・実装の両面で熾烈を極めている。"
-      },
-      "en": {
-        "title": "Anthropic S-1 reveals 14× revenue surge against $80B losses as Big Tech’s total AI commitment passes $3T",
-        "summary": "Anthropic’s recent IPO filing discloses a massive 14× revenue jump alongside an $80.7 billion paper loss, highlighting the brutal economics of scaling foundation models. Simultaneously, Bloomberg data confirms that five major tech giants have now committed over $3 trillion to AI infrastructure. With Gemini 4 Carbon capturing top performance benchmarks and Claude agents being deployed on Pentagon networks, the race is intensifying on both the deployment and capability fronts. For builders, this data underscores a fundamental truth: massive revenue growth is currently tethered to extreme compute costs. Successful long-term AI ventures must eventually decouple these metrics through architectural efficiency, as investors shift focus from pure parameter count to sustainable unit economics and proven operational viability."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-11-01T13:46:36.425Z"
   }
 ]
