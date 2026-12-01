@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796139280814-5smvh",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.noteowl.ai/research/dictation-word-loss",
+    "published_at": "2026-12-01T15:22:23.000Z",
+    "og_image_url": "https://www.noteowl.ai/research/dictation-word-loss.png",
+    "title_ja": "音声認識AIの「単語削除」問題とは？NoteOwlが指摘する文字起こし編集時の致命的なエラーとその解決策",
+    "summary_ja": "音声認識AIが自動修正を行う際、意図せず文脈を破壊して単語を削除してしまう「デリション・エラー」について、NoteOwlがその実態を調査した。 多くのAIモデルは、文法補正やフィラー除去の過程で、特定の専門用語や固有名詞を誤って消去する傾向がある。 開発者はAIによる自動後処理を無条件に信頼せず、出力結果の検証プロセスを組み込むか、元の音声を保持した編集フローを採用すべきである。",
+    "translations": {
+      "ja": {
+        "title": "音声認識AIの「単語削除」問題とは？NoteOwlが指摘する文字起こし編集時の致命的なエラーとその解決策",
+        "summary": "音声認識AIが自動修正を行う際、意図せず文脈を破壊して単語を削除してしまう「デリション・エラー」について、NoteOwlがその実態を調査した。 多くのAIモデルは、文法補正やフィラー除去の過程で、特定の専門用語や固有名詞を誤って消去する傾向がある。 開発者はAIによる自動後処理を無条件に信頼せず、出力結果の検証プロセスを組み込むか、元の音声を保持した編集フローを採用すべきである。"
+      },
+      "en": {
+        "title": "NoteOwl analyzes deletion errors in AI dictation: why AI models inadvertently erase critical words during auto-correction",
+        "summary": "NoteOwl has published research into the persistent problem of 'deletion errors,' where AI transcription models inadvertently strip essential words—often domain-specific jargon or proper nouns—during the automated post-processing phase. While AI is adept at smoothing grammar and removing filler words, this research highlights how aggressive cleaning frequently results in the loss of original intent, creating significant data integrity issues. For builders working with speech-to-text pipelines, the takeaway is that automated cleanup should never be fully trusted without a human-in-the-loop or a diffing verification step. Relying solely on a model’s internal correction logic creates a 'silent' data loss problem, meaning engineers must retain access to raw audio logs to audit what the cleanup process destroys."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究",
+      "音声"
+    ],
+    "created_at": "2026-12-01T15:34:40.814Z"
+  },
+  {
+    "id": "art-1796139181526-fczpu",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/sktt_panda/articles/claude-api-model-deprecation-audit-2026-11",
+    "published_at": "2026-12-01T10:15:00.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--jG1JA3wm--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520API%25E3%2581%25AE%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E5%25BB%2583%25E6%25AD%25A2%25E3%2582%2592%25E6%25A3%259A%25E5%258D%25B8%25E3%2581%2597%25E2%2580%2594%25E2%2580%2594Sonnet%25204.5%25E3%2581%25AF11%252F30%25E5%25BB%2583%25E6%25AD%25A2%25E3%2583%25BBOpus%25204.5%25E3%2581%25AF1%252F22%25E3%2583%25BBHa...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B5%25E3%2582%25AF%25E3%2583%2583%25E3%2581%25A8%25E3%2581%25B1%25E3%2582%2593%25E3%2581%25A0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MzZmQ3ZjA3ZjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude APIのモデル廃止スケジュールまとめ：Sonnet 4.5は11月30日、Opus 4.5は1月22日に終了。廃止までの猶予期間と注意点を解説",
+    "summary_ja": "AnthropicのClaude APIにおいて、各モデルの廃止スケジュールが明らかになった。 Sonnet 4.5は2026年11月30日、Opus 4.5は2027年1月22日にサポートを終了する。 特にHaiku 4.5は期日が既に経過しており、注意が必要だ。 APIの「Tentative retirement date」は最低ラインであり、60日前には予告されるが、廃止済みモデルへのリクエストは404エラーとなる。",
+    "translations": {
+      "ja": {
+        "title": "Claude APIのモデル廃止スケジュールまとめ：Sonnet 4.5は11月30日、Opus 4.5は1月22日に終了。廃止までの猶予期間と注意点を解説",
+        "summary": "AnthropicのClaude APIにおいて、各モデルの廃止スケジュールが明らかになった。 Sonnet 4.5は2026年11月30日、Opus 4.5は2027年1月22日にサポートを終了する。 特にHaiku 4.5は期日が既に経過しており、注意が必要だ。 APIの「Tentative retirement date」は最低ラインであり、60日前には予告されるが、廃止済みモデルへのリクエストは404エラーとなる。"
+      },
+      "en": {
+        "title": "Claude API Model Deprecation Schedule: Sonnet 4.5 Ends Nov 30, Opus 4.5 Set for Jan 22; Why Developers Must Monitor Retirement Dates",
+        "summary": "Anthropic has released the deprecation schedule for key Claude models, with Sonnet 4.5 set to retire on November 30, 2026, and Opus 4.5 following on January 22, 2027. Developers should note that Haiku 4.5 has already passed its tentative retirement date, triggering 404 errors for any remaining requests. These dates serve as a lower-bound safety net, and while Anthropic guarantees at least 60 days of notice before actual sunsetting, relying on stale endpoints is a significant availability risk. For builders and AI engineers, this underscores the necessity of building robust model-agnostic abstraction layers and automated migration pipelines. Treating model switching as a constant maintenance task rather than a one-off event is now essential for long-term reliability."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-01T15:33:01.526Z"
+  },
+  {
+    "id": "art-1796139174449-sezvl",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/y1uda/articles/526ba612d41ccb",
+    "published_at": "2026-12-01T11:17:47.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s---lvXGCvb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Godot%25204%2520%25E5%2585%25A5%25E9%2596%2580%25EF%25BC%259A%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%258B%25E3%2582%2589%25E6%259C%2580%25E5%2588%259D%25E3%2581%25AE%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%25BE%25E3%2581%25A7%25EF%25BC%258BAI%25E3%2581%25A7%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B3%25E3%2581%25A4%25E3%2581%25AE%25E3%2582%2584%25E3%2582%258A%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:y1uda%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkZsS3U1OHVhM2pVOXRURFRhUmtheWFkUkRRcVB4R1pCOUlzNFA5S2Ztb2xmQ3o1R0Q9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Godot 4入門とAI活用：全11回の連載で2Dゲーム「ぴょんぴょんコイン」をitch.io公開まで導くハンズオン企画が始動",
+    "summary_ja": "Godot 4初心者を対象に、2Dアクションゲーム「ぴょんぴょんコイン」をゼロから完成させ、itch.ioでの公開を目指す全11回の連載企画がスタートした。 各回はGodotの基本操作を学ぶ本編と、Claude Code等を活用して開発効率を高めるAI活用編の2本立てで構成される。 単なるツール紹介に留まらず、AI時代の新しいゲーム開発プロセスとして、自身のスキル習得とAI活用の両輪を体験できる実践的なガイドとなっている。",
+    "translations": {
+      "ja": {
+        "title": "Godot 4入門とAI活用：全11回の連載で2Dゲーム「ぴょんぴょんコイン」をitch.io公開まで導くハンズオン企画が始動",
+        "summary": "Godot 4初心者を対象に、2Dアクションゲーム「ぴょんぴょんコイン」をゼロから完成させ、itch.ioでの公開を目指す全11回の連載企画がスタートした。 各回はGodotの基本操作を学ぶ本編と、Claude Code等を活用して開発効率を高めるAI活用編の2本立てで構成される。 単なるツール紹介に留まらず、AI時代の新しいゲーム開発プロセスとして、自身のスキル習得とAI活用の両輪を体験できる実践的なガイドとなっている。"
+      },
+      "en": {
+        "title": "Hands-on guide: Launching a 11-part Godot 4 series on building and publishing 2D games with AI",
+        "summary": "A new 11-part tutorial series launches to guide absolute beginners through creating a complete 2D platformer, 'Pyon Pyon Coin,' from initial engine setup to final publishing on itch.io. Each installment adopts a dual-track approach: the main curriculum covers fundamental Godot engine operations, while the parallel 'AI track' demonstrates exactly how to pair tools like Claude Code to accelerate workflow, verify code output, and debug logic. By structuring development as a hybrid of manual skill-building and AI-assisted implementation, the series provides a practical blueprint for developers aiming to ship games faster. This pedagogical shift moves beyond simple tool tutorials, illustrating how builders can integrate LLMs into core game design cycles while maintaining essential technical competency."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-01T15:32:54.449Z"
+  },
+  {
+    "id": "art-1796139153570-1g2fc",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/zzzzico/items/a1016b4e83013f333c39",
+    "published_at": "2026-12-01T15:18:02.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzMjg4OTQ0JTJGZjMwYjcxMzg2NDMxMjQ0ZDBiZTMyNzIzY2I0NGU5OTJkYjAwYjM1MCUyRmxhcmdlLnBuZyUzRjE3MzY5OTcyMTY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWQ3MzQwYjJjZThiNTdhZmIwOTRiOTg3N2U3NDgzMjFi%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D4981af2c3dae5bce486c76c5df33c12c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwQUklQzMlOTclRTMlODIlQUElRTMlODMlQkMlRTMlODMlOTclRTMlODMlQjMlRTMlODMlODclRTMlODMlQkMlRTMlODIlQkYlRTMlODAlOTElRTQlQkUlOUQlRTUlQUQlOTglRTMlODMlQTklRTMlODIlQTQlRTMlODMlOTYlRTMlODMlQTklRTMlODMlQUElRTMlODElQTglRTglODQlODYlRTUlQkMlQjElRTYlODAlQTclRTMlODElQUUlRTUlODQlQUElRTUlODUlODglRTUlQkElQTYlRTMlODIlOTIlRTglODclQUElRTUlOEIlOTUlRTMlODElQTclRTUlODglQTQlRTUlQUUlOUElRTMlODElOTklRTMlODIlOEIlRUYlQkMlODhLRVYlMjAlQzMlOTclMjBFUFNTJUVGJUJDJTg5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZTIzZjMzMWM5MmMwMmRjMzJhNTljODE0YWM1MGM2Njk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB6enp6aWNvJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MDEwZTM2ODJmYWRmM2YzZDQ1OTUyNDZjNGM1Yjc4YjE&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a3683412c448eb6d4c6c7becba282a8f",
+    "title_ja": "【AI×オープンデータ】KEVとEPSSを活用した依存ライブラリの脆弱性リスク優先度自動スコアリング手法を徹底解説",
+    "summary_ja": "CISAの「KEV（既知の悪用脆弱性）」と「EPSS（悪用予測スコア）」を組み合わせ、依存ライブラリの脆弱性リスクを自動判定する仕組みを構築した。 単なるCVSSスコアに頼らず、実際に悪用されている脅威度に基づいて優先順位を付けることで、セキュリティパッチ作業を効率化できる。 AI開発や個人開発において、限られたリソースでセキュリティ対策を最適化したいエンジニアにとって、実用的な判断基準となるアプローチだ。",
+    "translations": {
+      "ja": {
+        "title": "【AI×オープンデータ】KEVとEPSSを活用した依存ライブラリの脆弱性リスク優先度自動スコアリング手法を徹底解説",
+        "summary": "CISAの「KEV（既知の悪用脆弱性）」と「EPSS（悪用予測スコア）」を組み合わせ、依存ライブラリの脆弱性リスクを自動判定する仕組みを構築した。 単なるCVSSスコアに頼らず、実際に悪用されている脅威度に基づいて優先順位を付けることで、セキュリティパッチ作業を効率化できる。 AI開発や個人開発において、限られたリソースでセキュリティ対策を最適化したいエンジニアにとって、実用的な判断基準となるアプローチだ。"
+      },
+      "en": {
+        "title": "Automated Vulnerability Prioritization: Combining KEV and EPSS Data to Score Dependency Risks for AI Apps",
+        "summary": "This guide demonstrates an automated workflow for prioritizing dependency vulnerabilities by cross-referencing CISA’s Known Exploited Vulnerabilities (KEV) catalog with the Exploit Prediction Scoring System (EPSS). Relying solely on standard CVSS scores often leads to alert fatigue; instead, this methodology shifts the focus to real-world exploitability, allowing developers to target the most critical threats first. For solo builders and AI project maintainers operating with limited resources, this approach turns security patching into a data-driven process rather than a manual, overwhelming chore. By integrating these open datasets into an automated pipeline, you can drastically reduce the noise in your dependency management while ensuring that your application remains resilient against active, high-impact cyber threats."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-01T15:32:33.570Z"
+  },
+  {
     "id": "art-1796138280029-xnhs8",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -11801,32 +11906,6 @@
     "created_at": "2026-11-30T06:02:01.376Z"
   },
   {
-    "id": "art-1796017706095-wi915",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://news.ycombinator.com/item?id=50695592",
-    "published_at": "2026-11-30T03:59:57.000Z",
-    "og_image_url": null,
-    "title_ja": "AIツールがもたらす副作用：開発者の運動不足とモチベーション低下による「35ポンド（約16kg）の体重増加」が話題に",
-    "summary_ja": "AIの活用が普及する中で、長時間デスクに張り付き、運動を習慣化していた時間がAIへのプロンプト入力に置き換わることで、心身の健康に悪影響が出ているという開発者の報告が議論を呼んでいる。 コーディングやタスク解決をAIに依存するあまり自己研鑽への意欲が減退し、かつては思考の整理に充てていた「運動の時間」すらもAIとの対話に費やしてしまうことが原因だ。",
-    "translations": {
-      "ja": {
-        "title": "AIツールがもたらす副作用：開発者の運動不足とモチベーション低下による「35ポンド（約16kg）の体重増加」が話題に",
-        "summary": "AIの活用が普及する中で、長時間デスクに張り付き、運動を習慣化していた時間がAIへのプロンプト入力に置き換わることで、心身の健康に悪影響が出ているという開発者の報告が議論を呼んでいる。 コーディングやタスク解決をAIに依存するあまり自己研鑽への意欲が減退し、かつては思考の整理に充てていた「運動の時間」すらもAIとの対話に費やしてしまうことが原因だ。"
-      },
-      "en": {
-        "title": "The hidden physical cost of AI: Developer reports 35-pound weight gain driven by sedentary habits and reduced drive",
-        "summary": "A prominent discussion on Hacker News highlights a concerning trend where developers are linking AI adoption to physical weight gain, with one user reporting a 35-pound increase this year. The phenomenon stems from two factors: a decline in personal ambition as AI surpasses human coding abilities, and the erosion of exercise as a mental break because AI-assisted task resolution encourages staying glued to the keyboard indefinitely. Rather than stepping away for clarity, developers now remain pinned to their screens to prompt AI for instant answers. This signals a critical need for builders to consciously decouple from machine-speed workflows, as the efficiency gains of AI tools may ultimately come at the expense of long-term physical health and professional motivation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-30T05:48:26.095Z"
-  },
-  {
     "id": "art-1796017636456-dssgo",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -11877,32 +11956,6 @@
       "開発"
     ],
     "created_at": "2026-11-30T05:33:37.206Z"
-  },
-  {
-    "id": "art-1796016807201-jjlnb",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://apps.apple.com/in/app/typeflow-ai-keyboard-writer/id6478379763",
-    "published_at": "2026-11-30T04:59:43.000Z",
-    "og_image_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/dd/5f/e0dd5fd6-a2d8-9f7f-fc59-c38889e2fe05/Placeholder.mill/1200x630wa.jpg",
-    "title_ja": "iOS向けAIキーボード「TypeFlow」が登場、全アプリ上でテキスト生成・校正をシームレスに実行可能にする独自実装を解説",
-    "summary_ja": "TypeFlowは、iOSの標準キーボード拡張機能を利用して、LINEやメールなどあらゆるアプリ内でAIアシスタントを呼び出せるキーボードアプリだ。 テキストの自動生成、校正、トーンの変換をコンテキストメニューから直感的に操作できる設計となっている。 個人開発者がAIの可能性をOSレベルの体験に落とし込む際、キーボード拡張の制約を回避しながらAPIレスポンスをいかに高速化するかが、ユーザー維持の鍵を握る好例と言える。",
-    "translations": {
-      "ja": {
-        "title": "iOS向けAIキーボード「TypeFlow」が登場、全アプリ上でテキスト生成・校正をシームレスに実行可能にする独自実装を解説",
-        "summary": "TypeFlowは、iOSの標準キーボード拡張機能を利用して、LINEやメールなどあらゆるアプリ内でAIアシスタントを呼び出せるキーボードアプリだ。 テキストの自動生成、校正、トーンの変換をコンテキストメニューから直感的に操作できる設計となっている。 個人開発者がAIの可能性をOSレベルの体験に落とし込む際、キーボード拡張の制約を回避しながらAPIレスポンスをいかに高速化するかが、ユーザー維持の鍵を握る好例と言える。"
-      },
-      "en": {
-        "title": "TypeFlow Launches AI-Powered iOS Keyboard That Brings Seamless Writing Assistance to Every App on Your Phone",
-        "summary": "TypeFlow introduces an AI-powered iOS keyboard extension that integrates LLM-based writing assistance directly into native app text fields like email or messaging. By leveraging iOS keyboard extensions, the app enables real-time text generation, grammatical proofreading, and tone adjustments without requiring users to switch applications. For indie developers, the project highlights the challenge of optimizing API-driven workflows within the restrictive sandbox environment of mobile keyboards, where minimizing latency is the primary barrier to UX adoption. Mastering this seamless integration requires balancing heavy AI processing with the immediate responsiveness expected from a standard keyboard, offering a compelling case study on bringing agentic workflows to the mobile OS ecosystem for everyday text entry."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-11-30T05:33:27.201Z"
   },
   {
     "id": "art-1796015831189-r5n0l",
@@ -13244,32 +13297,6 @@
     "created_at": "2026-11-29T19:47:54.049Z"
   },
   {
-    "id": "art-1795977215581-331ag",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/uynet/articles/e8a3bb0b026b1e",
-    "published_at": "2026-11-29T08:52:19.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--HgJGLEUB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590ADE%25E3%2580%2591%25E3%2582%25B0%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2589%25E5%25BD%25A2%25E5%25BC%258F%25E3%2581%25AE%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E7%25AE%25A1%25E7%2590%2586%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2580%2590PAWAgents%25E3%2580%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:uynet%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lUSkY0OUQyemZjR3lSb0wyeTBDVGViRHBwS3hBVUh5Zkd1Q0pWNnc9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "コード読解が不要なAI開発時代の新定番：複数プロジェクトの並列管理を最適化するスプレッドシート型エージェント管理ツール「PAW Agents」公開",
-    "summary_ja": "AI開発環境でのコード読解時間が減少したことを受け、チャット主導の開発体験を効率化するツール「PAW Agents」が登場しました。 本ツールは、グリッド形式を採用し、各セルを個別のエージェントセッションとして割り当てることで、複数のプロジェクトをスプレッドシート感覚で並列操作可能です。 VSCodeを複数立ち上げる従来の非効率なマルチプロジェクト管理から脱却し、半年間の実運用で証明された生産性向上を開発者に提供します。",
-    "translations": {
-      "ja": {
-        "title": "コード読解が不要なAI開発時代の新定番：複数プロジェクトの並列管理を最適化するスプレッドシート型エージェント管理ツール「PAW Agents」公開",
-        "summary": "AI開発環境でのコード読解時間が減少したことを受け、チャット主導の開発体験を効率化するツール「PAW Agents」が登場しました。 本ツールは、グリッド形式を採用し、各セルを個別のエージェントセッションとして割り当てることで、複数のプロジェクトをスプレッドシート感覚で並列操作可能です。 VSCodeを複数立ち上げる従来の非効率なマルチプロジェクト管理から脱却し、半年間の実運用で証明された生産性向上を開発者に提供します。"
-      },
-      "en": {
-        "title": "PAW Agents is a new spreadsheet-style management tool designed to orchestrate multiple AI agent sessions across projects without switching IDE windows",
-        "summary": "As AI development shifts away from reading raw code toward conversational prompt-driven workflows, managing numerous agent threads has become a new bottleneck. PAW Agents solves this by introducing a grid-based dashboard where each cell serves as an isolated session, allowing builders to manipulate multiple project contexts like a spreadsheet. Instead of constantly juggling multiple VSCode windows or context switches, developers can view and interact with various agents in parallel. Having been battle-tested in actual production for the past six months, this tool effectively eliminates the friction of rapid context switching. It serves as a practical blueprint for builders looking to structure their chaotic AI development pipelines more efficiently by centralizing disparate agent operations into a single, cohesive interface."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-29T18:33:35.581Z"
-  },
-  {
     "id": "art-1795970980330-88qjk",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -13715,33 +13742,6 @@
       "ビジネス"
     ],
     "created_at": "2026-11-29T13:46:51.204Z"
-  },
-  {
-    "id": "art-1795959161541-rlc4s",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/nobuhiko/articles/houjin-with-claude-code-2",
-    "published_at": "2026-11-29T11:00:17.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--iyU3Xw_9--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%2520Play%2520%25E3%2581%25A8%2520Apple%2520%25E3%2582%2592%25E5%2580%258B%25E4%25BA%25BA%25E3%2581%258B%25E3%2582%2589%25E7%25B5%2584%25E7%25B9%2594%25E3%2581%25B8%25E3%2580%2582%25E3%2581%25B2%25E3%2581%25A8%25E3%2582%258A%25E5%2590%2588%25E5%2590%258C%25E4%25BC%259A%25E7%25A4%25BE%25E3%2581%25AE%25E5%2590%258D%25E7%25BE%25A9%25E3%2582%2592%25E7%25A7%25BB%25E3%2581%2597%25E3%2581%259F%25203%2520%25E9%2580%25B1%25E9%2596%2593%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Nobuhiko%2520Kimoto%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJhNWZhYjNlMTguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発者のGoogle Play住所公開要件に伴う、ひとり合同会社へのストアアカウント移行と名義変更の全記録（3週間の実務手順）",
-    "summary_ja": "Google Playにおける開発者情報の公開義務化を受け、個人名義からひとり合同会社へのアカウント移管を実施した3週間の記録。 ストア上の販売者情報、決済カード、ドメインなどの各設定を個人から法人へ切り替える具体的な手順を解説。 ストア規約やセキュリティ要件が厳格化する中、開発者がリスクヘッジとして法人化・名義変更を行う際の決定版ガイドとなる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発者のGoogle Play住所公開要件に伴う、ひとり合同会社へのストアアカウント移行と名義変更の全記録（3週間の実務手順）",
-        "summary": "Google Playにおける開発者情報の公開義務化を受け、個人名義からひとり合同会社へのアカウント移管を実施した3週間の記録。 ストア上の販売者情報、決済カード、ドメインなどの各設定を個人から法人へ切り替える具体的な手順を解説。 ストア規約やセキュリティ要件が厳格化する中、開発者がリスクヘッジとして法人化・名義変更を行う際の決定版ガイドとなる。"
-      },
-      "en": {
-        "title": "Migrating Individual Google Play and Apple Developer Accounts to a Single-Person LLC: A Three-Week Hands-On Transition Guide",
-        "summary": "Following the updated Google Play mandate requiring public disclosure of developer addresses, this report documents a developer's three-week transition from an individual account to a formal single-person limited liability company (LLC). For builders, the durable takeaway is to treat AI tooling as leverage for faster iteration and controlled cost—not a one-off demo—so the same architectural choice keeps paying off as traffic and feature scope grow. Ship the boring reliability pieces (caching, tenancy, budgets, verification) alongside the model call, or the demo quality will not survive real usage. In practice that means measuring latency and unit economics on day one, writing a clear failure mode for when the model is wrong, and keeping a human review path for high-impact actions so the product stays trustworthy as volume scales."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-29T13:32:41.541Z"
   },
   {
     "id": "art-1795956446766-d5b44",
