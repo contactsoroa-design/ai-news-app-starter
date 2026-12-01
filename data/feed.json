@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796106839187-49fcy",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/itaraiguma/articles/json-ledger-empty-on-error",
+    "published_at": "2026-11-30T23:40:42.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--DhwtBXJ3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E8%25AA%25AD%25E3%2582%2581%25E3%2581%25AA%25E3%2581%2591%25E3%2582%258C%25E3%2581%25B0%25E7%25A9%25BA%25E3%2580%258D%25E3%2582%25923%25E5%259B%259E%25E7%259B%25B4%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E3%2581%25BE%25E3%2581%25A0%25E6%25AE%258B%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%2520%25E2%2594%2580%2520%25E5%2590%258C%25E3%2581%2598%25E7%25A9%25BA%25E3%2581%258C%25E3%2580%2581%25E6%25B6%2588%25E5%258E%25BB%25E3%2581%25AB%25E3%2582%2582%25E5%2590%2588%25E6%25A0%25BC%25E3%2581%25AB%25E3%2582%2582%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:IT%25E3%2582%25A2%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25B0%25E3%2583%259E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFlZmMxMmY2MTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "個人ブログの自動化で発生した「JSON読み込み失敗で台帳全消去」の致命的バグ、1,500件のデータを守るための修正と教訓",
+    "summary_ja": "個人ブログのアイキャッチ管理を自動化していた際、Pythonスクリプト内のJSON読み込み失敗時に空のリストで上書きする不具合があり、過去1,500件以上の記録が消失するリスクを抱えていた。 原因は「読み込めなければ空とする」という安易な例外処理で、修正後も別の箇所に残っていたロジックが再発を招いた。 エラー処理でデータを空にして破壊する実装は、バックアップなしでは重大な損失となる。 個人開発では安易な例外処理を避け、既存データを破壊しない安全な書き込み設計が不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "個人ブログの自動化で発生した「JSON読み込み失敗で台帳全消去」の致命的バグ、1,500件のデータを守るための修正と教訓",
+        "summary": "個人ブログのアイキャッチ管理を自動化していた際、Pythonスクリプト内のJSON読み込み失敗時に空のリストで上書きする不具合があり、過去1,500件以上の記録が消失するリスクを抱えていた。 原因は「読み込めなければ空とする」という安易な例外処理で、修正後も別の箇所に残っていたロジックが再発を招いた。 エラー処理でデータを空にして破壊する実装は、バックアップなしでは重大な損失となる。 個人開発では安易な例外処理を避け、既存データを破壊しない安全な書き込み設計が不可欠だ。"
+      },
+      "en": {
+        "title": "A Critical JSON Handling Bug in Blog Automation Wiped a 1,500-Entry Image Ledger: Lessons on Safe Error Logic",
+        "summary": "While automating a personal blog with Python, the developer discovered a critical flaw: an error handling routine that treated unreadable JSON files as empty, causing the script to overwrite and destroy a 1,500-entry historical image ledger. Despite multiple attempts to patch this specific edge case, the bug persisted because the logic was implemented in multiple locations, leading to repeated data loss. This incident highlights why simply defaulting to an empty state on failure is a dangerous anti-pattern for critical data files. For builders, the key lesson is to implement rigorous validation and atomic write strategies rather than allowing error handlers to blindly overwrite existing state, especially when dealing with persistent data."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-01T06:33:59.187Z"
+  },
+  {
+    "id": "art-1796106810007-dtctz",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://news.ycombinator.com/item?id=50711426",
+    "published_at": "2026-12-01T06:27:27.000Z",
+    "og_image_url": null,
+    "title_ja": "生成AIの膨大な新情報をどう追うか？ハッカーニュースの議論から見える情報収集の「フィルタリング戦略」と効率化の極意",
+    "summary_ja": "生成AI分野の進化が速すぎて何から手を付けるべきか迷う開発者は多い。 Hacker Newsでの議論によると、無差別な情報収集は避け、自分の専門領域に絞った論文や一次ソースを厳選すること、あるいは信頼できる特定のキュレーターやコミュニティからの「要約」を活用することが有効だ。 情報のオーバーロードを防ぐには、すべてのトレンドを追うのをやめ、実務で実際に使える技術や実装に繋がるものだけを取捨選択する「戦略的無視」のスキルこそが、現代のエンジニアには不可欠である。",
+    "translations": {
+      "ja": {
+        "title": "生成AIの膨大な新情報をどう追うか？ハッカーニュースの議論から見える情報収集の「フィルタリング戦略」と効率化の極意",
+        "summary": "生成AI分野の進化が速すぎて何から手を付けるべきか迷う開発者は多い。 Hacker Newsでの議論によると、無差別な情報収集は避け、自分の専門領域に絞った論文や一次ソースを厳選すること、あるいは信頼できる特定のキュレーターやコミュニティからの「要約」を活用することが有効だ。 情報のオーバーロードを防ぐには、すべてのトレンドを追うのをやめ、実務で実際に使える技術や実装に繋がるものだけを取捨選択する「戦略的無視」のスキルこそが、現代のエンジニアには不可欠である。"
+      },
+      "en": {
+        "title": "How to filter the flood of AI updates: Expert strategies for staying informed without getting overwhelmed",
+        "summary": "The blistering pace of AI research leaves many engineers feeling paralyzed by information overload, yet trying to consume everything is a losing battle. Community wisdom suggests moving away from indiscriminate feeds toward high-signal primary sources, such as specific paper repositories or curated technical newsletters that filter for implementation details over marketing hype. To stay sharp without burnout, builders must master the art of 'strategic ignorance'—consciously ignoring non-essential sub-trends to focus on deep dives into the frameworks and model architectures that actually impact their current stack. This approach prioritizes actionable knowledge over broad awareness, ensuring that the time spent learning directly translates into better shipping velocity for real-world projects."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-01T06:33:30.007Z"
+  },
+  {
+    "id": "art-1796106732592-12m8f",
+    "source_id": "source-paywallscreens",
+    "source_name": "Paywall Screens / Superwall Blog",
+    "url": "https://superwall.com/blog/introducing-the-new-superwall-com",
+    "published_at": "2026-12-01T06:32:12.592Z",
+    "og_image_url": "https://superwall.com/assets/og/blog/introducing-the-new-superwall-com.png",
+    "title_ja": "Superwall、AIエージェントが自律運用するWebサイト開発基盤を公開：Git連携と夜間自動更新でマーケティング運用を全自動化",
+    "summary_ja": "Superwallは、同社Webサイトを「AIエージェントが運用するマーケティングスタック」としてフルリニューアルした。 このシステムは、エージェントが理解可能なデザインシステム、ドキュメントから自動生成される変更履歴、そして夜間にサイト自体が自動更新される仕組みで構成されている。 人間が手作業でサイト更新を行う時代は終わり、エージェントがコードベースと密接に統合された「Gitベース」の運用へ移行することで、開発効率と鮮度を劇的に向上させるパラダイムシフトを示唆している。",
+    "translations": {
+      "ja": {
+        "title": "Superwall、AIエージェントが自律運用するWebサイト開発基盤を公開：Git連携と夜間自動更新でマーケティング運用を全自動化",
+        "summary": "Superwallは、同社Webサイトを「AIエージェントが運用するマーケティングスタック」としてフルリニューアルした。 このシステムは、エージェントが理解可能なデザインシステム、ドキュメントから自動生成される変更履歴、そして夜間にサイト自体が自動更新される仕組みで構成されている。 人間が手作業でサイト更新を行う時代は終わり、エージェントがコードベースと密接に統合された「Gitベース」の運用へ移行することで、開発効率と鮮度を劇的に向上させるパラダイムシフトを示唆している。"
+      },
+      "en": {
+        "title": "Superwall debuts an agent-run marketing site built on a Git-backed, autonomous architecture that updates nightly",
+        "summary": "Superwall has completely rebuilt its marketing site into an agent-managed stack, creating a blueprint where AI entities autonomously handle web updates. The architecture features a custom design system specifically optimized for agent comprehension, a changelog engine that derives updates directly from technical documentation, and a nightly self-updating routine. By moving to a Git-backed flow where the site effectively maintains itself, the team demonstrates how developers can offload marketing site upkeep to agents. This approach signals a broader shift where documentation, UI components, and web presence are treated as a unified, living codebase rather than static assets, allowing builders to focus on features while the agent stack handles the continuous deployment of site content and status."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "マーケ・集客・ASO"
+    ],
+    "created_at": "2026-12-01T06:32:12.593Z"
+  },
+  {
+    "id": "art-1796106725521-lbnbd",
+    "source_id": "source-marketingexamples",
+    "source_name": "Marketing Examples (Harry Dry)",
+    "url": "https://marketingexamples.com/content/kapwing-youtube",
+    "published_at": "2026-12-01T06:32:05.521Z",
+    "og_image_url": "https://s3.amazonaws.com/harrydry/gdmarketing/cards/kapwing2.jpg",
+    "title_ja": "Kapwingが実践するYouTube活用術：検索意図を捉えたチュートリアル動画で有機的なトラフィックを最大化するコンテンツ戦略を解説",
+    "summary_ja": "Kapwingは、動画編集ツールとしての強みを活かし、「特定の問題を解決する」チュートリアル動画を大量にYouTubeへ投稿する戦略で有機的な成長を実現した。 検索意図と完璧に合致する「How to」コンテンツを資産化することで、広告依存を減らし、安定したユーザー獲得経路を構築している。",
+    "translations": {
+      "ja": {
+        "title": "Kapwingが実践するYouTube活用術：検索意図を捉えたチュートリアル動画で有機的なトラフィックを最大化するコンテンツ戦略を解説",
+        "summary": "Kapwingは、動画編集ツールとしての強みを活かし、「特定の問題を解決する」チュートリアル動画を大量にYouTubeへ投稿する戦略で有機的な成長を実現した。 検索意図と完璧に合致する「How to」コンテンツを資産化することで、広告依存を減らし、安定したユーザー獲得経路を構築している。"
+      },
+      "en": {
+        "title": "How Kapwing Leveraged YouTube Tutorials to Build a Consistent Organic Acquisition Engine for Their Video Editing SaaS",
+        "summary": "Kapwing successfully transformed their YouTube presence into a reliable customer acquisition channel by shifting away from promotional content toward utility-first video tutorials. Instead of broad branding, they focused on solving specific, high-intent user search queries—like how to perform a specific edit—which directly leads viewers to their SaaS product. By treating these videos as evergreen search assets, they built a sustainable traffic engine that operates independently of paid ads. For builders and SaaS founders, the takeaway is clear: creating content that directly answers \"how-to\" questions in your niche is a scalable way to convert search traffic into recurring users, bypassing the saturated competition of generic marketing channels."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "マーケ・集客・ASO",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-01T06:32:05.521Z"
+  },
+  {
     "id": "art-1796105845950-4uwuq",
     "source_id": "source-publickey",
     "source_name": "Publickey",
@@ -54167,115 +54272,5 @@
       "マーケ・集客・ASO"
     ],
     "created_at": "2026-11-01T06:46:32.453Z"
-  },
-  {
-    "id": "art-1793514750670-urbh1",
-    "source_id": "source-appfigures",
-    "source_name": "Appfigures ASO Blog",
-    "url": "https://appfigures.com/resources/guides/app-store-optimization",
-    "published_at": "2026-11-01T06:32:30.670Z",
-    "og_image_url": "https://af-resources.s3.amazonaws.com/app-store-optimization-a-z/how-to-aso-cover.png",
-    "title_ja": "Appfigures公開：2026年版アプリストア最適化（ASO）完全ガイド。キーワード選定からコンバージョン率改善までを網羅",
-    "summary_ja": "Appfiguresが、2026年のアプリストア最適化（ASO）に関する包括的な戦略ガイドを公開した。 キーワード調査やメタデータの最適化、スクリーンショット設計といった基本施策に加え、コンバージョン率改善やApple Search Adsの活用、ランキング追跡までを一手に網羅している。 競合が激化するストア環境において、可視性を最大化しインストール数を着実に伸ばすためには、データの継続的な分析と検索アルゴリズムに適合したクリエイティブ改善が不可欠となる。",
-    "translations": {
-      "ja": {
-        "title": "Appfigures公開：2026年版アプリストア最適化（ASO）完全ガイド。キーワード選定からコンバージョン率改善までを網羅",
-        "summary": "Appfiguresが、2026年のアプリストア最適化（ASO）に関する包括的な戦略ガイドを公開した。 キーワード調査やメタデータの最適化、スクリーンショット設計といった基本施策に加え、コンバージョン率改善やApple Search Adsの活用、ランキング追跡までを一手に網羅している。 競合が激化するストア環境において、可視性を最大化しインストール数を着実に伸ばすためには、データの継続的な分析と検索アルゴリズムに適合したクリエイティブ改善が不可欠となる。"
-      },
-      "en": {
-        "title": "Appfigures releases the 2026 ASO playbook: Master keyword research, conversion rate optimization, and Apple Search Ads for maximum visibility",
-        "summary": "Appfigures has published its definitive 2026 guide to App Store Optimization, detailing the full lifecycle required to capture organic traffic on the Apple App Store and Google Play. The playbook synthesizes essential workflows including strategic keyword research, metadata refinement, and A/B testing screenshots to boost conversion rates. It further bridges the gap between organic discovery and paid acquisition by integrating Apple Search Ads with rigorous rank tracking to monitor performance shifts. In an increasingly saturated ecosystem, success hinges on treating ASO as an iterative data-driven process rather than a one-time setup. Developers and growth teams must align their metadata and visual assets with current search intent to ensure consistent visibility and download growth throughout 2026."
-      }
-    },
-    "tool_tags": [
-      "Appfigures"
-    ],
-    "genre_tags": [
-      "マーケ・集客・ASO",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-01T06:32:30.670Z"
-  },
-  {
-    "id": "art-1793514742079-1ifz5",
-    "source_id": "source-paywallscreens",
-    "source_name": "Paywall Screens / Superwall Blog",
-    "url": "https://superwall.com/blog/whats-new-june-2026",
-    "published_at": "2026-11-01T06:32:22.079Z",
-    "og_image_url": "https://superwall.com/assets/og/blog/whats-new-june-2026.png",
-    "title_ja": "Superwall、AIチャットによるペイウォール生成機能とEditor MCP対応で開発フローを刷新：インストールから継続課金までをフルファネルで可視化",
-    "summary_ja": "Superwallの6月アップデートでは、自然言語によるペイウォール・フロー生成機能と、コーディングエージェントがエディタを直接操作できる「Editor MCP」が追加された。 これにより、チャット経由のUI構築が一段と効率化される。 さらに、インストールから継続的な更新（リニューアル）に至るまで、全プロセスの属性データを紐づけるフルファネル解析が可能になり、どの施策が収益に直結しているかを正確に判断できるようになった。",
-    "translations": {
-      "ja": {
-        "title": "Superwall、AIチャットによるペイウォール生成機能とEditor MCP対応で開発フローを刷新：インストールから継続課金までをフルファネルで可視化",
-        "summary": "Superwallの6月アップデートでは、自然言語によるペイウォール・フロー生成機能と、コーディングエージェントがエディタを直接操作できる「Editor MCP」が追加された。 これにより、チャット経由のUI構築が一段と効率化される。 さらに、インストールから継続的な更新（リニューアル）に至るまで、全プロセスの属性データを紐づけるフルファネル解析が可能になり、どの施策が収益に直結しているかを正確に判断できるようになった。"
-      },
-      "en": {
-        "title": "Superwall June 2026: AI Chat Builder for paywalls, Editor MCP integration, and full-funnel install-to-renewal attribution tracking",
-        "summary": "Superwall’s June update introduces an AI Chat Builder that creates paywalls and flows from natural language prompts, alongside an 'Editor MCP' that allows coding agents to directly manipulate the live editor session. This shift drastically accelerates UI prototyping. Simultaneously, the platform now supports full-funnel attribution, stitching together user journeys from initial install all the way to recurring renewals. By connecting these once-siloed data points, developers gain precise visibility into which acquisition channels actually drive long-term LTV rather than just vanity download metrics. For builders, this integration of generative AI workflow tools with granular financial analytics allows for rapid iteration of monetization experiments, enabling teams to validate revenue impacts immediately after pushing new paywall logic to production environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "課金・ペイウォール",
-      "開発"
-    ],
-    "created_at": "2026-11-01T06:32:22.079Z"
-  },
-  {
-    "id": "art-1793514704009-zb5ly",
-    "source_id": "source-marketingexamples",
-    "source_name": "Marketing Examples (Harry Dry)",
-    "url": "https://marketingexamples.com/content/taylordle",
-    "published_at": "2026-11-01T06:31:44.009Z",
-    "og_image_url": "https://s3.amazonaws.com/harrydry/gdmarketing/cards/taylordle1.jpg",
-    "title_ja": "「Taylordle」がSNSで爆発的ヒットを生んだ理由：熱狂的なファンコミュニティを巻き込む「ニッチ特化型ワードル」の成功法則",
-    "summary_ja": "Taylor Swiftのファン向けWordleクローン「Taylordle」は、単なるクローンアプリではなく、熱狂的なコミュニティを戦略的に狙い撃ちしたことで数百万のトラフィックを獲得した。 特定のニッチな関心層に焦点を当て、ファンが共有したくなる体験を設計することが、広告費ゼロでバイラルを生む最短ルートである。 開発者や個人開発者は、全く新しいアプリをゼロから作るよりも、既存の巨大なファン文化の中に「場所」を作るアプローチの方が、早期の認知獲得には非常に有効な戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "「Taylordle」がSNSで爆発的ヒットを生んだ理由：熱狂的なファンコミュニティを巻き込む「ニッチ特化型ワードル」の成功法則",
-        "summary": "Taylor Swiftのファン向けWordleクローン「Taylordle」は、単なるクローンアプリではなく、熱狂的なコミュニティを戦略的に狙い撃ちしたことで数百万のトラフィックを獲得した。 特定のニッチな関心層に焦点を当て、ファンが共有したくなる体験を設計することが、広告費ゼロでバイラルを生む最短ルートである。 開発者や個人開発者は、全く新しいアプリをゼロから作るよりも、既存の巨大なファン文化の中に「場所」を作るアプローチの方が、早期の認知獲得には非常に有効な戦略となる。"
-      },
-      "en": {
-        "title": "How Taylordle Used Niche Community Targeting to Exploit the Wordle Craze and Drive Massive Viral Traffic",
-        "summary": "Taylordle, a Taylor Swift-themed Wordle clone, perfectly illustrates why niche community targeting beats building generalist products for indie developers. Instead of competing on generic ground, the creator tapped into the existing, highly engaged Swiftie fanbase, turning players into organic advocates instantly. The strategy highlights a crucial lesson: virality isn't about being clever with code; it's about embedding your product into an existing subculture that is already desperate to share content. For builders, the takeaway is clear: stop seeking broad audiences and start looking for passionate, underserved tribes. Building for a specific community with deep cultural markers guarantees higher engagement and easier distribution than trying to out-build competitors in a crowded, generic market."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "マーケ・集客・ASO",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-01T06:31:44.009Z"
-  },
-  {
-    "id": "art-1793514695632-5f64v",
-    "source_id": "source-copyai",
-    "source_name": "Copy.ai Blog",
-    "url": "https://www.copy.ai/blog/dynamic-sales-territory-routing",
-    "published_at": "2026-10-30T01:57:26.148Z",
-    "og_image_url": null,
-    "title_ja": "Copy.aiが解説する「動的営業テリトリー割当」の自動化手法：CRMデータ連携とLLMを活用したリードの最適ルーティング戦略",
-    "summary_ja": "Copy.aiは、CRMデータと連携し、リードの属性や文脈に合わせて営業担当者をリアルタイムで最適に割り当てる「動的営業テリトリー割当」の仕組みを公開した。 単なる固定的な割当ルールから脱却し、LLMを活用してリードの意図を汲み取ることで、成約率の高い担当者への接続速度を劇的に向上させる。 営業プロセスのボトルネックを解消したい開発者やセールスエンジニアにとって、CRMとAIワークフローを統合する具体的な実装モデルとなる。",
-    "translations": {
-      "ja": {
-        "title": "Copy.aiが解説する「動的営業テリトリー割当」の自動化手法：CRMデータ連携とLLMを活用したリードの最適ルーティング戦略",
-        "summary": "Copy.aiは、CRMデータと連携し、リードの属性や文脈に合わせて営業担当者をリアルタイムで最適に割り当てる「動的営業テリトリー割当」の仕組みを公開した。 単なる固定的な割当ルールから脱却し、LLMを活用してリードの意図を汲み取ることで、成約率の高い担当者への接続速度を劇的に向上させる。 営業プロセスのボトルネックを解消したい開発者やセールスエンジニアにとって、CRMとAIワークフローを統合する具体的な実装モデルとなる。"
-      },
-      "en": {
-        "title": "Copy.ai details dynamic sales territory routing: automating lead assignment through CRM data integration and LLM-powered context matching strategies",
-        "summary": "Copy.ai has released a framework for dynamic sales territory routing, explaining how teams can move beyond static assignment rules by integrating CRM data with LLM-powered context analysis. This approach automatically maps incoming leads to the ideal sales representative in real-time based on specific attributes and intent, rather than basic round-robin logic. By utilizing LLMs to synthesize lead data before routing, organizations can dramatically improve response velocity and connection rates with high-value prospects. For builders and sales engineers looking to streamline conversion funnels, this strategy demonstrates how to effectively bridge the gap between raw CRM customer profiles and intelligent automated workflows, turning lead intake into a precision-engineered operational engine."
-      }
-    },
-    "tool_tags": [
-      "Copy.ai"
-    ],
-    "genre_tags": [
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-11-01T06:31:35.632Z"
   }
 ]
