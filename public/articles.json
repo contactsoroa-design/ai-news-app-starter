@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796092339495-lmeyl",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/hironakamura_ai/items/af75c3a242c31a3a1f25",
+    "published_at": "2026-12-01T02:24:26.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDQ0NzcyJTJGNzA5NTAxOWUyOWVhMzY3ZWI2NzZiYmEyMzdlMjAyYjczZmM0Y2FiOCUyRnhfbGFyZ2UucG5nJTNGMTc4MDg3NzY4NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MDRkN2ViYjlhY2U5MzE3MWUxYTdiNTA4ZmU4NDI1N2Y%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D7fd777bd4a540d788ced16e3c534f20f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UHl0aG9uJUUzJTgxJUFFUXVldWVIYW5kbGVyJUUzJTgxJUE3JUU0JUJFJThCJUU1JUE0JTk2JUU1JTlFJThCJUUzJTgxJThDJUU2JUI2JTg4JUUzJTgxJTg4JUUzJTgyJThCJUU3JTkwJTg2JUU3JTk0JUIxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZGJhMjg2YTRlNjI5YzNiODYzMTUxNDFiNDcwZmVmYWM&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBoaXJvbmFrYW11cmFfYWkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1lMmFlNTIxYjY4MGYyYzYzYzA1MmRmMDY3NjBkMjhkOQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=5d884cd23bf9825fc92571498fd4421a",
+    "title_ja": "PythonのQueueHandler利用時に例外型がnullになる現象と解決策：ログ転送時のシリアライズの落とし穴",
+    "summary_ja": "Pythonの標準ロギングでQueueHandlerを使う際、例外情報が適切に伝播されずexc_infoがnullになる問題が多発している。 これはログレコードがキューを通過する際に例外情報の型情報がシリアライズできず消失するためだ。 QueueHandlerにログを渡す手前で、例外情報を事前に文字列化しておく設計に変更することで、トレースバックを保持したまま正確なエラー監視が可能になる。 非同期処理やマルチプロセスでのログ基盤構築時には必須の回避策だ。",
+    "translations": {
+      "ja": {
+        "title": "PythonのQueueHandler利用時に例外型がnullになる現象と解決策：ログ転送時のシリアライズの落とし穴",
+        "summary": "Pythonの標準ロギングでQueueHandlerを使う際、例外情報が適切に伝播されずexc_infoがnullになる問題が多発している。 これはログレコードがキューを通過する際に例外情報の型情報がシリアライズできず消失するためだ。 QueueHandlerにログを渡す手前で、例外情報を事前に文字列化しておく設計に変更することで、トレースバックを保持したまま正確なエラー監視が可能になる。 非同期処理やマルチプロセスでのログ基盤構築時には必須の回避策だ。"
+      },
+      "en": {
+        "title": "Why Python's QueueHandler Nullifies Exception Types: A Common Logging Pitfall for Concurrent and Distributed Services",
+        "summary": "When using Python's logging QueueHandler, developers often encounter a silent failure where exception types become null, effectively stripping critical diagnostic metadata from logs during transport. This occurs because the exception info object cannot be serialized into the queue, resulting in an empty exc_info field at the destination. The robust fix involves stringifying exception details before passing records into the handler, ensuring tracebacks remain accessible even after passing through asynchronous queues. For engineers building concurrent logging pipelines or multi-process systems, explicitly managing this serialization boundary is essential to prevent losing visibility into production errors. Proactive serialization of exception objects ensures that your monitoring stack actually receives the full context required to debug distributed system failures."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-01T02:32:19.495Z"
+  },
+  {
+    "id": "art-1796092333381-2i2em",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/npa_ai_creator/n/n270610dfcbde",
+    "published_at": "2026-12-01T02:29:12.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/343124022/rectangle_large_type_2_5245b0e1b3cef6490f9bb1949df3783b.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "大学2年生が化学反応式学習アプリを個人開発：AIの構造式描画の弱点をAPIで克服するまでの悪戦苦闘記録",
+    "summary_ja": "都内の大学2年生が、既存のチャットAIでは表現が難しい「化学構造式」の出題と解説に特化した学習アプリを個人開発した。 OpenAI API等の活用により構造式の表示精度向上を目指したが、プロンプトの調整やモデルの出力精度といった壁に直面した。 収益化を目指す個人開発の第一歩として、汎用AIが苦手とする「特化型ドメイン」の穴を突くことの難しさと可能性を示したリアルな開発ストーリーである。",
+    "translations": {
+      "ja": {
+        "title": "大学2年生が化学反応式学習アプリを個人開発：AIの構造式描画の弱点をAPIで克服するまでの悪戦苦闘記録",
+        "summary": "都内の大学2年生が、既存のチャットAIでは表現が難しい「化学構造式」の出題と解説に特化した学習アプリを個人開発した。 OpenAI API等の活用により構造式の表示精度向上を目指したが、プロンプトの調整やモデルの出力精度といった壁に直面した。 収益化を目指す個人開発の第一歩として、汎用AIが苦手とする「特化型ドメイン」の穴を突くことの難しさと可能性を示したリアルな開発ストーリーである。"
+      },
+      "en": {
+        "title": "A college student builds a chemistry reaction app to fix AI’s struggle with structural formulas: A dev journey",
+        "summary": "A Tokyo-based college student launched a niche educational app designed to solve the structural formula limitations inherent in standard chatbot AI. By leveraging LLM APIs to generate and explain chemical reaction equations, the developer aimed to bridge the gap where general models often falter with complex diagrams like benzene rings. The project faced significant friction in prompt engineering and output accuracy, highlighting the real-world obstacles encountered when attempting to monetize AI-powered tools. This candid development record illustrates both the challenges and the opportunities found in targeting specific domain gaps that mainstream AI models fail to satisfy, serving as a practical case study for aspiring indie builders aiming for their first revenue streams."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-01T02:32:13.381Z"
+  },
+  {
+    "id": "art-1796092326644-b63n1",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+    "published_at": "2026-12-01T02:31:23.000Z",
+    "og_image_url": null,
+    "title_ja": "AIを活用したサイバー攻撃が急増、対処しきれないセキュリティ企業が被害者の支援を断る事態に発展",
+    "summary_ja": "AIを駆使した巧妙なサイバー攻撃の急増を受け、主要なセキュリティ企業がリソース不足を理由に被害者の復旧支援を断る事例が増加している。 攻撃の自動化と高度化により対応コストが激増しており、既存のインシデント対応体制では追いつかない深刻な状況だ。 開発者や企業は、侵入される前提での自動防御システムの構築や、脆弱性対策の優先順位を見直すなど、事後対応ではなく予防的なセキュリティ投資への転換が急務である。",
+    "translations": {
+      "ja": {
+        "title": "AIを活用したサイバー攻撃が急増、対処しきれないセキュリティ企業が被害者の支援を断る事態に発展",
+        "summary": "AIを駆使した巧妙なサイバー攻撃の急増を受け、主要なセキュリティ企業がリソース不足を理由に被害者の復旧支援を断る事例が増加している。 攻撃の自動化と高度化により対応コストが激増しており、既存のインシデント対応体制では追いつかない深刻な状況だ。 開発者や企業は、侵入される前提での自動防御システムの構築や、脆弱性対策の優先順位を見直すなど、事後対応ではなく予防的なセキュリティ投資への転換が急務である。"
+      },
+      "en": {
+        "title": "Cybersecurity firms are turning away hack victims as AI-powered attack volume overwhelms industry capacity to respond",
+        "summary": "Major cybersecurity firms are increasingly rejecting requests from hack victims, citing an overwhelming surge in incident response demand driven by AI-powered attacks. As hackers leverage automation to execute rapid, sophisticated breaches, the traditional model of manual incident remediation is collapsing under the sheer volume of attacks. Security providers are forced to prioritize enterprise clients, leaving smaller victims without critical recovery support. For builders and engineering leaders, this shift signals that relying on external support teams for post-breach recovery is no longer a viable safety net. Instead, teams must shift their security posture toward proactive defense, implementing automated intrusion detection and architectural resilience, as the capacity for industry-wide emergency response is officially failing to keep pace with modern threat automation."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-01T02:32:06.644Z"
+  },
+  {
+    "id": "art-1796092320279-qsd6t",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/neuralalpha/articles/monthly-2026-11-ja",
+    "published_at": "2026-12-01T01:23:13.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--CGHQ7lCo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A7%25E5%2589%25AF%25E6%25A5%25AD%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E9%2581%258B%25E7%2594%25A8%25E3%2581%2597%25E3%2581%259F11%25E6%259C%2588%25E3%2581%25AE%25E8%25A8%2598%25E9%258C%25B2%25EF%25BC%2588%25E6%258A%2580%25E8%25A1%2593%25E7%25B7%25A8%25EF%25BC%2589%25EF%25BC%259A%25E6%259C%2589%25E6%2596%2599%25E3%2581%25AE%25E5%25A3%25B2%25E4%25B8%258A0%25E5%2586%2586%25E3%2581%25A8%25E3%2580%2581%25E8%25A6%258F%25E7%25B4%2584%25E3%2581%25A7%25E6%25AD%25A2%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%25E6%2589%2580%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:NeuralAlpha%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSmZaeS1iRFJ6Q09VbVpGMDFjUXN0ZFpnZjZPMFFrV1RhNV9GWHh3RF9kT2w5THY5ND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claudeを活用したAI自動化副業の11月活動報告：売上0円の背景とアカウント停止から学ぶ教訓",
+    "summary_ja": "Claude等のAIを駆使し月収100万円を目指す自動化副業の11月実績は、売上0円という厳しい結果に終わった。 主な要因はプラットフォームの利用規約抵触によるアカウント停止であり、自動化プロセスの脆弱性が浮き彫りとなった。 単なるAI導入だけでなく、各プラットフォームのレギュレーションを理解し、人間による監視とリスク管理を組み込む重要性が改めて証明された。 次なる改善策として、API利用やプラットフォームの規約遵守を最優先したワークフローの再構築に取り組む。",
+    "translations": {
+      "ja": {
+        "title": "Claudeを活用したAI自動化副業の11月活動報告：売上0円の背景とアカウント停止から学ぶ教訓",
+        "summary": "Claude等のAIを駆使し月収100万円を目指す自動化副業の11月実績は、売上0円という厳しい結果に終わった。 主な要因はプラットフォームの利用規約抵触によるアカウント停止であり、自動化プロセスの脆弱性が浮き彫りとなった。 単なるAI導入だけでなく、各プラットフォームのレギュレーションを理解し、人間による監視とリスク管理を組み込む重要性が改めて証明された。 次なる改善策として、API利用やプラットフォームの規約遵守を最優先したワークフローの再構築に取り組む。"
+      },
+      "en": {
+        "title": "Lessons from a $0 revenue month: documenting AI-automated side hustles and account shutdowns with Claude",
+        "summary": "An ambitious attempt to automate side hustles using AI tools like Claude with a target of 1 million yen monthly revenue ended in a frustrating $0 result for November. The breakdown highlights that while AI can streamline content generation, it failed to account for platform-specific terms of service, leading to account suspensions that effectively killed the revenue stream. This experiment demonstrates that successful AI automation requires more than just generation capability; it necessitates strict adherence to platform regulations, human-in-the-loop oversight, and robust risk management. Moving forward, the strategy shifts toward building more sustainable workflows that prioritize API compliance and proactive monitoring, proving that technical efficiency is meaningless if the underlying business model violates platform rules."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-01T02:32:00.279Z"
+  },
+  {
     "id": "art-1796091461038-2hjcf",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -8167,33 +8271,6 @@
     "created_at": "2026-11-30T05:33:09.378Z"
   },
   {
-    "id": "art-1796016721978-y0jfs",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/ubugoe_jp/n/n011f10c17b11",
-    "published_at": "2026-11-30T05:31:07.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/342715377/rectangle_large_type_2_87c19f4ce815075dde6ce7fd8ef0dab4.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "個人開発者のAIアプリを世に届ける無料ショーケース「UBUGOE」がローンチ―埋もれがちな個人製ツールに光を当てて認知を拡大する狙い",
-    "summary_ja": "個人がAIを活用して開発したアプリケーションの認知拡大を目的とした無料の紹介サイト「UBUGOE」が始動した。 多くの個人開発者が直面する「良いものを作っても誰にも知られずに終わる」という課題に対し、独自のアプリ選定と紹介を通じて市場への露出機会を提供する。 単にツールを公開するだけでなく、個人の技術とアイデアを可視化し、ユーザーの目に触れる場を作ることは、収益化を目指す独立系開発者にとって必須のマーケティング戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発者のAIアプリを世に届ける無料ショーケース「UBUGOE」がローンチ―埋もれがちな個人製ツールに光を当てて認知を拡大する狙い",
-        "summary": "個人がAIを活用して開発したアプリケーションの認知拡大を目的とした無料の紹介サイト「UBUGOE」が始動した。 多くの個人開発者が直面する「良いものを作っても誰にも知られずに終わる」という課題に対し、独自のアプリ選定と紹介を通じて市場への露出機会を提供する。 単にツールを公開するだけでなく、個人の技術とアイデアを可視化し、ユーザーの目に触れる場を作ることは、収益化を目指す独立系開発者にとって必須のマーケティング戦略となる。"
-      },
-      "en": {
-        "title": "New Showcase Platform UBUGOE Launches to Help Independent AI Developers Get Their Apps Discovered and Gain Initial Traction",
-        "summary": "The team behind UBUGOE has launched a new, free-to-use showcase platform specifically designed to feature applications built by individual developers using AI. This initiative tackles the persistent \"build it and they will come\" fallacy, where innovative personal projects often fail to gain visibility without a dedicated distribution strategy. By providing a curated stage for independent tools, UBUGOE aims to bridge the gap between creation and discovery, ensuring that solo builders do not just write code in a vacuum. For indie developers, this service offers a critical mechanism to validate their work and attract early users, proving that exposure and strategic marketing are just as vital to survival as the quality of the technical implementation itself."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "マーケ・集客・ASO",
-      "開発"
-    ],
-    "created_at": "2026-11-30T05:32:01.979Z"
-  },
-  {
     "id": "art-1796015831189-r5n0l",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -10667,58 +10744,6 @@
     "created_at": "2026-11-29T20:47:34.600Z"
   },
   {
-    "id": "art-1795985247235-9lxft",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/hamaguchi0318/items/360725103dbf2ded8964",
-    "published_at": "2026-11-29T20:09:11.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTE4ODUxJTJGYzRkNWMyYWU4YzZkNzg4MzA5OTI5ZTZkMTRhNDA0ZWE5MjE1MTIwYyUyRnhfbGFyZ2UucG5nJTNGMTc5MzMyOTU2ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MzEzMmIwNTQ5ZjhkOWNiODZiODk5ZGU4MmNjMDBiYmU%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D800dcac8b1a061b7880515f63dcb9877?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUIlRTglQTMlOUMlRTUlOEElQTklRTklODclOTElRTMlODMlODclRTMlODMlQkMlRTMlODIlQkYlRTMlODIlOTIlRTYlOEElQkQlRTUlODclQkElRTMlODElOTUlRTMlODElOUIlRTMlODElOUYlRTMlODIlODk0MCVFNCVCQiVCNiVFNCVCOCVBRDAlRTQlQkIlQjYlRTMlODElQTAlRTMlODElQTMlRTMlODElOUYlRTMlODAlODIlRTUlOEUlOUYlRTUlOUIlQTAlRTMlODElQUZBSSVFMyU4MSVBNyVFMyU4MSVBRiVFMyU4MSVBQSVFMyU4MSU4RiVFNCVCQiU5NSVFNiVBNyU5OCVFMyU4MSVBMCVFMyU4MSVBMyVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTNhNmQ4YjAzNzMyZmQwNDcxZTI0ODgxZWQwZWU1NmJk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBoYW1hZ3VjaGkwMzE4JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZTVkZWMwNjhiZjZmMmNmMzI4MDFjMTAyZTkwODdiMGY&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=52f1d99040629febd857a3a06cd892c4",
-    "title_ja": "個人開発の補助金検索サイトでAIデータ抽出を試みるも40件中0件の失敗。原因はAIの性能ではなく「元データの仕様」にあった",
-    "summary_ja": "長崎・佐賀・熊本の補助金情報をまとめたLaravelベースのマルチテナント型検索サイトを運用中、金額や締切などのデータ欠損をAIで補完しようと試みたが、40件のトライアルで成功率は0件だった。 詳細な解析の結果、AIのモデル性能が原因ではなく、元となる自治体公開情報のPDFが構造化されておらず、人間にとっても判別困難な記述になっているという「元データの仕様」がボトルネックと判明した。",
-    "translations": {
-      "ja": {
-        "title": "個人開発の補助金検索サイトでAIデータ抽出を試みるも40件中0件の失敗。原因はAIの性能ではなく「元データの仕様」にあった",
-        "summary": "長崎・佐賀・熊本の補助金情報をまとめたLaravelベースのマルチテナント型検索サイトを運用中、金額や締切などのデータ欠損をAIで補完しようと試みたが、40件のトライアルで成功率は0件だった。 詳細な解析の結果、AIのモデル性能が原因ではなく、元となる自治体公開情報のPDFが構造化されておらず、人間にとっても判別困難な記述になっているという「元データの仕様」がボトルネックと判明した。"
-      },
-      "en": {
-        "title": "Developer fails to extract subsidy data using AI (0/40 success rate): The culprit is source data quality, not AI models",
-        "summary": "While maintaining a Laravel-based multi-tenant subsidy search site for the Nagasaki, Saga, and Kumamoto regions, the developer attempted to use AI to backfill missing subsidy amounts and deadlines from existing records, resulting in zero successful extractions across 40 trials. The post-mortem reveals that the failure wasn't due to model inadequacy, but rather the chaotic, unstructured nature of the source PDF files provided by local governments, which were nearly impossible to parse even for humans. For developers building automation pipelines, this serves as a critical lesson: before betting on advanced LLM reasoning, prioritize auditing the quality and structure of your raw input data. Solving the data ingestion bottleneck requires preprocessing, not just better prompt engineering or more expensive models."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-11-29T20:47:27.235Z"
-  },
-  {
-    "id": "art-1795985234257-zau2c",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://anasmalas.com/7999/",
-    "published_at": "2026-11-29T20:40:56.000Z",
-    "og_image_url": "https://anasmalas.com/assets/images/posts/7999/7999-share-1200.jpg",
-    "title_ja": "Comma AI主催のPCBゴルフコンテストで連覇達成：最小限のコンポーネント配置と配線テクニックを詳解",
-    "summary_ja": "Comma AIが主催するPCB（プリント基板）設計コンテストで優勝を飾ったエンジニアが、その技術的アプローチを公開した。 限られたスペースの中でコンポーネントを極限まで詰め込み、信号の整合性を保ちつつ配線を最小化する「PCBゴルフ」の戦略を詳説。 回路の動作信頼性を担保しながら、物理的な制約をパズルのように解く高度なレイアウト最適化手法は、組み込みエンジニアにとって実用的な最適化指針となる。",
-    "translations": {
-      "ja": {
-        "title": "Comma AI主催のPCBゴルフコンテストで連覇達成：最小限のコンポーネント配置と配線テクニックを詳解",
-        "summary": "Comma AIが主催するPCB（プリント基板）設計コンテストで優勝を飾ったエンジニアが、その技術的アプローチを公開した。 限られたスペースの中でコンポーネントを極限まで詰め込み、信号の整合性を保ちつつ配線を最小化する「PCBゴルフ」の戦略を詳説。 回路の動作信頼性を担保しながら、物理的な制約をパズルのように解く高度なレイアウト最適化手法は、組み込みエンジニアにとって実用的な最適化指針となる。"
-      },
-      "en": {
-        "title": "Defending the Crown: How a Winning PCB Design Strategy Conquered Comma AI's Latest PCB Golf Contest",
-        "summary": "The engineer who won Comma AI’s recent PCB golf contest shared the intricate strategies behind packing components into the smallest possible footprint. This post breaks down how to navigate extreme physical constraints while maintaining signal integrity, treating board layout like a competitive puzzle rather than a standard design task. By stripping away non-essential trace lengths and pushing via-density to the limit, the winner demonstrates how rigorous layout optimization can drastically reduce board size without sacrificing functionality. For hardware builders looking to shrink their product footprints, this deep dive into competitive PCB design offers a masterclass in aggressive component placement and routing efficiency that pushes the boundaries of modern manufacturing capabilities."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-29T20:47:14.257Z"
-  },
-  {
     "id": "art-1795984379305-ndkrl",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -10769,32 +10794,6 @@
       "アップデート"
     ],
     "created_at": "2026-11-29T20:17:19.392Z"
-  },
-  {
-    "id": "art-1795983432938-hj5pl",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/ohisama@github/items/b91a1fc5b78a9ee2e9e6",
-    "published_at": "2026-11-29T20:12:31.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxODEwNCUyRmZiMGEzYjAxNmI3NWM3NWZhYjQyMGUxMGIyYTc1YWZjNGQzMTIxMWMlMkZ4X2xhcmdlLnBuZyUzRjE3NTc5ODAzMTA_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTljZjJjZTNhMTliMTU4ZThhNjg3N2RmOTFlMzg1YTFj%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D39440b0a00fa8b4d3536abdab6ec71e6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JTg3JUFBJUU0JUJEJTlDTUNQJUUzJTgyJUI1JUUzJTgzJUJDJUUzJTgzJTkwJUUzJTgzJUJDJTIwJUUzJTgxJTlEJUUzJTgxJUFFMzQmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0wZmFlOWMwODY5ZGVmZWM1ZTQxM2Y2MzU1MjlkNzBmMw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBvaGlzYW1hJTQwZ2l0aHViJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MGY0ZWFmYWQ5NjRjYTllOWJiNWUyYTg4Mjg3NWYwZWI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=c8c22b9812088da8679c405bf976aed3",
-    "title_ja": "MCPサーバー活用と「Agent Harness」の仕組み：LLMの出力を実際の行動へつなげる実行・制御エンジンの役割を解説",
-    "summary_ja": "MCPサーバーの仕組みを調査し、LLMの外側で出力をアクションに変換する「Agent Harness（エージェント・ハーネス）」の役割を紐解く。 LLM自体は推論機であり、そのモデル出力を実際のツール実行や制御へ橋渡しする仕組みがなければ自律エージェントは完結しない。 開発者は、LLMの推論能力だけでなく、外部ツールと連携するこの実行制御レイヤーをどう設計するかが、実用的なAIエージェント構築の分かれ目となることを理解する必要がある。",
-    "translations": {
-      "ja": {
-        "title": "MCPサーバー活用と「Agent Harness」の仕組み：LLMの出力を実際の行動へつなげる実行・制御エンジンの役割を解説",
-        "summary": "MCPサーバーの仕組みを調査し、LLMの外側で出力をアクションに変換する「Agent Harness（エージェント・ハーネス）」の役割を紐解く。 LLM自体は推論機であり、そのモデル出力を実際のツール実行や制御へ橋渡しする仕組みがなければ自律エージェントは完結しない。 開発者は、LLMの推論能力だけでなく、外部ツールと連携するこの実行制御レイヤーをどう設計するかが、実用的なAIエージェント構築の分かれ目となることを理解する必要がある。"
-      },
-      "en": {
-        "title": "Exploring MCP Server Integration and the Role of 'Agent Harness' as the Execution Engine for Translating LLM Outputs into Real Actions",
-        "summary": "This post explores the mechanics of MCP servers and defines the 'Agent Harness,' a critical framework positioned outside the Large Language Model to bridge model outputs with real-world execution. The author emphasizes that while an LLM serves as a powerful reasoning engine, it cannot complete autonomous tasks without this harness layer to manage tool invocation and control flow. For builders creating AI agents, the insight is clear: LLM reasoning capabilities are insufficient on their own. Success depends on architecting a robust execution layer that reliably translates abstract model intent into concrete system operations. Understanding this distinction between reasoning and execution control is the defining factor in transitioning from simple prototypes to functional, reliable AI agents for end-users."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-29T20:17:12.938Z"
   },
   {
     "id": "art-1795983426505-hrkbf",
