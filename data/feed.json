@@ -1,5 +1,113 @@
 [
   {
+    "id": "art-1796163497944-jvly8",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/genda_jp/articles/070f2a56262518",
+    "published_at": "2026-12-01T15:01:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--GJ8dlqJs--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%25E3%2581%25AE%25E8%25A8%2588%25E7%2594%25BB%25E3%2581%25A8Codex%25E3%2581%25AE%25E5%25AE%259F%25E8%25A3%2585%25E3%2582%2592%25E3%2581%25A4%25E3%2581%25AA%25E3%2581%2590%25E5%25BC%2595%25E3%2581%258D%25E7%25B6%2599%25E3%2581%258E%25E6%2596%2587%25EF%25BC%259AAI%25E9%2596%2593%25E3%2581%25AE%25E5%25BC%2595%25E3%2581%258D%25E7%25B6%2599%25E3%2581%258E%25E3%2581%25A7%25E6%258E%25A8%25E6%25B8%25AC%25E3%2581%258C%25E4%25BA%258B%25E5%25AE%259F%25E3%2581%25AB%25E3%2581%2599%25E3%2582%258A%25E6%259B%25BF%25E3%2582%258F%25E3%2582%258B%25E3%2581%25AE%25E3%2582%2592%25E9%2598%25B2%25E3%2581%2590%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:ikenyal%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNiM2M1MjhkNjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:GENDA%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I5MzI2NGQ4NzcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claudeの計画を他AIへ正確に引き継ぐ「ブリッジプロンプト」術：仮説の事実化を防ぎ、実装ミスを減らすための指示書作成メソッド",
+    "summary_ja": "複数のAIツールを組み合わせる際、Claudeで策定した計画を別の実装AIに渡すと、仮説が事実と誤認され、作業のやり直しが発生する課題がある。 これを防ぐため、会話履歴を丸投げするのではなく、論理構成と前提条件を明記した「引き継ぎ用ドキュメント」をClaudeに作成させる手法が有効だ。 実装先のモデル特性に合わせて文脈を調整することで、AI間の連携精度を最大化し、開発効率を向上させることができる。",
+    "translations": {
+      "ja": {
+        "title": "Claudeの計画を他AIへ正確に引き継ぐ「ブリッジプロンプト」術：仮説の事実化を防ぎ、実装ミスを減らすための指示書作成メソッド",
+        "summary": "複数のAIツールを組み合わせる際、Claudeで策定した計画を別の実装AIに渡すと、仮説が事実と誤認され、作業のやり直しが発生する課題がある。 これを防ぐため、会話履歴を丸投げするのではなく、論理構成と前提条件を明記した「引き継ぎ用ドキュメント」をClaudeに作成させる手法が有効だ。 実装先のモデル特性に合わせて文脈を調整することで、AI間の連携精度を最大化し、開発効率を向上させることができる。"
+      },
+      "en": {
+        "title": "Mastering the 'Bridge Prompt': How to hand off Claude-generated plans to implementation AIs without losing context or introducing hallucinations",
+        "summary": "When using multiple AI agents, passing a plan from Claude to an implementation model often fails because the receiving AI confuses unverified hypotheses for established facts. Instead of dumping raw chat logs, the solution is to prompt Claude to generate a structured 'handoff document' that explicitly isolates requirements, logic, and proven facts. By tailoring this documentation to the specific reasoning strengths of the recipient model, you effectively neutralize hallucination risks during context switching. This methodical approach ensures that architectural intent survives the transition, preventing costly loops where the second AI re-investigates already solved problems or guesses at constraints. For developers building multi-agent workflows, formalizing these handoff prompts is the critical bridge to maintaining technical consistency across different models."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-01T22:18:17.944Z"
+  },
+  {
+    "id": "art-1796163487196-9vgav",
+    "source_id": "source-simonwillison",
+    "source_name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/2026/Dec/1/ty/",
+    "published_at": "2026-12-01T21:53:09.000Z",
+    "og_image_url": null,
+    "title_ja": "Astralの高速Python型チェッカー「ty」がv1.0に到達、OpenAIの本番環境で標準採用され、静的解析の実行速度が24倍に向上",
+    "summary_ja": "Astralが開発する高速Python型チェッカー「ty」がバージョン1.0に到達し、本番利用が推奨される段階となった。 OpenAIでは既に数百万行規模のコードベースで標準採用されており、移行により中央値で24倍の高速化とピークメモリ使用量の73%削減を実現している。 Djangoのサポートも組み込まれており、大規模プロジェクトにおける開発効率とCIパイプラインの高速化を求めるチームにとって、最優先で検討すべきツールとなった。",
+    "translations": {
+      "ja": {
+        "title": "Astralの高速Python型チェッカー「ty」がv1.0に到達、OpenAIの本番環境で標準採用され、静的解析の実行速度が24倍に向上",
+        "summary": "Astralが開発する高速Python型チェッカー「ty」がバージョン1.0に到達し、本番利用が推奨される段階となった。 OpenAIでは既に数百万行規模のコードベースで標準採用されており、移行により中央値で24倍の高速化とピークメモリ使用量の73%削減を実現している。 Djangoのサポートも組み込まれており、大規模プロジェクトにおける開発効率とCIパイプラインの高速化を求めるチームにとって、最優先で検討すべきツールとなった。"
+      },
+      "en": {
+        "title": "Astral ships ty 1.0, the blazing-fast Python type checker already powering OpenAI with 24x faster performance gains",
+        "summary": "Astral has officially released version 1.0 of 'ty,' their high-performance Python type checker, now recommended for production environments. Having already been deployed as the default tool for OpenAI’s massive codebases, the migration delivered a 24x median speedup and a 73% reduction in peak memory usage compared to previous solutions. The tool now features built-in support for Django, provided the django-types package is configured. For developers managing million-line codebases, ty represents a critical shift toward near-instantaneous CI loops. The takeaway is clear: if your Python type checking pipeline is becoming a bottleneck in your deployment process, integrating this specialized tool can drastically reduce both resource overhead and developer wait times at scale."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-01T22:18:07.196Z"
+  },
+  {
+    "id": "art-1796163420694-tdhso",
+    "source_id": "source-firecrawl",
+    "source_name": "Firecrawl Releases / Blog",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.890",
+    "published_at": "2026-12-01T22:12:36.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+    "title_ja": "Firecrawl v2.11.890公開、LLM向けデータ抽出APIをアップデートしサイトクロール精度とイメージ変換の信頼性を大幅強化",
+    "summary_ja": "Firecrawlは最新アップデートとなるv2.11.890を公開し、WebサイトのスクレイピングおよびLLM学習用データ抽出機能を強化した。 今回の更新では、API経由での画像処理パイプラインの安定性が向上し、複雑な動的サイトに対するクロール成功率とレンダリング精度が改善されている。",
+    "translations": {
+      "ja": {
+        "title": "Firecrawl v2.11.890公開、LLM向けデータ抽出APIをアップデートしサイトクロール精度とイメージ変換の信頼性を大幅強化",
+        "summary": "Firecrawlは最新アップデートとなるv2.11.890を公開し、WebサイトのスクレイピングおよびLLM学習用データ抽出機能を強化した。 今回の更新では、API経由での画像処理パイプラインの安定性が向上し、複雑な動的サイトに対するクロール成功率とレンダリング精度が改善されている。"
+      },
+      "en": {
+        "title": "Firecrawl v2.11.890 rolls out API image processing improvements, sharpening web scraping reliability and LLM data extraction capabilities",
+        "summary": "Firecrawl has released v2.11.890, introducing significant refinements to its API image processing and core data extraction stack. This update focuses on stabilizing the pipeline for converting complex web content into structured formats suitable for LLM training and RAG ingestion. By enhancing the underlying scraping engine, developers can expect higher success rates when navigating dynamic sites, resulting in cleaner, more accurate outputs for AI agents. For engineers building data-heavy AI applications, this release signals a continued commitment to minimizing the friction often found in document parsing. Ensuring reliable, low-latency access to web content remains the primary bottleneck for scaling LLM agents, and these infrastructure improvements provide a much-needed increase in operational robustness for production-grade crawl pipelines."
+      }
+    },
+    "tool_tags": [
+      "Firecrawl"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-01T22:17:00.694Z"
+  },
+  {
+    "id": "art-1796163413921-zatwx",
+    "source_id": "source-vercel",
+    "source_name": "Vercel / v0 Blog",
+    "url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+    "published_at": "2026-12-01T19:24:00.000Z",
+    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/57AVAJw7VTv69hSoBXjo6o/67caa430c12f8eea03ff9f9ea90a6e7c/image__81_.png",
+    "title_ja": "Vercel、ドメイン管理画面を刷新—設定ガイドとトラフィック統計（リクエスト・エラー率・遅延）の可視化機能を統合",
+    "summary_ja": "Vercelはダッシュボードのドメイン管理画面を刷新し、ドメイン設定をステップバイステップで誘導するガイド機能を追加した。 設定完了後は、直近12時間の「リクエスト数」「エラー率」「レイテンシ」をグラフで確認できるオーバービューページへ移行し、DNSレコードや証明書もタブごとに整理される。 インフラ管理のオーバーヘッドを削減し、本番環境のドメイン健全性を即座に把握できるようになったため、開発者はデプロイ後の監視と設定の切り分けをより迅速に行えるようになる。",
+    "translations": {
+      "ja": {
+        "title": "Vercel、ドメイン管理画面を刷新—設定ガイドとトラフィック統計（リクエスト・エラー率・遅延）の可視化機能を統合",
+        "summary": "Vercelはダッシュボードのドメイン管理画面を刷新し、ドメイン設定をステップバイステップで誘導するガイド機能を追加した。 設定完了後は、直近12時間の「リクエスト数」「エラー率」「レイテンシ」をグラフで確認できるオーバービューページへ移行し、DNSレコードや証明書もタブごとに整理される。 インフラ管理のオーバーヘッドを削減し、本番環境のドメイン健全性を即座に把握できるようになったため、開発者はデプロイ後の監視と設定の切り分けをより迅速に行えるようになる。"
+      },
+      "en": {
+        "title": "Vercel launches revamped domain overview page with guided setup and built-in observability for traffic metrics",
+        "summary": "Vercel has overhauled its domain management interface, introducing a guided setup flow that simplifies linking domains to projects or configuring Vercel DNS. Once a domain is active, the new overview page provides immediate observability by graphing request volume, error rates, and latency for the last 12 hours, while organizing DNS records and certificates into distinct, accessible tabs. By centralizing deployment status, configuration controls, and real-time health metrics in one view, Vercel reduces the operational friction involved in managing production infrastructure. For builders, this update means you can identify potential configuration issues or performance regressions faster without needing to jump between settings pages or rely solely on external monitoring tools for basic domain traffic insights."
+      }
+    },
+    "tool_tags": [
+      "Vercel"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-01T22:16:53.921Z"
+  },
+  {
     "id": "art-1796162677045-cgqwi",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -14436,33 +14544,6 @@
     "created_at": "2026-11-29T23:02:03.588Z"
   },
   {
-    "id": "art-1795992439199-83uzf",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/cityth/articles/2026-11-agent-trunk-product-intro",
-    "published_at": "2026-11-29T16:49:19.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--WdP7B7xK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25B7%25B1%25E5%25A4%259C%25E3%2581%25AE%25E3%2582%25B5%25E3%2583%2596%25E3%2582%25B9%25E3%2582%25AF%25E6%259B%25B4%25E6%2594%25B9%25E3%2581%25A7%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E4%25BE%259D%25E5%25AD%2598%25E3%2581%25AB%25E7%25B5%25B6%25E6%259C%259B%25E3%2581%2597%25E3%2580%258110%25E7%25A4%25BE%25E3%2581%25AEAI%25E3%2582%2592%25E6%259D%259F%25E3%2581%25AD%25E3%2582%258B%25E8%25BE%25B2%25E5%259C%2592%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2580%258Eagent-trunk%25E3%2580%258F%25E3%2582%25921%25E9%2580%25B1%25E9%2596%2593%25E3%2581%25A7%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:TY%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkl4aXcxVVNmemdQNURwUmM3cTR6QU9YMWNLMFRzeVh1VlotZTlZanlCR3BCUkVyX0s9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "深夜のサブスク更改でツール依存に絶望し、10社のAIを束ねるハーネス『agent-trunk』を1週間で開発したエンジニアの記録",
-    "summary_ja": "サブスク更改のトラブルで特定IDEへの依存が限界に達したエンジニアが、主要10社のAIモデルを共通インターフェースで統合的に扱えるツール『agent-trunk』を1週間で開発した。 各社のAPI仕様やプロンプトを個別に管理する手間を省き、モデル切り替えを容易にするこのハーネスは、特定ベンダーへのロックインを回避する実用的な解決策となる。",
-    "translations": {
-      "ja": {
-        "title": "深夜のサブスク更改でツール依存に絶望し、10社のAIを束ねるハーネス『agent-trunk』を1週間で開発したエンジニアの記録",
-        "summary": "サブスク更改のトラブルで特定IDEへの依存が限界に達したエンジニアが、主要10社のAIモデルを共通インターフェースで統合的に扱えるツール『agent-trunk』を1週間で開発した。 各社のAPI仕様やプロンプトを個別に管理する手間を省き、モデル切り替えを容易にするこのハーネスは、特定ベンダーへのロックインを回避する実用的な解決策となる。"
-      },
-      "en": {
-        "title": "Developer overcomes subscription fatigue by building 'agent-trunk', a universal harness to unify 10 major AI models in one week",
-        "summary": "Frustrated by a subscription renewal nightmare that left his IDE tethered to limited model choices, a developer built 'agent-trunk' in just seven days to unify ten major AI services under a single interface. The tool eliminates the overhead of managing individual API specs and prompt structures, allowing developers to switch between frontier models seamlessly without vendor lock-in. By centralizing request handling into a single, modular harness, the author demonstrates how individual builders can maintain agility despite the rapidly fragmenting AI ecosystem. The core takeaway is that instead of manually adapting codebases for every new model release, engineers should prioritize building lightweight, model-agnostic layers that treat AI providers as pluggable, replaceable components in their workflow."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-11-29T22:47:19.199Z"
-  },
-  {
     "id": "art-1795992422879-10xoy",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -14513,32 +14594,6 @@
       "ビジネス"
     ],
     "created_at": "2026-11-29T22:46:55.520Z"
-  },
-  {
-    "id": "art-1795991515990-zmjub",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/kaminariume/articles/checklist-for-agent-written-procedures",
-    "published_at": "2026-11-29T14:42:25.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--aePStcBJ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%258C%25E8%25A9%25A6%25E3%2581%259B%25E3%2581%259A%25E3%2581%25AB%25E6%259B%25B8%25E3%2581%2584%25E3%2581%259F%25E6%2589%258B%25E9%25A0%2586%25E6%259B%25B8%25E3%2581%25AE%25E8%25AA%25A4%25E3%2582%258A%25E3%2582%2592%25E3%2580%2581%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25AF%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AB%25E3%2581%259F%25E3%2582%2581%25E3%2581%25A6%25E3%2581%2584%25E3%2581%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kaminariume%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXVVclJlSGpxdG84REIzTndQTlBOOVI0OXRXaGxMTC1ibkR1MTJTb3JFME5aQzNRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIエージェントの指示ミスを「チェックリスト」で防ぐ：Claude Code開発におけるエラー再発防止と権限分離の運用術",
-    "summary_ja": "AIエージェント（Claude Code）が未検証のまま生成した手順書の誤りを、開発者が「チェックリスト」として蓄積・活用する運用フローを解説する。 ホスト側には強い権限を与えず、エージェントをコンテナ内に隔離しつつ、テストはホスト側のスクリプトが隔離環境で実行するという構成が重要だ。 AIの指示に直接手を加えるのではなく、フィードバックループを通じてAI自体に修正させることで、自動化環境の信頼性を継続的に向上させる手法を提案する。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントの指示ミスを「チェックリスト」で防ぐ：Claude Code開発におけるエラー再発防止と権限分離の運用術",
-        "summary": "AIエージェント（Claude Code）が未検証のまま生成した手順書の誤りを、開発者が「チェックリスト」として蓄積・活用する運用フローを解説する。 ホスト側には強い権限を与えず、エージェントをコンテナ内に隔離しつつ、テストはホスト側のスクリプトが隔離環境で実行するという構成が重要だ。 AIの指示に直接手を加えるのではなく、フィードバックループを通じてAI自体に修正させることで、自動化環境の信頼性を継続的に向上させる手法を提案する。"
-      },
-      "en": {
-        "title": "Preventing AI Agent Instruction Failures: Using Checklists to Catch Errors in Claude Code Workflows",
-        "summary": "This article explores how developers can mitigate instruction errors generated by AI agents like Claude Code by creating a dedicated checklist system based on recurring failures. The architecture relies on strict security boundaries: running the agent inside an isolated container while offloading actual test execution to pre-defined host scripts. Rather than manually patching the AI’s output, the author demonstrates how to guide the agent to correct itself through this feedback loop. For builders integrating AI agents into local dev environments, the key takeaway is that treating generated instructions as living documentation—validated via consistent check-lists—is essential for preventing repeated errors in automated workflows without granting the agent excessive host-level permissions."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-29T22:31:55.990Z"
   },
   {
     "id": "art-1795990605285-0mp11",
@@ -30018,34 +30073,6 @@
       "開発"
     ],
     "created_at": "2026-11-20T01:46:57.649Z"
-  },
-  {
-    "id": "art-1795138306951-z82iv",
-    "source_id": "source-firecrawl",
-    "source_name": "Firecrawl Releases / Blog",
-    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.804",
-    "published_at": "2026-11-20T01:28:10.000Z",
-    "og_image_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
-    "title_ja": "Firecrawl、最新アップデートv2.11.804をリリース——APIイメージの最適化とスクレイピング環境の安定性が向上",
-    "summary_ja": "Firecrawlは最新アップデートv2.11.804を公開し、APIイメージに関連する機能強化と安定性の向上を実施した。 大規模なWebデータ収集基盤として、クローラビリティの改善やリクエスト処理の最適化が進められている。 LLMのコンテキスト生成やWebスクレイピングのパイプラインを構築する開発者にとって、このマイナーアップデートは基盤の信頼性を高め、データ取得時の予期せぬエラーを低減させる重要な改善となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "Firecrawl、最新アップデートv2.11.804をリリース——APIイメージの最適化とスクレイピング環境の安定性が向上",
-        "summary": "Firecrawlは最新アップデートv2.11.804を公開し、APIイメージに関連する機能強化と安定性の向上を実施した。 大規模なWebデータ収集基盤として、クローラビリティの改善やリクエスト処理の最適化が進められている。 LLMのコンテキスト生成やWebスクレイピングのパイプラインを構築する開発者にとって、このマイナーアップデートは基盤の信頼性を高め、データ取得時の予期せぬエラーを低減させる重要な改善となるだろう。"
-      },
-      "en": {
-        "title": "Firecrawl updates to v2.11.804, improving API image handling and overall stability for heavy scraping pipelines",
-        "summary": "Firecrawl has officially deployed version v2.11.804, focusing primarily on refining its API image components and overall system stability. As the platform continues to serve as a critical infrastructure layer for large-scale web data extraction, this release pushes optimizations to improve crawling reliability and request handling efficiency. For developers building LLM context pipelines or automated web scraping workflows, this minor update is a meaningful step toward reducing runtime errors and ensuring consistent data ingestion. By streamlining the underlying image management, Firecrawl helps engineering teams maintain more robust data collection environments, ultimately preventing the performance bottlenecks often associated with volatile, large-scale web extraction tasks in high-frequency production applications."
-      }
-    },
-    "tool_tags": [
-      "Firecrawl"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-20T01:31:46.951Z"
   },
   {
     "id": "art-1795136504415-cdo2k",
@@ -51057,33 +51084,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-11-04T19:17:01.320Z"
-  },
-  {
-    "id": "art-1793819011179-r5k8h",
-    "source_id": "source-simonwillison",
-    "source_name": "Simon Willison's Weblog",
-    "url": "https://simonwillison.net/2026/Nov/4/datasette-llm/",
-    "published_at": "2026-11-04T15:26:02.000Z",
-    "og_image_url": null,
-    "title_ja": "Datasette LLMプラグイン「0.1a10」公開、設定外のモデルが利用可能になるバグを修正しエージェント構築の安全性を向上",
-    "summary_ja": "Datasette向けLLM統合プラグインの最新版「0.1a10」がリリースされた。 本アップデートでは、エージェント環境「agent.datasette.io」で発生していた、設定ファイルで制限したはずのLLMモデルが選択可能になってしまうという権限管理上のバグが修正された。 マルチモデル環境でエージェントを構築する際は、利用可能なモデルを明示的にホワイトリスト化し、設定と実際の利用可能範囲を厳密に同期させる設計が重要となる。",
-    "translations": {
-      "ja": {
-        "title": "Datasette LLMプラグイン「0.1a10」公開、設定外のモデルが利用可能になるバグを修正しエージェント構築の安全性を向上",
-        "summary": "Datasette向けLLM統合プラグインの最新版「0.1a10」がリリースされた。 本アップデートでは、エージェント環境「agent.datasette.io」で発生していた、設定ファイルで制限したはずのLLMモデルが選択可能になってしまうという権限管理上のバグが修正された。 マルチモデル環境でエージェントを構築する際は、利用可能なモデルを明示的にホワイトリスト化し、設定と実際の利用可能範囲を厳密に同期させる設計が重要となる。"
-      },
-      "en": {
-        "title": "Datasette LLM plugin 0.1a10 released, patching a critical configuration bug that exposed restricted models to agents",
-        "summary": "Simon Willison has released version 0.1a10 of his Datasette LLM plugin, addressing a significant configuration vulnerability found on the agent.datasette.io demo instance. Previously, the plugin failed to properly restrict the available LLM models to the specific subset defined in the configuration, potentially allowing unauthorized model access. This patch enforces strict isolation between defined model configurations and agent execution environments, preventing unintentional model availability. For developers building agent-based interfaces on top of Datasette, this update serves as a critical reminder to audit model access policies regularly. When managing multiple LLM endpoints, always verify that your application layer explicitly filters available models against your whitelist, rather than assuming backend defaults will safely constrain your agent’s capabilities during runtime."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-04T19:03:31.179Z"
   },
   {
     "id": "art-1793818009099-urozn",
