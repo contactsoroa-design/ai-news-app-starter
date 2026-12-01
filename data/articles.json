@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796104021417-yeeui",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://arxiv.org/abs/2611.35740",
+    "published_at": "2026-11-30T13:21:57.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "AIのコモディティ化を加速させる「ZSTD KB」：トークン課金モデルを覆すデータ圧縮ベースの新しい計算リソース管理手法",
+    "summary_ja": "arXivで公開された研究は、AIのコスト構造をトークンベースからデータ圧縮効率ベースへと転換させる「ZSTD KB」の可能性を論じている。 従来のトークン単位の課金ではなく、Zstandardによる圧縮済みデータサイズで計算量を測定することで、AIモデルの推論コストを「コモディティ（商品）」として市場取引可能にする設計思想だ。 開発者はこのアプローチにより、特定のモデルに依存しない汎用的なコンピューティング単価の最適化が可能となる。",
+    "translations": {
+      "ja": {
+        "title": "AIのコモディティ化を加速させる「ZSTD KB」：トークン課金モデルを覆すデータ圧縮ベースの新しい計算リソース管理手法",
+        "summary": "arXivで公開された研究は、AIのコスト構造をトークンベースからデータ圧縮効率ベースへと転換させる「ZSTD KB」の可能性を論じている。 従来のトークン単位の課金ではなく、Zstandardによる圧縮済みデータサイズで計算量を測定することで、AIモデルの推論コストを「コモディティ（商品）」として市場取引可能にする設計思想だ。 開発者はこのアプローチにより、特定のモデルに依存しない汎用的なコンピューティング単価の最適化が可能となる。"
+      },
+      "en": {
+        "title": "Replacing tokens with ZSTD KB: A new compression-based framework to turn AI compute into a tradeable market commodity",
+        "summary": "A new research paper proposes shifting the AI cost paradigm from opaque token-based pricing to a measurable standard based on Zstandard (ZSTD) compressed knowledge bases (KB). By framing inference costs in terms of raw data compression efficiency rather than proprietary token counts, this approach effectively treats AI compute as a fungible commodity. This shift aims to standardize how developers pay for model capabilities, stripping away the vendor lock-in inherent in proprietary token metrics. For builders, this suggests a future where backend costs are optimized by data density rather than prompt engineering hacks, potentially allowing businesses to switch between model providers with standardized pricing metrics that reflect actual processing difficulty and real compute requirements."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "コスト・API料金",
+      "研究",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-01T05:47:01.417Z"
+  },
+  {
+    "id": "art-1796104015492-b0rpv",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/sukoshift/articles/spare-raspi-claude-voice-butler",
+    "published_at": "2026-12-01T02:03:52.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--dFiyeFDQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25AE%25B6%25E3%2581%25AB%25E3%2581%25AD%25E3%2582%2580%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E3%2583%25A9%25E3%2582%25BA%25E3%2583%2591%25E3%2582%25A4%25E3%2582%2592Claude%25E3%2581%25A8%25E3%2581%25A4%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25A7%25E5%25A3%25B0%25E3%2581%25A7%25E8%25BF%2594%25E4%25BA%258B%25E3%2581%2599%25E3%2582%258B%25E5%259F%25B7%25E4%25BA%258B%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:SUKOSHIFT%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTGNDTnhHUFFRRkdEZ0RIeS0ySjMwRkZTVVhuV3NFRkItNVNET18wakZwekw3TTFoST1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "自宅のRaspberry PiをClaudeと連携し、音声会話で応答する「執事AI」を自作して分かった、遅延と処理負荷の意外な真犯人",
+    "summary_ja": "自宅で眠っていたRaspberry Piを活用し、Claudeと連携して音声で対話する執事AI「すこ執事」のプロトタイプを開発した。 音声入力からClaudeの推論、音声合成による出力という1往復のパイプラインを実装する過程で、処理速度を低下させるボトルネックが判明した。 結論として、遅延の主因はRaspberry Pi自体のハードウェア性能ではなく、Claude Codeの呼び出し回数や実行プロセス周りの設計にあることが分かった。",
+    "translations": {
+      "ja": {
+        "title": "自宅のRaspberry PiをClaudeと連携し、音声会話で応答する「執事AI」を自作して分かった、遅延と処理負荷の意外な真犯人",
+        "summary": "自宅で眠っていたRaspberry Piを活用し、Claudeと連携して音声で対話する執事AI「すこ執事」のプロトタイプを開発した。 音声入力からClaudeの推論、音声合成による出力という1往復のパイプラインを実装する過程で、処理速度を低下させるボトルネックが判明した。 結論として、遅延の主因はRaspberry Pi自体のハードウェア性能ではなく、Claude Codeの呼び出し回数や実行プロセス周りの設計にあることが分かった。"
+      },
+      "en": {
+        "title": "Building a DIY Butler AI with Raspberry Pi and Claude: Solving Latency Bottlenecks Beyond Hardware Limitations",
+        "summary": "An engineer transformed a spare Raspberry Pi into an interactive \"butler\" AI named Suko, capable of responding to voice commands via Claude. While implementing a pipeline involving audio input, LLM inference, and text-to-speech output, the project encountered significant performance hurdles that hindered responsiveness. Surprisingly, the investigation revealed that these latency issues were not stemming from the Raspberry Pi’s hardware constraints, but rather from inefficient handling of the Claude Code invocation process. This experience serves as a critical lesson for solo developers building edge-device AI agents: when encountering slow response times, prioritize debugging the API invocation flow and process architecture before blaming the hardware, as optimizing the orchestration layer is often the real key to achieving a snappy conversational experience."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-01T05:46:55.492Z"
+  },
+  {
+    "id": "art-1796104009044-u183x",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/lemonIN/items/b31babb6e3183b79069a",
+    "published_at": "2026-12-01T04:49:19.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY5ODE0MzIlMkY0YmJmOGQ3ZDJiNzViM2EwY2IzOGIwOTc0Y2RkYzVhOTg5ZDdhZGRlJTJGeF9sYXJnZS5wbmclM0YxNzM2NTM2ODM3P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iYzM5NGIwM2I5ZTMyYjBlNjg1NTg0ZjJmN2U3OGI0Mw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D212190576611108f9d0cb54859c87ab6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JThGJUJFJUU1JUFFJTlGJUUzJTgyJTkyJUU2JTg5JTkzJUUzJTgxJUE2JUVGJUJDJTgxJUU1JUE2JTg0JUU2JTgzJUIzJUUzJTgzJTk2JUUzJTgzJUFDJUUzJTgyJUE0JUUzJTgyJUFGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZTg2OTlkZjEwNGI4OTczYWY3NjhhNDc1MTRmZjU4ZjU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBsZW1vbklOJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9OTMwMjZmMDQ0MDlhZGI1YTBhMDM2YzQ2NjRhNDM2YmQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=b0838bfa18bf4c015ae4125663e800ea",
+    "title_ja": "集中力欠如を逆手に取るタイピングゲーム「現実を打て！妄想ブレイク」―妄想を文字入力で破壊し仕事や勉強への回帰を促す仕組みとは",
+    "summary_ja": "「現実を打て！ 妄想ブレイク」は、会議や授業中に頭をよぎる「妄想」をタイピングで打ち消すことで、強制的に集中力を取り戻すPC向けゲームだ。 プレイヤーは脳内に浮かんだ突飛な妄想を制限時間内に正確に入力して「破壊」し、再び目の前の作業に意識を向ける。 単なるタイピング練習ではなく、生産性低下という課題をゲーム化によって解決する、メンタル管理とゲーミフィケーションを組み合わせた独創的な個人開発プロジェクトである。",
+    "translations": {
+      "ja": {
+        "title": "集中力欠如を逆手に取るタイピングゲーム「現実を打て！妄想ブレイク」―妄想を文字入力で破壊し仕事や勉強への回帰を促す仕組みとは",
+        "summary": "「現実を打て！ 妄想ブレイク」は、会議や授業中に頭をよぎる「妄想」をタイピングで打ち消すことで、強制的に集中力を取り戻すPC向けゲームだ。 プレイヤーは脳内に浮かんだ突飛な妄想を制限時間内に正確に入力して「破壊」し、再び目の前の作業に意識を向ける。 単なるタイピング練習ではなく、生産性低下という課題をゲーム化によって解決する、メンタル管理とゲーミフィケーションを組み合わせた独創的な個人開発プロジェクトである。"
+      },
+      "en": {
+        "title": "Typing game 'Smash Reality! Delusion Break' turns attention spans into a high-stakes destruction game to boost productivity",
+        "summary": "Smash Reality! Delusion Break is a novel PC typing game designed to help users combat distraction by physically 'destroying' intrusive thoughts. When players find themselves daydreaming during meetings or study sessions, they must type out their specific delusions within a time limit to erase them and refocus on the task at hand. Beyond typical typing speed training, the project gamifies cognitive behavioral strategies to address chronic procrastination. It serves as a compelling case study for solo developers on how to turn soft-skill challenges like mental focus and productivity management into engaging, loop-based gaming experiences that add genuine value to the user's daily workflow while maintaining a playful, lighthearted tone throughout the application's design."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-01T05:46:49.044Z"
+  },
+  {
+    "id": "art-1796104002831-4amrn",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/shelllong/n/nfa99ef843fbd",
+    "published_at": "2026-12-01T05:22:49.000Z",
+    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/ce62ddfc9526b80a3b071c383030da12ee3eff43.png",
+    "title_ja": "AIにコードを書かせて構築したゲームを「1回で終わらせない」ための機能実装戦略と2日目から3日目の開発記録",
+    "summary_ja": "AIにゲーム開発を依頼する際、単発プレイで終わらず継続率を高めるための仕組みづくりが重要だ。 本稿では、ゲームの周回要素や報酬設計をAIに対してどう具体的に指示し、2日目から3日目の開発プロセスでどのような実装改善を行ったかの試行錯誤を詳細に記録する。 AIのアウトプットを単なるコードとして見るのではなく、UXを向上させるための指示出しの具体性と、機能の積み上げが、プロトタイプを製品に変える重要な鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "AIにコードを書かせて構築したゲームを「1回で終わらせない」ための機能実装戦略と2日目から3日目の開発記録",
+        "summary": "AIにゲーム開発を依頼する際、単発プレイで終わらず継続率を高めるための仕組みづくりが重要だ。 本稿では、ゲームの周回要素や報酬設計をAIに対してどう具体的に指示し、2日目から3日目の開発プロセスでどのような実装改善を行ったかの試行錯誤を詳細に記録する。 AIのアウトプットを単なるコードとして見るのではなく、UXを向上させるための指示出しの具体性と、機能の積み上げが、プロトタイプを製品に変える重要な鍵となる。"
+      },
+      "en": {
+        "title": "Strategies for Building Repeatable Gameplay Loops in AI-Generated Games: Development Insights from Days Two and Three of Production",
+        "summary": "When building games using AI assistance, the primary challenge is moving beyond a disposable prototype toward a loop that encourages player retention. This development log tracks the specific progress made during the second and third days of production, detailing how the developer instructed AI agents to iterate on core game mechanics and reward systems. Instead of simply generating code, the builder focused on defining clear UX goals to ensure players want to return. The takeaway is that achieving long-term engagement requires treating AI prompts as a form of product design rather than just syntax generation. For solo developers, the incremental improvement of systems during these early build stages is what separates a gimmick from a playable game."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-01T05:46:42.831Z"
+  },
+  {
     "id": "art-1796103119666-18zbf",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -10244,32 +10349,6 @@
     "created_at": "2026-11-30T01:02:26.343Z"
   },
   {
-    "id": "art-1796000538680-pk39j",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
-    "published_at": "2026-11-29T22:36:41.000Z",
-    "og_image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/03/07/ryejPUSz7u/ryejPUSz7u_0_27_1000_563_0_large.jpg",
-    "title_ja": "マイクロソフトが警告：AIを活用した「攻撃ファクトリー」の台頭で脆弱性が9倍に急増、セキュリティ対策の再定義を迫る現状",
-    "summary_ja": "マイクロソフトは、悪意ある攻撃者がAIを悪用してサイバー攻撃を量産する「攻撃ファクトリー」の台頭を警告し、AIに関連する脆弱性が前年比で9倍に急増している現状を報告した。 AIは攻撃の自動化や巧妙化を劇的に加速させており、従来の防御手法は通用しなくなっている。 開発者は、AIサービスの構築において入力バリデーションやモデルのガードレール実装など、最初から「防御を前提とした設計」への転換が不可欠だ。",
-    "translations": {
-      "ja": {
-        "title": "マイクロソフトが警告：AIを活用した「攻撃ファクトリー」の台頭で脆弱性が9倍に急増、セキュリティ対策の再定義を迫る現状",
-        "summary": "マイクロソフトは、悪意ある攻撃者がAIを悪用してサイバー攻撃を量産する「攻撃ファクトリー」の台頭を警告し、AIに関連する脆弱性が前年比で9倍に急増している現状を報告した。 AIは攻撃の自動化や巧妙化を劇的に加速させており、従来の防御手法は通用しなくなっている。 開発者は、AIサービスの構築において入力バリデーションやモデルのガードレール実装など、最初から「防御を前提とした設計」への転換が不可欠だ。"
-      },
-      "en": {
-        "title": "Microsoft issues warning as AI-powered attack factories drive 9x surge in critical software vulnerabilities",
-        "summary": "Microsoft is warning of a massive shift in the threat landscape as malicious actors establish \"attack factories,\" using generative AI to automate and scale sophisticated cyberattacks, resulting in a 9x surge in reported software vulnerabilities. This evolution means that AI is dramatically lowering the barrier to entry for generating polymorphic code and complex phishing schemes, rendering many legacy security controls obsolete. For software builders, this necessitates a fundamental pivot toward \"security by design,\" prioritizing robust input sanitization, model guardrails, and proactive threat modeling. Relying on perimeter defenses is no longer sufficient when attackers possess the ability to rapidly iterate on exploits using automated AI pipelines. Secure development must now happen at the model architecture layer."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-30T01:02:18.680Z"
-  },
-  {
     "id": "art-1796000528249-qmc5l",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -10294,33 +10373,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-11-30T01:02:08.250Z"
-  },
-  {
-    "id": "art-1795999625305-7080u",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
-    "published_at": "2026-11-30T00:11:34.000Z",
-    "og_image_url": "https://www.tbray.org/ongoing/misc/podcast-default.jpg",
-    "title_ja": "元AWSのTim Brayが考察する「AIは倫理的になり得るか？」─大規模モデルの学習データと制御不能な挙動への深い洞察",
-    "summary_ja": "元AWSの著名エンジニアであるTim Brayが、AIモデルに倫理を組み込むことの難しさを技術的・哲学的視点から論じている。 彼は大規模言語モデルが生成する確率的出力と、開発者が意図する「倫理的な枠組み」の間には根本的な構造的ギャップがあると指摘する。 AIを単なるツールとしてではなく、予測不可能な推論エンジンとして扱う現状の限界を理解し、ガバナンスと技術的制約をいかに設計すべきかを問い直す必読の考察だ。",
-    "translations": {
-      "ja": {
-        "title": "元AWSのTim Brayが考察する「AIは倫理的になり得るか？」─大規模モデルの学習データと制御不能な挙動への深い洞察",
-        "summary": "元AWSの著名エンジニアであるTim Brayが、AIモデルに倫理を組み込むことの難しさを技術的・哲学的視点から論じている。 彼は大規模言語モデルが生成する確率的出力と、開発者が意図する「倫理的な枠組み」の間には根本的な構造的ギャップがあると指摘する。 AIを単なるツールとしてではなく、予測不可能な推論エンジンとして扱う現状の限界を理解し、ガバナンスと技術的制約をいかに設計すべきかを問い直す必読の考察だ。"
-      },
-      "en": {
-        "title": "Tim Bray examines the structural impossibility of enforcing true ethics in AI models: A deep dive into output control",
-        "summary": "Former AWS engineer and industry veteran Tim Bray explores whether it is fundamentally possible to bake ethics into AI models, dissecting the disconnect between deterministic moral frameworks and probabilistic model outputs. Bray argues that the industry struggles because current LLMs are inference engines rather than rule-following agents, meaning “ethical” constraints are often mere patchworks applied on top of inherently unpredictable architectures. By analyzing the tension between model capabilities and control, he challenges developers to stop viewing AI as a programmable logic unit and start building for systemic uncertainty. For builders, the key takeaway is that ethical alignment isn't a feature you toggle on; it is a design constraint that requires continuous oversight rather than reliance on pre-trained safety guardrails."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-30T00:47:05.305Z"
   },
   {
     "id": "art-1795999609792-fdn3g",
@@ -12734,58 +12786,6 @@
       "画像生成"
     ],
     "created_at": "2026-11-28T18:02:55.747Z"
-  },
-  {
-    "id": "art-1795888052169-02cd2",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/takotaro/articles/3ef388b95e16b4",
-    "published_at": "2026-11-28T17:36:31.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--gPnOC0uA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AE%25E5%25AD%25A6%25E7%25BF%2592%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E3%2580%2581%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AEAI%25E3%2581%258B%25E3%2582%2589%25E8%25AA%25AD%25E3%2582%2581%25E3%2582%258B%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%2520%25E2%2580%2594%2520%25E6%2589%258B%25E5%2585%2583AI%25E6%258E%25A5%25E7%25B6%259A%25EF%25BC%2588MCP%25EF%25BC%2589%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%25A8%25E5%25AE%259F%25E8%25A3%2585%25E8%25A8%2598%25E9%258C%25B2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BF%25E3%2582%25B3%25E5%25A4%25AA%25E9%2583%258E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RmYjc5YTMxZDYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発アプリにMCPサーバーを実装し、ClaudeなどのパーソナルAIから学習状況を直接参照可能にする仕組みを構築",
-    "summary_ja": "個人開発の学習アプリにおいて、MCP（Model Context Protocol）を導入し、Claude等のパーソナルAIから学習データを読み込める機能を実装した。 アプリの設計思想を「人間が操作するUI」から「AIがデータを読み取るAPI」へと拡張し、苦手分野や復習候補をAIが自律的に把握できるようにした。 AIとの日常的な対話の中でサービスが機能する体験は、今後個人開発者がユーザーの生活に深く入り込むための新しいインターフェースのあり方を示している。",
-    "translations": {
-      "ja": {
-        "title": "個人開発アプリにMCPサーバーを実装し、ClaudeなどのパーソナルAIから学習状況を直接参照可能にする仕組みを構築",
-        "summary": "個人開発の学習アプリにおいて、MCP（Model Context Protocol）を導入し、Claude等のパーソナルAIから学習データを読み込める機能を実装した。 アプリの設計思想を「人間が操作するUI」から「AIがデータを読み取るAPI」へと拡張し、苦手分野や復習候補をAIが自律的に把握できるようにした。 AIとの日常的な対話の中でサービスが機能する体験は、今後個人開発者がユーザーの生活に深く入り込むための新しいインターフェースのあり方を示している。"
-      },
-      "en": {
-        "title": "Building an MCP server into a personal study app to enable direct data access by LLMs like Claude",
-        "summary": "A solo developer has implemented the Model Context Protocol (MCP) in their study application, enabling personal AI assistants like Claude to read user study data directly. By extending the app architecture beyond human-centered UI to serve as an API for local AI agents, the developer now allows the AI to autonomously identify weak subjects and suggest review topics based on current study progress. This shift fundamentally changes the service's primary audience from a human user to their personal AI assistant. For indie builders, this represents a major pivot in design philosophy, demonstrating how to make services deeply integrated into an AI-augmented lifestyle, effectively turning local apps into intelligent data sources for reasoning models."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-11-28T17:47:32.169Z"
-  },
-  {
-    "id": "art-1795886230718-j96et",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/yangworks/articles/89d866d593c36a",
-    "published_at": "2026-11-28T13:45:45.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--J4Qbv2eQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:1GB%25E8%25B6%2585%25E3%2581%25AE%25E6%259A%2597%25E5%258F%25B7%25E5%258C%2596%25E5%258B%2595%25E7%2594%25BB%25E3%2582%2592%25E4%25B8%2580%25E6%2599%2582%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E7%2584%25A1%25E3%2581%2597%25E3%2581%25A7%25E3%2582%25B7%25E3%2583%25BC%25E3%2582%25AF%25E5%2586%258D%25E7%2594%259F%25E3%2581%2599%25E3%2582%258B%25EF%25BC%2588Swift%25E3%2583%25BBCryptoKit%25E3%2583%25BBAVAssetResour...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yangworks%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NiODk0MGY5NGYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "iOSで1GB超の暗号化動画を一時ファイルなしでシーク再生するSwift実装：AVAssetResourceLoaderとCryptoKitの活用法",
-    "summary_ja": "iOSで動画保管庫アプリを開発する際、1GBを超える暗号化ファイルを一時保存せずに再生するのは至難の業だ。 復号後のファイルをディスクに書き出す手法は、UXやセキュリティ、ストレージ容量の面で破綻する。 解決策はAVAssetResourceLoaderを活用し、動画の必要なチャンク（部分）のみをオンデマンドで復号してAVPlayerにストリーミング供給するアーキテクチャだ。",
-    "translations": {
-      "ja": {
-        "title": "iOSで1GB超の暗号化動画を一時ファイルなしでシーク再生するSwift実装：AVAssetResourceLoaderとCryptoKitの活用法",
-        "summary": "iOSで動画保管庫アプリを開発する際、1GBを超える暗号化ファイルを一時保存せずに再生するのは至難の業だ。 復号後のファイルをディスクに書き出す手法は、UXやセキュリティ、ストレージ容量の面で破綻する。 解決策はAVAssetResourceLoaderを活用し、動画の必要なチャンク（部分）のみをオンデマンドで復号してAVPlayerにストリーミング供給するアーキテクチャだ。"
-      },
-      "en": {
-        "title": "Building iOS encrypted video players that handle 1GB+ files without temporary storage using Swift and AVAssetResourceLoader",
-        "summary": "Developing iOS secure vaults often hits a wall when handling large encrypted videos: simply decrypting a 1GB+ file to disk before playback ruins UX with long wait times, risks user storage space, and compromises security. The architectural fix involves bypassing intermediate files entirely by implementing AVAssetResourceLoader. By acting as a proxy that fetches and decrypts specific byte ranges on demand, developers can feed the encrypted stream directly into AVPlayer. This approach allows for near-instant seeking and playback without ever exposing unencrypted data in the temporary directory. The article details how to integrate CryptoKit with AVAssetResourceLoaderDelegate to construct a high-performance streaming pipeline, ensuring that builders can handle massive assets while maintaining strict application privacy and zero-latency playback."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-28T17:17:10.718Z"
   },
   {
     "id": "art-1795884433367-39yph",
