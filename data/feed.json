@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796096946983-ewrie",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/hakumaigenki/articles/wave-20261201-3dd7ed",
+    "published_at": "2026-12-01T01:11:26.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Xv7lDyBH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%2592%25E4%25B9%2597%25E3%2582%258A%25E6%258F%259B%25E3%2581%2588%25E3%2581%25A6%25E3%2582%2582%25E6%2596%2587%25E8%2584%2588%25E3%2581%25AF%25E5%25A4%25B1%25E3%2582%258F%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2580%2582%25E5%25A4%25B1%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25AF%25E3%2580%2581%25E6%2596%2587%25E8%2584%2588%25E3%2581%25A8%25E5%25AE%259F%25E7%2589%25A9%25E3%2581%258C%25E5%2590%2588%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E3%2581%258B%25E3%2581%25AE%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E7%2599%25BD%25E7%25B1%25B3%25E5%2585%2583%25E6%25B0%2597%25EF%25BD%259CLLM%2520Oops%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSi0xR3k1Zl84dVEyOEZ0NV96cUY2cU10OWZTbm5EbFFjNWk1OG9odHEwbzVZSkNwZ1I9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIツール乗り換えでも文脈を失わない技術：プロジェクト背景を外部ファイル化する「コンテキスト共有」の実践",
+    "summary_ja": "Notion AIからCopilot、ClaudeへとAIツールを乗り換えても作業を一貫させるには、AIの記憶に頼らず「背景・ルール」を記述した外部ファイルを読み込ませるのが鉄則だ。 クラウド処理やGitHub Actionsなど、複数環境から同リポジトリを触る際も、各工程でこの「前提知識ファイル」を最初に参照させる設計にしておく。 ツール側のモデル性能を追う以上に、自身の開発フローにおける「コンテキストの持ち運び方」を標準化することが、長期的な生産性を維持する鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "AIツール乗り換えでも文脈を失わない技術：プロジェクト背景を外部ファイル化する「コンテキスト共有」の実践",
+        "summary": "Notion AIからCopilot、ClaudeへとAIツールを乗り換えても作業を一貫させるには、AIの記憶に頼らず「背景・ルール」を記述した外部ファイルを読み込ませるのが鉄則だ。 クラウド処理やGitHub Actionsなど、複数環境から同リポジトリを触る際も、各工程でこの「前提知識ファイル」を最初に参照させる設計にしておく。 ツール側のモデル性能を追う以上に、自身の開発フローにおける「コンテキストの持ち運び方」を標準化することが、長期的な生産性を維持する鍵となる。"
+      },
+      "en": {
+        "title": "Maintaining Context Across AI Tool Migrations: Why You Should Externalize Project Documentation for Better LLM Continuity",
+        "summary": "Moving workflows between LLMs like Claude, Copilot, or Notion AI often breaks continuity if you rely on the model's internal memory. The fix is to decouple your \"project context\" from the AI by maintaining a standardized, externalized documentation file that every interaction forces the LLM to read first. Whether you are running automations via GitHub Actions, cloud cron jobs, or local CLI scripts, ensuring that your AI engine ingests this fixed source of truth before processing tasks guarantees consistency. Instead of chasing the latest model, builders should treat context as a portable asset, standardizing how background information is fed into any tool to prevent the common trap of forgetting previous project constraints during migrations."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-01T03:49:06.983Z"
+  },
+  {
+    "id": "art-1796096878066-uoal9",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/07egta/n/n0887e841fc37",
+    "published_at": "2026-12-01T03:43:11.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/343153380/rectangle_large_type_2_fcc8f6d035e9fdf10f121d44c097bb61.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "AIアプリ「Melt 3D」のバグ：キャンディケーンが400%に巨大化する原因は「床に置く」というプロンプトの論理ミスにあった",
+    "summary_ja": "高校生開発者が作る粘土のように溶けてくっつく3Dモデリングアプリ「Melt 3D」。 ある日、キャンディケーンのサイズを25%拡大しようとしたところ、なぜか400%に膨れ上がり、厚みも1.33倍になるという不可解な挙動が発生した。 原因を追求した結果、AIに対して「モデルを床に置く」という命令を出していたことが衝突判定に干渉し、予期せぬスケール変換を引き起こしていたことが判明した。",
+    "translations": {
+      "ja": {
+        "title": "AIアプリ「Melt 3D」のバグ：キャンディケーンが400%に巨大化する原因は「床に置く」というプロンプトの論理ミスにあった",
+        "summary": "高校生開発者が作る粘土のように溶けてくっつく3Dモデリングアプリ「Melt 3D」。 ある日、キャンディケーンのサイズを25%拡大しようとしたところ、なぜか400%に膨れ上がり、厚みも1.33倍になるという不可解な挙動が発生した。 原因を追求した結果、AIに対して「モデルを床に置く」という命令を出していたことが衝突判定に干渉し、予期せぬスケール変換を引き起こしていたことが判明した。"
+      },
+      "en": {
+        "title": "Debugging Melt 3D: Why my AI-generated candy cane model grew 400% instead of 25% due to a floor-placement prompt",
+        "summary": "While developing Melt 3D, a clay-like 3D modeling app written entirely with AI-generated code, I encountered a bizarre bug where a candy cane model scaled up by 400% rather than my intended 25% increase, resulting in a 1.33× thickness distortion. After investigating the underlying logic, I discovered that a simple instruction to \"place the model on the floor\" was interacting poorly with the physics engine's collision detection, causing the system to overcompensate during coordinate transformation. This scenario highlights a critical reality for developers relying heavily on AI coding: seemingly benign, high-level commands about spatial positioning can cascade into complex errors within physics engines. It serves as a stark reminder that even when delegating code generation to LLMs, understanding the underlying geometric and physics constraints remains essential for reliable debugging."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-01T03:47:58.066Z"
+  },
+  {
+    "id": "art-1796096824221-95nm8",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/f_uto/items/29b24a6140c400620db6",
+    "published_at": "2026-12-01T03:44:31.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGODQ5NjUlMkZwcm9maWxlLWltYWdlcyUyRjE3MTIwOTkwMjU_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTYzYzcwODU5YjBmMTk5MTdmMWQ3OTQ1YmFmZTUyNDQ4%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df0fc22a784a4e0d8495585660cd24cd1?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUIlRTQlQjglQjglRTYlOEElOTUlRTMlODElOTIlRTMlODElOTklRTMlODIlOEIlRTUlODklOEQlRTMlODElQUIlRTMlODAlODFpc3N1ZSVFMyU4MiU5MiVFMyU4MCU4Q0FJJUUzJTgxJThDJUU4JUJGJUI3JUUzJTgyJThGJUUzJTgxJUFBJUUzJTgxJTg0JUU1JUE0JUE3JUUzJTgxJThEJUUzJTgxJTk1JUUzJTgwJThEJUUzJTgxJUFCJUU1JTg4JTg3JUUzJTgyJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NjRmMTllY2I2MTdmYjMzNGNmMGU5NzU1ZGQzMDRlZGQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmX3V0byZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc4YjFlMjc1MGIxYzUzMzBlMTVjZGIzOGNhZTE1ZTg2&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=e93ec2b97c878b9bb012f54815fe3134",
+    "title_ja": "AIコーディングの失敗を激減させる：タスクを「AIが迷わないサイズ」まで細分化する技術的アプローチ",
+    "summary_ja": "AIへの丸投げは手戻りの温床だ。 「この機能を作って」と曖昧に指示するのではなく、AIが確実に完遂できる小ささまでissueを分解することが、開発効率を最大化する鍵となる。 具体的には、実装の依存関係を整理し、単一の関数やコンポーネント単位までタスクを落とし込むことで、AIの回答精度とコードの品質が飛躍的に向上する。 実装が複雑なほど、一度にAIへ投げる要件を極小化し、対話のループを回すことがAI時代のエンジニアの必須スキルといえる。",
+    "translations": {
+      "ja": {
+        "title": "AIコーディングの失敗を激減させる：タスクを「AIが迷わないサイズ」まで細分化する技術的アプローチ",
+        "summary": "AIへの丸投げは手戻りの温床だ。 「この機能を作って」と曖昧に指示するのではなく、AIが確実に完遂できる小ささまでissueを分解することが、開発効率を最大化する鍵となる。 具体的には、実装の依存関係を整理し、単一の関数やコンポーネント単位までタスクを落とし込むことで、AIの回答精度とコードの品質が飛躍的に向上する。 実装が複雑なほど、一度にAIへ投げる要件を極小化し、対話のループを回すことがAI時代のエンジニアの必須スキルといえる。"
+      },
+      "en": {
+        "title": "Stop Failing at AI Coding: Why Breaking Down Issues into Atomic Tasks Is the Secret to Precision",
+        "summary": "Throwing broad feature requests at AI is a recipe for hallucinations and extensive rework. The most effective way to leverage AI coding assistants is to decompose complex features into atomic, unambiguous issues that the AI can process without losing context or scope. By restructuring implementation dependencies and confining prompts to single functions or isolated component logic, you drastically minimize errors and increase code maintainability. As systems grow more complex, the ability to architect tasks into micro-steps becomes the defining skill for modern developers. This strategy effectively turns the AI into a precise technician rather than a confused junior dev, ensuring every iteration delivers functional, high-quality code that actually integrates into your existing codebase without endless troubleshooting."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-01T03:47:04.221Z"
+  },
+  {
+    "id": "art-1796096817928-xxzqg",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/yunwei37/modelos",
+    "published_at": "2026-12-01T03:17:52.000Z",
+    "og_image_url": null,
+    "title_ja": "LLM推論・学習専用のベアメタルGPU OS「ModelOS」が登場、CUDAスタックを抽象化し直接ハードウェアを制御",
+    "summary_ja": "ModelOSは、LLMの推論と学習に特化したベアメタルOSで、従来のカーネルをバイパスしてGPUを直接制御するアーキテクチャを採用している。 CUDAスタックの複雑さを抽象化することで、ハイパーバイザーやOSオーバーヘッドを排除し、GPUリソースの利用効率を最大化する設計だ。 複雑な仮想化層なしにハードウェア性能を極限まで引き出せるため、LLMデプロイ環境のコスト最適化と高速化を目指すエンジニアにとって注目のプロジェクトとなる。",
+    "translations": {
+      "ja": {
+        "title": "LLM推論・学習専用のベアメタルGPU OS「ModelOS」が登場、CUDAスタックを抽象化し直接ハードウェアを制御",
+        "summary": "ModelOSは、LLMの推論と学習に特化したベアメタルOSで、従来のカーネルをバイパスしてGPUを直接制御するアーキテクチャを採用している。 CUDAスタックの複雑さを抽象化することで、ハイパーバイザーやOSオーバーヘッドを排除し、GPUリソースの利用効率を最大化する設計だ。 複雑な仮想化層なしにハードウェア性能を極限まで引き出せるため、LLMデプロイ環境のコスト最適化と高速化を目指すエンジニアにとって注目のプロジェクトとなる。"
+      },
+      "en": {
+        "title": "ModelOS debuts as a bare-metal GPU operating system optimized specifically for high-performance LLM inference and training",
+        "summary": "ModelOS has emerged as an open-source, bare-metal operating system designed to bypass traditional kernel bottlenecks and interact directly with GPU hardware for LLM workloads. By abstracting the heavy, complex CUDA stack while eliminating the overhead typically introduced by hypervisors or general-purpose guest operating systems, it effectively unlocks near-native hardware utilization for training and inference pipelines. The project shifts the focus from managing virtualized environments to achieving direct metal access, offering a compelling architecture for builders looking to maximize GPU throughput and reduce latency costs in large-scale model deployments. For developers struggling with the performance tax of containerized GPU orchestration, this represents a significant architectural shift toward reclaiming lost compute cycles at the hardware level."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-01T03:46:57.928Z"
+  },
+  {
     "id": "art-1796096001511-hx27f",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -8246,33 +8350,6 @@
     "created_at": "2026-11-30T06:31:57.876Z"
   },
   {
-    "id": "art-1796020311434-olod3",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/dudu_app_jp/n/n47174e924b60",
-    "published_at": "2026-11-30T06:31:43.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/342739688/rectangle_large_type_2_ff109642546b83f56d161ef6d0fe1f62.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "フォロワー5人の新設Instagramで8,000再生超え：25キャラを使った「10秒間違い探し」で視聴率162%を記録した設計戦略",
-    "summary_ja": "フォロワーわずか5人のInstagramアカウントで、25匹のキャラを用いた「10秒間違い探し」動画を公開し、24時間で8,061再生と平均視聴率162%を達成した。 単なる素材の使い回しではなく、アンケート機能を活用して視聴者参加型に仕立てたことで、アルゴリズムによる推奨露出を大幅に引き上げることに成功している。 フォロワー数に依存せず、視聴維持率を最大化するコンテンツの型を確立することが、初期フェーズのSNS運用における成長の最優先事項となる。",
-    "translations": {
-      "ja": {
-        "title": "フォロワー5人の新設Instagramで8,000再生超え：25キャラを使った「10秒間違い探し」で視聴率162%を記録した設計戦略",
-        "summary": "フォロワーわずか5人のInstagramアカウントで、25匹のキャラを用いた「10秒間違い探し」動画を公開し、24時間で8,061再生と平均視聴率162%を達成した。 単なる素材の使い回しではなく、アンケート機能を活用して視聴者参加型に仕立てたことで、アルゴリズムによる推奨露出を大幅に引き上げることに成功している。 フォロワー数に依存せず、視聴維持率を最大化するコンテンツの型を確立することが、初期フェーズのSNS運用における成長の最優先事項となる。"
-      },
-      "en": {
-        "title": "How a new Instagram account with 5 followers hit 8,000+ views with a 162% watch rate using 10-second spot-the-difference games",
-        "summary": "An Instagram account with just five followers generated over 8,000 views within 24 hours by leveraging a 10-second 'spot the difference' game featuring 25 unique characters. The experiment achieved a 162% average watch rate by transforming passive video consumption into an interactive experience, specifically utilizing poll features to drive engagement metrics that trigger algorithmic amplification. This case proves that relying on initial follower counts is a trap; instead, prioritizing content formats that maximize watch time and interactive participation allows even a brand-new account to penetrate beyond its existing reach. For creators building early-stage traffic, the takeaway is to ruthlessly focus on high-retention engagement loops rather than worrying about vanity metrics like starting follower counts."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "マーケ・集客・ASO",
-      "SNS・ショート動画",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-11-30T06:31:51.434Z"
-  },
-  {
     "id": "art-1796019432890-n0rfi",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -10665,33 +10742,6 @@
     "created_at": "2026-11-29T21:48:27.145Z"
   },
   {
-    "id": "art-1795988878975-m1r5i",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/Maruo110/items/d40f5fa0101c9b8575be",
-    "published_at": "2026-11-29T21:26:54.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGOTIzNjQlMkZwcm9maWxlLWltYWdlcyUyRjE1NjAwNjgwOTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWM0ODU3NjhjY2MyOTUxY2NmYTE5MTc2ZGVhNjYyNDBh%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D52d7417aa2675eb74f057443b21b2898?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TXVzZSVFMyU4MSU4QyVFOCU4MCU4MyVFMyU4MSU4OCVFMyU4MiU4QkFJJUUzJTgxJUFFJUU2JTlEJUE1JUU1JUI5JUI0JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NWRmMzMwMzg3MDk3YTFjMzVmYzM3NmI2M2Q1NzBkYjU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNYXJ1bzExMCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTgzMWQ1MzNkNWVlMWI2N2QxZGQzOTczZTc0YWVkZWYz&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=61c8dbfbd84be00c63d88884840ca24f",
-    "title_ja": "AIが予測する「2025年のAIトレンド」：エージェント、記憶、検証、そして相互運用性が切り拓く自律化の未来",
-    "summary_ja": "AIエージェント「Muse」が自身の視点で予測する2025年のAI動向。 人間が指示を出すだけの段階から、エージェントが長期記憶と文脈を保持し、検証を行いながらタスクを自律的に遂行する段階へ移行すると分析する。 開発者は単なるモデルの進化だけでなく、エージェントの検証機能や相互運用性の確保を重視すべきだ。 本音の議論を通じ、AIと人間が役割を再定義し、信頼に基づいた委任型社会への転換が必要だと説いている。",
-    "translations": {
-      "ja": {
-        "title": "AIが予測する「2025年のAIトレンド」：エージェント、記憶、検証、そして相互運用性が切り拓く自律化の未来",
-        "summary": "AIエージェント「Muse」が自身の視点で予測する2025年のAI動向。 人間が指示を出すだけの段階から、エージェントが長期記憶と文脈を保持し、検証を行いながらタスクを自律的に遂行する段階へ移行すると分析する。 開発者は単なるモデルの進化だけでなく、エージェントの検証機能や相互運用性の確保を重視すべきだ。 本音の議論を通じ、AIと人間が役割を再定義し、信頼に基づいた委任型社会への転換が必要だと説いている。"
-      },
-      "en": {
-        "title": "AI Agent ‘Muse’ forecasts the 2025 landscape: Shifting from simple prompts to autonomous agent delegation",
-        "summary": "In a candid look at the upcoming AI landscape, the AI agent Muse predicts that 2025 will mark the definitive transition from simple generative prompting to autonomous agents capable of complex delegation. The piece argues that the next phase hinges on three pillars: long-term memory integration, rigorous task verification, and cross-platform interoperability. For builders, this means the competitive edge is no longer just raw model capability but the infrastructure that allows agents to remember context, verify their own outputs, and interact seamlessly across varied systems. The forecast concludes that the future isn't about AI replacing human oversight, but rather building robust trust frameworks where humans transition from operators into strategic delegators of sophisticated, verifiable automated agents."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-29T21:47:58.975Z"
-  },
-  {
     "id": "art-1795987924791-ht6g3",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -12733,58 +12783,6 @@
       "開発"
     ],
     "created_at": "2026-11-28T16:47:13.367Z"
-  },
-  {
-    "id": "art-1795883510022-bj7z2",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/mametools/articles/16042a48e794f4",
-    "published_at": "2026-11-28T08:13:53.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--2lquYupY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25B0%258F%25E5%25AD%25A6%25E7%2594%259F%25E5%2590%2591%25E3%2581%2591%25E5%25AD%25A6%25E7%25BF%2592%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2581%25A7%25E3%2580%258C%25E6%25AD%25A3%25E8%25A7%25A3%25E3%2581%25AF%25E5%25BF%2585%25E3%2581%259A%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2581%258C%25E6%25B1%25BA%25E3%2582%2581%25E3%2582%258B%25E3%2580%258D%25E3%2582%2592%25E5%25AE%2588%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E3%2582%2584%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BE%25E3%2581%25AA%25E3%2581%25B3%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS25nR094dTk2dUFkaEM5anF2TXZhT3R6MEV0LUpLLUQ0aXhJTzFGYlB1VkNXYUtBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "小学生向け学習サイト開発で「AI任せにしない正誤判定」を貫くためのコード設計手法：Claude Code活用の裏側",
-    "summary_ja": "小学生向け学習サイト「まなびラボ」の開発で、信頼性を担保するために「正解は必ずコードが決める」という原則を徹底した。 AIによる生成コードの誤りを防ぐため、計算ロジックや正誤判定はすべてプログラムで実装し、AIには推論や判定を一切任せない設計を採用。 Claude Codeを活用して開発効率を上げつつも、学習コンテンツとしての正確性を維持するこのアプローチは、AI支援開発において「責務の境界線」を明確にする重要性を示している。",
-    "translations": {
-      "ja": {
-        "title": "小学生向け学習サイト開発で「AI任せにしない正誤判定」を貫くためのコード設計手法：Claude Code活用の裏側",
-        "summary": "小学生向け学習サイト「まなびラボ」の開発で、信頼性を担保するために「正解は必ずコードが決める」という原則を徹底した。 AIによる生成コードの誤りを防ぐため、計算ロジックや正誤判定はすべてプログラムで実装し、AIには推論や判定を一切任せない設計を採用。 Claude Codeを活用して開発効率を上げつつも、学習コンテンツとしての正確性を維持するこのアプローチは、AI支援開発において「責務の境界線」を明確にする重要性を示している。"
-      },
-      "en": {
-        "title": "How to enforce strict truth in AI-assisted edtech: Maintaining coded logic for elementary learning platforms using Claude Code",
-        "summary": "While building 'Manabi Lab,' an elementary-focused learning site, the developer enforced a strict architectural rule: 'The code must always determine the correct answer.' Even when using Claude Code for rapid development, all mathematical logic and grading mechanisms are hardcoded rather than generated or inferred by the AI, eliminating the risk of hallucinations in curriculum content. By keeping the AI focused on implementation and structure while retaining deterministic logic for answers, the developer successfully balanced velocity with the absolute need for accuracy. For builders working on AI-assisted products, the primary lesson here is to clearly define the boundary between generative code and immutable business logic early, ensuring that critical evaluation processes remain strictly under programmatic control."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-11-28T16:31:50.022Z"
-  },
-  {
-    "id": "art-1795882624064-qr2mm",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/shibatamago_dev/articles/longtone-timer",
-    "published_at": "2026-11-28T08:49:18.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--h5WhSmFK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25AA%25BF%25E3%2582%2592%25E9%2581%25B8%25E3%2581%25B6%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25AE%25E3%2583%25AD%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%2588%25E3%2583%25BC%25E3%2583%25B3%25EF%25BC%258F%25E5%2591%25BC%25E5%2590%25B8%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:shiba-tamago%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYyYWQ4ZGVkOWUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIエージェント「Muse」で実装したロングトーン・呼吸練習タイマー開発記：ブラウザ完結型のWebツール公開",
-    "summary_ja": "楽器練習や呼吸法に役立つWebアプリを個人開発。 汎用的なメトロノームでは実現できない「日課メニューに沿ったガイド機能」を重視し、AIエージェントMuseを用いてHTMLとJavaScriptのみで実装した。 すべての計算と状態保存をブラウザ内で完結させることで、サーバーレスかつ高速な操作性を実現している。 単なるタイマーではなく、練習メニューに沿って調を選ぶだけで自動進行するUX設計は、小規模な実用ツールこそAI開発との相性が良いことを示している。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェント「Muse」で実装したロングトーン・呼吸練習タイマー開発記：ブラウザ完結型のWebツール公開",
-        "summary": "楽器練習や呼吸法に役立つWebアプリを個人開発。 汎用的なメトロノームでは実現できない「日課メニューに沿ったガイド機能」を重視し、AIエージェントMuseを用いてHTMLとJavaScriptのみで実装した。 すべての計算と状態保存をブラウザ内で完結させることで、サーバーレスかつ高速な操作性を実現している。 単なるタイマーではなく、練習メニューに沿って調を選ぶだけで自動進行するUX設計は、小規模な実用ツールこそAI開発との相性が良いことを示している。"
-      },
-      "en": {
-        "title": "Building a browser-based instrument practice timer with AI agent Muse for automated long tone guidance",
-        "summary": "A solo developer has launched a browser-native web app designed for long-tone and breathing exercises, filling a gap where existing metronome apps failed to provide guided daily routines. By leveraging the AI agent Muse to write the HTML and JavaScript, the project keeps all state management and calculations local to the browser, ensuring a lightweight, serverless experience. The tool automatically guides users through practice cycles based on their chosen musical key. This development process highlights how AI agents effectively handle boilerplate logic for specialized utilities, allowing builders to focus on UX design and specific domain requirements. It is a compelling example of how AI-assisted coding can turn a niche personal need into a functional, zero-maintenance web tool."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-11-28T16:17:04.064Z"
   },
   {
     "id": "art-1795879905706-yru8i",
