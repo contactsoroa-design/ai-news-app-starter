@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796205800502-47ti9",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/atopos/articles/ai-memory-revocation-derived-data",
+    "published_at": "2026-12-02T06:19:38.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ZKK-Nviz--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25A8%25A9%25E9%2599%2590%25E3%2582%2592%25E5%258F%2596%25E3%2582%258A%25E6%25B6%2588%25E3%2581%2597%25E3%2581%259F%25E5%25BE%258C%25E3%2580%2581AI%25E3%2581%25AE%25E8%25A6%2581%25E7%25B4%2584%25E3%2581%25A8%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2581%25AF%25E4%25BD%25BF%25E3%2581%2588%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%25EF%25BC%259F%25E2%2580%2595%25E2%2580%2595%25E5%25B0%258F%25E3%2581%2595%25E3%2581%25AA%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2581%25A7%25E5%25A2%2583%25E7%2595%258C%25E3%2582%2592%25E8%2580%2583%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AtoposDB%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg4YTRlMDUwYTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIのアクセス権限管理の盲点：権限を取り消しても「要約」や「回答キャッシュ」は消えないという現実",
+    "summary_ja": "AIアプリケーション開発において、元の文書へのアクセス権限を取り消しても、AIが生成した要約やキャッシュの中に機密情報が残り続けるという課題がある。 本稿では、RAGやメモリ機能において「記録の保持」と「情報開示の可否」を分離する設計の必要性を解説する。 回答キャッシュとソースデータの権限管理を紐付けるべきか、あるいは要約自体を動的に再評価すべきか、開発者はAIガバナンスとUXの境界線を慎重に設計する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "AIのアクセス権限管理の盲点：権限を取り消しても「要約」や「回答キャッシュ」は消えないという現実",
+        "summary": "AIアプリケーション開発において、元の文書へのアクセス権限を取り消しても、AIが生成した要約やキャッシュの中に機密情報が残り続けるという課題がある。 本稿では、RAGやメモリ機能において「記録の保持」と「情報開示の可否」を分離する設計の必要性を解説する。 回答キャッシュとソースデータの権限管理を紐付けるべきか、あるいは要約自体を動的に再評価すべきか、開発者はAIガバナンスとUXの境界線を慎重に設計する必要がある。"
+      },
+      "en": {
+        "title": "The AI access control blind spot: Why revoking file permissions doesn't purge generated summaries or answer caches",
+        "summary": "Building AI applications requires grappling with a critical security gap: revoking access to a source document does not automatically purge sensitive data from LLM-generated summaries or existing response caches. This piece explores the disconnect between long-term memory systems and live authorization, illustrating how AI agents can inadvertently leak restricted info via stale cache entries or persistent context. The author demonstrates that simply blocking access to the raw RAG source is insufficient if the downstream artifacts—like cached responses—remain exposed. For developers, this necessitates a more rigorous approach to AI governance, potentially including dynamic re-evaluation of cache invalidation or strict binding between data source permissions and the generated outputs to ensure that privilege revocation is actually respected by the agent."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-02T10:03:20.502Z"
+  },
+  {
+    "id": "art-1796205794060-gl6dv",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/incite/items/3237c68d2db4e8d7b6b0",
+    "published_at": "2026-12-02T10:01:09.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkZjMWMyOTJhYWY3M2FkNTU2NDJiNjZiYWM2YmExNDM0Mz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9OGRjZDM0N2M2ZjU2NWY5NjgzNTIxZmZiZjQ0ZGJlODc%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D5af7a69c39903efbe5b4eaa2153664e6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUJBJThCJUU1JThCJTk5JUU1JTkzJUExJUUzJTgxJUE4JUUzJTgyJUE4JUUzJTgzJUIzJUUzJTgyJUI4JUUzJTgzJThCJUUzJTgyJUEyJUUzJTgxJUFFJUU5JTk2JTkzJUUzJTgxJUFCJUUzJTgxJTgyJUUzJTgxJUEzJUUzJTgxJTlGJUU1JUEzJTgxJTIwJUUyJTgwJTk0JUUyJTgwJTk0JTIwJUU0JUJBJThCJUU1JThCJTk5JUU1JTkzJUExJUUzJTgxJThDQUklRTMlODElQTglRTUlODclQkElRTQlQkMlOUElRTMlODElQTMlRTMlODElOUY0JUUzJTgxJThCJUU2JTlDJTg4JTIwJUU3JUFDJUFDMiVFOCVBOSVCMSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTMyMDdmODllYWI5MjcwMDcxZmRlOGYwOTc5ZThjOGI0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBpbmNpdGUmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hNzVmNzQ1OGY5M2VhZTZiNTYxMWI3ZTNmMDJjMDI5Yg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=0be675ab30715570b38777c44af29728",
+    "title_ja": "非エンジニアがAI活用で壁を突破――「事務員がAIと出会った4か月」第2話：現場業務の変革と技術理解の深化",
+    "summary_ja": "事務職の筆者がChatGPT等の生成AIを活用し、社内エンジニアとのコミュニケーションの壁を乗り越えて業務を自動化した4か月の記録の第2話。 当初は専門用語に圧倒されていた事務員が、自らAIでプロンプトを構築し業務効率化を推進する過程で、技術的理解と現場の勘所がどう融合したかを紐解く。 AIツールは現場スタッフの専門知とエンジニアの技術を繋ぐ「翻訳機」として機能し、ボトムアップのDXを加速させる鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "非エンジニアがAI活用で壁を突破――「事務員がAIと出会った4か月」第2話：現場業務の変革と技術理解の深化",
+        "summary": "事務職の筆者がChatGPT等の生成AIを活用し、社内エンジニアとのコミュニケーションの壁を乗り越えて業務を自動化した4か月の記録の第2話。 当初は専門用語に圧倒されていた事務員が、自らAIでプロンプトを構築し業務効率化を推進する過程で、技術的理解と現場の勘所がどう融合したかを紐解く。 AIツールは現場スタッフの専門知とエンジニアの技術を繋ぐ「翻訳機」として機能し、ボトムアップのDXを加速させる鍵となる。"
+      },
+      "en": {
+        "title": "Breaking down the wall between non-tech staff and engineers: How AI automation empowered office workflows in 4 months",
+        "summary": "This second installment of a four-part series chronicles how a non-technical office worker leveraged generative AI to bridge the communication gap with their company's engineering team and automate daily tasks. Initially overwhelmed by technical jargon, the author describes the transition from being a passive AI user to actively crafting prompts and workflows that directly improved office productivity. The narrative illustrates how AI tools function as essential translators between subject matter expertise and technical implementation, ultimately driving bottom-up digital transformation. For builders, this case study underscores that the biggest barrier to software adoption isn't just UX, but the lack of shared language, which AI can uniquely resolve by contextualizing technical capabilities for business users."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-02T10:03:14.060Z"
+  },
+  {
+    "id": "art-1796205743169-nqpjv",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/jbratings/n/nf694c3010feb",
+    "published_at": "2026-12-02T10:01:29.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/340723819/rectangle_large_type_2_466180003b2f36ceec366d3fa3ae5e93.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "黒塗りPDFの電話番号が流出？面接評価シートで起きる「画像下テキスト」の残存リスクと安全なPDF加工術",
+    "summary_ja": "面接評価シートのPDFで、黒塗りしたはずの電話番号や個人情報が検索やコピーで流出するトラブルが多発している。 これは「黒塗りの画像」を「文字データ」の上に重ねているだけで、元のテキスト情報がPDF内に保持されていることが原因だ。 開発者や採用担当者は、単なる画像レイヤーの被せではなく、ツールを用いた完全なラスタライズやメタデータ削除、あるいはOCRを通したテキスト化の無効化を徹底する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "黒塗りPDFの電話番号が流出？面接評価シートで起きる「画像下テキスト」の残存リスクと安全なPDF加工術",
+        "summary": "面接評価シートのPDFで、黒塗りしたはずの電話番号や個人情報が検索やコピーで流出するトラブルが多発している。 これは「黒塗りの画像」を「文字データ」の上に重ねているだけで、元のテキスト情報がPDF内に保持されていることが原因だ。 開発者や採用担当者は、単なる画像レイヤーの被せではなく、ツールを用いた完全なラスタライズやメタデータ削除、あるいはOCRを通したテキスト化の無効化を徹底する必要がある。"
+      },
+      "en": {
+        "title": "Redacted PDF Leak Risks: Why Blacked-Out Phone Numbers in Interview Sheets Remain Searchable and How to Secure Them",
+        "summary": "A common security failure in HR tech is the leakage of sensitive data—like phone numbers—from \"redacted\" PDF interview sheets that remain searchable or copyable. This occurs because the black box is merely a visual layer placed over the original text, leaving the underlying raw data intact and accessible to text-extraction tools. For developers and hiring managers, covering text with a graphical element is insufficient for data protection. Professionals must enforce true rasterization, strip metadata, or use proper redaction tools that destroy the underlying character streams within the file. When handling applicant PII, the technical takeaway is clear: visual redaction is not security. Always verify the data structure, not just the visible output, before circulating sensitive files across teams."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-02T10:02:23.169Z"
+  },
+  {
+    "id": "art-1796205720594-8pgd5",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/florijan12/llm-cost-audit",
+    "published_at": "2026-12-02T09:39:03.000Z",
+    "og_image_url": null,
+    "title_ja": "LLM開発のコスト最適化を支援するオープンソースツール「llm-cost-audit」登場、コードベースから無駄なトークン消費を自動スキャン",
+    "summary_ja": "オープンソースのコードスキャナー「llm-cost-audit」は、プロジェクト内のコードベースを解析し、LLMへのリクエストにおいて無駄に消費されているトークンを自動的に検出し可視化する。 AIアプリ開発者がAPIコストを削減するための新たな診断ツールであり、プロンプトの冗長性や過剰なコンテキスト送信を特定して修正を促すことで、本番環境の運用コストを大幅に抑制できる。",
+    "translations": {
+      "ja": {
+        "title": "LLM開発のコスト最適化を支援するオープンソースツール「llm-cost-audit」登場、コードベースから無駄なトークン消費を自動スキャン",
+        "summary": "オープンソースのコードスキャナー「llm-cost-audit」は、プロジェクト内のコードベースを解析し、LLMへのリクエストにおいて無駄に消費されているトークンを自動的に検出し可視化する。 AIアプリ開発者がAPIコストを削減するための新たな診断ツールであり、プロンプトの冗長性や過剰なコンテキスト送信を特定して修正を促すことで、本番環境の運用コストを大幅に抑制できる。"
+      },
+      "en": {
+        "title": "New open-source scanner 'llm-cost-audit' automatically identifies wasted LLM tokens within your codebase to reduce API costs",
+        "summary": "The newly released open-source tool 'llm-cost-audit' scans your codebase to identify and report wasted LLM tokens before you incur unnecessary API charges. By analyzing how your project interacts with large language models, it highlights redundant prompts and excessive context transmission that inflate operating costs. For AI builders, this utility acts as a critical audit layer, pinpointing where to prune data input to ensure efficiency without compromising model output quality. Instead of blindly optimizing prompts in production, this scanner provides a systematic way to verify token usage patterns during development. The practical takeaway for developers is to integrate such auditing into the CI/CD pipeline to prevent cost-heavy technical debt from accumulating as your AI features scale up."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "コスト・API料金",
+      "開発"
+    ],
+    "created_at": "2026-12-02T10:02:00.594Z"
+  },
+  {
     "id": "art-1796204869568-oswdk",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -11462,32 +11567,6 @@
     "created_at": "2026-12-01T04:16:44.101Z"
   },
   {
-    "id": "art-1796097744374-zktb9",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/gitmeshi/items/abcb821f428f659b2475",
-    "published_at": "2026-12-01T03:42:23.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDg1OTExJTJGZGQwMTVkMWZlY2MzMDhmNmQ4MDdlMjcwMmI5Mjg3YTZhOGExYjJkNiUyRnhfbGFyZ2UucG5nJTNGMTc4Nzc0NjU3NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MDM2M2Y0ODRlZjkxY2QwZDNiY2E0YmNmMDk4ZGY3ODA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dfa5b85364b8fdd50f3df9561ca5b7c9f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JUE0JTg3JUU2JTk1JUIwJUU1JUI4JTgyJUU1JUEwJUI0JUUzJTgxJUFFJUU4JTg3JUFBJUU5JTgxJUI4JUU5JThBJTk4JUU2JTlGJTg0JUUzJTgyJTkyQUklRTMlODElOEMlRTYlOTclQTUlRTYlQUMlQTElRTUlODglODYlRTYlOUUlOTAlRTMlODElOTclRTMlODElQTYlRTklODAlOUElRTclOUYlQTUlRTMlODElOTklRTMlODIlOEJkYWlseV9zdG9ja19hbmFseXNpcyVFMyU4MSVBRSVFNiVBOSU5RiVFOCU4MyVCRCVFMyU4MiU5MiVFOCVBQSVBRCVFMyU4MiU4MCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWFjMTcxODJhZDU1ZmUxZWRjNWU5NTUxMzA2OTFjZjg2&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBnaXRtZXNoaSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTJiNWVlN2E3MDEwODRiNjQ1YmM3YzgxYWRhNTYyZDNj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=87749bffe787acac711196d1f198d23f",
-    "title_ja": "複数市場の銘柄をAIで全自動分析・通知する「daily_stock_analysis」が登場、個人投資家の情報収集コストを劇的に削減",
-    "summary_ja": "個人投資家が直面する、日本株や米国株、香港株など複数市場にまたがる銘柄のニュース・財務データ収集の負担を解消する「daily_stock_analysis」が公開された。 このツールはAIを活用して日々更新される公告や価格変動を自動で集約し、投資判断に必要な材料のみを整理して通知する仕組みだ。 手作業による情報監視を自動化することで、膨大な銘柄を扱う投資家にとって、本来の投資戦略に集中できる環境を構築するための参考となる事例である。",
-    "translations": {
-      "ja": {
-        "title": "複数市場の銘柄をAIで全自動分析・通知する「daily_stock_analysis」が登場、個人投資家の情報収集コストを劇的に削減",
-        "summary": "個人投資家が直面する、日本株や米国株、香港株など複数市場にまたがる銘柄のニュース・財務データ収集の負担を解消する「daily_stock_analysis」が公開された。 このツールはAIを活用して日々更新される公告や価格変動を自動で集約し、投資判断に必要な材料のみを整理して通知する仕組みだ。 手作業による情報監視を自動化することで、膨大な銘柄を扱う投資家にとって、本来の投資戦略に集中できる環境を構築するための参考となる事例である。"
-      },
-      "en": {
-        "title": "Automating Global Stock Research: 'daily_stock_analysis' AI Tool Consolidates News and Financial Data Across Multiple Markets",
-        "summary": "The newly released 'daily_stock_analysis' platform addresses the growing cognitive load on retail investors who must manually track stocks across disparate markets like the US, Japan, Hong Kong, and Korea. By automating the extraction of daily price shifts, news updates, and fundamental financial disclosures, the tool transforms fragmented raw data into organized, actionable insights for trading decisions. For developers and builders, this project serves as a practical blueprint for creating automated research agents that parse financial unstructured data at scale. It demonstrates that the real value for financial tools lies not just in basic retrieval, but in the intelligent synthesis of multi-market information, allowing investors to reclaim time previously lost to tedious manual monitoring of corporate announcements."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-01T04:02:24.374Z"
-  },
-  {
     "id": "art-1796097720685-joezz",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -14092,33 +14171,6 @@
     "created_at": "2026-11-30T18:32:18.274Z"
   },
   {
-    "id": "art-1796062619298-bns59",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a",
-    "published_at": "2026-11-30T18:06:23.000Z",
-    "og_image_url": null,
-    "title_ja": "Anthropicのダリオ・アモデイCEO、自己進化AIに「速度制限」を導入すべきと提言―AI開発における安全策と規制の重要性を強調",
-    "summary_ja": "AnthropicのCEOであるダリオ・アモデイ氏は、AIが自律的にコードを書き換えて改善する「自己進化型AI」に対し、安全性を確保するための「速度制限」を導入するよう提言した。 同氏は、AIの進化速度が人類の理解や防御能力を上回るリスクを懸念しており、開発プロセスに堅牢なガードレールと監視体制を組み込むべきだと主張している。 AI技術の急速な進展に際し、技術者はイノベーションだけでなく、制御不能なシナリオを防ぐための慎重な設計思想をプロダクト開発の基盤に据える必要がある。",
-    "translations": {
-      "ja": {
-        "title": "Anthropicのダリオ・アモデイCEO、自己進化AIに「速度制限」を導入すべきと提言―AI開発における安全策と規制の重要性を強調",
-        "summary": "AnthropicのCEOであるダリオ・アモデイ氏は、AIが自律的にコードを書き換えて改善する「自己進化型AI」に対し、安全性を確保するための「速度制限」を導入するよう提言した。 同氏は、AIの進化速度が人類の理解や防御能力を上回るリスクを懸念しており、開発プロセスに堅牢なガードレールと監視体制を組み込むべきだと主張している。 AI技術の急速な進展に際し、技術者はイノベーションだけでなく、制御不能なシナリオを防ぐための慎重な設計思想をプロダクト開発の基盤に据える必要がある。"
-      },
-      "en": {
-        "title": "Anthropic CEO Dario Amodei calls for 'speed limits' on self-improving AI to ensure development remains under human control",
-        "summary": "Anthropic CEO Dario Amodei is advocating for the implementation of 'speed limits' on AI models capable of self-improvement, warning that the rapid pace of autonomous code refinement risks outpacing human safety mechanisms and defensive oversight. The core argument highlights that if AI systems can optimize their own architecture without significant human intervention, it creates a potential for uncontrollable scaling that developers must actively mitigate through embedded constraints. For those building agents or advanced AI systems, the lesson is clear: innovation velocity cannot come at the expense of architecture safety. Engineers must prioritize implementing robust, observable guardrails now to prevent future models from reaching a point of autonomy where standard containment strategies fail to secure the product infrastructure."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-30T18:16:59.298Z"
-  },
-  {
     "id": "art-1796062611798-kxh0m",
     "source_id": "source-vercel",
     "source_name": "Vercel / v0 Blog",
@@ -15401,58 +15453,6 @@
       "開発"
     ],
     "created_at": "2026-11-30T12:02:28.889Z"
-  },
-  {
-    "id": "art-1796039119777-cl3br",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/7788/articles/ab249b4268f901",
-    "published_at": "2026-11-30T06:15:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0HL3Etqq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258CAI-CEO%2520Framework%25E3%2580%258D%25E3%2581%259D%25E3%2581%25AE%25E5%25BE%258C%25EF%25BC%259A%25E7%2584%25A1%25E4%25BA%25BA%25E3%2581%25A7%25E5%259B%259E%25E3%2582%258B%25E9%2583%25A8%25E7%25BD%25B2%25E3%2581%25A8%25E7%258B%25AC%25E7%25AB%258B%25E3%2581%2597%25E3%2581%259F%25E5%2593%2581%25E8%25B3%25AA%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%2588%25E3%2580%2581%25E3%2581%259D%25E3%2581%2597%25E3%2581%25A6%25E6%2595%25B0%25E5%25AD%2597%25E3%2581%25AE%25E8%25A8%2582%25E6%25AD%25A3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:7788%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2ppRXlBZ0E1dW1LSnJrMkNGUGJHX0hZS0xmcDFadi1IaHZmLVpVNVE9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "「AI-CEO Framework」大幅アップデート：無人稼働するAI部署の実装と、誇張されていた自動化指標の修正・現実的な運用への転換",
-    "summary_ja": "「AI-CEO Framework」の大幅更新により、AIが自律的にタスクを処理する「無人部署」機能が実装された。 一方で、前回の記事で引用した「自動化率98%」「月額$250」という指標については、READMEの記述が誇張であったと認め、数値を撤回・訂正した。 開発者はマーケティング的な数字に踊らされず、実際の品質管理（ゲート）と独立したAIエージェントによる実行環境の構築こそが、真の自動化につながるという教訓を学べる。",
-    "translations": {
-      "ja": {
-        "title": "「AI-CEO Framework」大幅アップデート：無人稼働するAI部署の実装と、誇張されていた自動化指標の修正・現実的な運用への転換",
-        "summary": "「AI-CEO Framework」の大幅更新により、AIが自律的にタスクを処理する「無人部署」機能が実装された。 一方で、前回の記事で引用した「自動化率98%」「月額$250」という指標については、READMEの記述が誇張であったと認め、数値を撤回・訂正した。 開発者はマーケティング的な数字に踊らされず、実際の品質管理（ゲート）と独立したAIエージェントによる実行環境の構築こそが、真の自動化につながるという教訓を学べる。"
-      },
-      "en": {
-        "title": "AI-CEO Framework updates with autonomous departments, while retracting exaggerated automation metrics and reframing realistic operational costs",
-        "summary": "The AI-CEO Framework has received significant updates, introducing \"unmanned departments\" where AI agents operate autonomously to handle specific tasks. Crucially, this update also marks a necessary reality check: the author officially retracted previous claims of a 98% automation rate and specific $250 monthly operating costs, admitting these figures were exaggerated. By implementing independent quality gates rather than relying on hyped metrics, the framework now focuses on verifiable, task-specific output. For developers, this serves as a potent reminder that while AI agents are capable of replacing human bottlenecks, their true efficacy depends on rigorous internal testing and transparent operational benchmarks rather than aspirational marketing statistics. Building reliable AI companies requires grounding workflows in actual performance data."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-30T11:45:19.777Z"
-  },
-  {
-    "id": "art-1796038332156-cg4al",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/ocha50107/articles/680843dd8a2df0",
-    "published_at": "2026-11-30T03:17:28.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--RzGca_Uh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C35%25E7%25A8%25AE%25E9%25A1%259E%25E4%25B8%25AD31%25E7%25A8%25AE%25E9%25A1%259E%25E3%2581%25AE%25E5%2580%258B%25E4%25BA%25BA%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2582%2592%25E9%259B%2586%25E3%2582%2581%25E3%2582%258B%25E3%2580%258D%25E3%2581%25AF%25E6%259C%25AC%25E5%25BD%2593%25E3%2581%258B%25EF%25BD%259C%25E6%2595%25B0%25E5%25AD%2597%25E8%2587%25AA%25E4%25BD%2593%25E3%2581%25AF%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2581%25AE%25E7%25AE%2597%25E6%2595%25B0%25E3%2581%25A7%25E8%25A3%258F%25E3%2581%258C%25E5%258F%2596%25E3%2582%258C%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%258A%25E3%2581%25A1%25E3%2582%2583%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTHc2VlV3eUdGLWY0X0w0MC1qZ2c4Q3FYN2x5REgwMjBkSzFNRDRfcUtpUGh4Q1F3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "MetaのAI「Muse」が個人データ31種類を収集するという報道の真相を検証：ラベルの算数で判明した誇張された数値の正体",
-    "summary_ja": "VPN企業Surfsharkが報じた「MetaのMuseはAppleのデータ収集項目35種のうち31種を収集する」という調査結果に対し、公式ラベルや仕様を詳細に検証した結果、当該数値が誇張であることが判明した。 実際にはカテゴリーの分類手法による水増しが含まれており、実態を反映していない。 インフルエンサーやメディアによるセンセーショナルな引用を鵜呑みにせず、プライバシー関連の主張は一次情報のラベル数値と仕様定義を照らし合わせて客観的に評価する姿勢が、エンジニアには不可欠だ。",
-    "translations": {
-      "ja": {
-        "title": "MetaのAI「Muse」が個人データ31種類を収集するという報道の真相を検証：ラベルの算数で判明した誇張された数値の正体",
-        "summary": "VPN企業Surfsharkが報じた「MetaのMuseはAppleのデータ収集項目35種のうち31種を収集する」という調査結果に対し、公式ラベルや仕様を詳細に検証した結果、当該数値が誇張であることが判明した。 実際にはカテゴリーの分類手法による水増しが含まれており、実態を反映していない。 インフルエンサーやメディアによるセンセーショナルな引用を鵜呑みにせず、プライバシー関連の主張は一次情報のラベル数値と仕様定義を照らし合わせて客観的に評価する姿勢が、エンジニアには不可欠だ。"
-      },
-      "en": {
-        "title": "Debunking the viral claim that Meta's Muse collects 31 out of 35 personal data types",
-        "summary": "Recent reports citing a Surfshark study claimed that Meta’s Muse AI collects 31 out of 35 personal data categories defined by Apple, painting it as the most data-hungry chatbot. However, a rigorous audit of official App Store privacy labels against actual technical definitions reveals this figure is significantly inflated through aggressive categorization. The audit shows that many of these classifications misrepresent standard operational data as sensitive personal information, creating a misleading narrative for clicks. For builders and developers, this underscores the necessity of ignoring sensationalist headlines and instead auditing primary sources, like privacy labels and technical disclosures, before accepting third-party security claims. Distinguishing between actual surveillance and standard operational telemetry is critical for maintaining objective technical discourse."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-30T11:32:12.156Z"
   },
   {
     "id": "art-1796037422373-uhhvt",
