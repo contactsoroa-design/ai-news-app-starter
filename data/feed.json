@@ -1,5 +1,112 @@
 [
   {
+    "id": "art-1796171543258-l3lbq",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/taski_app/articles/17-supabase-single-active-session",
+    "published_at": "2026-12-02T00:27:14.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0kkBJYya--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BASaaS%25E3%2580%2591Free%25E3%2583%2597%25E3%2583%25A9%25E3%2583%25B3%25E3%2581%25AE%25E3%2582%25A2%25E3%2582%25AB%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2588%25E4%25BD%25BF%25E3%2581%2584%25E5%259B%259E%25E3%2581%2597%25E3%2582%2592%25E9%2598%25B2%25E3%2581%2590%25EF%25BC%259ASupabase%25E3%2581%25A7%25E3%2580%258C%25E5%25BE%258C%25E5%258B%259D%25E3%2581%25A1%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%25AB%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E5%2588%25B6%25E5%25BE%25A1%25E3%2580%258D%25E3%2582%2592...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A8%25E3%2582%2582%2520%252F%2520Taski%25E9%2596%258B%25E7%2599%25BA%25E8%2580%2585%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJiZDZkNDFmYTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "個人開発SaaSの弱点を突くアカウント共有を阻止：Supabaseで「後勝ち」シングルセッション制御を実装し不正利用を防止する方法",
+    "summary_ja": "プロジェクト管理SaaS「Taski」において、Freeプランの5名利用制限を回避するためのアカウント使い回しを防ぐ「シングルセッション制御」を実装した。 SupabaseのAuth機能とRDBMSを組み合わせ、ログイン時に発行されるセッションをDB側で強制的に更新する「後勝ち」方式を採用することで、同一メールアドレスによる同時ログインを技術的に遮断している。 個人開発の有料プラン契約を促すためには、こうした性悪説に基づく制限機能が不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "個人開発SaaSの弱点を突くアカウント共有を阻止：Supabaseで「後勝ち」シングルセッション制御を実装し不正利用を防止する方法",
+        "summary": "プロジェクト管理SaaS「Taski」において、Freeプランの5名利用制限を回避するためのアカウント使い回しを防ぐ「シングルセッション制御」を実装した。 SupabaseのAuth機能とRDBMSを組み合わせ、ログイン時に発行されるセッションをDB側で強制的に更新する「後勝ち」方式を採用することで、同一メールアドレスによる同時ログインを技術的に遮断している。 個人開発の有料プラン契約を促すためには、こうした性悪説に基づく制限機能が不可欠だ。"
+      },
+      "en": {
+        "title": "Preventing Account Sharing in Indie SaaS: Implementing 'Last-Write-Wins' Single Session Control via Supabase for Better Monetization",
+        "summary": "The developer behind Taski, a project management SaaS, implemented a strict single-session control mechanism to prevent users from bypassing free-tier seat limits by sharing accounts. By leveraging Supabase Auth alongside PostgreSQL, the system enforces a 'last-write-wins' policy where a new login effectively invalidates any existing active session for that specific user ID. This technical restriction prevents credential sharing across teams, forcing users to adhere to tier limits rather than exploiting account loopholes. For indie builders running subscription-based services, this implementation is a vital defensive layer to protect revenue. The architecture ensures that only one device remains authenticated, compelling team expansion through legitimate upgrades rather than password sharing, which is essential for sustaining long-term growth in resource-constrained SaaS environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-02T00:32:23.258Z"
+  },
+  {
+    "id": "art-1796171535915-m01s8",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://tech.affirm.com/from-customer-conversations-to-merchant-risk-signals-1fd161cbb991",
+    "published_at": "2026-12-02T00:24:12.000Z",
+    "og_image_url": null,
+    "title_ja": "Affirmが実践する「LLMの推論エラー原因特定」―スコア評価を超えた定性分析とMerchant Risk信号への応用",
+    "summary_ja": "Affirmは、単純なLLMの回答スコアリングだけでは誤答の根本原因を特定できない課題に対し、定性的な分析手法を導入した。 merchant（加盟店）の取引リスクをLLMが評価する際、出力がなぜ間違っているのかを追跡可能な「アノテーションパイプライン」を構築し、モデルの不確実性を可視化した。 単なる精度指標に依存せず、エラーパターンを構造化して分析することが、金融などの高精度が求められる領域でAIを実務導入する際の決定的な品質保証策となる。",
+    "translations": {
+      "ja": {
+        "title": "Affirmが実践する「LLMの推論エラー原因特定」―スコア評価を超えた定性分析とMerchant Risk信号への応用",
+        "summary": "Affirmは、単純なLLMの回答スコアリングだけでは誤答の根本原因を特定できない課題に対し、定性的な分析手法を導入した。 merchant（加盟店）の取引リスクをLLMが評価する際、出力がなぜ間違っているのかを追跡可能な「アノテーションパイプライン」を構築し、モデルの不確実性を可視化した。 単なる精度指標に依存せず、エラーパターンを構造化して分析することが、金融などの高精度が求められる領域でAIを実務導入する際の決定的な品質保証策となる。"
+      },
+      "en": {
+        "title": "Affirm details why LLM confidence scores fail and how they trace complex reasoning errors to merchant risk signals",
+        "summary": "Affirm explains why simple LLM evaluation scores are insufficient for high-stakes environments, detailing their approach to identifying the root cause of reasoning errors in merchant risk assessment. Rather than relying on aggregate benchmarks, they engineered an annotation pipeline that systematically traces why a model produces incorrect outputs, allowing teams to visualize uncertainty and error logic. This deeper, qualitative inspection of model behavior proves critical when applying AI to financial risk signals, where opaque failures have direct consequences. For engineers deploying LLMs, the primary lesson is that performance metrics can hide fundamental reasoning gaps; building explicit observability into the chain-of-thought is the only way to ensure reliability and trust when moving from prototype to production financial services."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-02T00:32:15.915Z"
+  },
+  {
+    "id": "art-1796171529671-0gvqi",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news004.html",
+    "published_at": "2026-12-01T23:00:00.000Z",
+    "og_image_url": "https://image.itmedia.co.jp/mn/articles/2612/02/cover_news004.jpg",
+    "title_ja": "東大・國吉康夫氏が説く「フィジカルAI」の勝機――身体性・認知発達・人間性で米中巨大AIモデルと差別化する日本の次世代戦略",
+    "summary_ja": "東京大学AIセンター長の國吉康夫氏は、巨大モデルによる演算重視の米中AI戦略に対し、日本が優位性を持つべき「身体性」「認知発達」「人間性」を備えたフィジカルAIの重要性を提唱した。 単なる知能の実装ではなく、物理空間で環境と相互作用し、人間と共生できるロボット技術こそが日本の次世代の勝ち筋となる。 開発者は、LLMなどのソフトウェア的知能を物理的な身体へ統合し、環境適応能力を持たせることで、単なる自動化を超えた共生社会の設計を目指すべきである。",
+    "translations": {
+      "ja": {
+        "title": "東大・國吉康夫氏が説く「フィジカルAI」の勝機――身体性・認知発達・人間性で米中巨大AIモデルと差別化する日本の次世代戦略",
+        "summary": "東京大学AIセンター長の國吉康夫氏は、巨大モデルによる演算重視の米中AI戦略に対し、日本が優位性を持つべき「身体性」「認知発達」「人間性」を備えたフィジカルAIの重要性を提唱した。 単なる知能の実装ではなく、物理空間で環境と相互作用し、人間と共生できるロボット技術こそが日本の次世代の勝ち筋となる。 開発者は、LLMなどのソフトウェア的知能を物理的な身体へ統合し、環境適応能力を持たせることで、単なる自動化を超えた共生社会の設計を目指すべきである。"
+      },
+      "en": {
+        "title": "University of Tokyo's Yasuo Kuniyoshi: Japan’s edge in 'Physical AI' lies in embodiment, cognitive development, and human-centric design",
+        "summary": "Yasuo Kuniyoshi, head of the AI Center at the University of Tokyo, argues that while the US and China dominate massive, computation-heavy AI models, Japan’s unique path forward lies in 'Physical AI.' This paradigm shifts focus from purely software-based intelligence to systems defined by embodiment, cognitive development, and human-like interaction. Kuniyoshi emphasizes that by developing robots capable of genuine physical-space interaction and environmental adaptation, Japan can carve out a distinct advantage against generic, high-compute models. For builders, this suggests moving beyond pure software logic to prioritize hardware-integrated intelligence, focusing on how systems perceive and adapt to real-world environments. This approach is essential for shifting AI from simple automation tools to active, co-inhabiting partners within human society."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-02T00:32:09.671Z"
+  },
+  {
+    "id": "art-1796171521993-z1wde",
+    "source_id": "source-openrouter",
+    "source_name": "OpenRouter Announcements",
+    "url": "https://openrouter.ai/blog/tutorials/agent-tracing/",
+    "published_at": "2026-12-02T00:00:00.000Z",
+    "og_image_url": "https://openrouter.ai/blog/images/agent-tracing.png",
+    "title_ja": "OpenRouterが「Agent Tracing」を公開：ツール呼び出しやプロバイダーの試行ログを可視化し、AIエージェント開発のデバッグを効率化",
+    "summary_ja": "OpenRouterは、AIエージェントの動作を時系列で追跡できる「Agent Tracing」機能を発表した。 個別のAPIリクエストログだけでは困難だった「どのステップで何が起きたか」という実行フローを完全に可視化し、ツール呼び出しの引数エラーやプロバイダー側の試行失敗を即座に特定できるようになった。 複雑なエージェント開発において、ブラックボックス化しがちな推論プロセスの原因究明を迅速化する不可欠なツールとなる。",
+    "translations": {
+      "ja": {
+        "title": "OpenRouterが「Agent Tracing」を公開：ツール呼び出しやプロバイダーの試行ログを可視化し、AIエージェント開発のデバッグを効率化",
+        "summary": "OpenRouterは、AIエージェントの動作を時系列で追跡できる「Agent Tracing」機能を発表した。 個別のAPIリクエストログだけでは困難だった「どのステップで何が起きたか」という実行フローを完全に可視化し、ツール呼び出しの引数エラーやプロバイダー側の試行失敗を即座に特定できるようになった。 複雑なエージェント開発において、ブラックボックス化しがちな推論プロセスの原因究明を迅速化する不可欠なツールとなる。"
+      },
+      "en": {
+        "title": "OpenRouter launches Agent Tracing to visualize every tool call and provider attempt for easier AI agent debugging",
+        "summary": "OpenRouter has launched Agent Tracing, a new observability feature designed to track AI agent workflows in chronological order. Traditional request logs often fail to expose the context of complex multi-step interactions, leaving developers guessing about why specific tool calls or provider attempts failed. This new tool provides a unified view of the entire run, allowing engineers to pinpoint exact arguments or bottlenecks that caused a process to hang or crash. By turning opaque agent loops into transparent execution chains, it drastically reduces the time spent debugging agent behavior. For builders constructing autonomous systems, this upgrade bridges the gap between raw API logs and high-level reasoning, ensuring that every step taken by your agent remains fully auditable and performant."
+      }
+    },
+    "tool_tags": [
+      "OpenRouter"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-02T00:32:01.993Z"
+  },
+  {
     "id": "art-1796170662369-m5gnl",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -13161,32 +13268,6 @@
     "created_at": "2026-11-30T12:34:19.615Z"
   },
   {
-    "id": "art-1796041975018-xm9yh",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
-    "published_at": "2026-11-30T11:15:19.000Z",
-    "og_image_url": null,
-    "title_ja": "OpenAI、インド裁判所に「海外でのAI学習はインド著作権法の適用外」との判断を要請──国際的なAIモデル開発の管轄権争いが激化",
-    "summary_ja": "OpenAIはインドの裁判所に対し、国外で行われたAIモデルの学習データ処理については、インドの著作権法が適用されないと主張し、正式な裁定を求めた。 これはAI開発における管轄権の境界線を明確にする極めて重要な動きであり、グローバルに展開する開発者にとっては、データ処理の拠点選定が法的リスク回避の最優先事項となる可能性を示唆している。",
-    "translations": {
-      "ja": {
-        "title": "OpenAI、インド裁判所に「海外でのAI学習はインド著作権法の適用外」との判断を要請──国際的なAIモデル開発の管轄権争いが激化",
-        "summary": "OpenAIはインドの裁判所に対し、国外で行われたAIモデルの学習データ処理については、インドの著作権法が適用されないと主張し、正式な裁定を求めた。 これはAI開発における管轄権の境界線を明確にする極めて重要な動きであり、グローバルに展開する開発者にとっては、データ処理の拠点選定が法的リスク回避の最優先事項となる可能性を示唆している。"
-      },
-      "en": {
-        "title": "OpenAI petitions Indian court to rule that overseas AI training falls outside the jurisdiction of local copyright law",
-        "summary": "OpenAI has petitioned an Indian court to establish that the copyright laws of India do not extend to AI model training activities conducted entirely outside the country's borders. This high-stakes legal challenge aims to define the territorial limits of copyright claims against AI firms, which are currently being pressured by lawsuits worldwide regarding data usage. For developers building globally distributed AI services, this highlights a critical shift: where you physically process your data and train your models is no longer just an infrastructure choice, but a primary mechanism for navigating complex, conflicting cross-border legal liabilities. If successful, this ruling could set a significant precedent for how AI companies shield themselves from international copyright litigation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-11-30T12:32:55.018Z"
-  },
-  {
     "id": "art-1796041048673-g821c",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -15076,33 +15157,6 @@
     "created_at": "2026-11-29T22:46:55.520Z"
   },
   {
-    "id": "art-1795990605285-0mp11",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/mugipod/articles/amivoice-kikikurabe-no-hanashi",
-    "published_at": "2026-11-29T13:59:03.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--rsL0opzc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AmiVoice%25E3%2581%25A8%25E3%2581%2586%25E3%2581%25A1%25E3%2581%25AEAI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E3%2581%25A4%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25A0%25E3%2582%2589%25E3%2580%2581%25E5%25A3%25B0%25E3%2581%25A7%25E3%2581%258A%25E3%2581%2597%25E3%2582%2583%25E3%2581%25B9%25E3%2582%258A%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25E4%25BB%25B6%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2580%25E3%2581%258E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVlOTc5YmZmOTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発AIエージェントの音声認識を強化：Whisperの限界を超え、AmiVoice導入で「正確な聴き取り」を実現した事例",
-    "summary_ja": "個人開発のAIエージェント「むぎ」の開発において、従来のWhisper音声認識では数字や固有名詞の認識精度に限界があった。 そこで、高精度な音声認識エンジン「AmiVoice」を導入することで、自然な声での対話体験を大幅に向上させた。 個人開発におけるLLMのオーケストレーションだけでなく、入力となる音声認識エンジンの適切な選択と切り替えが、実用的なAIエージェント体験を作る上で不可欠な要素となっている。",
-    "translations": {
-      "ja": {
-        "title": "個人開発AIエージェントの音声認識を強化：Whisperの限界を超え、AmiVoice導入で「正確な聴き取り」を実現した事例",
-        "summary": "個人開発のAIエージェント「むぎ」の開発において、従来のWhisper音声認識では数字や固有名詞の認識精度に限界があった。 そこで、高精度な音声認識エンジン「AmiVoice」を導入することで、自然な声での対話体験を大幅に向上させた。 個人開発におけるLLMのオーケストレーションだけでなく、入力となる音声認識エンジンの適切な選択と切り替えが、実用的なAIエージェント体験を作る上で不可欠な要素となっている。"
-      },
-      "en": {
-        "title": "Upgrading Personal AI Agent Voice Recognition: Moving from Whisper to AmiVoice for Accurate Transcription",
-        "summary": "In developing a personal AI agent named Mugi, the developer encountered persistent accuracy issues with Whisper’s speech recognition, specifically struggling with numbers and proper nouns that broke the flow of conversation. By integrating AmiVoice, a high-precision speech recognition engine, the project significantly improved the reliability of voice-based interactions. The experience highlights that while LLM orchestration is critical for agent logic, selecting and swapping input-side speech recognition engines is just as vital for building a functional, conversational agent. For developers building voice-first AI interfaces, this case study underscores why relying on a single default STT model may not suffice and why specific engine integration is often necessary to achieve a seamless, human-like voice interaction layer."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "音声"
-    ],
-    "created_at": "2026-11-29T22:16:45.285Z"
-  },
-  {
     "id": "art-1795990598484-myojs",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -15128,32 +15182,6 @@
       "ビジネス"
     ],
     "created_at": "2026-11-29T22:16:38.484Z"
-  },
-  {
-    "id": "art-1795987924791-ht6g3",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/chukidx_dev/articles/anki-apkg-stdlib",
-    "published_at": "2026-11-29T14:07:22.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--V_U6shnB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Anki%2520%25E3%2581%25AE%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AD%2528.apkg%2529%25E3%2582%2592%2520Python%2520%25E6%25A8%2599%25E6%25BA%2596%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25A9%25E3%2583%25AA%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25B8%25AD%25E5%25B0%258FDX%25E3%2583%25A9%25E3%2583%259C%2528chukidx%2529%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UyZTIzYmM5NzcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "外部ライブラリ不要：Python標準ライブラリ（sqlite3/zipfile）のみでAnkiデッキ(.apkg)を自動生成する方法を解説",
-    "summary_ja": "Anki形式の(.apkg)ファイルは、実際にはSQLiteデータベースとメディアをZIP圧縮したものに過ぎない。 この記事では、pip等の外部ライブラリを一切使わず、Python標準のsqlite3とzipfileモジュールだけでAnkiデッキをプログラム生成する手法を解説する。 CSVデータから直接カードを作成し、かつカードIDを固定することで、既存デッキとの重複を避けつつ単語帳を効率的に量産・アップデートする実装が学べる。",
-    "translations": {
-      "ja": {
-        "title": "外部ライブラリ不要：Python標準ライブラリ（sqlite3/zipfile）のみでAnkiデッキ(.apkg)を自動生成する方法を解説",
-        "summary": "Anki形式の(.apkg)ファイルは、実際にはSQLiteデータベースとメディアをZIP圧縮したものに過ぎない。 この記事では、pip等の外部ライブラリを一切使わず、Python標準のsqlite3とzipfileモジュールだけでAnkiデッキをプログラム生成する手法を解説する。 CSVデータから直接カードを作成し、かつカードIDを固定することで、既存デッキとの重複を避けつつ単語帳を効率的に量産・アップデートする実装が学べる。"
-      },
-      "en": {
-        "title": "No External Dependencies: How to Programmatically Generate Anki (.apkg) Decks Using Only Python's Standard Library",
-        "summary": "Anki’s .apkg format is essentially an SQLite database coupled with media assets inside a ZIP archive. This guide details how to generate valid Anki decks using only Python’s built-in sqlite3 and zipfile modules, eliminating the need for any third-party dependencies via pip. By leveraging Python’s standard library, builders can convert raw CSV data into flashcard decks while implementing stable card IDs to prevent duplicates during updates. This approach is ideal for developers who need to ship learning tools to environments with strict package restrictions, or for those aiming to automate the creation and distribution of massive study sets without bloating their project dependencies. It is a powerful, lightweight strategy for anyone building educational AI products."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-11-29T21:32:04.791Z"
   },
   {
     "id": "art-1795967287366-lqiv6",
@@ -26391,32 +26419,6 @@
       "開発"
     ],
     "created_at": "2026-11-23T23:17:34.347Z"
-  },
-  {
-    "id": "art-1795475845985-unno0",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://monoist.itmedia.co.jp/mn/articles/2611/24/news024.html",
-    "published_at": "2026-11-23T22:00:00.000Z",
-    "og_image_url": "https://image.itmedia.co.jp/mn/articles/2611/24/l_mn1124_automationfair_001.jpg",
-    "title_ja": "ロックウェル、製造現場の各エージェントを指揮する新製品「FactoryTalk Conductor」を発表。自動化から「自律化」への転換を加速",
-    "summary_ja": "ロックウェル・オートメーションは、製造現場の各エージェントをLLM等の知能で統括・指揮する新製品「FactoryTalk Conductor」を披露した。 同社は製造業が直面する人手不足や競争激化に対し、単なる自動化を超えた、設備が自ら学習・最適化を行う「自律型生産システム」への転換を掲げている。 ソフトウェア主導の生産基盤により、複雑な製造プロセスを統合的に管理し、工場の生産性を根本から再定義することが狙いだ。",
-    "translations": {
-      "ja": {
-        "title": "ロックウェル、製造現場の各エージェントを指揮する新製品「FactoryTalk Conductor」を発表。自動化から「自律化」への転換を加速",
-        "summary": "ロックウェル・オートメーションは、製造現場の各エージェントをLLM等の知能で統括・指揮する新製品「FactoryTalk Conductor」を披露した。 同社は製造業が直面する人手不足や競争激化に対し、単なる自動化を超えた、設備が自ら学習・最適化を行う「自律型生産システム」への転換を掲げている。 ソフトウェア主導の生産基盤により、複雑な製造プロセスを統合的に管理し、工場の生産性を根本から再定義することが狙いだ。"
-      },
-      "en": {
-        "title": "Rockwell Automation launches FactoryTalk Conductor to orchestrate manufacturing agents, signaling a shift from simple automation to full system autonomy",
-        "summary": "Rockwell Automation unveiled FactoryTalk Conductor, a new orchestration layer designed to manage and direct multiple agents on the manufacturing floor using LLM-driven intelligence. Facing critical labor shortages and intensifying global competition, the company is pivoting from traditional automation to autonomous production systems where equipment autonomously learns and optimizes processes in real-time. By leveraging a software-defined production infrastructure, the platform integrates disparate operations into a unified, intelligent framework. This technological shift aims to move beyond isolated automation, fundamentally redefining factory efficiency by allowing entire production lines to self-correct and adapt. For industrial developers, this highlights a critical transition: successful factory operations now require not just hardware controls, but sophisticated agent-based orchestration that treats the entire manufacturing facility as a single, learning software entity."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-23T23:17:25.985Z"
   },
   {
     "id": "art-1795475828746-abdxf",
