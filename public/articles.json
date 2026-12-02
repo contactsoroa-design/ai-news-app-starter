@@ -1,5 +1,117 @@
 [
   {
+    "id": "art-1796236124732-9kwrr",
+    "source_id": "source-github-copilot",
+    "source_name": "GitHub Copilot Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+    "published_at": "2026-12-02T16:31:54.000Z",
+    "og_image_url": "https://blog.github.com/og-default.png",
+    "title_ja": "GitHub Copilot、課金使用状況レポートAPIのデータ保持期間を過去24ヶ月に制限へ（2027年1月より適用）",
+    "summary_ja": "GitHubは2027年1月1日より、Copilotの課金使用状況レポートAPIで取得可能なデータを過去24ヶ月分までに制限する。 これは他の課金レポート関連エンドポイントの保持期間に合わせた変更であり、長期間のデータ保存を行っている開発者は、APIを通じて定期的にデータを取得し外部ストレージへ保存するワークフローへの移行が不可欠となる。 APIの仕様変更に先立ち、監査やコスト管理に必要なログのアーカイブ体制を早急に見直す必要がある。",
+    "translations": {
+      "ja": {
+        "title": "GitHub Copilot、課金使用状況レポートAPIのデータ保持期間を過去24ヶ月に制限へ（2027年1月より適用）",
+        "summary": "GitHubは2027年1月1日より、Copilotの課金使用状況レポートAPIで取得可能なデータを過去24ヶ月分までに制限する。 これは他の課金レポート関連エンドポイントの保持期間に合わせた変更であり、長期間のデータ保存を行っている開発者は、APIを通じて定期的にデータを取得し外部ストレージへ保存するワークフローへの移行が不可欠となる。 APIの仕様変更に先立ち、監査やコスト管理に必要なログのアーカイブ体制を早急に見直す必要がある。"
+      },
+      "en": {
+        "title": "GitHub Copilot Limits Billing Usage Report API to 24 Months of Historical Data Starting January 2027",
+        "summary": "GitHub announced that starting January 1, 2027, the GitHub Copilot 'Get billing usage report' REST API endpoints will restrict returned data to only the previous 24 months. This update aligns the billing endpoint with the retention policies of other existing usage report tools. For developers relying on granular long-term analytics or financial audits for enterprise cost tracking, this shift necessitates implementing an automated data archival pipeline to store logs externally before they rotate out of the window. Relying on the platform as a long-term data store is no longer viable; engineering teams must shift to proactive data retention strategies now to ensure they maintain the historical visibility required for future cost optimization and reporting compliance."
+      }
+    },
+    "tool_tags": [
+      "GitHub Copilot"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "コスト・API料金",
+      "開発"
+    ],
+    "created_at": "2026-12-02T18:28:44.732Z"
+  },
+  {
+    "id": "art-1796236079732-vmc8q",
+    "source_id": "source-perplexity",
+    "source_name": "Perplexity Hub Blog",
+    "url": "https://www.perplexity.ai/hub/blog/ai-tokens",
+    "published_at": "2026-12-02T12:00:00.000Z",
+    "og_image_url": null,
+    "title_ja": "Perplexityが解説する「AIトークン」の仕組みとコスト計算：プロンプト入力から出力までの課金構造をエンジニア向けに整理",
+    "summary_ja": "Perplexityは公式ブログにて、LLMの料金体系の根幹となる「AIトークン」の仕組みとコスト算出法を公開した。 トークンはテキストを数値化する単位であり、入力と出力で単価が異なる点や、コンテキストウィンドウの消費がコストに直結する構造が解説されている。 AIプロダクトを開発するエンジニアは、推論コストを最適化するために、不要な過去データの保持を避け、トークン効率を考慮したプロンプト設計を早期に導入する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "Perplexityが解説する「AIトークン」の仕組みとコスト計算：プロンプト入力から出力までの課金構造をエンジニア向けに整理",
+        "summary": "Perplexityは公式ブログにて、LLMの料金体系の根幹となる「AIトークン」の仕組みとコスト算出法を公開した。 トークンはテキストを数値化する単位であり、入力と出力で単価が異なる点や、コンテキストウィンドウの消費がコストに直結する構造が解説されている。 AIプロダクトを開発するエンジニアは、推論コストを最適化するために、不要な過去データの保持を避け、トークン効率を考慮したプロンプト設計を早期に導入する必要がある。"
+      },
+      "en": {
+        "title": "Perplexity deep-dives into AI token economics, detailing how input versus output billing actually functions for LLM developers",
+        "summary": "Perplexity recently published a technical guide on AI token economics, deconstructing the fundamental units that dictate pricing for LLM interactions. The piece clarifies how text is tokenized into numerical representations and why the cost asymmetry between input and output tokens significantly impacts application budgets. For builders and AI engineers, this necessitates a more disciplined approach to prompt engineering and context window management to avoid runaway API expenses. The core takeaway is that developers must prioritize token-efficient architectures, such as aggressive context truncation and prompt compression, early in the development lifecycle to keep scaling costs sustainable as user traffic increases. Relying on default settings without optimizing token usage is a fast track to unsustainable cloud bills for AI-native services."
+      }
+    },
+    "tool_tags": [
+      "Perplexity"
+    ],
+    "genre_tags": [
+      "コスト・API料金",
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-02T18:27:59.732Z"
+  },
+  {
+    "id": "art-1796236030093-n6p7q",
+    "source_id": "source-langchain",
+    "source_name": "LangChain / LangGraph Blog",
+    "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+    "published_at": "2026-12-02T18:14:45.000Z",
+    "og_image_url": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b10600e2635698dee776b0d_cover-blog-16x9%20(1).png",
+    "title_ja": "LangChain、自社ドキュメントAIのログを活用しGLM 5.3 Flashをファインチューニング。GPT-6.1 Sol級の性能を83%低コストで実現",
+    "summary_ja": "LangChainは、自社AIエージェント「Chat LangChain」の運用ログを用いて、GLM 5.3 Flashをファインチューニングした。 このモデルは、ベンチマークテストにおいてGPT-6.1 Solと同等の精度を達成しつつ、推論コストを83%削減することに成功し、すでに本番環境へ導入されている。 LLMの運用において、過去の対話トレースから良質なデータセットを構築し最適化を行うアプローチは、独自ツールを高性能かつ安価に運用するための極めて強力な手法となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "LangChain、自社ドキュメントAIのログを活用しGLM 5.3 Flashをファインチューニング。GPT-6.1 Sol級の性能を83%低コストで実現",
+        "summary": "LangChainは、自社AIエージェント「Chat LangChain」の運用ログを用いて、GLM 5.3 Flashをファインチューニングした。 このモデルは、ベンチマークテストにおいてGPT-6.1 Solと同等の精度を達成しつつ、推論コストを83%削減することに成功し、すでに本番環境へ導入されている。 LLMの運用において、過去の対話トレースから良質なデータセットを構築し最適化を行うアプローチは、独自ツールを高性能かつ安価に運用するための極めて強力な手法となるだろう。"
+      },
+      "en": {
+        "title": "LangChain fine-tunes GLM 5.3 Flash on production traces, matching GPT-6.1 Sol performance at 83% lower cost",
+        "summary": "LangChain has successfully optimized their production documentation agent by fine-tuning the GLM 5.3 Flash model using real-world usage traces. Their internal benchmarks reveal that this fine-tuned variant nearly matches the performance of the GPT-6.1 Sol model while slashing operational inference costs by 83%. The model is now fully deployed in their live environment. This development highlights that systematically curating high-quality datasets from existing chat logs allows developers to achieve frontier-level accuracy on specialized tasks without the burden of massive API bills. For teams building production agents, the takeaway is clear: capturing and cleaning your own interaction traces provides a viable path to proprietary model performance that is both cost-effective and highly optimized for your specific domain."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-02T18:27:10.093Z"
+  },
+  {
+    "id": "art-1796236017792-9gz2o",
+    "source_id": "source-n8n",
+    "source_name": "n8n Blog (AI Automation)",
+    "url": "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/",
+    "published_at": "2026-12-02T16:31:48.000Z",
+    "og_image_url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/size/w1200/2026/12/TL-7_-agent-lifecycle-management--1-.png",
+    "title_ja": "n8nが提唱する「AIエージェントのライフサイクル管理」：本番環境での失敗を未然に防ぐテストと監視の重要性",
+    "summary_ja": "AIオートメーションツール「n8n」は、AIエージェントが本番環境で予期せぬ挙動を起こすのを防ぐためのライフサイクル管理フレームワークを公開した。 開発者が重視すべきは、個別の推論ステップを分離したユニットテストと、本番稼働後の継続的なパフォーマンス監視である。 エージェントを単純なスクリプトとして扱うのではなく、堅牢なソフトウェア資産として運用サイクルを設計することで、ユーザー体験の低下を招く前にバグや推論ミスを特定することが可能になる。",
+    "translations": {
+      "ja": {
+        "title": "n8nが提唱する「AIエージェントのライフサイクル管理」：本番環境での失敗を未然に防ぐテストと監視の重要性",
+        "summary": "AIオートメーションツール「n8n」は、AIエージェントが本番環境で予期せぬ挙動を起こすのを防ぐためのライフサイクル管理フレームワークを公開した。 開発者が重視すべきは、個別の推論ステップを分離したユニットテストと、本番稼働後の継続的なパフォーマンス監視である。 エージェントを単純なスクリプトとして扱うのではなく、堅牢なソフトウェア資産として運用サイクルを設計することで、ユーザー体験の低下を招く前にバグや推論ミスを特定することが可能になる。"
+      },
+      "en": {
+        "title": "n8n Introduces AI Agent Lifecycle Management Framework for Detecting Failures Before They Impact Production Users",
+        "summary": "n8n has released a comprehensive lifecycle management framework designed to stabilize AI agents before they reach production users. The strategy emphasizes shifting from simple ad-hoc deployments to a structured approach involving granular unit testing for specific reasoning steps and continuous performance monitoring post-deployment. The core lesson is that production agents are complex software systems, not merely experimental scripts, and therefore require robust validation pipelines. By implementing systematic regression testing and real-time error tracking, developers can capture hallucinations or logic failures before they impact the end user. For builders scaling autonomous workflows, treating agent reliability as a continuous operational requirement—rather than an afterthought—is the critical path to avoiding critical degradation in live environments."
+      }
+    },
+    "tool_tags": [
+      "n8n"
+    ],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-02T18:26:57.792Z"
+  },
+  {
     "id": "art-1796235511494-606b7",
     "source_id": "source-framer",
     "source_name": "Framer Blog (AI LP制作)",
