@@ -1,5 +1,108 @@
 [
   {
+    "id": "art-1796216678100-b2lb0",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/kaminariume/articles/file-lock-for-multiple-agents",
+    "published_at": "2026-12-02T05:02:19.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--zFaFHCCr--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A4%2587%25E6%2595%25B0%25E3%2581%25AEAI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%258C%25E5%2590%258C%25E3%2581%2598%25E3%2582%25BF%25E3%2582%25B9%25E3%2582%25AF%25E3%2582%2592%25E8%25A7%25A6%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E3%2580%2581%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25AE%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kaminariume%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXVVclJlSGpxdG84REIzTndQTlBOOVI0OXRXaGxMTC1ibkR1MTJTb3JFME5aQzNRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "複数AIエージェントの競合を防ぐ、ファイルベースの排他ロック実装──VPS環境下でのタスク管理を最適化する手法",
+    "summary_ja": "VPS上で動く複数のAIエージェント（Claude Code等）が同一のMarkdownタスクファイルを同時編集し、競合が発生する問題を解決するために、ファイル操作時に排他ロックをかける仕組みを導入した。 タスク管理をフォルダとファイルに落とし込み、スクリプトでロック状態を管理することで、人間が介入せずともエージェント間の整合性を保てるようになる。 AIを自律運用するシステムの設計において、データベースを使わずにシンプルかつ確実な排他制御を実現する実践的なアプローチである。",
+    "translations": {
+      "ja": {
+        "title": "複数AIエージェントの競合を防ぐ、ファイルベースの排他ロック実装──VPS環境下でのタスク管理を最適化する手法",
+        "summary": "VPS上で動く複数のAIエージェント（Claude Code等）が同一のMarkdownタスクファイルを同時編集し、競合が発生する問題を解決するために、ファイル操作時に排他ロックをかける仕組みを導入した。 タスク管理をフォルダとファイルに落とし込み、スクリプトでロック状態を管理することで、人間が介入せずともエージェント間の整合性を保てるようになる。 AIを自律運用するシステムの設計において、データベースを使わずにシンプルかつ確実な排他制御を実現する実践的なアプローチである。"
+      },
+      "en": {
+        "title": "Implementing file-based locking to prevent race conditions among multiple autonomous AI agents in VPS environments",
+        "summary": "In a VPS environment where multiple AI agents like Claude Code concurrently manage task-tracking Markdown files, race conditions become a critical operational failure point. To mitigate this without shifting to a heavy database, the author implemented a file-based mutual exclusion lock. This system uses specific file flags to signal in-progress tasks, ensuring that only one agent can modify a task folder at any given moment, thus preserving state integrity across autonomous operations. For builders orchestrating agent swarms, this pattern demonstrates how to achieve simple yet robust concurrency control for file-system-based task management. It highlights that even in automated agent architectures, deterministic local locking remains essential for preventing data corruption when multiple non-human writers access shared resources simultaneously."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-02T13:04:38.100Z"
+  },
+  {
+    "id": "art-1796216654131-1s38l",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/f_uto/items/e32fc413ad3155f989f0",
+    "published_at": "2026-12-02T12:52:05.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGODQ5NjUlMkZwcm9maWxlLWltYWdlcyUyRjE3MTIwOTkwMjU_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTYzYzcwODU5YjBmMTk5MTdmMWQ3OTQ1YmFmZTUyNDQ4%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df0fc22a784a4e0d8495585660cd24cd1?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUIlRTYlQjglQTElRTMlODElOTklRTMlODElQUUlRTMlODElQUYlRTMlODAlODElRTYlOEMlODclRTclQTQlQkElRTMlODElOTglRTMlODIlODMlRTMlODElQUElRTMlODElOEYlRTMlODAlOEMlRTklQUQlODIlRTMlODAlOEQmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0xNjUwZDVhMDQ0NjI1Yzg3OTgxZGE1ODU1YjY1NTc1OA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmX3V0byZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc4YjFlMjc1MGIxYzUzMzBlMTVjZGIzOGNhZTE1ZTg2&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=8e445c43bc416d32d7a9bbefdb6f5942",
+    "title_ja": "AIへの指示がなぜ噛み合わないのか？「プロンプト量」より必要なのは目的と文脈を定義する「魂」という設計思想",
+    "summary_ja": "AIへのプロンプトをどれだけ詳細に記述しても回答がズレる場合、足りないのは指示の数ではなく、開発の意図や文脈を定義する「魂」である。 仕様の奥にある「誰のために何を作るか」という本質的な目的が欠けていれば、どれほど詳細な手順書を与えてもAIの挙動は安定しない。 AI開発においては、単なる命令列の追加ではなく、プロダクトの制作者が持つ明確な意志や背景情報を共有する「魂のプロンプト」こそが、出力精度を根本から変える。",
+    "translations": {
+      "ja": {
+        "title": "AIへの指示がなぜ噛み合わないのか？「プロンプト量」より必要なのは目的と文脈を定義する「魂」という設計思想",
+        "summary": "AIへのプロンプトをどれだけ詳細に記述しても回答がズレる場合、足りないのは指示の数ではなく、開発の意図や文脈を定義する「魂」である。 仕様の奥にある「誰のために何を作るか」という本質的な目的が欠けていれば、どれほど詳細な手順書を与えてもAIの挙動は安定しない。 AI開発においては、単なる命令列の追加ではなく、プロダクトの制作者が持つ明確な意志や背景情報を共有する「魂のプロンプト」こそが、出力精度を根本から変える。"
+      },
+      "en": {
+        "title": "Beyond Prompt Engineering: Why AI Outputs Miss the Mark Unless You Define Your Intentional Product 'Soul'",
+        "summary": "When meticulous prompting still yields off-target results, the missing ingredient is often not more instructions, but the foundational 'soul' of your project. If an AI lacks a clear understanding of the 'why' and 'who' behind a specific feature, simply adding more steps or examples will not fix the underlying misalignment. True mastery in prompt engineering requires moving beyond granular command lists to defining the core philosophy, target persona, and specific trade-offs inherent in your product design. For developers, explicitly articulating these higher-level constraints acts as the guiding light for the model, ensuring that the AI operates with the context necessary to produce truly useful, on-brand output. This shift from instructions to intentionality is key to high-quality AI results."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-02T13:04:14.131Z"
+  },
+  {
+    "id": "art-1796216599423-l009n",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/bague/articles/84876498747d23",
+    "published_at": "2026-12-01T03:31:25.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Qk9m8pAK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E7%25A4%25BE%25E3%2581%25AE%25E5%2596%25B6%25E6%25A5%25AD%25E3%2582%2592AI%25E3%2581%25A7%25E6%25AF%258E%25E6%2597%25A5%25E5%259B%259E%25E3%2581%2597%25E3%2581%25A6%25E5%2588%2586%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%25EF%25BC%259A%25E3%2580%258C%25E6%25AD%25A2%25E3%2581%25BE%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E3%2580%258D%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE5%25E3%2581%25A4%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:BAGUE%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E0MTc0YTYyODAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "自社の営業を完全自動化して2ヶ月、AIエージェントを「止めない」ために構築した5つの運用基盤とn8n活用術",
+    "summary_ja": "株式会社BAGUEは、n8nを活用し、営業先の選定からメール作成、追撃連絡までを自動化するAI営業システムを2ヶ月間運用している。 導入前は「メールの質」が最大の課題だと考えていたが、実際に稼働させるとシステムを停止させないためのエラーハンドリングや状態管理が鍵だと判明した。 自社サーバー「Core」による判断記録と堅牢なパイプライン設計が、長期間の自律運用を実現している。",
+    "translations": {
+      "ja": {
+        "title": "自社の営業を完全自動化して2ヶ月、AIエージェントを「止めない」ために構築した5つの運用基盤とn8n活用術",
+        "summary": "株式会社BAGUEは、n8nを活用し、営業先の選定からメール作成、追撃連絡までを自動化するAI営業システムを2ヶ月間運用している。 導入前は「メールの質」が最大の課題だと考えていたが、実際に稼働させるとシステムを停止させないためのエラーハンドリングや状態管理が鍵だと判明した。 自社サーバー「Core」による判断記録と堅牢なパイプライン設計が、長期間の自律運用を実現している。"
+      },
+      "en": {
+        "title": "Building an autonomous AI sales agent: Lessons from 2 months of non-stop n8n automation and reliable workflow design",
+        "summary": "After running an AI sales automation pipeline for two months using n8n, BAGUE found that the primary challenge was not the quality of the generated emails, but rather the reliability of the system itself. To ensure the agent didn't stall, the team moved beyond simple prompting and built a custom backend, dubbed \"Core,\" to manage decision logs and state persistence across lead research, drafting, and follow-ups. The experience reveals that the most critical bottleneck in production AI isn't prompt engineering, but robust error handling and workflow orchestration. For builders deploying autonomous agents, this case study underscores that long-term operational success depends far more on architectural stability and granular state management than on fine-tuning the model's creative output."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-02T13:03:19.424Z"
+  },
+  {
+    "id": "art-1796216545687-1vg8z",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/started-an-etsy-shop-selling-resume-which-makes-30k-year",
+    "published_at": "2026-12-01T21:25:14+00:00",
+    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/euscyfbxrpzlce1bz7a6aeupyso5",
+    "title_ja": "Etsyで履歴書テンプレートを販売し年間約450万円の収益を達成、個人開発者が明かす「競合過多な市場」で勝ち抜くためのニッチ戦略",
+    "summary_ja": "Etsyで履歴書テンプレートを販売するサイドプロジェクトが、年間3万ドルの利益を生み出すまでに成長した。 成功の鍵は、広範な「履歴書」市場ではなく、特定の職種や業種に絞り込んだテンプレート設計と、購入直後に即座に活用できる編集性の高いデジタルデータの提供にある。 競合ひしめくEtsyにおいて、単なるデザイン販売ではなく、採用成功という成果に直結するドキュメント体験を販売することが、安定的な収益化を実現するための差別化戦略となる。",
+    "translations": {
+      "ja": {
+        "title": "Etsyで履歴書テンプレートを販売し年間約450万円の収益を達成、個人開発者が明かす「競合過多な市場」で勝ち抜くためのニッチ戦略",
+        "summary": "Etsyで履歴書テンプレートを販売するサイドプロジェクトが、年間3万ドルの利益を生み出すまでに成長した。 成功の鍵は、広範な「履歴書」市場ではなく、特定の職種や業種に絞り込んだテンプレート設計と、購入直後に即座に活用できる編集性の高いデジタルデータの提供にある。 競合ひしめくEtsyにおいて、単なるデザイン販売ではなく、採用成功という成果に直結するドキュメント体験を販売することが、安定的な収益化を実現するための差別化戦略となる。"
+      },
+      "en": {
+        "title": "How a solo creator earns $30K/year selling resume templates on Etsy by targeting specific professional niches",
+        "summary": "A solo developer turned a side hustle selling digital resume templates on Etsy into a business generating $30,000 in annual profit. The strategy shifted away from generic, oversaturated resume designs toward specialized templates tailored for specific job functions and industries. By focusing on high-editability, plug-and-play functionality, and clear value-adds, the shop successfully differentiated itself in a crowded marketplace. The core lesson here for digital product creators is that selling 'design' is rarely enough; instead, selling a specific tool that solves a tangible career problem is how you command premium prices. For builders, this case study proves that even in commodity-heavy markets, deep niche targeting and optimizing for user success are the most reliable paths to consistent passive income."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-02T13:02:25.687Z"
+  },
+  {
     "id": "art-1796215677626-wlcpo",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -11284,32 +11387,6 @@
     "created_at": "2026-12-01T07:32:05.959Z"
   },
   {
-    "id": "art-1796109435381-l6ovp",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/MileyFu/items/3d54eaf237b9455a3064",
-    "published_at": "2026-12-01T07:16:17.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjM3MTY3MTAzJTNGdiUzRDQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTAxYTZlNmVjNmY2ODJmZjE5YjllYTk5MGJlYzk2Nzgy%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D67a30bd5fd126d314454a291d74bfac2?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UXdlbjMuOC1GbGFzaC1OZXh0JUUzJTgyJTkyJUUzJTgzJUFEJUUzJTgzJUJDJUUzJTgyJUFCJUUzJTgzJUFCJUUzJTgxJUE3JUU1JThCJTk1JUUzJTgxJThCJUUzJTgxJTk5JUUzJTgxJUE4JUUzJTgxJThEJUUzJTgwJTgxJUUzJTgwJThDJUU5JTgwJTlGJUUzJTgxJTg0JUUzJTgwJThEJUUzJTgxJUFFJUUzJTgxJUFGJUUzJTgxJUE5JUUzJTgxJUExJUUzJTgyJTg5JUUzJTgxJThCJUUzJTgwJTgyT2xhcmVzJTIwT25lJUUzJTgxJUE4REdYJTIwU3BhcmslRTMlODElQTclRTklQTAlODYlRTQlQkQlOEQlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hM2UwNWM1MmQ5ZWVmMDg2NjdkMTFkN2IzNDQyNjY5MA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNaWxleUZ1JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NjM2ZjM0MTQzNTBlOTZhOTc3MjYzZDI0MDk5MDFhYWI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=b828193c84d06ea95b9df8b437ef7bb7",
-    "title_ja": "ローカルLLM実行時のハードウェア選定：Qwen3.8-Flash-NextでOlares OneとDGX Sparkの性能を比較検証し見えた「逆転現象」",
-    "summary_ja": "Qwen3.8-Flash-Nextをローカル環境で実行する際、Olares OneとNVIDIA DGX Sparkの処理速度を比較した結果、特定の条件下で性能順位が逆転する現象が確認された。 単なるスペック表の比較ではなく、モデルサイズや推論タスクの特性によって最適なハードウェア構成は異なる。 開発者がマシンを選ぶ際は、ベンチマーク上のカタログスペックだけでなく、自身のワークロードにおける実測値に基づくハードウェアの「相性」を考慮することが重要となる。",
-    "translations": {
-      "ja": {
-        "title": "ローカルLLM実行時のハードウェア選定：Qwen3.8-Flash-NextでOlares OneとDGX Sparkの性能を比較検証し見えた「逆転現象」",
-        "summary": "Qwen3.8-Flash-Nextをローカル環境で実行する際、Olares OneとNVIDIA DGX Sparkの処理速度を比較した結果、特定の条件下で性能順位が逆転する現象が確認された。 単なるスペック表の比較ではなく、モデルサイズや推論タスクの特性によって最適なハードウェア構成は異なる。 開発者がマシンを選ぶ際は、ベンチマーク上のカタログスペックだけでなく、自身のワークロードにおける実測値に基づくハードウェアの「相性」を考慮することが重要となる。"
-      },
-      "en": {
-        "title": "Benchmarking Local LLM Performance: Why Olares One and NVIDIA DGX Spark Rankings Flip When Running Qwen3.8-Flash-Next",
-        "summary": "When running Qwen3.8-Flash-Next locally, real-world benchmarks reveal a surprising performance flip between the Olares One and the NVIDIA DGX Spark, depending on specific workload constraints. This comparison highlights that top-tier hardware selection is rarely about raw specifications alone, but rather how specific model architectures interact with memory bandwidth and compute orchestration. For developers deploying local models, this case proves that synthetic benchmarks can be misleading; hardware ranking often shifts based on the complexity of the inference task and the underlying architecture of the machine itself. The practical lesson for builders is to validate hardware choices against their specific model's footprint rather than relying on generic compute power metrics during the procurement process."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-01T07:17:15.381Z"
-  },
-  {
     "id": "art-1796109428428-87ahl",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -14543,32 +14620,6 @@
     "created_at": "2026-11-30T19:02:07.592Z"
   },
   {
-    "id": "art-1796064412882-jp6qi",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/intprime/articles/devstd-03-developing-with-claude-code",
-    "published_at": "2026-11-30T07:09:12.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--O8ei94Jp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2585%25A8%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25B8%25E3%2582%25A7%25E3%2582%25AF%25E3%2583%2588%25E3%2581%25A7%25E3%2581%259D%25E3%2582%258D%25E3%2581%2588%25E3%2581%259F%25E3%2580%2581%25E3%2583%25AA%25E3%2583%259D%25E3%2582%25B8%25E3%2583%2588%25E3%2583%25AA%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%25AE5%25E3%2581%25A4%25E3%2581%25AE%25E6%25B1%25BA%25E3%2581%25BE%25E3%2582%258A%25E3%2581%2594%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:dkano%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzczM2JlNDJiMGYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeで複数プロジェクトを同時開発する際の「リポジトリ管理」における5つの標準化ルール",
-    "summary_ja": "十数ものプロジェクトをClaude Codeで並行開発する中で直面した、ディレクトリ構造や命名規則のバラつきを解消するための5つの運用ルールを公開。 属人化しがちな初期設定や作業手順を統一することで、Claude Codeがプロジェクトごとに異なる挙動をするのを防ぎ、開発効率を最大化する。 AIエージェントに一貫した出力を求めるエンジニアにとって、リポジトリの「型」を明確に定義して適用するアプローチは、管理コストを大幅に削減するベストプラクティスとなる。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeで複数プロジェクトを同時開発する際の「リポジトリ管理」における5つの標準化ルール",
-        "summary": "十数ものプロジェクトをClaude Codeで並行開発する中で直面した、ディレクトリ構造や命名規則のバラつきを解消するための5つの運用ルールを公開。 属人化しがちな初期設定や作業手順を統一することで、Claude Codeがプロジェクトごとに異なる挙動をするのを防ぎ、開発効率を最大化する。 AIエージェントに一貫した出力を求めるエンジニアにとって、リポジトリの「型」を明確に定義して適用するアプローチは、管理コストを大幅に削減するベストプラクティスとなる。"
-      },
-      "en": {
-        "title": "5 Standardization Rules for Repository Management When Developing Multiple Projects with Claude Code",
-        "summary": "Managing over a dozen projects with Claude Code revealed a common friction point: inconsistent directory structures and working conventions that confuse AI agents. To solve this, the author established five repository management rules that standardize setup and operational workflows across all projects. By imposing a consistent 'schema' on the repository, the author prevents Claude Code from hallucinating different patterns for similar tasks, effectively stabilizing output and maximizing development efficiency. For builders managing multiple AI-assisted codebases, defining strict structure and file-naming conventions is essential. The takeaway is that treating repository structure as a rigid 'contract' between the developer and the AI agent is the most effective way to eliminate unnecessary management overhead as projects scale."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-30T18:46:52.882Z"
-  },
-  {
     "id": "art-1796064406046-qid5t",
     "source_id": "source-openai",
     "source_name": "OpenAI 公式",
@@ -16199,32 +16250,6 @@
       "開発"
     ],
     "created_at": "2026-11-30T08:47:08.584Z"
-  },
-  {
-    "id": "art-1796027533198-2qua6",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/autocamp/articles/tech-apache-proxy-5xx-500",
-    "published_at": "2026-11-30T03:05:47.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--n8wGaG9q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Apache%2520%25E3%2581%25AE%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25AD%25E3%2582%25B7%25E8%25B6%258A%25E3%2581%2597%25E3%2581%25AB%25E6%25AD%25A2%25E3%2582%2581%25E3%2581%259F%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2586%25E3%2583%258A%25E3%2582%2592%25E9%2596%258B%25E3%2581%258F%25E3%2581%25A8%25E3%2580%2581502%25E3%2581%25A7%25E3%2581%25AA%25E3%2581%258F500%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25E3%2580%25825xx%25E3%2581%25AF%25E3%2582%25A8%25E3%2583%25A9%25E3%2583%25BC%25E3%2583%25AD%25E3%2582%25B0%25E3%2581%25AE%25E7%2590%2586%25E7%2594%25B1%25E3%2581%25A7%25E5%2588%2587%25E3%2582%258A%25E5%2588%2586%25E3%2581%2591%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2595%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZlMmM0YTcyYjIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Apacheプロキシ越しに停止中のDockerへアクセスすると500エラー？HTTPステータスコードによる原因切り分けの指針",
-    "summary_ja": "Apacheをリバースプロキシとして使用する環境で、バックエンドのコンテナが停止している際に502や504ではなく500エラーが返る事象を解説。 HTTP 5xxエラーは、プロキシが上流サーバーと通信できたか、あるいは上流がエラーをどう制御したかによって番号が変わる。 開発者は単なるステータスコードの解釈に留まらず、サーバーのログを追い、どこで失敗が起きたか（接続拒否か、応答内容の不備か、タイムアウトか）を正しく切り分ける必要がある。",
-    "translations": {
-      "ja": {
-        "title": "Apacheプロキシ越しに停止中のDockerへアクセスすると500エラー？HTTPステータスコードによる原因切り分けの指針",
-        "summary": "Apacheをリバースプロキシとして使用する環境で、バックエンドのコンテナが停止している際に502や504ではなく500エラーが返る事象を解説。 HTTP 5xxエラーは、プロキシが上流サーバーと通信できたか、あるいは上流がエラーをどう制御したかによって番号が変わる。 開発者は単なるステータスコードの解釈に留まらず、サーバーのログを追い、どこで失敗が起きたか（接続拒否か、応答内容の不備か、タイムアウトか）を正しく切り分ける必要がある。"
-      },
-      "en": {
-        "title": "Debugging Apache Proxy: Why Stopped Docker Containers Return 500 Errors Instead of 502/504 Bad Gateway Responses",
-        "summary": "When using Apache as a reverse proxy, accessing a stopped Docker container often triggers a 500 Internal Server Error rather than the expected 502 or 504 gateway response. This discrepancy highlights that HTTP 5xx codes are highly dependent on exactly where the failure occurs within the request-response lifecycle. While 502 implies an invalid response from upstream and 504 indicates a timeout, a 500 error suggests the server encountered an internal condition preventing it from completing the request correctly. For builders troubleshooting local environments, the takeaway is to stop guessing based solely on status codes and instead audit server logs to isolate whether the issue lies in upstream connectivity, protocol mismatch, or application-level exceptions."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-30T08:32:13.198Z"
   },
   {
     "id": "art-1796027526846-a9gj7",
@@ -26890,33 +26915,6 @@
       "開発"
     ],
     "created_at": "2026-11-24T00:46:55.332Z"
-  },
-  {
-    "id": "art-1795480336876-dt297",
-    "source_id": "source-starterstory",
-    "source_name": "Starter Story (Solo Developer)",
-    "url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app",
-    "published_at": "2026-11-22T13:30:18+00:00",
-    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/t37z0v94nbmtoskbgofmmgcsbfy1",
-    "title_ja": "個人開発で年商600万ドルを達成：バチェロレッテパーティー企画アプリ「Bach」が成長し続けるためのASOとコミュニティ運営戦略",
-    "summary_ja": "個人開発からスタートしたバチェロレッテパーティー企画アプリ「Bach」は、年間収益600万ドルを突破した。 成功の鍵は、特定のニッチ市場を狙い撃つASO対策による安定的な新規獲得と、企画テンプレートや旅行予約機能による徹底したユーザーの摩擦軽減にある。 個人の開発者が巨大市場で勝つためには、汎用的なツールを作るのではなく、特定のイベントやライフイベントにおける「面倒な調整業務」を自動化し、ユーザーの情緒的ニーズを満たす機能に集中することが不可欠だ。",
-    "translations": {
-      "ja": {
-        "title": "個人開発で年商600万ドルを達成：バチェロレッテパーティー企画アプリ「Bach」が成長し続けるためのASOとコミュニティ運営戦略",
-        "summary": "個人開発からスタートしたバチェロレッテパーティー企画アプリ「Bach」は、年間収益600万ドルを突破した。 成功の鍵は、特定のニッチ市場を狙い撃つASO対策による安定的な新規獲得と、企画テンプレートや旅行予約機能による徹底したユーザーの摩擦軽減にある。 個人の開発者が巨大市場で勝つためには、汎用的なツールを作るのではなく、特定のイベントやライフイベントにおける「面倒な調整業務」を自動化し、ユーザーの情緒的ニーズを満たす機能に集中することが不可欠だ。"
-      },
-      "en": {
-        "title": "How a solo founder scaled a niche bachelorette party planning app to $6M in annual revenue",
-        "summary": "The bachelorette party planning app 'Bach' has successfully scaled to $6 million in annual revenue, proving that solo-built tools can dominate massive markets by solving very specific logistics. The founders achieved this growth by focusing heavily on App Store Optimization (ASO) to capture high-intent search traffic and reducing planning friction through pre-built itineraries and collaborative booking features. For solo builders, the core takeaway is that you do not need to build a generalized platform; instead, you should target high-stress event logistics where users are desperate for automation. By turning complex group coordination into a frictionless digital experience, builders can tap into sustainable consumer demand while maintaining a lean operation that avoids the pitfalls of broader, generic travel startups."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "マーケ・集客・ASO",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-24T00:32:16.876Z"
   },
   {
     "id": "art-1795480330283-x8mzd",
