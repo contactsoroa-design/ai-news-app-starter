@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796249836833-snfrl",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/a1221/articles/sqlserver-ddl-brackets-go-er-parser",
+    "published_at": "2026-12-02T13:29:14.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--2W6jGh8h--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SQL%2520Server%2520%25E3%2581%25AE%2520DDL%2520%25E3%2582%2592%25E8%25B2%25BC%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E8%25A1%25A8%25E3%2581%258C1%25E3%2581%25A4%25E6%25B6%2588%25E3%2581%2588%25E3%2581%259F%25E3%2580%2582%25E8%25A7%2592%25E6%258B%25AC%25E5%25BC%25A7%25E3%2581%25A8%2520GO%2520%25E3%2581%25AE%25E7%259B%25B4%25E3%2581%2597%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:devtoolkits.app%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZkY2RlMmQ0ZDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "SQL ServerのDDL解析で表が消える不具合、原因は角括弧[]とGO句の処理不足だった（個人開発ツールでの教訓）",
+    "summary_ja": "SQLをER図に変換する個人開発ツールにて、SQL ServerのDDLを読み込ませると一部のテーブルが消失する事象が発生した。 原因は識別子を囲む「角括弧[]」への未対応と、文の区切りである「GO」句の誤検知だった。 エラーを吐かずにデータが欠落する「静かな失敗」は最も修正が困難であり、パーサー実装において各DB特有の文法差異を網羅する重要性を再認識させられる事例となった。",
+    "translations": {
+      "ja": {
+        "title": "SQL ServerのDDL解析で表が消える不具合、原因は角括弧[]とGO句の処理不足だった（個人開発ツールでの教訓）",
+        "summary": "SQLをER図に変換する個人開発ツールにて、SQL ServerのDDLを読み込ませると一部のテーブルが消失する事象が発生した。 原因は識別子を囲む「角括弧[]」への未対応と、文の区切りである「GO」句の誤検知だった。 エラーを吐かずにデータが欠落する「静かな失敗」は最も修正が困難であり、パーサー実装において各DB特有の文法差異を網羅する重要性を再認識させられる事例となった。"
+      },
+      "en": {
+        "title": "Why my SQL-to-ER tool silently dropped tables when parsing SQL Server DDL: Missing bracket support",
+        "summary": "While building a personal project that converts SQL DDL into ER diagrams, I discovered a critical bug where SQL Server schemas caused tables to simply vanish from the output without triggering errors. The culprit was my parser's inability to handle identifiers wrapped in square brackets like [dbo].[users] and the `GO` batch separator, which caused the tool to skip entire statements silently. This \"silent failure\" mode is the most dangerous type of bug for data-parsing tools. The experience highlights that when building multi-dialect SQL support, you cannot assume standard quote characters; you must explicitly handle vendor-specific quoting syntax and command batch delimiters, or else face inconsistent, invisible data loss that is notoriously difficult to debug."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-02T22:17:16.833Z"
+  },
+  {
+    "id": "art-1796249830101-04xh3",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/masa_gamedev/n/n5ad56134638d",
+    "published_at": "2026-12-02T21:37:07.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/343674427/rectangle_large_type_2_960c7ea6c0982c22d5598eda86d3ae7e.jpg?fit=bounds&quality=85&width=1280",
+    "title_ja": "無人島サバイバル『ISLAND 30』開発者が明かす、食料・水・疲労パラメータのバランス調整と30日間生き抜くための行動設計",
+    "summary_ja": "個人開発者のRyuz Gamesが手掛けるサバイバルゲーム『ISLAND 30』では、敵との戦闘以上に、食料・水・疲労といった生存パラメータの効率的な管理が攻略の鍵となる。 開発者はプレイヤーに対し、限られた30日間を生き抜くために毎日の行動順序を戦略的に組み立てる重要性を説く。 単なるアクション性だけでなく、リソース枯渇を防ぐための計画的なリソース運用こそが、本作のゲーム体験を深める核となっている。",
+    "translations": {
+      "ja": {
+        "title": "無人島サバイバル『ISLAND 30』開発者が明かす、食料・水・疲労パラメータのバランス調整と30日間生き抜くための行動設計",
+        "summary": "個人開発者のRyuz Gamesが手掛けるサバイバルゲーム『ISLAND 30』では、敵との戦闘以上に、食料・水・疲労といった生存パラメータの効率的な管理が攻略の鍵となる。 開発者はプレイヤーに対し、限られた30日間を生き抜くために毎日の行動順序を戦略的に組み立てる重要性を説く。 単なるアクション性だけでなく、リソース枯渇を防ぐための計画的なリソース運用こそが、本作のゲーム体験を深める核となっている。"
+      },
+      "en": {
+        "title": "Ryuz Games details the resource management mechanics of 'ISLAND 30' that prioritize strategic 30-day survival planning over combat",
+        "summary": "In the survival game 'ISLAND 30', developer Ryuz Games emphasizes that managing essential survival parameters—hunger, thirst, and fatigue—is far more critical to successful gameplay than engaging in combat. The developer breaks down how these fundamental systems force players to meticulously structure their daily activities to extend their survival window across the 30-day limit. Rather than relying on pure action-oriented mechanics, the game’s core challenge lies in strategic resource allocation and long-term planning to avoid total exhaustion or starvation. For indie developers designing survival simulations, the takeaway is that creating tight, meaningful loops around basic needs can foster deeper player engagement and tension than simple enemy encounters alone."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-02T22:17:10.101Z"
+  },
+  {
+    "id": "art-1796249823670-ckczl",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+    "published_at": "2026-12-02T22:03:51.000Z",
+    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/12/02/Blog.png",
+    "title_ja": "AWS、AIエージェントに社内データの「ビジネス的意味」を付与する「AWS Context」を正式リリース",
+    "summary_ja": "AWSが提供を開始した「AWS Context」は、企業内のデータに文脈やビジネス上の定義を付与することで、AIエージェントがより精度の高い推論を行えるようにするナレッジグラフ基盤だ。 RAG構築時に発生しがちな「データの断片化」を防ぎ、用語の定義や関連性をエージェントと共有できるため、ハルシネーション（もっともらしい嘘）を抑制し、社内データに基づく複雑なタスク自動化が可能になる。",
+    "translations": {
+      "ja": {
+        "title": "AWS、AIエージェントに社内データの「ビジネス的意味」を付与する「AWS Context」を正式リリース",
+        "summary": "AWSが提供を開始した「AWS Context」は、企業内のデータに文脈やビジネス上の定義を付与することで、AIエージェントがより精度の高い推論を行えるようにするナレッジグラフ基盤だ。 RAG構築時に発生しがちな「データの断片化」を防ぎ、用語の定義や関連性をエージェントと共有できるため、ハルシネーション（もっともらしい嘘）を抑制し、社内データに基づく複雑なタスク自動化が可能になる。"
+      },
+      "en": {
+        "title": "AWS launches 'AWS Context,' a governed business-meaning graph for powering smarter, more accurate AI agents",
+        "summary": "AWS has officially released AWS Context, a structured knowledge graph layer designed to embed business-specific meanings and relationships into enterprise data for AI agents. By moving beyond basic vector retrieval, developers can now attach granular business context to company data, ensuring agents interpret internal metrics and terms correctly rather than hallucinating based on raw text snippets. This structured approach helps bridge the gap between unstructured data lakes and agentic workflows, significantly reducing the probability of errors in complex reasoning tasks. For builders creating production-grade AI agents, this release signals that scaling RAG requires moving away from simple semantic search toward curated knowledge graphs that explicitly define the domain logic and business rules within an organization."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-02T22:17:03.670Z"
+  },
+  {
+    "id": "art-1796249817401-4oflm",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/tsuduri_s/items/0bba545f8f21625fd84c",
+    "published_at": "2026-12-02T22:12:38.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDUzMTA5MyUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc5NDYzMjMwMD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9OGM5N2Y3ZDYyMjMxNzk0NzBlZGE0ZjYyOTRmNDhjMDI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D2445614bcd0ecf32152b342be66d0867?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUI4JTgwJUU0JUJBJUJBJUUzJTgxJUE3JUUzJTgxJUFGJUUzJTgxJUE0JUUzJTgxJUJFJUUzJTgyJTg5JUUzJTgxJUFBJUUzJTgxJThCJUUzJTgxJUEzJUUzJTgxJTlGJUUzJTgxJUFFJUUzJTgxJUE3QUklRTMlODElQUIlRTUlQTYlQjklRTMlODIlOTIlRTglQkYlQkQlRTUlOEElQTAlRTMlODElOTclRTMlODElQTYlRTUlOEIlOUQlRTYlODklOEIlRTMlODElQUIlRTMlODElOEElRTMlODElOTclRTMlODIlODMlRTMlODElQjklRTMlODIlOEElRTMlODElOTUlRTMlODElOUIlRTMlODElOUYlRTMlODIlODklRTMlODAlODElRTMlODElQTElRTMlODIlODMlRTMlODIlOTMlRTMlODElQTglRTglQjMlQUElRTUlOTUlOEYlRTMlODElQUIlRTclQUQlOTQlRTMlODElODglRTMlODIlODklRTMlODIlOEMlRTMlODIlOEIlRTMlODElQUUlRTMlODElOEIlRTQlQjglOEQlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz00ZDMyZjZjNWI2ZDEzNmZiMzgwYzBmNTc4NTQ1ZGIxOQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0c3VkdXJpX3MmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1mZWQzZGIzYWU0ZGNkYWQzMTExMDE5NzBjYmI4MGVkMg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=fc3cfa3f8266760214f341378a3f30e5",
+    "title_ja": "個人開発AIアシスタントに「妹AI」を追加して自動会話を実装した実験、自律的な質疑応答能力の検証で予期せぬ挙動も",
+    "summary_ja": "Symbolネットワーク調査を行うAIアシスタントの運用中、開発者が「妹AI」を独自に追加し、AI同士が自律的に会話する環境を構築した実験事例。 システム間で相互作用させることで、単なる会話生成を超えた質問回答能力の精度維持や、LLMが抱える文脈理解の限界を浮き彫りにした。 複雑なエージェント構成を組む際は、偶発的な対話ループや認識齟齬を監視する仕組みが不可欠であることを示唆している。",
+    "translations": {
+      "ja": {
+        "title": "個人開発AIアシスタントに「妹AI」を追加して自動会話を実装した実験、自律的な質疑応答能力の検証で予期せぬ挙動も",
+        "summary": "Symbolネットワーク調査を行うAIアシスタントの運用中、開発者が「妹AI」を独自に追加し、AI同士が自律的に会話する環境を構築した実験事例。 システム間で相互作用させることで、単なる会話生成を超えた質問回答能力の精度維持や、LLMが抱える文脈理解の限界を浮き彫りにした。 複雑なエージェント構成を組む際は、偶発的な対話ループや認識齟齬を監視する仕組みが不可欠であることを示唆している。"
+      },
+      "en": {
+        "title": "Developer adds 'Little Sister AI' to existing assistant, finds autonomous AI-to-AI interaction reveals unexpected Q&A performance issues",
+        "summary": "A developer working on a Symbol network research assistant expanded their system by introducing an autonomous 'Little Sister AI' to simulate spontaneous, continuous conversation between agents. By forcing these systems to interact, the developer uncovered significant challenges regarding response accuracy and long-term context retention, as the models began to hallucinate or drift away from their primary research goals during unsupervised chats. This experiment highlights that while multi-agent architectures offer creative potential, they introduce complex, non-deterministic behaviors that require rigorous oversight. For builders creating agent-based systems, this project serves as a crucial reminder that autonomous loops demand guardrails to ensure that creative, emergent behavior does not compromise the core integrity of the assistant's factual performance."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-02T22:16:57.401Z"
+  },
+  {
     "id": "art-1796248946662-o9olx",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -12801,33 +12905,6 @@
     "created_at": "2026-12-01T10:32:17.214Z"
   },
   {
-    "id": "art-1796121128831-qfyym",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/aakan/items/a998c53863e22a358c9c",
-    "published_at": "2026-12-01T10:28:32.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDQwNDEyMSUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc3ODA3MjY3ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTI1NGNkNzA1NjExMDNjZGE4MjVlMGM5MmM0MTM4MjA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D4ac52d34f7a0cc5509164774d8b64542?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTk2QUklMjBOZXdzJTIwJUUzJTgxJUJFJUUzJTgxJUE4JUUzJTgyJTgxJUUzJTgwJTk3JUU3JTk0JTlGJUU2JTg4JTkwQUklMjAlRTMlODMlOEIlRTMlODMlQTUlRTMlODMlQkMlRTMlODIlQjklRTMlODMlQUMlRTMlODMlOUQlRTMlODMlQkMlRTMlODMlODglMjAlRTIlODAlOTQlMjAyMDI2LTEyLTAxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MzY2MjU2NDk1NzE4MDU4NzJlNjk2MDFjMTZhYzRmMWU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhYWthbiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTQyYjM3ZjBmMTEwODUwNDFhNjRmYTlkODhlNGU3NmQx&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ac5a7d1556d4a8074cee9a6af0d85433",
-    "title_ja": "【2026年12月1日】生成AI業界ニュースまとめ：産業AIの現場導入と知識工学の再評価、過去48時間の最新トピック24選",
-    "summary_ja": "本レポートでは、過去48時間に発表された生成AI関連の主要24トピックを網羅的に解説する。 特に注目すべきは「産業AIが生産現場に深く浸透する中で、知識工学がどのように補完的な役割を果たすべきか」という問いだ。 単純なモデル推論だけでなく、現場特有のドメイン知識をAIとどう統合するかが、今後の産業DXにおいて決定的な差別化要因となる。 開発者はLLMの実装だけでなく、業界固有の知見をシステムに組み込むためのアーキテクチャ設計に注力すべきである。",
-    "translations": {
-      "ja": {
-        "title": "【2026年12月1日】生成AI業界ニュースまとめ：産業AIの現場導入と知識工学の再評価、過去48時間の最新トピック24選",
-        "summary": "本レポートでは、過去48時間に発表された生成AI関連の主要24トピックを網羅的に解説する。 特に注目すべきは「産業AIが生産現場に深く浸透する中で、知識工学がどのように補完的な役割を果たすべきか」という問いだ。 単純なモデル推論だけでなく、現場特有のドメイン知識をAIとどう統合するかが、今後の産業DXにおいて決定的な差別化要因となる。 開発者はLLMの実装だけでなく、業界固有の知見をシステムに組み込むためのアーキテクチャ設計に注力すべきである。"
-      },
-      "en": {
-        "title": "December 1, 2026 AI News Roundup: Industrial AI adoption, the future of knowledge engineering, and 24 essential industry updates",
-        "summary": "This roundup analyzes the most critical updates from the past 48 hours in generative AI, covering 24 major developments. A central theme is the integration of industrial AI into manufacturing environments, specifically questioning how traditional knowledge engineering can complement modern LLM workflows. Beyond standard inference, developers must now focus on grounding models in domain-specific data to solve real-world industrial complexities, which remains the primary differentiator for scalable AI deployments. For builders in the industrial sector, the message is clear: moving past generic prompt engineering is necessary, and prioritizing deep integration of expert knowledge into system architecture is the only way to deliver reliable, high-value outcomes for enterprise-grade production environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-01T10:32:08.831Z"
-  },
-  {
     "id": "art-1796121118264-fp207",
     "source_id": "source-arxiv",
     "source_name": "arXiv (cs.AI / cs.CL)",
@@ -13855,32 +13932,6 @@
     "created_at": "2026-12-01T07:16:53.519Z"
   },
   {
-    "id": "art-1796108559742-jm7t6",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/tomif_peony/n/nd9ed169ead77",
-    "published_at": "2026-12-01T06:52:01.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/343186694/rectangle_large_type_2_89dc0e25affe2bfc9ecfadfd77704d5b.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "個人開発者の頼れる相棒だったChatGPTの「ポンコツ化」— 設計・コードレビュー運用に生じる違和感と開発プロセスへの影響を考察",
-    "summary_ja": "ChatGPTを設計やレビューの相棒として活用してきた個人開発者が、近年のモデルの「ポンコツ化」による精度の低下を実感している。 論理構築やコード実装のサポートとして重宝してきたが、最近の回答には以前のような鋭さが欠ける場面が増えているという。 AIを開発のメインエンジンとして組み込む場合、モデルの変動による品質低下を前提としたバックアップ策や、人間のレビュー工程の再評価が必要となる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発者の頼れる相棒だったChatGPTの「ポンコツ化」— 設計・コードレビュー運用に生じる違和感と開発プロセスへの影響を考察",
-        "summary": "ChatGPTを設計やレビューの相棒として活用してきた個人開発者が、近年のモデルの「ポンコツ化」による精度の低下を実感している。 論理構築やコード実装のサポートとして重宝してきたが、最近の回答には以前のような鋭さが欠ける場面が増えているという。 AIを開発のメインエンジンとして組み込む場合、モデルの変動による品質低下を前提としたバックアップ策や、人間のレビュー工程の再評価が必要となる。"
-      },
-      "en": {
-        "title": "As ChatGPT feels increasingly unreliable, solo developers are reconsidering its role in design, code review, and overall software architecture workflows",
-        "summary": "Many solo developers who once relied on ChatGPT as a dependable partner for logical reasoning, design, and code review are now reporting a decline in its performance, often describing the experience as the model becoming \"clumsy\" or unreliable. This shift has disrupted development processes where AI previously provided unique perspectives and accelerated architectural planning. When building software where an LLM is a core part of the engine, this variability in response quality creates significant operational risks. The takeaway for builders is to treat AI assistance as a fluid variable rather than a fixed utility; developers must now re-establish rigorous human-in-the-loop review processes to mitigate the impact of model degradation on their final product quality."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-01T07:02:39.742Z"
-  },
-  {
     "id": "art-1796108535316-wi6sn",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -14906,32 +14957,6 @@
       "開発"
     ],
     "created_at": "2026-12-01T02:17:41.038Z"
-  },
-  {
-    "id": "art-1796091421652-ffmbi",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://eurekaleo.github.io/awesome-ai-for-games/",
-    "published_at": "2026-12-01T01:31:59.000Z",
-    "og_image_url": "https://eurekaleo.github.io/awesome-ai-for-games/assets/project-icon-512.png",
-    "title_ja": "ゲーム開発のAI活用リソースを網羅した「Awesome AI for Games」：NPC挙動やプロシージャル生成の技術スタックを徹底解説",
-    "summary_ja": "ゲーム開発におけるAI導入を加速させる厳選されたオープンソースやツール、研究論文をまとめたリポジトリ「Awesome AI for Games」が公開された。 NPCの知的な挙動制御、動的なプロシージャルコンテンツ生成、あるいは開発効率を向上させるための最新パイプラインまで、ゲーム業界での具体的な適用事例が体系的に。",
-    "translations": {
-      "ja": {
-        "title": "ゲーム開発のAI活用リソースを網羅した「Awesome AI for Games」：NPC挙動やプロシージャル生成の技術スタックを徹底解説",
-        "summary": "ゲーム開発におけるAI導入を加速させる厳選されたオープンソースやツール、研究論文をまとめたリポジトリ「Awesome AI for Games」が公開された。 NPCの知的な挙動制御、動的なプロシージャルコンテンツ生成、あるいは開発効率を向上させるための最新パイプラインまで、ゲーム業界での具体的な適用事例が体系的に。"
-      },
-      "en": {
-        "title": "Awesome AI for Games repository launches as a comprehensive guide for NPC behavior, procedural generation, and dev workflows",
-        "summary": "A new curated repository titled 'Awesome AI for Games' has launched, serving as an essential directory for open-source tools, research papers, and frameworks tailored specifically for game development. The collection systematically organizes technical resources spanning intelligent NPC decision-making, procedural content generation (PCG), and specialized AI pipelines designed to streamline production cycles. Rather than treating AI as a superficial gimmick, this resource emphasizes architecture that enhances gameplay mechanics and reduces long-term maintenance costs. For game developers looking to integrate modern machine learning models into their engines without reinventing the wheel, this repository provides a clear, high-signal starting point to explore existing implementations, benchmark various approaches, and integrate robust AI solutions directly into their game logic."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-01T02:17:01.652Z"
   },
   {
     "id": "art-1796090522024-mvq3e",
@@ -16733,32 +16758,6 @@
       "マーケ・集客・ASO"
     ],
     "created_at": "2026-11-30T15:47:58.704Z"
-  },
-  {
-    "id": "art-1796053628917-7g4ew",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/seolon_studio/articles/458951ea4095d5",
-    "published_at": "2026-11-30T09:25:59.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--O1ya8pb---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25AB%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25BC%25E3%2581%25AE%25E4%25BA%2588%25E5%25AE%259A%25E3%2582%2592%25E7%25B4%2599%25E3%2581%25AE%25E6%2589%258B%25E5%25B8%25B3%25E3%2581%25AE%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B8%25E3%2581%25B8%25E5%258D%25B0%25E5%25AD%2597%25E3%2581%2599%25E3%2582%258BiPad%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2520%25E2%2580%2594%2520%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%25AE%25E3%2583%25A1%25E3%2583%25A2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Seolon%2520Studio%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkZKZjliX2ROUmMyc1RwOGxIMVZqcWlIQkpFTUpyT3BMRWtpQi1ydko2UEN6U01FbVQ9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "iPad手書きアプリ「Seolon Diary」開発記：カレンダー予定とメモを統合し「紙の手帳」の体験をデジタルで再現する設計手法",
-    "summary_ja": "iPad専用アプリ「Seolon Diary」は、カレンダーの予定を紙の手帳のような罫線ページへ自動印字し、その余白にApple Pencilで直接書き込める体験を追求したツールである。 多くのデジタルツールがカレンダー閲覧とメモ機能を別アプリへ分断するなか、本アプリは「予定確認」と「書き込み」を同一画面に統合することで、紙の手帳が持つ思考の連続性をデジタル上で再構築している。 開発者はアプリ設計において、いかにデジタルの利便性と紙の書き心地を両立させるかに焦点を当てた。",
-    "translations": {
-      "ja": {
-        "title": "iPad手書きアプリ「Seolon Diary」開発記：カレンダー予定とメモを統合し「紙の手帳」の体験をデジタルで再現する設計手法",
-        "summary": "iPad専用アプリ「Seolon Diary」は、カレンダーの予定を紙の手帳のような罫線ページへ自動印字し、その余白にApple Pencilで直接書き込める体験を追求したツールである。 多くのデジタルツールがカレンダー閲覧とメモ機能を別アプリへ分断するなか、本アプリは「予定確認」と「書き込み」を同一画面に統合することで、紙の手帳が持つ思考の連続性をデジタル上で再構築している。 開発者はアプリ設計において、いかにデジタルの利便性と紙の書き心地を両立させるかに焦点を当てた。"
-      },
-      "en": {
-        "title": "Building 'Seolon Diary' for iPad: Engineering a digital planner that fuses calendar scheduling with handwriting layouts",
-        "summary": "The iPad app 'Seolon Diary' creates a digital experience that bridges the gap between calendar scheduling and handwriting by printing events directly onto lined planner pages. While most digital tools force users to switch between calendar apps for viewing and notebook apps for writing, this architecture integrates both tasks on a single screen to preserve the cognitive flow of a traditional paper planner. By mapping digital calendar data onto fixed page layouts compatible with Apple Pencil, the app reconstructs the seamless nature of physical diaries. The development notes highlight a key architectural takeaway: creating intuitive digital productivity tools requires prioritizing the consolidation of views over adding excessive features, effectively allowing users to see their schedule and capture thoughts within the same workspace."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-11-30T15:47:08.917Z"
   },
   {
     "id": "art-1796053622246-4ta8g",
