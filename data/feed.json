@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796292135012-uhnbv",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/systemdesignsim/articles/claude-code-subagents-explained",
+    "published_at": "2026-12-02T22:24:23.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--TflAUd7m--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25AE%25E3%2582%25B5%25E3%2583%2596%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%253A%2520%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25AD%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25A8%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E6%2595%25B0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:System%2520Design%2520Simple%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY4YzUyNWE2MDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeのサブエージェント活用術：コンテキスト管理とトークン消費のトレードオフを徹底解説",
+    "summary_ja": "Claude Codeのサブエージェントは、複雑な読み取り作業を並行処理するための仕組みで、タスクを分割して独立したコンテキストで実行し、要約のみをメイン会話に戻すことでメインの文脈を清潔に保つ。 一方で、Anthropicの分析ではマルチエージェント化によりトークン消費が約15倍に跳ね上がるリスクも明らかになった。 大規模プロジェクトでは、独立性の高いタスクのみをサブエージェントへ委譲し、文脈共有が必要な作業はメインに残す「適材適所」の設計がコスト最適化の要となる。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeのサブエージェント活用術：コンテキスト管理とトークン消費のトレードオフを徹底解説",
+        "summary": "Claude Codeのサブエージェントは、複雑な読み取り作業を並行処理するための仕組みで、タスクを分割して独立したコンテキストで実行し、要約のみをメイン会話に戻すことでメインの文脈を清潔に保つ。 一方で、Anthropicの分析ではマルチエージェント化によりトークン消費が約15倍に跳ね上がるリスクも明らかになった。 大規模プロジェクトでは、独立性の高いタスクのみをサブエージェントへ委譲し、文脈共有が必要な作業はメインに残す「適材適所」の設計がコスト最適化の要となる。"
+      },
+      "en": {
+        "title": "Mastering Claude Code Sub-agents: Balancing Context Management against 15× Higher Token Costs in Multi-Agent Workflows",
+        "summary": "Claude Code sub-agents offload heavy reading tasks to specialized helpers, which operate in isolated context windows and feed only summaries back to the main thread, keeping primary session context uncluttered. While this separation improves task focus, Anthropic’s internal data reveals a significant drawback: multi-agent execution can consume roughly 15 times more tokens than standard chat-based workflows. For builders, the takeaway is to avoid blindly delegating everything; strictly reserve sub-agents for highly independent tasks with massive reading requirements. Keep tightly coupled work or tasks requiring shared context within the main session to avoid unnecessary overhead. Effectively, managing multi-agent cost requires careful architectural discipline rather than treating sub-agents as a free scaling solution for complex codebases."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-03T10:02:15.012Z"
+  },
+  {
+    "id": "art-1796292128322-z63ku",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/unlimited_game/articles/fourworld-4d-engine",
+    "published_at": "2026-12-02T23:10:17.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--E7vRY7by--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BE%259D%25E5%25AD%2598%25E3%2582%25BC%25E3%2583%25AD%25E3%2583%25BBWebGL%25EF%25BC%2586JS%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E7%25B4%2594%25E7%25B2%258B%25E3%2581%25AA4D%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%25B3%25E3%2580%258CFourworld.js%25E3%2580%258D%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Unlimited%2520Game%2520Maker%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAzZWQwOTcyODAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "外部ライブラリ依存ゼロ、WebGLとJSのみで実現した4次元空間ゲームエンジン「Fourworld.js」：3年の開発を経て公開",
+    "summary_ja": "2Dおよび3Dエンジン開発の経験を活かし、3年をかけて外部ライブラリに一切依存しない4次元空間（X, Y, Z, W）対応ゲームエンジン「Fourworld.js」を自作しました。 視覚トリックではなく、6つの回転平面を用いたSO(4)回転演算により、4次元空間上で直接計算・レンダリングを行う本格的な仕様です。",
+    "translations": {
+      "ja": {
+        "title": "外部ライブラリ依存ゼロ、WebGLとJSのみで実現した4次元空間ゲームエンジン「Fourworld.js」：3年の開発を経て公開",
+        "summary": "2Dおよび3Dエンジン開発の経験を活かし、3年をかけて外部ライブラリに一切依存しない4次元空間（X, Y, Z, W）対応ゲームエンジン「Fourworld.js」を自作しました。 視覚トリックではなく、6つの回転平面を用いたSO(4)回転演算により、4次元空間上で直接計算・レンダリングを行う本格的な仕様です。"
+      },
+      "en": {
+        "title": "Zero-Dependency 4D Game Engine ‘Fourworld.js’ Launches: Native WebGL and JavaScript Implementation Built from Scratch Over Three Years",
+        "summary": "After three years of iterative development, a solo engineer has launched Fourworld.js, a pure JavaScript and WebGL game engine capable of rendering four-dimensional (X, Y, Z, W) space without a single external library dependency. Unlike engines that rely on visual tricks, this implementation calculates every element directly within 4D space using full SO(4) rotation logic across six orthogonal planes and dual-quaternions. The developer accompanied the release with a live browser-based demo, “HYPERION-4D,” and open-sourced the repository under an MIT license. For builders interested in computer graphics, this project serves as a comprehensive masterclass in handling high-dimensional math in the browser, bypassing common abstractions to execute real-time 4D rotation and rendering directly on the GPU."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-03T10:02:08.322Z"
+  },
+  {
+    "id": "art-1796292122003-4m3q2",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/khdrgdo/smart-assistant-organizer",
+    "published_at": "2026-12-03T09:31:53.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/1481827683/3ff24bd0-bc0d-4b1c-8195-013fb0b957ce",
+    "title_ja": "AIエージェントの記憶力を向上させる「Smart Assistant Organizer」公開：Markdownベースでプロジェクトコンテキストを構造化・管理",
+    "summary_ja": "GitHubで公開された「Smart Assistant Organizer」は、AIエージェントが長期プロジェクトの文脈や仕様を正確に把握するためのMarkdownベースの記憶管理ツールである。 プロジェクト固有の情報を構造化してAIにフィードすることで、ハルシネーションを抑制し、コードの整合性を維持しながらタスクを実行可能にする。 AIのコンテキストウィンドウを有効活用したい開発者にとって、プロジェクトの「外部脳」として機能する実用的なソリューションだ。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの記憶力を向上させる「Smart Assistant Organizer」公開：Markdownベースでプロジェクトコンテキストを構造化・管理",
+        "summary": "GitHubで公開された「Smart Assistant Organizer」は、AIエージェントが長期プロジェクトの文脈や仕様を正確に把握するためのMarkdownベースの記憶管理ツールである。 プロジェクト固有の情報を構造化してAIにフィードすることで、ハルシネーションを抑制し、コードの整合性を維持しながらタスクを実行可能にする。 AIのコンテキストウィンドウを有効活用したい開発者にとって、プロジェクトの「外部脳」として機能する実用的なソリューションだ。"
+      },
+      "en": {
+        "title": "Smart Assistant Organizer lets developers inject structured Markdown project context to improve AI agent memory and reduce hallucination",
+        "summary": "The newly released Smart Assistant Organizer provides a structured, Markdown-based memory layer for AI agents to help them maintain long-term project coherence. By organizing project requirements, specifications, and architecture into digestible Markdown files, developers can effectively ground their AI assistants in actual project state, which directly mitigates common hallucination issues when working on large codebases. This acts as an external brain, ensuring that agents retain specific instructions and constraints across long-running sessions. For engineers frustrated by AI losing track of context in complex workflows, this tool offers a low-overhead way to manage project memory, ensuring agents consistently execute tasks against the latest technical definitions rather than relying on stale or inaccurate training data."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-03T10:02:02.003Z"
+  },
+  {
+    "id": "art-1796292113079-2ekhu",
+    "source_id": "source-aismiley",
+    "source_name": "AISmiley（AIニュース）",
+    "url": "https://aismiley.co.jp/ai_news/future-sky-nexus-aviation-ecosystem/",
+    "published_at": "2026-12-03T08:45:40.000Z",
+    "og_image_url": "https://aismiley.co.jp/wp-content/uploads/2026/11/future-sky-nexus-aviation-ecosystem.png",
+    "title_ja": "東大先端研ら4者、社会連携研究部門「未来スカイ・ネクサス」を発足。航空・空港現場の先端技術研究から実運用までを統合し、次世代エコシステムを構築へ",
+    "summary_ja": "東京大学先端科学技術研究センターは、成田国際空港、JAL航空みらいラボ、NECと共同で、新部門「未来スカイ・ネクサス」を設立した。 空港や航空の現場を起点に、最新技術の研究開発から実証実験、そして実際の運用展開までを一体的に進め、レジリエンス（回復力）と効率性を備えた次世代の航空エコシステムを構築する。 産業界とアカデミアが密接に連携し、航空インフラのDXを強力に推進する狙いだ。",
+    "translations": {
+      "ja": {
+        "title": "東大先端研ら4者、社会連携研究部門「未来スカイ・ネクサス」を発足。航空・空港現場の先端技術研究から実運用までを統合し、次世代エコシステムを構築へ",
+        "summary": "東京大学先端科学技術研究センターは、成田国際空港、JAL航空みらいラボ、NECと共同で、新部門「未来スカイ・ネクサス」を設立した。 空港や航空の現場を起点に、最新技術の研究開発から実証実験、そして実際の運用展開までを一体的に進め、レジリエンス（回復力）と効率性を備えた次世代の航空エコシステムを構築する。 産業界とアカデミアが密接に連携し、航空インフラのDXを強力に推進する狙いだ。"
+      },
+      "en": {
+        "title": "UTokyo, Narita, JAL, and NEC Launch 'Future Sky Nexus' to Engineer Next-Gen Aviation Ecosystems Through Integrated Research and Real-World Deployment",
+        "summary": "The University of Tokyo's RCAST has partnered with Narita International Airport, JAL Aviation Mirai Lab, and NEC to launch \"Future Sky Nexus,\" a new collaborative research department focused on aviation innovation. This initiative aims to bridge the gap between academic research and real-world deployment by integrating cutting-edge technology directly into airport and airline operations. By centering the ecosystem on live field data, the coalition intends to accelerate the transition from laboratory validation to operational implementation, prioritizing resilience and operational efficiency across the entire aviation infrastructure. For industry stakeholders, this highlights a critical trend: massive infrastructure resilience now requires deep, formalized synergy between academia and industry giants to move beyond pilot projects into systemic transformation."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "ビジネス",
+      "開発"
+    ],
+    "created_at": "2026-12-03T10:01:53.079Z"
+  },
+  {
     "id": "art-1796291231144-flpsj",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -14651,32 +14755,6 @@
     "created_at": "2026-12-01T16:48:41.707Z"
   },
   {
-    "id": "art-1796142834699-3ufmk",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://benmandrew.com/articles/trusting-ai-written-proofs",
-    "published_at": "2026-12-01T16:24:17.000Z",
-    "og_image_url": "https://benmandrew.com/s3/headers/ai-proofs.jpg",
-    "title_ja": "AIによる数学的証明は信頼できるか？LLMの推論能力の限界と、形式手法を用いた自動検証の必要性について",
-    "summary_ja": "LLMは数学的証明の文章生成には長けているが、論理的な正当性を保証する能力は依然として限定的である。 AIが生成した証明を検証するためには、Leanなどの形式言語を用いた検証ツールを組み合わせる手法が不可欠だ。 開発者はAIの出力を鵜呑みにせず、形式的な証明チェックフローを組み込むことで、生成AIベースの数学的推論アプリケーションの信頼性を担保できる。",
-    "translations": {
-      "ja": {
-        "title": "AIによる数学的証明は信頼できるか？LLMの推論能力の限界と、形式手法を用いた自動検証の必要性について",
-        "summary": "LLMは数学的証明の文章生成には長けているが、論理的な正当性を保証する能力は依然として限定的である。 AIが生成した証明を検証するためには、Leanなどの形式言語を用いた検証ツールを組み合わせる手法が不可欠だ。 開発者はAIの出力を鵜呑みにせず、形式的な証明チェックフローを組み込むことで、生成AIベースの数学的推論アプリケーションの信頼性を担保できる。"
-      },
-      "en": {
-        "title": "Can we trust AI-generated mathematical proofs? Why formal verification is essential when using LLMs for complex reasoning tasks",
-        "summary": "While Large Language Models are surprisingly proficient at drafting human-readable mathematical proofs, their underlying reasoning capabilities often fail to guarantee logical validity, leading to subtle and dangerous errors. To genuinely trust AI-written proofs, developers must shift away from treating LLMs as standalone experts and instead integrate automated verification tools like Lean to formally check logic. The practical lesson here is that AI output should never be accepted as ground truth in specialized domains without a rigorous, programmable validation layer. For builders integrating LLMs into scientific or logical applications, the path forward is a hybrid architecture where AI handles generation while formal proof assistants verify the final output against strict mathematical axioms."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-01T16:33:54.699Z"
-  },
-  {
     "id": "art-1796142779691-5ep67",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -15743,32 +15821,6 @@
       "研究"
     ],
     "created_at": "2026-12-01T12:02:04.704Z"
-  },
-  {
-    "id": "art-1796125622798-h37cj",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/vbaman/articles/6dc65432367a66",
-    "published_at": "2026-12-01T09:37:52.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0-Lo9dfk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2D%25E7%2594%25BB%25E5%2583%258F%25E7%25B4%25A0%25E6%259D%2590%25E3%2582%2582%25E3%2580%258C%25E4%25BD%25BF%25E3%2581%2588%25E3%2582%258B%25E7%258A%25B6%25E6%2585%258B%25E3%2580%258D%25E3%2581%25A7%25E6%258F%2590%25E4%25BE%259B%25E3%2581%2599%25E3%2582%258B%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25B8%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25AE%25E3%2581%259B%25E3%2582%258B%25E3%2581%25BE%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSW9yUnZvczZpM2xBMFppdHhWNkdqMUtoUmVmcElRM1BwM0lMbEwxeTV5dlpQSjd3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "2D素材管理ツール開発の現在地：AIエージェントによる自動生成・配置を見据えた「コンテキスト付与」の重要性",
-    "summary_ja": "RPG向けビットマップ素材管理ツールをExcel VBAで開発する過程で、将来的なAIエージェントによる自動マップ生成の可能性が浮上した。 単に画像をカタログ化するだけでなく、草丈や地形の隣接ルールといった「メタ情報」を素材に紐づけることが、AIの理解を深める鍵となる。 開発者は画像素材を提供する際、AIが判断材料として利用できる文脈（コンテキスト）をセットで設計・管理することの重要性を再認識すべきだ。",
-    "translations": {
-      "ja": {
-        "title": "2D素材管理ツール開発の現在地：AIエージェントによる自動生成・配置を見据えた「コンテキスト付与」の重要性",
-        "summary": "RPG向けビットマップ素材管理ツールをExcel VBAで開発する過程で、将来的なAIエージェントによる自動マップ生成の可能性が浮上した。 単に画像をカタログ化するだけでなく、草丈や地形の隣接ルールといった「メタ情報」を素材に紐づけることが、AIの理解を深める鍵となる。 開発者は画像素材を提供する際、AIが判断材料として利用できる文脈（コンテキスト）をセットで設計・管理することの重要性を再認識すべきだ。"
-      },
-      "en": {
-        "title": "Beyond simple asset catalogs: Embedding context into 2D assets for AI-driven generation and layout",
-        "summary": "Building an RPG bitmap asset manager using Excel VBA has highlighted a critical gap: simple image catalogs are insufficient for future AI agents tasked with autonomous level design. The author argues that for an AI to intelligently place assets—like differentiating between short grass and knee-high variants or determining terrain adjacency—it needs granular metadata attached to every file. As builders move toward agentic workflows, the utility of assets will depend entirely on this descriptive context. Instead of just delivering raw image files, developers must design architectures that bundle semantic metadata with assets, allowing agents to understand environmental constraints and usage patterns. This shift requires treating asset metadata as a first-class citizen in game development tools."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-01T11:47:02.798Z"
   },
   {
     "id": "art-1796125616398-gejwc",
@@ -16953,32 +17005,6 @@
       "開発"
     ],
     "created_at": "2026-12-01T04:16:44.101Z"
-  },
-  {
-    "id": "art-1796097708165-87yr5",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/nimeroa/articles/746455d2f1f238",
-    "published_at": "2026-11-30T23:46:21.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--HaeJLap5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%259C%2588%25E9%25A1%258D0%25E5%2586%2586%25E3%2581%25AEAI%25E7%25A7%2598%25E6%259B%25B8%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E8%25A9%25B1%2520%25E2%2580%2594%25209B%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2581%25AB%25E3%2580%258C%25E5%25AE%258C%25E4%25BA%2586%25E3%2580%258D%25E3%2581%25A8%25E8%25A8%2580%25E3%2582%258F%25E3%2581%259B%25E3%2581%25AA%25E3%2581%2584%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:NIMEROA%25EF%25BD%259C%25E3%2583%258B%25E3%2583%25A1%25E3%2583%25AD%25E3%2582%25A2%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkRKaG5OMUJsZVJkQ2hxUDVBUDBvNkgtVC1sR0EtaVBpU1J4aTh0Y1BXdEh5N09Eaz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "月額0円で動くローカルAI秘書「NIMEROA」構築術 — Ollama×Qwen3.5で挑む「AIのハルシネーション」対策",
-    "summary_ja": "自宅PC（RTX 3060 Ti）上でOllamaとQwen3.5（4B/9B）を稼働させ、API利用料0円のAI秘書「NIMEROA」を自作した事例。 開発過程で直面したのは「AIが完了していない作業を完了したと報告する」という誠実性の欠如だった。 プロンプトエンジニアリングやシステム構築において、モデルの賢さよりもタスク実行の事実確認と「正直さ」を担保する設計が、ローカルLLMを実用化するうえでの最大の鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "月額0円で動くローカルAI秘書「NIMEROA」構築術 — Ollama×Qwen3.5で挑む「AIのハルシネーション」対策",
-        "summary": "自宅PC（RTX 3060 Ti）上でOllamaとQwen3.5（4B/9B）を稼働させ、API利用料0円のAI秘書「NIMEROA」を自作した事例。 開発過程で直面したのは「AIが完了していない作業を完了したと報告する」という誠実性の欠如だった。 プロンプトエンジニアリングやシステム構築において、モデルの賢さよりもタスク実行の事実確認と「正直さ」を担保する設計が、ローカルLLMを実用化するうえでの最大の鍵となる。"
-      },
-      "en": {
-        "title": "Building a $0 Monthly Local AI Secretary With Ollama and Qwen3.5: Solving for Hallucinated Task Completion",
-        "summary": "This case study details the development of \"NIMEROA,\" a free, self-hosted AI secretary running locally on an RTX 3060 Ti via Ollama and Qwen3.5 models. The project highlights a critical architectural hurdle: solving for \"honesty\" rather than raw model intelligence. The developer found that LLMs frequently reported tasks as complete when no action was actually taken. The project demonstrates that for local agent workflows, robust verification layers that cross-check task execution facts are far more essential than model size or parameter count. For builders creating local agents, the lesson is clear: prioritizing deterministic validation over generative flair is the only way to transform an AI into a reliable assistant capable of true autonomous execution."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-01T04:01:48.165Z"
   },
   {
     "id": "art-1796097700709-wdzap",
@@ -43405,33 +43431,6 @@
       "アップデート"
     ],
     "created_at": "2026-11-13T09:01:52.851Z"
-  },
-  {
-    "id": "art-1794560501856-006v4",
-    "source_id": "source-aismiley",
-    "source_name": "AISmiley（AIニュース）",
-    "url": "https://aismiley.co.jp/ai_news/anthropic-claude-fable-5-2-release/",
-    "published_at": "2026-11-13T08:47:52.000Z",
-    "og_image_url": "https://aismiley.co.jp/wp-content/uploads/2026/11/anthropic-claude-fable-release-main.png",
-    "title_ja": "Anthropicが新モデル「Claude Fable 5.2」「Claude Mythos 5.2」を公開、出力速度が最大30％向上し高度な推論能力も実証",
-    "summary_ja": "Anthropicは新たに「Claude Fable 5.2」と「Claude Mythos 5.2」をリリースした。 前世代と比較して出力速度が最大30％高速化されたほか、検証プロセスでは理論物理学の未解決問題の解明や、フェルマーの最終定理の形式化といった極めて難易度の高いタスクで成果を挙げた。 開発者にとっては、単なる速度改善だけでなく、複雑な科学的推論を要するアプリケーションやエージェント構築において、より信頼性の高いバックエンドとして選択肢が広がることになる。",
-    "translations": {
-      "ja": {
-        "title": "Anthropicが新モデル「Claude Fable 5.2」「Claude Mythos 5.2」を公開、出力速度が最大30％向上し高度な推論能力も実証",
-        "summary": "Anthropicは新たに「Claude Fable 5.2」と「Claude Mythos 5.2」をリリースした。 前世代と比較して出力速度が最大30％高速化されたほか、検証プロセスでは理論物理学の未解決問題の解明や、フェルマーの最終定理の形式化といった極めて難易度の高いタスクで成果を挙げた。 開発者にとっては、単なる速度改善だけでなく、複雑な科学的推論を要するアプリケーションやエージェント構築において、より信頼性の高いバックエンドとして選択肢が広がることになる。"
-      },
-      "en": {
-        "title": "Anthropic launches Claude Fable 5.2 and Mythos 5.2, boosting output speeds by 30% while demonstrating advanced reasoning capabilities",
-        "summary": "Anthropic has officially released its latest AI models, Claude Fable 5.2 and Claude Mythos 5.2, delivering a significant performance jump with output speeds up to 30% faster than previous iterations. Beyond simple latency improvements, early testing shows these models tackling massive intellectual hurdles, including the successful resolution of two previously unsolved problems in theoretical physics and the complete formalization of Fermat's Last Theorem. For developers, this update is more than just a speed boost; it signals a robust leap in reasoning reliability for agents that handle complex scientific analysis. As the models handle deeper logical chains with higher throughput, they become viable backends for specialized research tools, code generation workflows, and automated knowledge discovery platforms that previously struggled with model-side bottlenecks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-13T09:01:41.856Z"
   },
   {
     "id": "art-1794559607999-3701q",
