@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1796278677649-2mrb7",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/autocamp/articles/tech-js-string-length-grapheme",
+    "published_at": "2026-12-03T03:06:19.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--fZuhKMdF--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25F0%25A0%25AE%25B7%25E9%2587%258E%25E5%25AE%25B6%25E3%2580%258D%25E3%2581%25AF3%25E6%2596%2587%25E5%25AD%2597%25E3%2581%25AA%25E3%2581%25AE%25E3%2581%25AB%2520maxlength%253D3%2520%25E3%2581%25A7%25E3%2581%25AF%25E3%2580%258C%25F0%25A0%25AE%25B7%25E9%2587%258E%25E3%2580%258D%25E3%2581%25A7%25E5%2588%2587%25E3%2582%258C%25E3%2581%259F%25E3%2580%2582%25E6%2596%2587%25E5%25AD%2597%25E6%2595%25B0%25E3%2581%25AE%25E6%2595%25B0%25E3%2581%2588%25E6%2596%25B9%25E3%2582%2592%25E3%2581%259D%25E3%2582%258D%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2595%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZlMmM0YTcyYjIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "「𠮷」が2文字、絵文字は8文字に？JavaScriptのlengthプロパティによる文字数カウントの落とし穴と、入力フォームバリデーションにおける対策",
+    "summary_ja": "JavaScriptのlengthプロパティは文字数ではなくUTF-16のコード単位を返すため、「𠮷」のようなサロゲートペアや特殊絵文字を含む入力を処理すると意図しない文字切れが発生する。 Node.js 24での検証結果からも、バイト数や視覚的な文字数と仕様上のカウントが乖離していることが分かる。",
+    "translations": {
+      "ja": {
+        "title": "「𠮷」が2文字、絵文字は8文字に？JavaScriptのlengthプロパティによる文字数カウントの落とし穴と、入力フォームバリデーションにおける対策",
+        "summary": "JavaScriptのlengthプロパティは文字数ではなくUTF-16のコード単位を返すため、「𠮷」のようなサロゲートペアや特殊絵文字を含む入力を処理すると意図しない文字切れが発生する。 Node.js 24での検証結果からも、バイト数や視覚的な文字数と仕様上のカウントが乖離していることが分かる。"
+      },
+      "en": {
+        "title": "Why JavaScript's string length is misleading for emojis and surrogate pairs, and how to properly validate text input fields",
+        "summary": "JavaScript's `length` property counts UTF-16 code units rather than visual characters, creating significant validation bugs for inputs containing surrogate pairs like “𠮷” or modern emojis. As verified in Node.js 24, these characters return counts exceeding their perceived length, often causing `maxlength` attributes to truncate strings prematurely and corrupt data. Builders must recognize that raw `length` is not a reliable metric for UI constraints; developers should implement standardized counting logic across both frontend validation and backend storage to ensure data integrity. Failing to align how you measure string length in these disparate layers leads to inconsistent UI behavior and silent data loss, making it critical to adopt robust, character-aware counting methods early in your development cycle."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-03T06:17:57.649Z"
+  },
+  {
+    "id": "art-1796278666397-r2k1c",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
+    "published_at": "2026-12-03T05:00:00.000Z",
+    "og_image_url": "https://image.itmedia.co.jp/mn/articles/2612/03/mn1203_yaskawa_001_w490.jpg",
+    "title_ja": "安川電機、15軸の自由度と内蔵カメラを備えた双腕AIロボット「MOTOMAN NEXT-NHC10DE」を発売。複雑な人の手作業を完全自動化へ",
+    "summary_ja": "安川電機は、人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を開始した。 計15軸の自由度、高精度な内蔵カメラ、そして独自開発のトルクセンサーを統合することで、これまで熟練技術者の手作業に依存していた複雑な工程を自動化可能にした。 ハードウェアのセンシング能力を最大化し、AIによる柔軟な動作制御を組み合わせることが、労働力不足が深刻化する製造現場において自動化の難所を突破する重要な一歩となる。",
+    "translations": {
+      "ja": {
+        "title": "安川電機、15軸の自由度と内蔵カメラを備えた双腕AIロボット「MOTOMAN NEXT-NHC10DE」を発売。複雑な人の手作業を完全自動化へ",
+        "summary": "安川電機は、人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を開始した。 計15軸の自由度、高精度な内蔵カメラ、そして独自開発のトルクセンサーを統合することで、これまで熟練技術者の手作業に依存していた複雑な工程を自動化可能にした。 ハードウェアのセンシング能力を最大化し、AIによる柔軟な動作制御を組み合わせることが、労働力不足が深刻化する製造現場において自動化の難所を突破する重要な一歩となる。"
+      },
+      "en": {
+        "title": "Yaskawa launches dual-arm AI robot MOTOMAN NEXT-NHC10DE, featuring 15 axes and built-in cameras to automate complex human manual tasks",
+        "summary": "Yaskawa Electric has launched the MOTOMAN NEXT-NHC10DE, a collaborative dual-arm AI robot designed to automate complex tasks traditionally requiring human hands. The unit features 15 degrees of freedom, integrated high-precision cameras, and newly developed torque sensors that allow the system to interpret and execute intricate manual workflows with human-like dexterity. By maximizing hardware sensing capabilities and pairing them with AI-driven motion control, the system overcomes the historical limitations of rigid automation in high-variability manufacturing environments. For builders and engineers, this development underscores that the future of industrial automation lies in combining advanced proprioception and visual intelligence to replace fragile, single-task programming with flexible, adaptable systems that can handle real-world manual labor challenges without requiring constant human intervention."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-03T06:17:46.397Z"
+  },
+  {
+    "id": "art-1796278616588-ocpjp",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2612.02543",
+    "published_at": "2026-12-03T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "LLMの数学能力評価に警鐘、回答一致精度は「推論欠如」を隠蔽する：検証ギャップを解消する新プロトコルが提案",
+    "summary_ja": "LLMの数学評価における「回答のみ一致（Answer-only）」の指標は、論理的な導出過程を無視して正解を判定するため、推論能力を誤認させるリスクがある。 研究チームは、回答精度と証明の正当性の乖離を可視化する「検証ギャップ」を定義し、推論なしでの正解を排除する新しいフィルタリングパイプラインを提案した。 LLMのベンチマークにおいて、単に正解率を見るだけでなく、推論過程の整合性を検証するプロセスを構築することは、モデルの真の知的能力を測定するための開発上の必須要件となる。",
+    "translations": {
+      "ja": {
+        "title": "LLMの数学能力評価に警鐘、回答一致精度は「推論欠如」を隠蔽する：検証ギャップを解消する新プロトコルが提案",
+        "summary": "LLMの数学評価における「回答のみ一致（Answer-only）」の指標は、論理的な導出過程を無視して正解を判定するため、推論能力を誤認させるリスクがある。 研究チームは、回答精度と証明の正当性の乖離を可視化する「検証ギャップ」を定義し、推論なしでの正解を排除する新しいフィルタリングパイプラインを提案した。 LLMのベンチマークにおいて、単に正解率を見るだけでなく、推論過程の整合性を検証するプロセスを構築することは、モデルの真の知的能力を測定するための開発上の必須要件となる。"
+      },
+      "en": {
+        "title": "Why Answer-Only Accuracy Fails LLM Math Benchmarks: A New Verification-Gap Protocol to Expose Reasoning Gaps",
+        "summary": "Standard LLM evaluation protocols prioritize final answer accuracy, which research shows is a flawed metric for complex Olympiad-level mathematics. Because models can reach correct solutions without valid reasoning, researchers introduced the 'verification gap'—the delta between answer-only accuracy and actual solution correctness—to expose when models are guessing. They developed a multi-stage filtering pipeline that isolates and removes problems prone to answer-guessing, ensuring that remaining test sets require legitimate proof derivation. For developers building or evaluating agentic reasoning systems, the takeaway is critical: metrics relying solely on result matching are insufficient for high-stakes domains. To build truly trustworthy AI, you must integrate reasoning-process validation to ensure that correct outputs are driven by sound logic rather than statistical shortcuts."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-03T06:16:56.588Z"
+  },
+  {
+    "id": "art-1796278606922-fn302",
+    "source_id": "source-heygen-ugc",
+    "source_name": "HeyGen API Changelog",
+    "url": "https://developers.heygen.com/docs/changelog#service-tier-support",
+    "published_at": "2026-12-03T05:58:34.000Z",
+    "og_image_url": "https://heygen-1fa696a7.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=Changelog&description=Track+every+HeyGen+API+change%2C+new+endpoint%2C+deprecation%2C+and+version+bump+in+the+API+changelog.+Subscribe+via+RSS+or+webhook+to+get+notified+on+the+next.&theme=806bfcae4fd50c26d3779ac8&signature=23dfe21e43cae89bcca8dc530d8a9e74ea69f4096f0921ac7351dc1e06634c1a",
+    "title_ja": "HeyGen APIが「サービスティア」指定機能を追加、アバター・動画生成でコストと処理速度の柔軟な選択が可能に",
+    "summary_ja": "HeyGen APIに、生成時のサービスティアを任意指定できる機能が追加された。 POST /v3/models/avatarsやPOST /v3/videosなどのエンドポイントにおいて、ユーザーはプロジェクトの要件に合わせてパフォーマンスとコストのバランスを最適化できる。 動画やアバター生成のタスクごとに処理優先度を選択可能になったことで、API経由での大規模展開やコスト効率を重視する開発者は、リソース配分の柔軟性が大幅に向上する。",
+    "translations": {
+      "ja": {
+        "title": "HeyGen APIが「サービスティア」指定機能を追加、アバター・動画生成でコストと処理速度の柔軟な選択が可能に",
+        "summary": "HeyGen APIに、生成時のサービスティアを任意指定できる機能が追加された。 POST /v3/models/avatarsやPOST /v3/videosなどのエンドポイントにおいて、ユーザーはプロジェクトの要件に合わせてパフォーマンスとコストのバランスを最適化できる。 動画やアバター生成のタスクごとに処理優先度を選択可能になったことで、API経由での大規模展開やコスト効率を重視する開発者は、リソース配分の柔軟性が大幅に向上する。"
+      },
+      "en": {
+        "title": "HeyGen API adds Service Tier support, enabling developers to balance generation speed and cost flexibility",
+        "summary": "HeyGen has introduced a new service_tier parameter across its API endpoints, allowing developers to align generation tasks with specific performance and cost requirements. This update applies to POST /v3/models/avatars as well as POST /v3/videos and batch processing endpoints. By explicitly defining the service tier during the request, teams can now tune their resource allocation strategy, prioritizing either latency or cost-efficiency on a per-task basis. For builders integrating HeyGen into scalable video pipelines, this change provides granular control over infrastructure usage, effectively preventing unnecessary spend on non-critical assets while ensuring high-speed output for real-time applications. It is a critical utility for optimizing production environments as video generation volumes scale."
+      }
+    },
+    "tool_tags": [
+      "HeyGen"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "コスト・API料金",
+      "開発"
+    ],
+    "created_at": "2026-12-03T06:16:46.922Z"
+  },
+  {
     "id": "art-1796277745633-aa8i1",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -16455,32 +16561,6 @@
     "created_at": "2026-12-01T01:02:08.112Z"
   },
   {
-    "id": "art-1796086003317-6kymk",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/abst73_99/articles/801c766eadb024",
-    "published_at": "2026-11-30T10:08:45.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--RukXW_d8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%2584%25E3%2582%258B%25E6%25B0%2597%25E3%2581%258C%25E5%2587%25BA%25E3%2581%25AA%25E3%2581%2584%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AE%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E3%2580%2581%25E7%2584%259A%25E3%2581%258D%25E7%2581%25AB%25E3%2582%2592%25E7%259C%25BA%25E3%2582%2581%25E3%2581%25AA%25E3%2581%258C%25E3%2582%2589%25E4%25BD%25BF%25E3%2581%2586%25E6%2589%258B%25E5%25B8%25B3%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ABst99%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRiZGMzMzE0MzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "焚き火を眺めながらタスク管理できる「Takibi Note」開発記—ToDo、ポモドーロ、カレンダーを統合し、モチベーション低下の壁を解消する個人開発の視点",
-    "summary_ja": "ToDo、メモ、ポモドーロを焚き火や星空の風景と統合した個人開発アプリ「Takibi Note」を紹介。 頑張った分だけキャンプ場の景観が育つ仕組みで、作業への心理的ハードルを下げる工夫が凝らされている。 iPhoneを横置きして机に立てかけ使う想定で、広告なし・登録不要・ローカル保存に特化したミニマルな設計だ。 タスク管理画面に疲弊するユーザーに対し、リラックスした環境で作業に取り組む新しい体験を提案している。",
-    "translations": {
-      "ja": {
-        "title": "焚き火を眺めながらタスク管理できる「Takibi Note」開発記—ToDo、ポモドーロ、カレンダーを統合し、モチベーション低下の壁を解消する個人開発の視点",
-        "summary": "ToDo、メモ、ポモドーロを焚き火や星空の風景と統合した個人開発アプリ「Takibi Note」を紹介。 頑張った分だけキャンプ場の景観が育つ仕組みで、作業への心理的ハードルを下げる工夫が凝らされている。 iPhoneを横置きして机に立てかけ使う想定で、広告なし・登録不要・ローカル保存に特化したミニマルな設計だ。 タスク管理画面に疲弊するユーザーに対し、リラックスした環境で作業に取り組む新しい体験を提案している。"
-      },
-      "en": {
-        "title": "Developer builds Takibi Note to beat burnout by combining task management and Pomodoro timers with calming virtual campfire environments",
-        "summary": "The creator of Takibi Note has built a productivity app designed to combat burnout by replacing sterile task lists with a relaxing campfire and starry night interface. By integrating ToDo lists, calendars, notes, and Pomodoro timers, the app gamifies progress; as users complete tasks, their virtual camping scene grows, offering positive reinforcement. Optimized for iPhone in landscape mode, the app is built to be a distraction-free, local-first tool, requiring no account sign-ups and containing no ads. This project illustrates how rethinking the standard, stressful interface of productivity software into a calming, immersive experience can significantly improve user motivation for deep work sessions, proving that developer-focused utilities benefit from prioritizing user psychology over pure feature density."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-01T00:46:43.317Z"
-  },
-  {
     "id": "art-1796084227298-sudx5",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -23913,33 +23993,6 @@
     "created_at": "2026-11-26T07:48:47.381Z"
   },
   {
-    "id": "art-1795675639796-1lx2m",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003490/",
-    "published_at": "2026-11-26T06:09:25.000Z",
-    "og_image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2611/26/2000003490/10013054/2048",
-    "title_ja": "マネーフォワードMEがChatGPTとMeta AI連携へ踏み切る背景、家計データを外部AIへ提供する真の狙いと万全なセキュリティ対策について",
-    "summary_ja": "マネーフォワードMEがChatGPTやMeta AIとの連携を開始し、ユーザーの家計データを外部AIが分析して節約提案や支出通知を行う機能を実装した。 社内の最重要資産である家計データをなぜ外部に委ねるのか。 同社はプライバシー保護のため、データの匿名化処理や厳格なアクセス制御を施し、ユーザーの同意を必須とすることでリスクを最小化している。 AI活用による「パーソナライズされた体験」の提供は、フィンテックアプリが生き残るための不可欠な進化と言えるだろう。",
-    "translations": {
-      "ja": {
-        "title": "マネーフォワードMEがChatGPTとMeta AI連携へ踏み切る背景、家計データを外部AIへ提供する真の狙いと万全なセキュリティ対策について",
-        "summary": "マネーフォワードMEがChatGPTやMeta AIとの連携を開始し、ユーザーの家計データを外部AIが分析して節約提案や支出通知を行う機能を実装した。 社内の最重要資産である家計データをなぜ外部に委ねるのか。 同社はプライバシー保護のため、データの匿名化処理や厳格なアクセス制御を施し、ユーザーの同意を必須とすることでリスクを最小化している。 AI活用による「パーソナライズされた体験」の提供は、フィンテックアプリが生き残るための不可欠な進化と言えるだろう。"
-      },
-      "en": {
-        "title": "Money Forward ME Explains Why It Now Shares Household Financial Data With ChatGPT and Meta AI Models",
-        "summary": "Money Forward ME has officially integrated with ChatGPT and Meta’s AI, allowing these large language models to process user household financial data to offer proactive budget advice and spending alerts. While financial records are a company's most sensitive assets, the firm argues that external AI processing is necessary to provide truly actionable, personalized insights that internal heuristics cannot match. To secure this data, Money Forward enforces strict opt-in consent, anonymization protocols, and rigorous access controls before sending any snippets to third-party endpoints. For fintech builders, this shift signals a new reality: the competitive demand for hyper-personalized AI assistants requires integrating external intelligence, provided the security perimeter is redesigned to treat third-party APIs as strictly controlled processing environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-26T06:47:19.796Z"
-  },
-  {
     "id": "art-1795675619831-m971t",
     "source_id": "source-arxiv",
     "source_name": "arXiv (cs.AI / cs.CL)",
@@ -24095,33 +24148,6 @@
       "開発"
     ],
     "created_at": "2026-11-26T05:47:02.133Z"
-  },
-  {
-    "id": "art-1795671120529-pf8gh",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003479/",
-    "published_at": "2026-11-26T04:32:50.000Z",
-    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2611/26/2000003479/10013033/2048",
-    "title_ja": "破産したCharacter.AIのチャット履歴売却に米41州が異議――未成年210万人分含む2100万件のデータ保護を懸念",
-    "summary_ja": "破産申請したCharacter.AIが保有する約2100万件のチャット履歴を資産競売にかける計画に対し、米国の41州とワシントンD.C.の司法長官が異議を申し立てた。 競売対象には未成年者約210万人分のデータが含まれるが、買い手側にデータ保護の義務が課されないため、プライバシー法に抵触する恐れがある。 ユーザーデータを資産として売却する際、既存のプライバシー保護義務をどう継承させるかは、AI開発企業にとって避けて通れない法的リスクとなっている。",
-    "translations": {
-      "ja": {
-        "title": "破産したCharacter.AIのチャット履歴売却に米41州が異議――未成年210万人分含む2100万件のデータ保護を懸念",
-        "summary": "破産申請したCharacter.AIが保有する約2100万件のチャット履歴を資産競売にかける計画に対し、米国の41州とワシントンD.C.の司法長官が異議を申し立てた。 競売対象には未成年者約210万人分のデータが含まれるが、買い手側にデータ保護の義務が課されないため、プライバシー法に抵触する恐れがある。 ユーザーデータを資産として売却する際、既存のプライバシー保護義務をどう継承させるかは、AI開発企業にとって避けて通れない法的リスクとなっている。"
-      },
-      "en": {
-        "title": "41 US states challenge Character.AI’s bankruptcy auction over plans to sell 21 million chat histories",
-        "summary": "Attorneys General from 41 US states and Washington D.C. have formally challenged Character.AI’s bankruptcy auction, arguing that the sale of over 21 million chat histories—including data from approximately 2.1 million minors—violates privacy protections. The core legal concern is that the proposed sale terms fail to mandate that buyers adhere to original privacy standards, creating significant exposure for sensitive user information. This dispute highlights a growing regulatory trend where courts and state officials are scrutinizing the commodification of AI-generated user data. For developers and AI startups, this serves as a critical warning: user data management policies must account for potential insolvency scenarios, as ignoring data protection obligations during asset liquidation now carries severe legal and reputational risks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-26T05:32:00.529Z"
   },
   {
     "id": "art-1795671114472-aafmt",
@@ -30108,32 +30134,6 @@
       "開発"
     ],
     "created_at": "2026-11-23T06:16:55.885Z"
-  },
-  {
-    "id": "art-1795413725715-9jbtn",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2611.26794",
-    "published_at": "2026-11-23T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "病理画像解析の次なる一手：H&EとmIFのマルチモーダル推論で「思考プロセス」を可視化する新手法が提案",
-    "summary_ja": "論文「Beyond Final Answers」は、H&E画像と多重免疫蛍光（mIF）染色画像を組み合わせ、腫瘍免疫微小環境（TIME）を解析する新しいマルチモーダルLLMの枠組みを提案した。 従来モデルはH&Eのみに依存し推論根拠もブラックボックス化していたが、本手法は細胞表現型を統合し、推論ステップを検証可能にすることで診断の信頼性を向上させる。",
-    "translations": {
-      "ja": {
-        "title": "病理画像解析の次なる一手：H&EとmIFのマルチモーダル推論で「思考プロセス」を可視化する新手法が提案",
-        "summary": "論文「Beyond Final Answers」は、H&E画像と多重免疫蛍光（mIF）染色画像を組み合わせ、腫瘍免疫微小環境（TIME）を解析する新しいマルチモーダルLLMの枠組みを提案した。 従来モデルはH&Eのみに依存し推論根拠もブラックボックス化していたが、本手法は細胞表現型を統合し、推論ステップを検証可能にすることで診断の信頼性を向上させる。"
-      },
-      "en": {
-        "title": "New pathology analysis method bridges H&E and mIF imagery for transparent, step-by-step reasoning in tumor immune environment assessment",
-        "summary": "Researchers have introduced a novel framework for analyzing the tumor immune microenvironment (TIME) by fusing standard H&E tissue architecture with multiplex immunofluorescence (mIF) cell phenotypes. Current pathology MLLMs often rely solely on H&E images, resulting in unverified, black-box reasoning that lacks clinical grounding. By integrating both modalities, this approach allows for step-level verification of diagnostic reasoning, addressing the reliability gap in existing RL-based medical models. For developers building AI-driven healthcare products, the core lesson is that optimizing for final accuracy is insufficient; architectural designs that force models to explain their intermediate logic are critical for crossing the high-stakes trust threshold required in diagnostic medical environments. Relying on multimodal fusion is the only viable path to genuine clinical transparency."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-11-23T06:02:05.715Z"
   },
   {
     "id": "art-1795393911532-kgt4r",
