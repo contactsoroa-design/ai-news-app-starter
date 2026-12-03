@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1796285021443-xlxr6",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/stagea_tech/articles/20261203-pj8-devlog",
+    "published_at": "2026-12-02T23:40:56.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--8NrM-K3Y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E6%2597%25A5%25E6%259C%25AC%25E6%25A0%25AA%25E5%2588%2586%25E6%259E%2590%25E3%2583%2597%25E3%2583%25A9%25E3%2583%2583%25E3%2583%2588%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E3%2580%2591%25E5%25A4%259C%25E9%2596%2593%25E3%2581%25AE%25E5%25AE%259A%25E6%2599%2582%25E5%2587%25A6%25E7%2590%2586%25E3%2581%25A0%25E3%2581%2591%25E3%2580%2581%25E4%25BC%259A%25E7%25A4%25BE%25E4%25B8%2580%25E8%25A6%25A7%25E3%2581%25AE%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%2592%25E4%25BF%259D%25E5%25AD%2598%25E3%2581%25A7%25E3%2581%258D%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%25282026-12-03%2529%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:StageA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "日本株分析PFの夜間バッチで発生した「キャッシュ保存漏れ」の特定と修正——開発環境と本番環境のEDINETデータ処理の差異が原因",
+    "summary_ja": "日本株の財務指標を公開する分析サービスにおいて、EDINETの提出者一覧を用いた会社紐付け処理が、手動実行時には成功するものの夜間定時バッチでは失敗するという事象が発生した。 調査の結果、原因は夜間処理におけるキャッシュ保存機能の未実装と、環境差異によるデータ取得ロジックの不整合であった。",
+    "translations": {
+      "ja": {
+        "title": "日本株分析PFの夜間バッチで発生した「キャッシュ保存漏れ」の特定と修正——開発環境と本番環境のEDINETデータ処理の差異が原因",
+        "summary": "日本株の財務指標を公開する分析サービスにおいて、EDINETの提出者一覧を用いた会社紐付け処理が、手動実行時には成功するものの夜間定時バッチでは失敗するという事象が発生した。 調査の結果、原因は夜間処理におけるキャッシュ保存機能の未実装と、環境差異によるデータ取得ロジックの不整合であった。"
+      },
+      "en": {
+        "title": "Debugging a nighttime batch failure in a Japanese stock analysis platform: Why cached company data missed the production pipeline",
+        "summary": "A developer building a Japanese stock analysis platform discovered a critical failure where company mapping data, derived from EDINET, successfully cached during manual testing but silently failed during scheduled nighttime batch processes. The root cause traced back to missing persistence logic in the automated script and subtle differences between the manual execution environment and the production pipeline. This incident highlights a common trap for solo builders: assuming that if a script runs perfectly during manual debugging, it will function identically in an automated environment. For developers maintaining data-heavy services, this underscores the necessity of strictly isolating initialization logic and verifying cache persistence within automated tasks, rather than relying on successful manual runs to confirm system stability in production."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-03T08:03:41.443Z"
+  },
+  {
+    "id": "art-1796285008691-aql4o",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/toriten_27/n/n2141c3d0247a",
+    "published_at": "2026-12-03T07:43:37.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/344171505/rectangle_large_type_2_0b50cd5608745e87e6b0dd2921eb45a2.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "ChatGPTとClaude Codeを連携させる自動実行パイプラインの構築：非エンジニアがAI組織を自律運用してコードを書かずに開発する手法",
+    "summary_ja": "文系職種のユーザーがChatGPTを指揮官とし、Claude Codeを自動実行するワークフローを構築した。 ChatGPTが生成した指示をClaude CodeがCLI環境で自動処理し、その結果を受け取るサイクルを確立することで、コーディング知識なしで機能実装を完結させることに成功している。 特定のAIモデルに依存せず、ツールを繋ぎ合わせて自律的なAI組織を形成するこの手法は、個人開発者が複雑な実装を高速化する新たなアプローチとなるだろう。",
+    "translations": {
+      "ja": {
+        "title": "ChatGPTとClaude Codeを連携させる自動実行パイプラインの構築：非エンジニアがAI組織を自律運用してコードを書かずに開発する手法",
+        "summary": "文系職種のユーザーがChatGPTを指揮官とし、Claude Codeを自動実行するワークフローを構築した。 ChatGPTが生成した指示をClaude CodeがCLI環境で自動処理し、その結果を受け取るサイクルを確立することで、コーディング知識なしで機能実装を完結させることに成功している。 特定のAIモデルに依存せず、ツールを繋ぎ合わせて自律的なAI組織を形成するこの手法は、個人開発者が複雑な実装を高速化する新たなアプローチとなるだろう。"
+      },
+      "en": {
+        "title": "How to Build an Automated AI Pipeline Connecting ChatGPT and Claude Code for Autonomous Development Without Writing Code",
+        "summary": "A non-technical user successfully architected an automated AI pipeline where ChatGPT acts as the command center, autonomously executing tasks via the Claude Code CLI tool. By chaining instructions from ChatGPT to the CLI environment and capturing the subsequent outputs, the user can now implement software features entirely without manual coding. This workflow avoids relying on a single AI model by orchestrating specialized tools into a functional, autonomous unit. For individual builders, this method demonstrates that integrating separate AI agents into a coordinated pipeline creates a powerful, force-multiplying engine, allowing non-engineers to tackle complex implementation tasks that would otherwise require deep development expertise and manual maintenance of local environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-03T08:03:28.691Z"
+  },
+  {
+    "id": "art-1796284996125-c9bsc",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/y_n4124/items/a3e63b478e8fcdc01818",
+    "published_at": "2026-12-03T08:01:02.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM5Mzk4JTJGN2I1YjA1ZDRiZGVlYTRiNjdlZWY3NmQ2NGQ2Y2JiZDhkMTY2M2FjNyUyRmxhcmdlLnBuZyUzRjE3OTU3NzM4Njk_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTE5N2Q2MzU4YTk3YTI3NzZiMjI4Y2ZjMjljMzJmYmQ0%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D32114d7ce85d83b83c4bc8f9e618b0d7?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9RXhjZWwlMjBWQkElRTMlODIlOTJBSSVFMyU4MSVBQiVFOSVBMCVCQyVFMyU4MiU4MCVFMyU4MSVBOCVFMyU4MSU4RCVFMyU4MSVBRiVFMyU4MCU4QyVFNyVCMCVBMSVFNiVCRCU5NCVFMyU4MSVBNyVFOCU4NyVBQSVFNSU4OCU4NiVFMyU4MSVBNyVFNyU5QiVCNCVFMyU4MSU5QiVFMyU4MiU4QiVFMyU4MCU4RCVFMyU4MiU5MiVFNSU4NSU4OCVFMyU4MSVBQiVFNSVBRSVBMyVFOCVBOCU4MCVFMyU4MSU5OSVFMyU4MiU4QiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWNiMzM2ZjhiZWU2M2FlZGM5ZjU5MDY0MDc5N2VlYjVm&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5X240MTI0JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NWNlOTg4YzBlOGM5ODI5OTIwMWUwMDE4NmQzMTk3ZmI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=98426cd9be68efb14990074494a01c46",
+    "title_ja": "Excel VBAコード生成をAIに依頼する際「保守性重視・修正容易」を冒頭で宣言すべき理由：過剰な多機能化を避け、自分でメンテナンス可能なコードを引き出すコツ",
+    "summary_ja": "AIにExcel VBAマクロ作成を依頼する際、プロンプトの冒頭で「簡潔かつ自分自身で修正可能な構成にしてほしい」と宣言することが重要だ。 AIは往々にして複雑なエラー処理や汎用的な機能を盛り込みがちだが、現場の表は列の追加やシート名の変更が頻繁に発生するため、過剰な複雑さは後々の負債となる。 保守性を最優先し、自身のスキルセットに合わせたシンプルなコードを生成させることこそが、開発効率を維持する現実的なアプローチである。",
+    "translations": {
+      "ja": {
+        "title": "Excel VBAコード生成をAIに依頼する際「保守性重視・修正容易」を冒頭で宣言すべき理由：過剰な多機能化を避け、自分でメンテナンス可能なコードを引き出すコツ",
+        "summary": "AIにExcel VBAマクロ作成を依頼する際、プロンプトの冒頭で「簡潔かつ自分自身で修正可能な構成にしてほしい」と宣言することが重要だ。 AIは往々にして複雑なエラー処理や汎用的な機能を盛り込みがちだが、現場の表は列の追加やシート名の変更が頻繁に発生するため、過剰な複雑さは後々の負債となる。 保守性を最優先し、自身のスキルセットに合わせたシンプルなコードを生成させることこそが、開発効率を維持する現実的なアプローチである。"
+      },
+      "en": {
+        "title": "Why You Must Explicitly Prompt for 'Maintainable and Simple' Excel VBA Code When Utilizing AI, Avoiding Over-Engineering for Easier Future Edits",
+        "summary": "When generating Excel VBA macros with AI, always start by explicitly instructing the model to keep the code concise and easily modifiable by a non-expert. AI models tend to produce sophisticated, lengthy scripts filled with overly generic error handling, which creates a maintenance nightmare when sheet structures inevitably change or columns get added later. This 'sophistication' often becomes technical debt that prevents quick, on-the-fly business adjustments. Prioritizing simplicity over feature completeness ensures that the generated VBA remains manageable for personal tweaking. For builders and developers, the key lesson is forcing the AI to generate human-readable, low-complexity scripts that align with your current technical skill set rather than letting it default to enterprise-grade overkill."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-03T08:03:16.125Z"
+  },
+  {
+    "id": "art-1796284958717-xhgl3",
+    "source_id": "source-producthunt-ai",
+    "source_name": "Product Hunt (AI Category)",
+    "url": "https://www.producthunt.com/products/clipzo",
+    "published_at": "2026-12-03T06:56:55.000Z",
+    "og_image_url": null,
+    "title_ja": "1文のテキスト入力から動画生成を実現する「CLIPZO」登場：あらゆる静止画に自然な動きを付与する直感的なアニメーション作成ツール",
+    "summary_ja": "CLIPZOは、ユーザーが入力した1文のテキストから即座に動画を生成できる新しいクリエイティブAIプラットフォームである。 静止画を読み込ませるだけで、指定した動作やシーンに合わせた滑らかなアニメーションを生成可能だ。 動画編集の技術的な障壁を極限まで取り払っており、SNS用コンテンツの制作やアイデアの可視化を高速化したい個人開発者にとって、プロンプトベースで完結する効率的なワークフローを提供する。",
+    "translations": {
+      "ja": {
+        "title": "1文のテキスト入力から動画生成を実現する「CLIPZO」登場：あらゆる静止画に自然な動きを付与する直感的なアニメーション作成ツール",
+        "summary": "CLIPZOは、ユーザーが入力した1文のテキストから即座に動画を生成できる新しいクリエイティブAIプラットフォームである。 静止画を読み込ませるだけで、指定した動作やシーンに合わせた滑らかなアニメーションを生成可能だ。 動画編集の技術的な障壁を極限まで取り払っており、SNS用コンテンツの制作やアイデアの可視化を高速化したい個人開発者にとって、プロンプトベースで完結する効率的なワークフローを提供する。"
+      },
+      "en": {
+        "title": "CLIPZO launches as a text-to-animation platform that converts single-sentence prompts into fluid motion for static imagery",
+        "summary": "CLIPZO has officially launched, introducing a streamlined creative AI platform that enables users to generate high-quality video content from a single sentence of text. By uploading a static image and providing a descriptive prompt, users can instantly animate subjects with natural movement, effectively removing the steep technical barriers typically associated with traditional animation software. For individual developers and content creators looking to rapidly iterate on social media assets or prototype visual ideas, this tool offers a highly efficient, prompt-driven workflow. It effectively democratizes video production by allowing creators to bypass complex rigging or frame-by-frame editing, making it an essential addition to the modern builder's toolkit for rapid visual communication."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "動画",
+      "開発"
+    ],
+    "created_at": "2026-12-03T08:02:38.717Z"
+  },
+  {
     "id": "art-1796284035402-8g9p2",
     "source_id": "source-arxiv",
     "source_name": "arXiv (cs.AI / cs.CL)",
@@ -12604,32 +12710,6 @@
     "created_at": "2026-12-01T21:17:52.386Z"
   },
   {
-    "id": "art-1796159865863-85trw",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/ailab98673/n/n69ab0c3c523d",
-    "published_at": "2026-12-01T21:15:40.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/9ac87c66c5ab1d0824294fb4627fed470febf774.png",
-    "title_ja": "個人事業主向け「売上・在庫管理＆確定申告キット」が発売—複数販路の集計を自動化し、副業の20万円判定も即座に可視化",
-    "summary_ja": "BOOTHの「フリーランスキット」にて、売上管理・在庫追跡・確定申告用の集計を自動化するスプレッドシートが発売された。 BOOTHや即売会など複数の販路データを一元管理し、手数料や純利益を即座に算出できる点が特徴だ。 同時に「副業の所得20万円判定キット」も追加され、煩雑な税務処理を簡素化したい個人開発者やクリエイターが、本業の開発や制作に集中するための環境構築を支援する。",
-    "translations": {
-      "ja": {
-        "title": "個人事業主向け「売上・在庫管理＆確定申告キット」が発売—複数販路の集計を自動化し、副業の20万円判定も即座に可視化",
-        "summary": "BOOTHの「フリーランスキット」にて、売上管理・在庫追跡・確定申告用の集計を自動化するスプレッドシートが発売された。 BOOTHや即売会など複数の販路データを一元管理し、手数料や純利益を即座に算出できる点が特徴だ。 同時に「副業の所得20万円判定キット」も追加され、煩雑な税務処理を簡素化したい個人開発者やクリエイターが、本業の開発や制作に集中するための環境構築を支援する。"
-      },
-      "en": {
-        "title": "Freelancer kit launches automated revenue tracking and tax declaration spreadsheet to simplify bookkeeping across multiple sales channels",
-        "summary": "A new toolkit for freelancers has launched on the BOOTH platform, featuring automated spreadsheets designed to handle revenue tracking, inventory management, and tax declaration preparation. The system integrates data from multiple sales channels—including BOOTH and physical events—to instantly calculate transaction fees, net profits, and annual summaries without complex macros. In addition to financial tracking, the release includes a specific calculator for the '200,000 yen secondary income tax threshold' to help side-hustlers stay compliant. For solo developers and creators, these tools offer a necessary framework to reduce time spent on administrative bookkeeping, allowing them to redirect that energy back into their primary product development and creative projects instead of struggling with manual data entry."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-01T21:17:45.863Z"
-  },
-  {
     "id": "art-1796159857567-akn37",
     "source_id": "source-publickey",
     "source_name": "Publickey",
@@ -16643,32 +16723,6 @@
       "開発"
     ],
     "created_at": "2026-12-01T03:02:27.594Z"
-  },
-  {
-    "id": "art-1796092320279-qsd6t",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/neuralalpha/articles/monthly-2026-11-ja",
-    "published_at": "2026-12-01T01:23:13.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--CGHQ7lCo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A7%25E5%2589%25AF%25E6%25A5%25AD%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E9%2581%258B%25E7%2594%25A8%25E3%2581%2597%25E3%2581%259F11%25E6%259C%2588%25E3%2581%25AE%25E8%25A8%2598%25E9%258C%25B2%25EF%25BC%2588%25E6%258A%2580%25E8%25A1%2593%25E7%25B7%25A8%25EF%25BC%2589%25EF%25BC%259A%25E6%259C%2589%25E6%2596%2599%25E3%2581%25AE%25E5%25A3%25B2%25E4%25B8%258A0%25E5%2586%2586%25E3%2581%25A8%25E3%2580%2581%25E8%25A6%258F%25E7%25B4%2584%25E3%2581%25A7%25E6%25AD%25A2%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%25E6%2589%2580%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:NeuralAlpha%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSmZaeS1iRFJ6Q09VbVpGMDFjUXN0ZFpnZjZPMFFrV1RhNV9GWHh3RF9kT2w5THY5ND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claudeを活用したAI自動化副業の11月活動報告：売上0円の背景とアカウント停止から学ぶ教訓",
-    "summary_ja": "Claude等のAIを駆使し月収100万円を目指す自動化副業の11月実績は、売上0円という厳しい結果に終わった。 主な要因はプラットフォームの利用規約抵触によるアカウント停止であり、自動化プロセスの脆弱性が浮き彫りとなった。 単なるAI導入だけでなく、各プラットフォームのレギュレーションを理解し、人間による監視とリスク管理を組み込む重要性が改めて証明された。 次なる改善策として、API利用やプラットフォームの規約遵守を最優先したワークフローの再構築に取り組む。",
-    "translations": {
-      "ja": {
-        "title": "Claudeを活用したAI自動化副業の11月活動報告：売上0円の背景とアカウント停止から学ぶ教訓",
-        "summary": "Claude等のAIを駆使し月収100万円を目指す自動化副業の11月実績は、売上0円という厳しい結果に終わった。 主な要因はプラットフォームの利用規約抵触によるアカウント停止であり、自動化プロセスの脆弱性が浮き彫りとなった。 単なるAI導入だけでなく、各プラットフォームのレギュレーションを理解し、人間による監視とリスク管理を組み込む重要性が改めて証明された。 次なる改善策として、API利用やプラットフォームの規約遵守を最優先したワークフローの再構築に取り組む。"
-      },
-      "en": {
-        "title": "Lessons from a $0 revenue month: documenting AI-automated side hustles and account shutdowns with Claude",
-        "summary": "An ambitious attempt to automate side hustles using AI tools like Claude with a target of 1 million yen monthly revenue ended in a frustrating $0 result for November. The breakdown highlights that while AI can streamline content generation, it failed to account for platform-specific terms of service, leading to account suspensions that effectively killed the revenue stream. This experiment demonstrates that successful AI automation requires more than just generation capability; it necessitates strict adherence to platform regulations, human-in-the-loop oversight, and robust risk management. Moving forward, the strategy shifts toward building more sustainable workflows that prioritize API compliance and proactive monitoring, proving that technical efficiency is meaningless if the underlying business model violates platform rules."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-01T02:32:00.279Z"
   },
   {
     "id": "art-1796088712614-byehq",
@@ -23872,32 +23926,6 @@
       "研究"
     ],
     "created_at": "2026-11-26T09:32:53.870Z"
-  },
-  {
-    "id": "art-1795685536154-vdggh",
-    "source_id": "source-producthunt-ai",
-    "source_name": "Product Hunt (AI Category)",
-    "url": "https://www.producthunt.com/products/remora-6",
-    "published_at": "2026-11-25T18:28:50.000Z",
-    "og_image_url": null,
-    "title_ja": "AIエージェントに長期記憶を付与するミドルウェア「Remora」登場：対話履歴の永続化とコンテキスト管理を自動化し、開発工数を大幅に削減",
-    "summary_ja": "Remoraは、AIエージェントに長期記憶を持たせるための専門的なメモリレイヤー基盤だ。 対話履歴やユーザーのコンテキストを構造化して保存・管理し、必要な情報を適宜抽出することで、モデルの文脈理解を飛躍的に向上させる。 開発者は複雑なベクトルDBの実装を自前で行う必要がなく、導入だけでエージェントに深い記憶を持たせられる。 利用体験を向上させたいエンジニアにとって、この抽象化層は開発工数を削減する有効な手段となる。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントに長期記憶を付与するミドルウェア「Remora」登場：対話履歴の永続化とコンテキスト管理を自動化し、開発工数を大幅に削減",
-        "summary": "Remoraは、AIエージェントに長期記憶を持たせるための専門的なメモリレイヤー基盤だ。 対話履歴やユーザーのコンテキストを構造化して保存・管理し、必要な情報を適宜抽出することで、モデルの文脈理解を飛躍的に向上させる。 開発者は複雑なベクトルDBの実装を自前で行う必要がなく、導入だけでエージェントに深い記憶を持たせられる。 利用体験を向上させたいエンジニアにとって、この抽象化層は開発工数を削減する有効な手段となる。"
-      },
-      "en": {
-        "title": "Remora Launches as an Essential Long-Term Memory Layer Designed to Help AI Agents Retain User Context and Conversations Indefinitely",
-        "summary": "Remora introduces a purpose-built memory layer designed to solve the common issue of AI agents losing coherence over extended sessions. By handling the storage, structuring, and retrieval of conversational context, the platform allows developers to bypass the overhead of managing raw vector databases manually. This abstraction enables agents to maintain a consistent, personalized user experience without requiring extensive infrastructure engineering from the build team. For developers focused on scaling interactive AI applications, Remora offers a streamlined way to integrate durable memory, effectively allowing agents to \"remember\" users over months rather than just the duration of a single chat window. It is a critical component for anyone looking to increase the stickiness and utility of their AI products."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-26T09:32:16.154Z"
   },
   {
     "id": "art-1795684645662-os23o",
@@ -54290,31 +54318,5 @@
       "開発"
     ],
     "created_at": "2026-11-03T08:46:33.925Z"
-  },
-  {
-    "id": "art-1793692916780-tbb7h",
-    "source_id": "source-hf",
-    "source_name": "Hugging Face Blog / Papers",
-    "url": "https://huggingface.co/blog/transformers-mic",
-    "published_at": "2026-11-03T00:00:00.000Z",
-    "og_image_url": "https://huggingface.co/blog/assets/transformers-mic/mic-logo.png",
-    "title_ja": "Hugging Faceが「モデル統合契約」を発表。PyTorch/Transformersエコシステム内の主要モデルの互換性維持と検証を自動化する新基準へ",
-    "summary_ja": "Hugging Faceは、Transformersライブラリ上で動作するモデルの互換性を担保するため「モデル統合契約」を導入する。 これにより、モデル提供者と保守担当者が共有可能な品質基準と検証スイートを定義し、ライブラリのアップデートによる破壊的変更を未然に防ぐ。 モデル供給者側にとってエコシステムでの安定性が向上し、開発者側にとってはより堅牢で予測可能な推論環境が実現される。",
-    "translations": {
-      "ja": {
-        "title": "Hugging Faceが「モデル統合契約」を発表。PyTorch/Transformersエコシステム内の主要モデルの互換性維持と検証を自動化する新基準へ",
-        "summary": "Hugging Faceは、Transformersライブラリ上で動作するモデルの互換性を担保するため「モデル統合契約」を導入する。 これにより、モデル提供者と保守担当者が共有可能な品質基準と検証スイートを定義し、ライブラリのアップデートによる破壊的変更を未然に防ぐ。 モデル供給者側にとってエコシステムでの安定性が向上し、開発者側にとってはより堅牢で予測可能な推論環境が実現される。"
-      },
-      "en": {
-        "title": "Hugging Face introduces Model Integration Contracts to formalize maintenance and automated testing for the Transformers ecosystem",
-        "summary": "Hugging Face has introduced Model Integration Contracts, a new framework designed to solve the fragmentation of model implementation maintenance within the Transformers ecosystem. By formalizing testing suites and compatibility benchmarks between model providers and library maintainers, this initiative ensures that future library updates do not introduce breaking changes to existing model architectures. For developers and model creators, these contracts provide a shared, reliable protocol for verifying model performance and stability, moving away from ad-hoc maintenance patches. This shift creates a more predictable integration lifecycle, ensuring that as PyTorch and Transformers evolve, third-party model implementations remain functional, thoroughly validated, and consistent across the massive open-source library landscape."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-03T08:01:56.780Z"
   }
 ]
