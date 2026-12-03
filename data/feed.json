@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796267844561-tjji4",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://quackle.io/blog/mcp-server-instructions-never-reach-the-model",
+    "published_at": "2026-12-03T02:53:39.000Z",
+    "og_image_url": "https://cdn.sanity.io/images/fd01n4xe/production/2945b788752601b60caa8de8ae12953835d102d0-1200x630.png?w=1200&h=630&fit=crop&fm=png",
+    "title_ja": "MCPサーバーの落とし穴：AIエージェントにプロンプトが正しく伝わらない原因とその技術的対策",
+    "summary_ja": "Model Context Protocol（MCP）を利用したAIエージェント開発において、定義したプロンプトや命令がモデルに届いていないケースが多発している。 その主因はサーバー側の不適切なコンテキスト構築やトークン制限による切り捨てだ。 開発者は、プロンプトがモデルのコンテキストウィンドウに到達するまでのデータフローを可視化し、適切な優先度付けを行う必要がある。",
+    "translations": {
+      "ja": {
+        "title": "MCPサーバーの落とし穴：AIエージェントにプロンプトが正しく伝わらない原因とその技術的対策",
+        "summary": "Model Context Protocol（MCP）を利用したAIエージェント開発において、定義したプロンプトや命令がモデルに届いていないケースが多発している。 その主因はサーバー側の不適切なコンテキスト構築やトークン制限による切り捨てだ。 開発者は、プロンプトがモデルのコンテキストウィンドウに到達するまでのデータフローを可視化し、適切な優先度付けを行う必要がある。"
+      },
+      "en": {
+        "title": "MCP pitfalls: Why your instructions often fail to reach AI agents and how to fix data flow issues",
+        "summary": "Developers building with Model Context Protocol (MCP) are frequently encountering a silent failure: critical system instructions and context never actually reach the underlying LLM. The culprit is typically inefficient server-side context construction or aggressive truncation triggered by strict token limits within the protocol handshake. This technical oversight effectively blinds the agent, leading to reduced reasoning accuracy and ignored directives. To build robust AI agents, engineers must audit the entire data pipeline from the MCP server to the model's context window, ensuring priority instructions aren't dropped during serialization. Reliability in agentic workflows demands verifying that the context injected via MCP is actually being processed, rather than just assuming the protocol handles data delivery perfectly at scale."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-03T03:17:24.561Z"
+  },
+  {
+    "id": "art-1796267838371-almy9",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/ASTRA_HB/items/e57f3fe77d7e9fc76411",
+    "published_at": "2026-12-03T03:14:05.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNjE0MDklMkZwcm9maWxlLWltYWdlcyUyRjE3Njc4MzcxNzM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTA2MWFiODIzNjViYWIyZWQyOWI2NTIyMGVlNTE5NGM4%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3566ecf50b83f22dc0f7968ac1b7ddde?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTUlOEQlOTQlRTUlQTUlOEYlRTUlOUUlOEJTUkUlRTMlODIlOTIlRTYlODglOTAlRTclQUIlOEIlRTMlODElOTUlRTMlODElOUIlRTMlODIlOEIlRTMlODIlQUMlRTMlODMlOTAlRTMlODMlOEElRTMlODMlQjMlRTMlODIlQjklRTIlODAlOTUlRTIlODAlOTUlRTMlODAlOEMlRTQlQkElQkElRTklOTYlOTMlRTMlODMlQkJBSSVFMyU4MyVCQiVFMyU4MiVBNCVFMyU4MyVCMyVFMyU4MyU5NSVFMyU4MyVBOSVFNSU5RiVCQSVFNyU5QiVBNCVFMyU4MCU4RCVFMyU4MSVBRTMlRTUlQjElQTQlRTMlODMlQTIlRTMlODMlODclRTMlODMlQUIlRTMlODElQTglRTclQjUlODQlRTclQjklOTQlRTclQjUlQjElRTUlODglQjYlRTMlODElQUUlRTglQTglQUQlRTglQTglODgmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz02ODFlNjJmOWJmNWQ0NWU1YmM4NzlhZjk4OTU1NGQ3Yg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBBU1RSQV9IQiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTE2NzM1Y2M3NDFiYjg1ZWJhN2U0ZDc3OTM4MWFkYzJi&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=3593fcb7c7aeb3d77150bdb41858c160",
+    "title_ja": "AI協奏型SREを実現する3層統制モデル――人間・AI・インフラ基盤を繋ぐガバナンス設計の最前線",
+    "summary_ja": "AIを運用に組み込む「AI協奏型SRE」では、人間とAI、そしてインフラ基盤という3つの要素を高度に連携させるガバナンスが不可欠だ。 単なる自動化を超え、AIによるワークロード実行制御やTerraformを活用した変更計画の完全性を担保することで、信頼境界を明確にする必要がある。 組織内の権限管理や情報資産の設計を再定義し、技術スタックと運用ルールを統合することが、AI主導のシステム安定稼働を実現するための鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "AI協奏型SREを実現する3層統制モデル――人間・AI・インフラ基盤を繋ぐガバナンス設計の最前線",
+        "summary": "AIを運用に組み込む「AI協奏型SRE」では、人間とAI、そしてインフラ基盤という3つの要素を高度に連携させるガバナンスが不可欠だ。 単なる自動化を超え、AIによるワークロード実行制御やTerraformを活用した変更計画の完全性を担保することで、信頼境界を明確にする必要がある。 組織内の権限管理や情報資産の設計を再定義し、技術スタックと運用ルールを統合することが、AI主導のシステム安定稼働を実現するための鍵となる。"
+      },
+      "en": {
+        "title": "Designing the 3-Layer Governance Model for AI-Collaborative SRE: Human, AI, and Infrastructure Orchestration",
+        "summary": "To implement truly collaborative AI-SRE, organizations must move beyond simple automation and adopt a structured three-layer governance model covering humans, AI agents, and core infrastructure. This approach requires clear definition of reliability boundaries, particularly by integrating AI-driven workload control and ensuring the absolute integrity of Terraform-based infrastructure changes. By redefining internal authorization logic and carefully architecting infrastructure metadata, engineering teams can empower AI to manage complex systems without sacrificing stability. The ultimate lesson for modern builders is that effective AI integration isn't just about the model's performance; it is fundamentally about building the organizational control planes—encompassing both policy and data access—that keep autonomous agents operating safely within strict technical boundaries."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-03T03:17:18.371Z"
+  },
+  {
+    "id": "art-1796267830533-0wr6v",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/genneki_engineer/n/n44488d9534bb",
+    "published_at": "2026-12-03T03:14:05.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/342258191/rectangle_large_type_2_16597c6eb8a2f55f46e90e4a1f8cd32f.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "Anthropic「Sonnet 5.5」と「Opus 5.5」の実力比較：半額のSonnetが正解率でOpusを上回る結果に",
+    "summary_ja": "Anthropicの最新モデル「Sonnet 5.5」と「Opus 5.5」を比較検証した結果、ベンチマーク（Terminal-Bench 4.0）ではSonnetが70.6%、Opusが66.4%という逆転の結果となった。 実務的な3つの作業テストでも正解数は同等でありながら、Sonnetは料金が約半分、処理速度も3割高速であった。",
+    "translations": {
+      "ja": {
+        "title": "Anthropic「Sonnet 5.5」と「Opus 5.5」の実力比較：半額のSonnetが正解率でOpusを上回る結果に",
+        "summary": "Anthropicの最新モデル「Sonnet 5.5」と「Opus 5.5」を比較検証した結果、ベンチマーク（Terminal-Bench 4.0）ではSonnetが70.6%、Opusが66.4%という逆転の結果となった。 実務的な3つの作業テストでも正解数は同等でありながら、Sonnetは料金が約半分、処理速度も3割高速であった。"
+      },
+      "en": {
+        "title": "Anthropic's Sonnet 5.5 vs. Opus 5.5: Benchmarks reveal the cheaper Sonnet model outperforms its bigger sibling",
+        "summary": "Recent performance testing between Anthropic’s Sonnet 5.5 and Opus 5.5 reveals a surprising outcome: in Terminal-Bench 4.0, Sonnet scored 70.6% compared to Opus at 66.4%. When tested across three distinct real-world tasks, both models delivered virtually identical success rates, yet Sonnet operated at roughly half the cost and 30% faster execution time. The only notable differentiator was that Opus consistently caught subtle, unprompted errors that Sonnet missed, suggesting it retains an edge in deeper reasoning tasks. For builders and engineering teams balancing API budgets against logic requirements, this data signals that Sonnet 5.5 is currently the superior choice for high-volume development tasks where raw accuracy and cost-efficiency are the primary drivers for production-ready agent deployments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金",
+      "研究"
+    ],
+    "created_at": "2026-12-03T03:17:10.533Z"
+  },
+  {
+    "id": "art-1796267822761-c3gaj",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/hapick8350/articles/4d3959b4dba9b2",
+    "published_at": "2026-12-02T22:45:21.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--PDx57VQp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25ABDB%25E3%2582%2592%25E8%25A7%25A6%25E3%2582%2589%25E3%2581%259B%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F3%25E3%2581%25A4%25E3%2581%25AE%25E5%25AE%2589%25E5%2585%25A8%25E8%25A3%2585%25E7%25BD%25AE%2520%25E2%2580%2595%2520%25E5%258D%25B1%25E9%2599%25BA%25E5%25BA%25A6%25E5%2588%25A4%25E5%25AE%259A%25E3%2583%25BB%25E5%25BD%25B1%25E9%259F%25BF%25E8%25A1%258C%25E6%2595%25B0%25E3%2583%25BB%25E5%25AE%259F%25E8%25A1%258C%25E5%2589%258D%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Jongmin%2520Lee%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNjNjc2MTRkNjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIにデータベースを操作させる際のリスクを低減する3つの安全装置 ― 危険度判定・影響行数制限・実行前自動バックアップの実装手法",
+    "summary_ja": "AIがSQLを直接実行できる環境では、WHERE句の欠落などによる全データ削除といった致命的なミスが瞬時に起こり得る。 開発者はこれを防ぐため、「クエリの危険度判定」「影響行数制限」「実行前自動バックアップ」という3層の安全装置を実装した。 AIエージェントに直接DB操作権限を与える際は、モデルの推論を信頼しすぎず、こうした技術的なガードレールを構築することがプロダクト運用の絶対条件となる。",
+    "translations": {
+      "ja": {
+        "title": "AIにデータベースを操作させる際のリスクを低減する3つの安全装置 ― 危険度判定・影響行数制限・実行前自動バックアップの実装手法",
+        "summary": "AIがSQLを直接実行できる環境では、WHERE句の欠落などによる全データ削除といった致命的なミスが瞬時に起こり得る。 開発者はこれを防ぐため、「クエリの危険度判定」「影響行数制限」「実行前自動バックアップ」という3層の安全装置を実装した。 AIエージェントに直接DB操作権限を与える際は、モデルの推論を信頼しすぎず、こうした技術的なガードレールを構築することがプロダクト運用の絶対条件となる。"
+      },
+      "en": {
+        "title": "Implementing Three Safety Mechanisms to Prevent Catastrophic AI Database Operations: Danger Assessments, Row-Count Limits, and Automated Pre-Execution Backups",
+        "summary": "When building AI agents with direct database execution capabilities, a missing WHERE clause can trigger catastrophic data loss in milliseconds. To mitigate these risks, developers implemented three mandatory safety layers: automated query risk assessment, hard limits on affected row counts, and pre-execution database backups. Relying on an AI to write and execute SQL code without human intervention requires robust engineering guardrails to prevent accidental table wipes. For engineers integrating LLMs into backend tooling, the core lesson is that AI agents cannot be treated as trusted users; instead, you must construct a defensive infrastructure that treats every AI-generated query as a potential threat before it touches your production schema."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-03T03:17:02.761Z"
+  },
+  {
     "id": "art-1796266942556-den29",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -12592,32 +12697,6 @@
     "created_at": "2026-12-01T16:48:41.707Z"
   },
   {
-    "id": "art-1796142848358-rsaei",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/noah_mondayfile/items/c0cf44dae38d95f533d1",
-    "published_at": "2026-12-01T15:49:18.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTQxNTIyJTJGNTJhMGNlNDEyY2ViNWVkYjhhMjFmOTYzNGVhMjU2NTIwMGJkMWQ0NyUyRnhfbGFyZ2UucG5nJTNGMTc5NjEyOTU1OD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NjFhMTdkYmQwODNkNzUxODY0MWExZjFjNTVjNzAwNjg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df52345f109e4009ce11a0251dcd3d5b8?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TExNJUUzJTgxJUE3JUU3JUI3JUE4JUU5JTlCJTg2JUUzJTgxJUE3JUUzJTgxJThEJUUzJTgyJThCJTIwLnBwdHglMjAlRTMlODIlOTIlRTUlODclQkElRTUlOEElOUIlRTMlODElOTklRTMlODIlOEIlRTUlQUUlOUYlRTUlOEIlOTklRTMlODMlQTElRTMlODMlQTIlRUYlQkQlOUNPT1hNTCVFNiVBNyU4QiVFOSU4MCVBMCVFMyU4MyVCQkV4Y2VsJTNDclBoJTNFJUUzJTgzJUJCU2hpZnRfSklTJUU1JUFGJUJFJUU3JUFEJTk2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MzZiNmU3NGRmZDEwZTE0NDRlNTZjZGFlYWZmMzg5YjY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBub2FoX21vbmRheWZpbGUmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hM2FmYWE0MjE0YTUzYjk4YjNiNzk2M2E3MDcwMjRkNw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=22669a32d23ba7caf721f245bd3b1add",
-    "title_ja": "LLM生成で実務に耐えうるPowerPoint（.pptx）を出力する技術：OOXML構造の理解とShift_JIS文字化け対策",
-    "summary_ja": "GeminiやClaudeを用いてプレゼン資料を自動生成する際、単なるテキスト出力ではなくPowerPoint（.pptx）形式で実務レベルのファイルを生成するための実装メモを公開。 OOXML構造の理解と埋め込みExcelデータの制御、日本語環境特有のShift_JIS文字化け問題への対処法を解説する。 LLMが生成した骨子をそのまま配布可能なドキュメントに変換し、業務効率化を最大化するための技術的知見を共有する。",
-    "translations": {
-      "ja": {
-        "title": "LLM生成で実務に耐えうるPowerPoint（.pptx）を出力する技術：OOXML構造の理解とShift_JIS文字化け対策",
-        "summary": "GeminiやClaudeを用いてプレゼン資料を自動生成する際、単なるテキスト出力ではなくPowerPoint（.pptx）形式で実務レベルのファイルを生成するための実装メモを公開。 OOXML構造の理解と埋め込みExcelデータの制御、日本語環境特有のShift_JIS文字化け問題への対処法を解説する。 LLMが生成した骨子をそのまま配布可能なドキュメントに変換し、業務効率化を最大化するための技術的知見を共有する。"
-      },
-      "en": {
-        "title": "Techniques for generating production-ready PowerPoint files from LLMs: Handling OOXML structures and resolving Shift_JIS encoding issues",
-        "summary": "While modern LLMs like Claude and Gemini excel at outlining presentations, converting these outputs into production-ready .pptx files remains a challenge for developers. This technical note details how to programmatically generate PowerPoint files by deeply understanding OOXML structures and controlling embedded Excel data. Crucially, the guide provides solutions for common pitfalls, such as the Shift_JIS encoding issues often encountered in Japanese document environments, ensuring characters do not become corrupted. By bridging the gap between LLM-generated outlines and professional-grade Office documents, engineers can automate complex reporting workflows entirely. The takeaway for builders is that manipulating raw OOXML files directly is the most reliable way to maintain layout integrity compared to simplistic intermediate formats."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-01T16:34:08.358Z"
-  },
-  {
     "id": "art-1796142834699-3ufmk",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -13549,33 +13628,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-01T13:33:22.471Z"
-  },
-  {
-    "id": "art-1796131936253-8qd3w",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/sayu_creative/n/n3c1ce1bb1b2f",
-    "published_at": "2026-12-01T13:12:05.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/343404653/rectangle_large_type_2_17f4f14fc5e156c261bfa6c702df5e07.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "個人開発の次のフェーズ：技術で「作れる」ようになった先に、面白さをどう設計するかという考察",
-    "summary_ja": "技術的な習得が進み、アイデアを素早くプロトタイプとして形にできるようになった現在、開発者の次の課題は「何を作るか」という質への転換にある。 単にアウトプットの数を増やすだけでなく、新しい刺激や未知の体験を開発プロセスに取り入れることで、プロダクトの独自性を高める必要がある。 効率的な実装技術の先にある、ユーザーを惹きつける面白さや「体験の深さ」をどう設計に組み込むべきか、個人開発者が直面する思考の転換点を掘り下げている。",
-    "translations": {
-      "ja": {
-        "title": "個人開発の次のフェーズ：技術で「作れる」ようになった先に、面白さをどう設計するかという考察",
-        "summary": "技術的な習得が進み、アイデアを素早くプロトタイプとして形にできるようになった現在、開発者の次の課題は「何を作るか」という質への転換にある。 単にアウトプットの数を増やすだけでなく、新しい刺激や未知の体験を開発プロセスに取り入れることで、プロダクトの独自性を高める必要がある。 効率的な実装技術の先にある、ユーザーを惹きつける面白さや「体験の深さ」をどう設計に組み込むべきか、個人開発者が直面する思考の転換点を掘り下げている。"
-      },
-      "en": {
-        "title": "Beyond Technical Proficiency: Shifting from Just Building to Designing Engaging Experiences for Indie Hackers",
-        "summary": "As the technical barrier to shipping software continues to collapse, the primary challenge for indie hackers has evolved from the ability to build into the art of defining what truly matters. Simply cranking out prototypes is no longer enough to sustain growth or interest; developers must now proactively curate new stimuli and novel experiences to infuse their projects with genuine, defensible depth. This reflection highlights why the next phase of indie development demands a shift toward intentional design and intellectual curiosity rather than raw output volume alone. For those struggling to maintain momentum, the takeaway is clear: stop treating implementation as the finish line and start treating 'fun' and 'unique user value' as the critical engineering constraints that actually differentiate a product."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-01T13:32:16.253Z"
   },
   {
     "id": "art-1796131046027-lyhw3",
@@ -15473,32 +15525,6 @@
     "created_at": "2026-12-01T05:46:55.492Z"
   },
   {
-    "id": "art-1796103105904-8nl0k",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://twitter.com/jdlichtman/status/2127576567090188736",
-    "published_at": "2026-12-01T05:13:04.000Z",
-    "og_image_url": "https://pbs.twimg.com/media/HYao14gaAAA4h5R?format=webp&name=large",
-    "title_ja": "数学者がOpenAIの最新論文を評価：「AIによる理論構築」が初めて確認された歴史的マイルストーンか",
-    "summary_ja": "数学者JD Lichtman氏は、OpenAIが発表した最新の研究論文について、AIが未知の数学的命題を自ら導き出し、新しい理論体系を構築した初めての事例であると主張している。 これは既存データのパターン認識を超え、推論と新しい概念の創出をAIが自律的に行えることを示唆する。 開発者にとって、AIは単なるコード生成ツールから、科学的発見を加速させる真の知的パートナーへと進化しつつあることを意味する。",
-    "translations": {
-      "ja": {
-        "title": "数学者がOpenAIの最新論文を評価：「AIによる理論構築」が初めて確認された歴史的マイルストーンか",
-        "summary": "数学者JD Lichtman氏は、OpenAIが発表した最新の研究論文について、AIが未知の数学的命題を自ら導き出し、新しい理論体系を構築した初めての事例であると主張している。 これは既存データのパターン認識を超え、推論と新しい概念の創出をAIが自律的に行えることを示唆する。 開発者にとって、AIは単なるコード生成ツールから、科学的発見を加速させる真の知的パートナーへと進化しつつあることを意味する。"
-      },
-      "en": {
-        "title": "Mathematician identifies potential milestone: OpenAI paper demonstrates what may be AI’s first instance of autonomous theory-building",
-        "summary": "Mathematician JD Lichtman has spotlighted a recent OpenAI research paper, arguing it represents the first documented instance of an AI system engaging in genuine theory-building rather than mere pattern matching. According to the analysis, the model autonomously derived previously unknown mathematical propositions and established new conceptual frameworks, marking a critical leap from standard stochastic parroting to actual logical inference. For builders watching the space, this signals that LLMs are rapidly moving beyond simple code synthesis to act as genuine scientific collaborators. If confirmed, this shift suggests that we are transitioning into an era where AI agents can independently expand human knowledge boundaries, fundamentally altering the trajectory of automated research tools in the coming development cycle."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-01T05:31:45.904Z"
-  },
-  {
     "id": "art-1796102263225-uinq1",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -15920,33 +15946,6 @@
       "研究"
     ],
     "created_at": "2026-12-01T02:02:02.024Z"
-  },
-  {
-    "id": "art-1796089644638-ipvdy",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/sponge841841/articles/2026-11-23-openai-perplexity-intelligence",
-    "published_at": "2026-11-30T23:29:27.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--qPjTKyF0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:OpenAI%25E3%2581%25AEAI%25E8%2583%25BD%25E5%258A%259B%25E6%258C%2587%25E6%25A8%2599%25E3%2580%258C%25E3%2583%2591%25E3%2583%25BC%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25AD%25E3%2582%25B7%25E3%2583%2586%25E3%2582%25A3%25E3%2580%258D%25E3%2581%25A8%25E3%2581%25AF%25EF%25BC%259F%25E4%25BA%2588%25E6%25B8%25AC%25E6%2590%258D%25E5%25A4%25B1%25E3%2581%25A8%25E6%2596%25B0%25E3%2581%259F%25E3%2581%25AA%25E5%25AE%2589%25E5%2585%25A8%25E5%259F%25BA%25E6%25BA%2596%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A1%25E3%2581%25A3%25E3%2581%25A1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgzMDYyMzRhYzguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "OpenAIが定義するAI能力の核心「パープレキシティ」：モデルの予測損失と次世代安全基準の仕組みを解説",
-    "summary_ja": "OpenAIが重視する「パープレキシティ」は、LLMが次に出現する単語をどれだけ正確に予測できるかを示す指標であり、モデルの知能レベルを測る重要な基軸となる。 予測損失値の低減は、精度の向上に直結する一方で、過学習やハルシネーションといったリスクとのトレードオフも存在するため、厳格な安全基準が不可欠だ。 開発者は、単に性能を追うだけでなく、この指標を通じてモデルの挙動を評価し、安全性を担保するガードレールを設計するプロセスを理解する必要がある。",
-    "translations": {
-      "ja": {
-        "title": "OpenAIが定義するAI能力の核心「パープレキシティ」：モデルの予測損失と次世代安全基準の仕組みを解説",
-        "summary": "OpenAIが重視する「パープレキシティ」は、LLMが次に出現する単語をどれだけ正確に予測できるかを示す指標であり、モデルの知能レベルを測る重要な基軸となる。 予測損失値の低減は、精度の向上に直結する一方で、過学習やハルシネーションといったリスクとのトレードオフも存在するため、厳格な安全基準が不可欠だ。 開発者は、単に性能を追うだけでなく、この指標を通じてモデルの挙動を評価し、安全性を担保するガードレールを設計するプロセスを理解する必要がある。"
-      },
-      "en": {
-        "title": "OpenAI's core metric: Demystifying 'perplexity' as a measure of AI predictive loss and safety",
-        "summary": "OpenAI frequently points to perplexity as a critical metric for evaluating large language models, serving as a measure of how effectively a model predicts the next token in a sequence. By calculating predictive loss, researchers can quantify model confidence and intelligence, yet lowering this value often introduces complex trade-offs like overfitting or increased hallucination risks. Consequently, developers must integrate this metric into broader safety frameworks rather than viewing it as a standalone benchmark for performance. For those building with LLMs, the takeaway is clear: while minimizing perplexity drives raw capability, the actual value lies in understanding the model’s uncertainty, which enables engineers to construct better guardrails and prevent unintended failure modes in production applications."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-01T01:47:24.638Z"
   },
   {
     "id": "art-1796089633366-jw6ty",
