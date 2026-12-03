@@ -1,5 +1,112 @@
 [
   {
+    "id": "art-1796277745633-aa8i1",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/cvl/articles/claude-code-instruction-placement",
+    "published_at": "2026-12-02T15:56:44.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--c5ZuN3BD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E6%258C%2587%25E7%25A4%25BA%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2593%25E3%2581%25AB%25E6%259B%25B8%25E3%2581%258F%25E3%2581%258B%2520%25E2%2580%2594%2520%25E3%2580%258C%25E3%2581%2584%25E3%2581%25A4%25E8%25AA%25AD%25E3%2581%25BF%25E8%25BE%25BC%25E3%2581%25BE%25E3%2582%258C%25E3%2582%258B%25E3%2581%258B%25E3%2580%258D%25E3%2581%25A7%25E9%2581%25B8%25E3%2581%25B6%25E8%25A8%25AD%25E5%25AE%259A%25E3%2581%25A8%25E3%2580%2581%25E5%258F%258D%25E5%25BE%25A9%25E3%2583%25BB%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2581%25AE%25E9%2580%25B2%25E3%2582%2581%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:cvl%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I0ZDUyZjgwZTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeの指示書配置を最適化：CLAUDE.mdからサブエージェントまで「読み込みタイミング」で使い分ける設計術",
+    "summary_ja": "Claude Codeの実装精度を高めるには、CLAUDE.mdや.claude/rules/、サブエージェントといった設定ファイルの置き場所を「読み込まれるタイミング」で整理することが不可欠です。 本記事では、これらを適切に配置することでコンテキストの無駄遣いを防ぎ、AIの自律的な反復実装を加速させる手法を解説します。 また、自動レビュー（REVIEW.md）を活用し、実装の抜け漏れを最小化する具体的なワークフローも。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの指示書配置を最適化：CLAUDE.mdからサブエージェントまで「読み込みタイミング」で使い分ける設計術",
+        "summary": "Claude Codeの実装精度を高めるには、CLAUDE.mdや.claude/rules/、サブエージェントといった設定ファイルの置き場所を「読み込まれるタイミング」で整理することが不可欠です。 本記事では、これらを適切に配置することでコンテキストの無駄遣いを防ぎ、AIの自律的な反復実装を加速させる手法を解説します。 また、自動レビュー（REVIEW.md）を活用し、実装の抜け漏れを最小化する具体的なワークフローも。"
+      },
+      "en": {
+        "title": "Optimizing Claude Code: Choosing the Right Configuration Files Based on Context Loading Timing and Agent Review Workflows",
+        "summary": "As developers scale their usage of Claude Code, deciding where to store instructions—whether in CLAUDE.md, .claude/rules/, or dedicated sub-agents—becomes critical to avoiding context waste. This guide organizes these placement options around a single axis: exactly when the model reads them during its execution lifecycle. By strategically positioning instructions based on these load times, you can significantly accelerate iterative development while reducing hallucinations. The piece further details how to implement a robust Review.md workflow, enabling automated self-checking loops that catch implementation gaps before they compound. For builders leveraging AI coding agents, this structural approach transforms messy prompt management into a predictable, high-precision development pipeline that maintains consistency across complex engineering tasks."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-03T06:02:25.633Z"
+  },
+  {
+    "id": "art-1796277738267-qx242",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/em_os/articles/596dc5bac01f45d79d41",
+    "published_at": "2026-12-03T03:54:12.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--S4I5Cp4T--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E8%2580%2585%25E3%2581%25AE%25E5%25AF%259D%25E4%25B8%258D%25E8%25B6%25B3%25E3%2581%25AE%25E5%258E%259F%25E5%259B%25A0%25E3%2580%2581%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%2589%25E4%25BB%25A3%25E9%2587%2591%25E3%2582%2592%2520PR%2520%25E3%2581%25AE%25E6%2599%2582%25E7%2582%25B9%25E3%2581%25A7%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:3z6%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZmMGM2MWRmYWQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "個人開発者の恐怖を解消する「クラウド料金のPR時点でのコスト検知」— デプロイ前の請求額試算とインフラ破壊を防ぐ自動防衛術",
+    "summary_ja": "個人開発者が最も恐れる「クラウド請求書の爆死」を防ぐため、Pull Request（PR）の時点でクラウド料金の変化を検知する仕組みを構築。 デプロイによってインフラ構成やリソース設定がどう変化し、月額コストにどれほど影響するかを自動算出して可視化する。 無限ループによるAPI呼び出しのような設定ミスを即座に発見し、コスト異常を未然に防ぐこのアプローチは、リソース管理にまで手が回らない個人開発者にとって極めて強力な防衛策となる。",
+    "translations": {
+      "ja": {
+        "title": "個人開発者の恐怖を解消する「クラウド料金のPR時点でのコスト検知」— デプロイ前の請求額試算とインフラ破壊を防ぐ自動防衛術",
+        "summary": "個人開発者が最も恐れる「クラウド請求書の爆死」を防ぐため、Pull Request（PR）の時点でクラウド料金の変化を検知する仕組みを構築。 デプロイによってインフラ構成やリソース設定がどう変化し、月額コストにどれほど影響するかを自動算出して可視化する。 無限ループによるAPI呼び出しのような設定ミスを即座に発見し、コスト異常を未然に防ぐこのアプローチは、リソース管理にまで手が回らない個人開発者にとって極めて強力な防衛策となる。"
+      },
+      "en": {
+        "title": "Preventing Cloud Bill Shock: How to Automate Cost Impact Analysis for Infrastructure Changes Directly Within Pull Requests",
+        "summary": "For solo builders, the biggest anxiety is often not code bugs but a surprise spike in cloud expenses after deploying infrastructure changes. To solve this, one developer built an automated mechanism that audits Cloud resource configurations during the Pull Request phase to calculate and project potential monthly bill impacts before changes go live. By surfacing the cost implications of server scaling or repeated loop processes before deployment, this workflow prevents catastrophic billing errors caused by accidental recursive retries or configuration missteps. This automated safety net effectively replaces the absent SRE team, allowing solo builders to ship complex infrastructure updates without the constant fear of sudden, unmanageable cloud invoices hitting their accounts at the end of the month."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "コスト・API料金",
+      "開発"
+    ],
+    "created_at": "2026-12-03T06:02:18.267Z"
+  },
+  {
+    "id": "art-1796277731862-s5mkj",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2612.02538",
+    "published_at": "2026-12-03T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "大規模言語モデルは「未公開の医療データ」を推定できるか？実データを用いた19モデルの推論能力と不確実性の検証",
+    "summary_ja": "arXivに掲載された最新研究では、公開文献に存在しないNHANESやMIMIC-IVなどの未公開データを対象に、LLMが数値の推定を行えるかを検証した。 Anthropic、OpenAI、Googleの計19モデルをテストした結果、モデルが自身の不確実性をどの程度把握しているかが焦点となっている。",
+    "translations": {
+      "ja": {
+        "title": "大規模言語モデルは「未公開の医療データ」を推定できるか？実データを用いた19モデルの推論能力と不確実性の検証",
+        "summary": "arXivに掲載された最新研究では、公開文献に存在しないNHANESやMIMIC-IVなどの未公開データを対象に、LLMが数値の推定を行えるかを検証した。 Anthropic、OpenAI、Googleの計19モデルをテストした結果、モデルが自身の不確実性をどの程度把握しているかが焦点となっている。"
+      },
+      "en": {
+        "title": "Can LLMs estimate unpublished health data? A benchmark study on 19 models reveals limits in quantitative inference and self-uncertainty",
+        "summary": "Researchers have published an evaluation of whether large language models can estimate quantitative health figures from datasets like NHANES, MIMIC-IV, and All of Us, specifically targeting information never published in literature. By testing 19 configurations from Anthropic, OpenAI, and Google, the study investigates if these models can derive accurate values from real-world datasets and, crucially, if they understand their own uncertainty regarding these estimations. For builders developing healthcare-focused AI agents, the findings highlight that models often struggle with statistical inference beyond rote recall of training data. Relying on LLMs for quantitative medical analysis without rigorous verification or human-in-the-loop oversight presents significant risks; developers must treat model outputs as speculative rather than grounded statistical truth."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-03T06:02:11.862Z"
+  },
+  {
+    "id": "art-1796277725284-ksxrl",
+    "source_id": "source-heygen-ugc",
+    "source_name": "HeyGen API Changelog",
+    "url": "https://developers.heygen.com/docs/changelog#webhooks-improvements",
+    "published_at": "2026-12-03T05:58:34.000Z",
+    "og_image_url": "https://heygen-1fa696a7.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=Changelog&description=Track+every+HeyGen+API+change%2C+new+endpoint%2C+deprecation%2C+and+version+bump+in+the+API+changelog.+Subscribe+via+RSS+or+webhook+to+get+notified+on+the+next.&theme=806bfcae4fd50c26d3779ac8&signature=23dfe21e43cae89bcca8dc530d8a9e74ea69f4096f0921ac7351dc1e06634c1a",
+    "title_ja": "HeyGen APIがWebhook機能を大幅強化。配信ログ取得やイベント再送が可能になり、トラブルシューティングと開発者の運用効率を改善",
+    "summary_ja": "HeyGen APIにWebhookの管理機能が拡充されました。 具体的には、GET /v3/webhooks/deliveriesによる配信ログの取得と、失敗したイベントの再送を行うPOSTエンドポイントが新たに追加されました。 さらにイベント一覧レスポンスに配信ステータスが統合され、イベントごとの到達状況が可視化されました。 開発者にとって、非同期通信におけるデバッグの工数削減と運用効率の改善が期待できます。",
+    "translations": {
+      "ja": {
+        "title": "HeyGen APIがWebhook機能を大幅強化。配信ログ取得やイベント再送が可能になり、トラブルシューティングと開発者の運用効率を改善",
+        "summary": "HeyGen APIにWebhookの管理機能が拡充されました。 具体的には、GET /v3/webhooks/deliveriesによる配信ログの取得と、失敗したイベントの再送を行うPOSTエンドポイントが新たに追加されました。 さらにイベント一覧レスポンスに配信ステータスが統合され、イベントごとの到達状況が可視化されました。 開発者にとって、非同期通信におけるデバッグの工数削減と運用効率の改善が期待できます。"
+      },
+      "en": {
+        "title": "HeyGen API Updates Webhooks with New Delivery Logs, Manual Retry Endpoints, and Improved Event Visibility for Developers",
+        "summary": "HeyGen has significantly upgraded its webhook management capabilities, introducing a more robust infrastructure for tracking event delivery and handling failures. Developers can now utilize the new GET /v3/webhooks/deliveries endpoint to access detailed event history, while a new POST endpoint allows for the manual redelivery of failed events. Additionally, the standard event retrieval response now includes a specific deliveries property, offering immediate visibility into the success or failure of each target destination. For builders relying on HeyGen for automated video generation workflows, this update drastically reduces debugging overhead, ensuring that intermittent connectivity issues or downstream service interruptions are quickly identified and resolved without needing manual support interventions."
+      }
+    },
+    "tool_tags": [
+      "HeyGen"
+    ],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-03T06:02:05.284Z"
+  },
+  {
     "id": "art-1796276825421-n6mtn",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -15683,31 +15790,6 @@
     "created_at": "2026-12-01T07:16:53.519Z"
   },
   {
-    "id": "art-1796108535316-wi6sn",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/lemarie/articles/02b55912a57ea4",
-    "published_at": "2026-12-01T02:21:54.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--CyQBpPNN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%258A%2580%25E8%25A1%2593%25E3%2583%259D%25E3%2583%2583%25E3%2583%2589%25E3%2582%25AD%25E3%2583%25A3%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E6%2596%2587%25E5%25AD%2597%25E8%25B5%25B7%25E3%2581%2593%25E3%2581%2597%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E7%2594%25A8%25E8%25AA%259E%25E3%2581%25A8%25E3%2583%2590%25E3%2583%25BC%25E3%2582%25B8%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%2592%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25AA%25E3%2581%258E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTGdhWGVXbUVCblY1QWQteFEzRVp2V25HaE9PY29tRTFWbUVXR2J3TkM1YzBBVUtWOD1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "技術ポッドキャストの自動文字起こしワークフロー：専門用語やライブラリ名を正確に特定するコツ",
-    "summary_ja": "技術ポッドキャストで言及されたライブラリ名や専門用語を聞き逃さないための、自動文字起こし活用法を解説。 音声ファイルからタイムスタンプ付きのテキストを生成し、後から音源へ直接戻れる構成にすることで、表記揺れや類似名称の混乱を防ぎ、正確な調査が可能になる。 Audio Converter AI等を使い、下書き段階で固有名詞を検証する運用は、深い技術知識を効率的にインプットしたい開発者にとって有用なリファレンス管理術となる。",
-    "translations": {
-      "ja": {
-        "title": "技術ポッドキャストの自動文字起こしワークフロー：専門用語やライブラリ名を正確に特定するコツ",
-        "summary": "技術ポッドキャストで言及されたライブラリ名や専門用語を聞き逃さないための、自動文字起こし活用法を解説。 音声ファイルからタイムスタンプ付きのテキストを生成し、後から音源へ直接戻れる構成にすることで、表記揺れや類似名称の混乱を防ぎ、正確な調査が可能になる。 Audio Converter AI等を使い、下書き段階で固有名詞を検証する運用は、深い技術知識を効率的にインプットしたい開発者にとって有用なリファレンス管理術となる。"
-      },
-      "en": {
-        "title": "Building a precise transcription workflow for tech podcasts to identify library names and terminology",
-        "summary": "To avoid losing track of specific library names or niche technical jargon mentioned in podcasts, developers should adopt a transcription workflow that links text directly back to the original audio. By generating timestamped drafts using tools like Audio Converter AI, you can easily jump back to the exact moment an unfamiliar library was introduced, effectively resolving ambiguities between similar project names. This systematic approach—creating a verifiable, annotated record rather than relying on auditory memory—is crucial for accurate research and documentation. For developers looking to turn transient audio content into a reliable, searchable knowledge base, integrating structured timestamping into the review phase is the best strategy for retaining dense technical information."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-01T07:02:15.316Z"
-  },
-  {
     "id": "art-1796107664875-w9plk",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -16397,33 +16479,6 @@
       "開発"
     ],
     "created_at": "2026-12-01T00:46:43.317Z"
-  },
-  {
-    "id": "art-1796085118374-8hgnm",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/miive/articles/21bb7f7b1e8247",
-    "published_at": "2026-12-01T00:30:07.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--rSf_a_Cc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Local%2520LLM%25E3%2582%2592%25E3%2582%25B5%25E3%2582%25AF%25E3%2581%25A3%25E3%2581%25A8%25E8%2587%25AA%25E4%25BD%259C%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25AB%25E7%25B5%2584%25E3%2581%25BF%25E8%25BE%25BC%25E3%2582%2580%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Seiji%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NmEwNDYxNzEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Tech%2520Blog%2520-%2520miive%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U2ZGM5ZGIzODIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "プライバシー完結型AI IMEの開発手法：Local LLMをローカル環境でセキュアに組み込むための「権限不要・通信遮断」設計術",
-    "summary_ja": "個人開発者がLocal LLMを活用したIMEを自作する際、ユーザーの心理的・セキュリティ的ハードルを下げるための設計手法を解説。 アクセシビリティ権限の要求なし、外部通信の遮断、入力データの非保存という3原則を徹底することで、機密性の高い入力環境でも安心して利用可能なAIツールを構築できる。 プロダクトへのAI導入時にプライバシー保護を優先することは、ユーザーの導入障壁を劇的に下げるための不可欠な戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "プライバシー完結型AI IMEの開発手法：Local LLMをローカル環境でセキュアに組み込むための「権限不要・通信遮断」設計術",
-        "summary": "個人開発者がLocal LLMを活用したIMEを自作する際、ユーザーの心理的・セキュリティ的ハードルを下げるための設計手法を解説。 アクセシビリティ権限の要求なし、外部通信の遮断、入力データの非保存という3原則を徹底することで、機密性の高い入力環境でも安心して利用可能なAIツールを構築できる。 プロダクトへのAI導入時にプライバシー保護を優先することは、ユーザーの導入障壁を劇的に下げるための不可欠な戦略となる。"
-      },
-      "en": {
-        "title": "Building a privacy-first AI IME with Local LLM: Zero-permission, offline-only architecture for secure local model integration",
-        "summary": "A developer details their process for integrating Local LLMs directly into an IME, emphasizing strategies to minimize user friction regarding data privacy. By strictly adhering to a design philosophy that requires no accessibility permissions, enforces zero outbound network communication, and ensures that input data is never stored locally or remotely, the project achieves high adoption confidence. For builders integrating AI into everyday productivity tools, prioritizing these privacy constraints is not just a security feature but a critical strategy for lowering the barrier to entry for end users. The practical takeaway is that trust-by-design architectures are often the deciding factor in whether users choose to adopt AI-powered enhancements for sensitive, high-frequency input workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-01T00:31:58.375Z"
   },
   {
     "id": "art-1796084227298-sudx5",
@@ -30079,58 +30134,6 @@
       "開発"
     ],
     "created_at": "2026-11-23T06:02:05.715Z"
-  },
-  {
-    "id": "art-1795412810961-cvtjc",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2611.26782",
-    "published_at": "2026-11-23T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "分子動力学シミュレーションを自動化するマルチエージェント型LLM「ChatAtom」発表、自然言語からLAMMPS実行まで全工程を完結",
-    "summary_ja": "分子動力学（MD）シミュレーションには高度な専門知識と複雑なスクリプト作成が不可欠だが、今回発表された「ChatAtom」はこれをマルチエージェント型LLMで自動化した。 オーケストレーターが研究全体を計画し、LAMMPSやOVITO専用のエージェントがシミュレーション実行から可視化までを自動処理する。 専門家が手動で行っていたコード記述やツール操作を排除し、自然言語入力のみでMD研究のワークフローを完結させる革新的なシステムだ。",
-    "translations": {
-      "ja": {
-        "title": "分子動力学シミュレーションを自動化するマルチエージェント型LLM「ChatAtom」発表、自然言語からLAMMPS実行まで全工程を完結",
-        "summary": "分子動力学（MD）シミュレーションには高度な専門知識と複雑なスクリプト作成が不可欠だが、今回発表された「ChatAtom」はこれをマルチエージェント型LLMで自動化した。 オーケストレーターが研究全体を計画し、LAMMPSやOVITO専用のエージェントがシミュレーション実行から可視化までを自動処理する。 専門家が手動で行っていたコード記述やツール操作を排除し、自然言語入力のみでMD研究のワークフローを完結させる革新的なシステムだ。"
-      },
-      "en": {
-        "title": "Researchers introduce ChatAtom, a multi-agent LLM system that automates molecular dynamics simulations from natural language requests to final visualization",
-        "summary": "Molecular dynamics (MD) simulation is critical for material discovery, but historically demands expert-level coding for input scripts and manual tool management. ChatAtom solves this by introducing a multi-agent LLM framework that translates raw natural language requests into fully functional MD workflows. The system features an orchestrator agent that plans the study, handing off tasks to specialized LAMMPS and OVITO agents for execution and visualization, respectively. By removing the need for manual script writing or fragmented tool interaction, ChatAtom streamlines the entire simulation process. This marks a significant shift for builders in material science, demonstrating how specialized agent orchestration can handle highly technical, multi-step scientific pipelines that previously required domain-specific engineering expertise."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-11-23T05:46:50.961Z"
-  },
-  {
-    "id": "art-1795411919462-lkmah",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2611.26722",
-    "published_at": "2026-11-23T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "ツール呼び出し精度を劇的に改善する450万ペアの学習用データセット「TOUMAII」公開、DPO最適化でエージェント開発を加速",
-    "summary_ja": "AIエージェントの自律的なツール実行能力を向上させるため、450万組のツール呼び出し優先順位データセット「TOUMAII」が公開された。 これまでの教師あり微調整（SFT）では不十分だった「誤った呼び出しとの対比」をDPO（直接選好最適化）で学習可能にし、マルチターンの複雑なタスクにおける信頼性を大幅に引き上げる。 開発者はモデルの推論品質を底上げし、エラーによるプロセス中断を防ぐための強固な基盤を手に入れることになる。",
-    "translations": {
-      "ja": {
-        "title": "ツール呼び出し精度を劇的に改善する450万ペアの学習用データセット「TOUMAII」公開、DPO最適化でエージェント開発を加速",
-        "summary": "AIエージェントの自律的なツール実行能力を向上させるため、450万組のツール呼び出し優先順位データセット「TOUMAII」が公開された。 これまでの教師あり微調整（SFT）では不十分だった「誤った呼び出しとの対比」をDPO（直接選好最適化）で学習可能にし、マルチターンの複雑なタスクにおける信頼性を大幅に引き上げる。 開発者はモデルの推論品質を底上げし、エラーによるプロセス中断を防ぐための強固な基盤を手に入れることになる。"
-      },
-      "en": {
-        "title": "TOUMAII releases a massive 4.5M-pair tool-calling preference dataset to accelerate DPO training for reliable autonomous AI agents",
-        "summary": "Researchers have released TOUMAII, a massive dataset featuring 4.5 million preference pairs specifically designed to optimize AI tool-calling capabilities through Direct Preference Optimization (DPO). While supervised fine-tuning often struggles to distinguish between correct tool calls and subtle, plausible errors, DPO allows models to learn from these contrasts, which is vital for maintaining multi-turn execution flow. By providing source-agnostic data that functions across different model architectures, TOUMAII solves the critical bottleneck of scarce preference data in real-world tool-using environments. For developers building autonomous agents, this resource offers a pathway to significantly reduce catastrophic formatting failures and decision-making errors, directly improving the robustness of agentic workflows in production environments where API reliability is paramount."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-11-23T05:31:59.462Z"
   },
   {
     "id": "art-1795393911532-kgt4r",
