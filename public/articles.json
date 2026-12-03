@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796282305228-gbq8u",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/itaraiguma/articles/theme-deploy-bak-left-in-public",
+    "published_at": "2026-12-03T00:01:00.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ixwRkpli--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258F%258D%25E6%2598%25A0%25E6%25BC%258F%25E3%2582%258C%25E3%2582%2592%25E9%2598%25B2%25E3%2581%2590%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E8%2587%25AA%25E5%258B%2595%25E5%258C%2596%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E5%2585%25AC%25E9%2596%258B%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25AC%25E3%2582%25AF%25E3%2583%2588%25E3%2583%25AA%25E3%2581%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2581%258C%25E6%25BA%259C%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:IT%25E3%2582%25A2%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25B0%25E3%2583%259E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFlZmMxMmY2MTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "WordPress運用のデプロイ自動化で陥った落とし穴：公開ディレクトリにバックアップが溢れ出すセキュリティ事故",
+    "summary_ja": "WordPressの子テーマ更新を自動化した際、従来の手動作業プロセスをそのままスクリプト化したことで、重大なミスが発生した。 上書き時に公開ディレクトリ内にバックアップファイルを生成する処理が自動化により頻発し、気づかぬうちに公開ディレクトリが不要なバックアップで埋め尽くされていたのだ。 デプロイの自動化は単に作業をスクリプトへ置き換えるのではなく、生成される不要ファイルのクリーンアップや配置場所の最適化といった「環境の整理」が不可欠である。",
+    "translations": {
+      "ja": {
+        "title": "WordPress運用のデプロイ自動化で陥った落とし穴：公開ディレクトリにバックアップが溢れ出すセキュリティ事故",
+        "summary": "WordPressの子テーマ更新を自動化した際、従来の手動作業プロセスをそのままスクリプト化したことで、重大なミスが発生した。 上書き時に公開ディレクトリ内にバックアップファイルを生成する処理が自動化により頻発し、気づかぬうちに公開ディレクトリが不要なバックアップで埋め尽くされていたのだ。 デプロイの自動化は単に作業をスクリプトへ置き換えるのではなく、生成される不要ファイルのクリーンアップや配置場所の最適化といった「環境の整理」が不可欠である。"
+      },
+      "en": {
+        "title": "WordPress Deployment Automation Gone Wrong: How Scripting Manual Backups Created an Unintended Public Exposure Security Risk",
+        "summary": "When automating WordPress child theme deployments to fix missed updates, the developer blindly scripted their old manual routine: creating a backup file in the public directory before every overwrite. Because the automated script triggered these backups constantly, the public directory became bloated with redundant files, creating a significant, overlooked security exposure. This serves as a critical warning for builders: automating a process is not merely about converting manual steps into a script. You must actively re-evaluate the architecture, specifically regarding file placement and automated cleanup, to ensure you are not creating new attack vectors. For production environments, never allow deployment logic to write transient backup files directly into publicly accessible directories; always sanitize your CI/CD output paths."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-03T07:18:25.228Z"
+  },
+  {
+    "id": "art-1796282295273-ea0pd",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/",
+    "published_at": "2026-12-03T05:32:27.000Z",
+    "og_image_url": "https://images.macrumors.com/t/fvgZbIB1xC9tXVaEJIXNetHIH8M=/1920x/article-new/2026/11/Claris-FileMaker-Pro-Agentic-Coding.jpg",
+    "title_ja": "Apple、業務アプリ開発ツール「FileMaker Pro」でAIコーディングエージェントのサポートを開始し開発効率を向上へ",
+    "summary_ja": "Appleは、業務向けローコード開発プラットフォーム「FileMaker Pro」において、AIコーディングエージェントのサポートを追加すると発表した。 このアップデートにより、自然言語による指示からデータモデルの構築やUI設計の自動生成が可能になる。 ノーコード・ローコード開発者が複雑なビジネスロジックをより高速に実装できる環境を整えており、AI活用による開発の民主化と生産性向上が期待される重要な進化だ。",
+    "translations": {
+      "ja": {
+        "title": "Apple、業務アプリ開発ツール「FileMaker Pro」でAIコーディングエージェントのサポートを開始し開発効率を向上へ",
+        "summary": "Appleは、業務向けローコード開発プラットフォーム「FileMaker Pro」において、AIコーディングエージェントのサポートを追加すると発表した。 このアップデートにより、自然言語による指示からデータモデルの構築やUI設計の自動生成が可能になる。 ノーコード・ローコード開発者が複雑なビジネスロジックをより高速に実装できる環境を整えており、AI活用による開発の民主化と生産性向上が期待される重要な進化だ。"
+      },
+      "en": {
+        "title": "Apple Enhances FileMaker Pro with Integrated AI Coding Agents to Streamline Business Application Development and Workflow Automation",
+        "summary": "Apple has officially announced the integration of AI coding agents into FileMaker Pro, significantly upgrading its low-code environment to support automated application building. By enabling developers to generate complex data models and dynamic user interfaces using natural language prompts, this update drastically lowers the barrier to entry for building robust business software. The integration allows teams to bypass manual configuration for standard workflows, shifting the focus from coding syntax to logic design. For builders utilizing the Apple ecosystem, this move marks a strategic shift toward making sophisticated enterprise tooling accessible to non-technical staff, essentially turning AI into an embedded development partner that accelerates prototyping and delivery cycles for custom business solutions."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-03T07:18:15.273Z"
+  },
+  {
+    "id": "art-1796282212957-mswl4",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/clever_serval545/n/nef6b37556f0f",
+    "published_at": "2026-12-03T07:13:25.000Z",
+    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/247c1ccdac4d9a3afbbe592ca4394aa25393763f.png",
+    "title_ja": "開発費3億円・獣人乙女ゲームをAIに自慢せよ。非エンジニアオーナーがClaudeやGeminiと繰り広げた技術巡業の記録",
+    "summary_ja": "開発費3億円と噂される獣人逆ハーレム乙女ゲームの個人開発者が、その技術仕様を携えて主要AIモデル（Claude、Grok、Gemini、DeepSeek）を訪問する「自慢巡業」を敢行。 用途を伏せ、状態駆動型マルチエージェントや1.3万行の検証ログといった技術的成果のみを提示することで、AIから純粋な実装評価を引き出している。",
+    "translations": {
+      "ja": {
+        "title": "開発費3億円・獣人乙女ゲームをAIに自慢せよ。非エンジニアオーナーがClaudeやGeminiと繰り広げた技術巡業の記録",
+        "summary": "開発費3億円と噂される獣人逆ハーレム乙女ゲームの個人開発者が、その技術仕様を携えて主要AIモデル（Claude、Grok、Gemini、DeepSeek）を訪問する「自慢巡業」を敢行。 用途を伏せ、状態駆動型マルチエージェントや1.3万行の検証ログといった技術的成果のみを提示することで、AIから純粋な実装評価を引き出している。"
+      },
+      "en": {
+        "title": "Developer of a $2M Beastman Otome Game Takes Technical Documentation on a Bragging Tour to Claude and Gemini",
+        "summary": "The solo developer behind a massive beastman harem otome game—rumored to have a $2M development budget—has begun taking their technical documentation to major AI models, including Claude, Grok, Gemini, and DeepSeek, for a series of 'bragging tours.' By stripping away the game’s context and presenting only technical specifications like state-driven multi-agent simulations and over 13,000 lines of validation logs, the non-technical owner forces these models to evaluate the architecture purely on its engineering merits. This case study highlights a unique paradigm where human-AI collaboration enables non-coders to build sophisticated systems, using external AI models not just as generators, but as high-level peers for reviewing complex, non-deterministic implementation patterns in independent projects."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-03T07:16:52.957Z"
+  },
+  {
+    "id": "art-1796282203444-xqzzr",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2612.02720",
+    "published_at": "2026-12-03T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "自動運転VLAモデルの弱点を克服する「CritiqueWheel」発表：失敗を自己蒸留で学習し、軌道予測精度を劇的に向上させる新フレームワーク",
+    "summary_ja": "自動運転向け視覚言語行動（VLA）モデルは、難易度の高い場面で体系的な誤りを起こしがちだ。 新手法「CritiqueWheel」は、モデルの失敗例に対してVLM批評家が生成したテキスト批評を「特権的監督情報」として活用し、自己蒸留を行うことでこの問題を解決する。 失敗データから診断を行い、軌道予測を再調整することで、追加の教師あり学習で陥りがちな性能低下を防ぐ。",
+    "translations": {
+      "ja": {
+        "title": "自動運転VLAモデルの弱点を克服する「CritiqueWheel」発表：失敗を自己蒸留で学習し、軌道予測精度を劇的に向上させる新フレームワーク",
+        "summary": "自動運転向け視覚言語行動（VLA）モデルは、難易度の高い場面で体系的な誤りを起こしがちだ。 新手法「CritiqueWheel」は、モデルの失敗例に対してVLM批評家が生成したテキスト批評を「特権的監督情報」として活用し、自己蒸留を行うことでこの問題を解決する。 失敗データから診断を行い、軌道予測を再調整することで、追加の教師あり学習で陥りがちな性能低下を防ぐ。"
+      },
+      "en": {
+        "title": "CritiqueWheel framework improves autonomous driving VLA models by using failure-based self-distillation to refine trajectory predictions",
+        "summary": "Open-source vision-language-action (VLA) models in autonomous driving often struggle with edge-case errors that standard supervised training can actually worsen. To address this, researchers introduced CritiqueWheel, a framework that employs privileged self-distillation. It works by having a VLM critic generate textual critiques of the model’s failed trajectory predictions, using ground-truth data to diagnose errors. These critiques then serve as supervisory signals to refine the policy, allowing the model to learn from its mistakes without overfitting to existing datasets. This method effectively upgrades deployment-time performance by explicitly teaching the model to avoid systematic errors. For builders working on complex embodied AI, this approach demonstrates that incorporating failure-based diagnostics is often more effective for robustness than simply feeding the model more raw training data."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-03T07:16:43.444Z"
+  },
+  {
     "id": "art-1796281385044-l050x",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -12553,32 +12657,6 @@
     "created_at": "2026-12-01T20:46:57.480Z"
   },
   {
-    "id": "art-1796157143505-6vh2o",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/yaosuke_app/n/n3b1d340715dc",
-    "published_at": "2026-12-01T19:34:28.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/343502927/rectangle_large_type_2_b76832e7634bfc07a07125b046352cd2.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "忘年会の抽選準備を効率化：アナログな「紙のくじ作り」を排除し、名前を貼るだけで完了する自動抽選システムの開発事例",
-    "summary_ja": "毎年恒例の忘年会で、運営メンバーを悩ませていた手作業による紙のくじ作りを解消するため、参加者の名前を貼るだけで完結するデジタル抽選システムを開発した。 A4用紙への印刷、裁断、折り込みといった工数をゼロに抑え、当日その場で運用可能な仕組みに転換。 アナログな業務フローをデジタルで代替し、イベント運営の負担を劇的に軽減する個人開発の好例といえる。",
-    "translations": {
-      "ja": {
-        "title": "忘年会の抽選準備を効率化：アナログな「紙のくじ作り」を排除し、名前を貼るだけで完了する自動抽選システムの開発事例",
-        "summary": "毎年恒例の忘年会で、運営メンバーを悩ませていた手作業による紙のくじ作りを解消するため、参加者の名前を貼るだけで完結するデジタル抽選システムを開発した。 A4用紙への印刷、裁断、折り込みといった工数をゼロに抑え、当日その場で運用可能な仕組みに転換。 アナログな業務フローをデジタルで代替し、イベント運営の負担を劇的に軽減する個人開発の好例といえる。"
-      },
-      "en": {
-        "title": "Automating the annual lottery: How one developer ditched tedious paper raffles for a streamlined digital name-tag system",
-        "summary": "Annual year-end parties often rely on labor-intensive paper raffles, where organizers must print, cut, and fold hundreds of numbered slips. This developer replaced the entire manual workflow with a custom-built digital lottery system that requires only pasting participants' names. By eliminating the need for pre-printing and manual prep work, the new tool enables seamless, on-the-spot execution at the event. This project demonstrates how small-scale internal tooling can effectively solve repetitive, low-value administrative tasks. For builders, it serves as a reminder that the most impactful projects are often those that replace outdated physical processes with simple, immediate digital workflows to reclaim operational time during critical team events."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-01T20:32:23.505Z"
-  },
-  {
     "id": "art-1796157135726-kgbtz",
     "source_id": "source-simonwillison",
     "source_name": "Simon Willison's Weblog",
@@ -15480,32 +15558,6 @@
     "created_at": "2026-12-01T10:02:19.585Z"
   },
   {
-    "id": "art-1796118420167-ncoyg",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
-    "published_at": "2026-12-01T09:32:16.000Z",
-    "og_image_url": null,
-    "title_ja": "ジョージ・ホッツが語るAI開発の真実：既存フレームワークを超えてLLMの基盤構築に挑む「Tiny Corp」の野心的な戦略と挑戦",
-    "summary_ja": "著名ハッカーのジョージ・ホッツが自身のブログで、既存のAIスタックや巨大テック企業への依存を排し、真にオープンで効率的なAIインフラを構築する重要性を説いている。 彼はPyTorchや大規模な既存ツールに頼らず、ハードウェアからソフトウェアまでを一貫して最適化するアプローチこそが、現在のAI開発におけるボトルネックを解消する唯一の道だと主張する。",
-    "translations": {
-      "ja": {
-        "title": "ジョージ・ホッツが語るAI開発の真実：既存フレームワークを超えてLLMの基盤構築に挑む「Tiny Corp」の野心的な戦略と挑戦",
-        "summary": "著名ハッカーのジョージ・ホッツが自身のブログで、既存のAIスタックや巨大テック企業への依存を排し、真にオープンで効率的なAIインフラを構築する重要性を説いている。 彼はPyTorchや大規模な既存ツールに頼らず、ハードウェアからソフトウェアまでを一貫して最適化するアプローチこそが、現在のAI開発におけるボトルネックを解消する唯一の道だと主張する。"
-      },
-      "en": {
-        "title": "George Hotz on building AI: Why we must move beyond existing frameworks to reconstruct the stack from first principles",
-        "summary": "George Hotz has published a rallying cry for independent AI development, arguing that the industry is currently too reliant on bloated abstractions like PyTorch and proprietary tech giant ecosystems. He contends that real progress requires a ground-up reconstruction of the software-hardware interface, moving away from heavy frameworks to achieve true efficiency and accessibility. Hotz challenges the developer community to stop treating massive corporate models as the default and instead start building leaner, more transparent infrastructure from scratch. For builders, the core takeaway is that owning the full stack is not just a hobbyist pursuit but a strategic necessity to avoid being locked into suboptimal tools that prioritize corporate control over technical performance and raw compute efficiency."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-01T09:47:00.167Z"
-  },
-  {
     "id": "art-1796118413184-ix5zh",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -16563,32 +16615,6 @@
       "開発"
     ],
     "created_at": "2026-12-01T02:32:00.279Z"
-  },
-  {
-    "id": "art-1796091461038-2hjcf",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/ponfreelance/articles/cryptbot-zenn-2026-11-03-55e47870",
-    "published_at": "2026-12-01T01:30:28.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--A9rckQda--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25A4%2589%25E5%258B%2595%25E7%258E%2587%25E3%2582%2592%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AF%25E6%258C%2587%25E6%25A8%2599%25E3%2581%25AB%25E4%25BD%25BF%25E3%2581%2586%25E8%25A8%25AD%25E8%25A8%2588%2520%25E2%2580%2594%2520%25E5%25B8%2582%25E5%25A0%25B4%25E5%2588%25A4%25E5%25AE%259A%25E3%2583%25BB%25E5%25A4%2589%25E5%258B%2595%25E7%258E%2587%25E3%2581%25AE%25E5%258F%2596%25E5%25BE%2597%25E3%2583%25BB%25E8%25A8%25AD%25E5%25AE%259A%25E3%2581%25AE%25E5%258A%25A9%25E8%25A8%2580%25E3%2581%25AE%25E5%2588%2586%25E6%258B%2585%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BD%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSURKYWtUQU1QbU1PYmxfWW51cGZBdTk5aG5IdjlLbm9hQmdUNEp3VUo5NFlFZjNBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "FastAPI×React Native製自動売買BOTにおける「変動率」の堅牢な取得・管理設計とリスク判断への活用術",
-    "summary_ja": "個人開発の自動売買BOTにおいて、変動率をリスク指標として安定的に取得・運用するためのアーキテクチャ設計を解説。 毎分稼働するBOTの特性上、取引所ごとに異なるデータ形式を抽象化し、信頼性の高い入力パイプラインを構築する必要がある。 レビュー体制が限られる個人開発では、設定値の算出ロジックと入力を明確に分離することで、障害耐性と運用性を両立させることが重要となる。",
-    "translations": {
-      "ja": {
-        "title": "FastAPI×React Native製自動売買BOTにおける「変動率」の堅牢な取得・管理設計とリスク判断への活用術",
-        "summary": "個人開発の自動売買BOTにおいて、変動率をリスク指標として安定的に取得・運用するためのアーキテクチャ設計を解説。 毎分稼働するBOTの特性上、取引所ごとに異なるデータ形式を抽象化し、信頼性の高い入力パイプラインを構築する必要がある。 レビュー体制が限られる個人開発では、設定値の算出ロジックと入力を明確に分離することで、障害耐性と運用性を両立させることが重要となる。"
-      },
-      "en": {
-        "title": "Architecting robust volatility data pipelines for automated trading bots: A FastAPI and React Native case study",
-        "summary": "This technical guide explores how to integrate volatility as a core risk metric within an automated trading bot built on FastAPI and React Native. Because the bot operates on a minute-by-minute cycle with limited peer review, the primary challenge is abstracting inconsistent data schemas across various exchanges into a reliable, failure-resistant input pipeline. The architecture prioritizes decoupling input acquisition from the complex calculation of trade settings like stop-loss or position sizing. For solo developers, the key takeaway is that separating raw data ingestion from business logic significantly reduces maintenance overhead and prevents logic errors. By stabilizing the input layer, builders can ensure that risk metrics remain consistent, even when the underlying exchange APIs undergo unpredictable format changes or outages."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-01T02:17:41.038Z"
   },
   {
     "id": "art-1796088712614-byehq",
@@ -30087,33 +30113,6 @@
       "開発"
     ],
     "created_at": "2026-11-23T07:17:24.993Z"
-  },
-  {
-    "id": "art-1795417360306-i6uqd",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2611.26906",
-    "published_at": "2026-11-23T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "証明推論のコスト最適化手法「BudgetPV」登場：異種LLMを予算に応じて動的に割り当て、推論効率を最大化",
-    "summary_ja": "「BudgetPV」は、定理証明タスクにおいて、計算コストの異なる複数のLLMを動的に使い分けるエージェントシステムだ。 安価なモデルで解決可能な小問題には低コストなモデルを、難易度の高い問題には強力なモデルを予測・検証プロセスを通じて割り当てる。 証明の進捗に応じて再配分を行うことで、計算リソースを浪費せずに推論性能を維持する。",
-    "translations": {
-      "ja": {
-        "title": "証明推論のコスト最適化手法「BudgetPV」登場：異種LLMを予算に応じて動的に割り当て、推論効率を最大化",
-        "summary": "「BudgetPV」は、定理証明タスクにおいて、計算コストの異なる複数のLLMを動的に使い分けるエージェントシステムだ。 安価なモデルで解決可能な小問題には低コストなモデルを、難易度の高い問題には強力なモデルを予測・検証プロセスを通じて割り当てる。 証明の進捗に応じて再配分を行うことで、計算リソースを浪費せずに推論性能を維持する。"
-      },
-      "en": {
-        "title": "BudgetPV optimizes theorem proving by dynamically allocating heterogeneous LLMs based on inference costs",
-        "summary": "BudgetPV is a new agentic system designed to optimize theorem proving by dynamically selecting between heterogeneous LLM solvers based on their varying costs and capabilities. Instead of applying expensive models to every subgoal or risking failure with cheaper ones, the system employs a predict-and-verify architecture to allocate computational resources intelligently across subgoals. It continuously revises these solver assignments as verification feedback arrives during the proving process. For developers building AI agents that rely on high-cost API calls, the practical takeaway is clear: static model selection is inefficient. Implementing an adaptive allocation strategy that matches model complexity to specific task difficulty is essential for managing runaway costs while maintaining high reasoning performance at scale."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金",
-      "研究"
-    ],
-    "created_at": "2026-11-23T07:02:40.306Z"
   },
   {
     "id": "art-1795416436165-6olpk",
