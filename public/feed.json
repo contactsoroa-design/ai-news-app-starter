@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796411849457-f23rj",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/atom_mota/articles/01fea5a985f9d7",
+    "published_at": "2026-12-04T08:26:12.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--5O5dBwOq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258D%25B1%25E9%2599%25BA%25E3%2581%25AA%25E6%2593%258D%25E4%25BD%259C%25E3%2582%2592%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258Bhooks%25E3%2582%259216%25E4%25BB%25B6%25E5%25AE%259F%25E6%25B8%25AC%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:atom%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkzMDMwNzIzMWUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeの危険操作を自動阻止する「PreToolUseフック」16件を実測検証：rm -rfやforce pushは防げるのか？",
+    "summary_ja": "Claude Codeで「rm -rf」や「force push」などの危険な操作を自動遮断するため、PreToolUseフックを実装し、全16パターンの操作を実環境で検証した。 頼み方による回避を防ぐにはフックの仕組み自体が重要だが、設定が意図通り機能するかは実機テストが不可欠だ。 本記事は検証結果に基づき、安全な開発フローを構築するためのフック設定と、AIによる自律的なコード実行環境で必須となるガードレールの最適解を提示する。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの危険操作を自動阻止する「PreToolUseフック」16件を実測検証：rm -rfやforce pushは防げるのか？",
+        "summary": "Claude Codeで「rm -rf」や「force push」などの危険な操作を自動遮断するため、PreToolUseフックを実装し、全16パターンの操作を実環境で検証した。 頼み方による回避を防ぐにはフックの仕組み自体が重要だが、設定が意図通り機能するかは実機テストが不可欠だ。 本記事は検証結果に基づき、安全な開発フローを構築するためのフック設定と、AIによる自律的なコード実行環境で必須となるガードレールの最適解を提示する。"
+      },
+      "en": {
+        "title": "Validating Claude Code Security: Testing 16 'PreToolUse' Hooks to Block Dangerous Commands Like Force Push or File Deletion",
+        "summary": "Automating safety in autonomous coding environments is critical when delegating tasks to agents like Claude Code. This analysis puts 16 dangerous operations, including destructive commands like 'rm -rf' and 'force push,' to the test using 'PreToolUse' hooks to see which actually block execution. Relying on prompt-based restrictions is insufficient; building defensive mechanisms directly into the tool-calling loop is the only way to ensure compliance regardless of the specific phrasing used. The article details the real-world performance of these safety hooks, providing developers with a necessary baseline for establishing robust guardrails. For builders deploying agentic workflows, this rigorous verification proves that pre-execution validation is not optional but a core requirement for preventing accidental system damage."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-04T19:17:29.457Z"
+  },
+  {
+    "id": "art-1796411842443-7dxdu",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/sponge841841/articles/2026-11-25-openai-matrix-multiplication-exponent",
+    "published_at": "2026-12-04T08:42:00.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--pKfQr_a9--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:OpenAI%25E3%2581%258C%25E8%25A1%258C%25E5%2588%2597%25E7%25A9%258D%25E3%2581%25AE%25E6%258C%2587%25E6%2595%25B02.25%25E3%2582%2592%25E4%25B8%25BB%25E5%25BC%25B5%25EF%25BC%259A%25E8%25A8%2588%25E7%25AE%2597%25E9%2587%258F%25E3%2581%25AE%25E4%25B8%258B%25E9%2599%2590%25E3%2581%25A8Lean%25E3%2581%25AB%25E3%2582%2588%25E3%2582%258B%25E5%25BD%25A2%25E5%25BC%258F%25E6%25A4%259C%25E8%25A8%25BC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A1%25E3%2581%25A3%25E3%2581%25A1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgzMDYyMzRhYzguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "OpenAIが示す行列積計算の革新：計算量指数2.25の主張とLeanを用いた形式検証による数学的証明の新たな地平",
+    "summary_ja": "OpenAIの研究チームは、行列積計算の計算量における指数を従来の理論値より引き下げる「2.25」という新たな主張を発表した。 この画期的な成果は、定理証明支援系である「Lean」を活用した形式検証により、計算機科学における数学的証明の正確性と信頼性を担保している。 深層学習モデルの根幹をなす行列計算の効率化は、将来的には推論コストの劇的な削減や、大規模演算の高速化に直結する重要なブレイクスルーとなる可能性がある。",
+    "translations": {
+      "ja": {
+        "title": "OpenAIが示す行列積計算の革新：計算量指数2.25の主張とLeanを用いた形式検証による数学的証明の新たな地平",
+        "summary": "OpenAIの研究チームは、行列積計算の計算量における指数を従来の理論値より引き下げる「2.25」という新たな主張を発表した。 この画期的な成果は、定理証明支援系である「Lean」を活用した形式検証により、計算機科学における数学的証明の正確性と信頼性を担保している。 深層学習モデルの根幹をなす行列計算の効率化は、将来的には推論コストの劇的な削減や、大規模演算の高速化に直結する重要なブレイクスルーとなる可能性がある。"
+      },
+      "en": {
+        "title": "OpenAI proposes new 2.25 exponent for matrix multiplication, backed by formal mathematical proofs using Lean theorem prover",
+        "summary": "OpenAI researchers have unveiled a bold claim that the computational exponent for matrix multiplication could be reduced to 2.25, surpassing long-standing theoretical benchmarks. To ensure the absolute rigor of this complex discovery, the team employed the Lean theorem prover, providing a machine-checked, formal verification that elevates the proof beyond human error. For developers and AI researchers, this isn't just an abstract mathematical exercise; improving the efficiency of matrix operations—the foundational math behind every large language model—could eventually lead to a paradigm shift in inference costs and computational speed. As AI infrastructure matures, leveraging formal verification to validate such fundamental algorithmic breakthroughs represents a critical step in building robust, high-performance systems for future compute-intensive workloads."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-04T19:17:22.443Z"
+  },
+  {
+    "id": "art-1796411831341-xo2hd",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/softbrixai1/items/cf01dd68fa773701a9e3",
+    "published_at": "2026-12-04T16:30:47.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTMwOTA2JTJGNzVlN2NmNjNhYWM3Nzg1NTAyZmNlZDY3M2Q1NGQxYzZlYWI5ZTNhNSUyRnhfbGFyZ2UucG5nJTNGMTc5NDQwMjM1NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NDg3MjA5OTNhN2M1ZTYyYWRjNjFkNTM1NzYxZmE5OTU%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0a7c6f0b23e489be0327073fab694523?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9SG93JTIwdG8lMjBUZWxsJTIwSWYlMjBhJTIwVGhpcmQtUGFydHklMjBBSSUyMEFQSSUyMElzJTIwRG93biUyMEJlZm9yZSUyMFlvdSUyMEJsYW1lJTIwWW91ciUyMENvZGUmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz05MGE0ZmYzYzk1M2JlMDMyNWJiYzFjNWNhZThhMjg3Yg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzb2Z0YnJpeGFpMSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTcxZjQ5ZDllNTYxMWRkNThhYzA4ZDk1N2Q4YzllYjFi&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=62e2b99c23f485c2ffaadd8315f8ee23",
+    "title_ja": "AI APIの応答エラー時、コードを疑う前に確認すべき「サービス障害」の切り分け鉄則と監視自動化の実装手法",
+    "summary_ja": "AI開発において、昨日まで動いていたコードが突然エラーを吐く場合、真っ先に疑うべきはプロバイダー側の障害である。 DownDetectorやStatusPageで主要APIの状態を確認し、個別のレート制限やトークン枯渇と切り分ける手順が重要だ。 デバッグに時間を浪費しないためには、APIの状態を監視する専用のヘルスチェックを実装し、障害通知を自動化することで、自分のコードの不具合かプロバイダーの障害かを即座に判断できる環境を構築しておこう。",
+    "translations": {
+      "ja": {
+        "title": "AI APIの応答エラー時、コードを疑う前に確認すべき「サービス障害」の切り分け鉄則と監視自動化の実装手法",
+        "summary": "AI開発において、昨日まで動いていたコードが突然エラーを吐く場合、真っ先に疑うべきはプロバイダー側の障害である。 DownDetectorやStatusPageで主要APIの状態を確認し、個別のレート制限やトークン枯渇と切り分ける手順が重要だ。 デバッグに時間を浪費しないためには、APIの状態を監視する専用のヘルスチェックを実装し、障害通知を自動化することで、自分のコードの不具合かプロバイダーの障害かを即座に判断できる環境を構築しておこう。"
+      },
+      "en": {
+        "title": "Stop Debugging Your Code When AI APIs Go Down: How to Differentiate Provider Outages from Application Bugs Immediately",
+        "summary": "When your AI-integrated application suddenly starts throwing errors or hanging after working perfectly yesterday, the immediate instinct to rewrite your own code is often a waste of time. Instead, developers should first verify the provider’s health via status pages like DownDetector or dedicated system monitoring tools to isolate the issue from local rate limits or token exhaustion. Proactive builders should implement automated health checks for their critical API endpoints, alerting the team the moment a third-party service degradation is detected. Establishing this triage workflow ensures you spend development cycles fixing actual product logic rather than chasing ghost bugs caused by upstream service downtime, effectively minimizing downtime for your end users."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-04T19:17:11.341Z"
+  },
+  {
+    "id": "art-1796411820827-hqrpd",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://endwork.ai/why",
+    "published_at": "2026-12-04T19:12:31.000Z",
+    "og_image_url": null,
+    "title_ja": "AIによる雇用代替への不安を可視化する新プラットフォーム登場、対話形式で深刻な社会課題を浮き彫りに",
+    "summary_ja": "開発者が公開した「AI Displacement」は、AIによる労働環境の変化という複雑な社会問題を、家族間のカジュアルな会話を通じて可視化する試みです。 従来の解説記事や動画形式では伝わりきらなかったAIへの感情的な違和感や雇用代替の恐怖を、人間味のある対話で表現しています。 技術の進歩を語るだけでなく、それによって失われる感情的な側面や生活の質に焦点を当てることで、テクノロジーが社会に与える本質的な影響を再考させるプロジェクトです。",
+    "translations": {
+      "ja": {
+        "title": "AIによる雇用代替への不安を可視化する新プラットフォーム登場、対話形式で深刻な社会課題を浮き彫りに",
+        "summary": "開発者が公開した「AI Displacement」は、AIによる労働環境の変化という複雑な社会問題を、家族間のカジュアルな会話を通じて可視化する試みです。 従来の解説記事や動画形式では伝わりきらなかったAIへの感情的な違和感や雇用代替の恐怖を、人間味のある対話で表現しています。 技術の進歩を語るだけでなく、それによって失われる感情的な側面や生活の質に焦点を当てることで、テクノロジーが社会に与える本質的な影響を再考させるプロジェクトです。"
+      },
+      "en": {
+        "title": "New platform 'AI Displacement' humanizes the social anxiety of automation through casual family dialogue",
+        "summary": "The creator of 'AI Displacement' is attempting to move beyond dry technical documentation and dense YouTube tutorials by using candid, family-style conversations to explore the visceral impact of AI-driven labor disruption. By framing the loss of employment and role shifts as an intimate emotional narrative rather than just data points, the project successfully makes abstract technological displacement feel tangible and immediate. This initiative argues that standard explainers often fail to capture the real psychological friction caused by AI integration. For builders and developers, the core takeaway is that grounding high-level technical shifts in human-centric storytelling is an essential strategy for communicating the real-world consequences of the tools we design."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-04T19:17:00.827Z"
+  },
+  {
     "id": "art-1796410930693-4c0ci",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -12355,32 +12459,6 @@
     "created_at": "2026-12-03T04:32:01.134Z"
   },
   {
-    "id": "art-1796271442979-3m7d0",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/devEric_ai/items/784f5c13e2883e17ed80",
-    "published_at": "2026-12-03T04:04:04.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM5NTA0JTJGYWFmMjJhYjJlNWYzMzlmMGZhMjNkOTQ2NWQzMjU3YWQ4MmEwNGU2OSUyRnhfbGFyZ2UucG5nJTNGMTc5NjAwMjg0Mz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NjgyNTM2OTZiNDAxZWRkNjY4OTUwNjQ1MTMwYjhmNGI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0fee121665cfd4484ec70f246802a31b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VGFyb0JpcmQlMjAlRTMlODElQTclRTMlODMlOTAlRTMlODIlQTQlRTMlODMlOTYlRTMlODIlQjMlRTMlODMlQkMlRTMlODMlODclRTMlODIlQTMlRTMlODMlQjMlRTMlODIlQjAlRUYlQkMlOUElRTYlODklQkYlRTglQUElOEQlRTMlODMlQTIlRTMlODMlQkMlRTMlODMlODklRTMlODElQTglRTMlODAlOEMlRTUlQTQlODklRTYlOUIlQjQlRTMlODElQUUlRTMlODMlQUMlRTMlODMlOTMlRTMlODMlQTUlRTMlODMlQkMlRTMlODAlOEQlRTMlODElQTclRTUlQjAlOEYlRTMlODElOTUlRTMlODElQUElMjBXZWIlMjAlRTMlODMlOUElRTMlODMlQkMlRTMlODIlQjglRTMlODIlOTIlRTglODIlQjIlRTMlODElQTYlRTMlODIlOEImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0zMWE4ZjFlNzcwMTM3MzNiNzFhOWEzMzMzODUxMzg1Yg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBkZXZFcmljX2FpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MjcyZjZkOWMxMWJjMzU0YmNlOGFkYmM3NzAwOTFkMmY&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=20749bb6f5ba794d2a5ce8ef711fde0e",
-    "title_ja": "セルフホスト型ADE「TaroBird」登場：チャットUIでターミナルエージェントを制御し、承認モードと変更レビューでWebページを安全に育てる",
-    "summary_ja": "TaroBirdは、Claude CodeやDeepSeek等のターミナルエージェントをチャットUIから制御可能なオープンソースのセルフホスト型ADEだ。 「バイブコーディング」を実現するこの環境は、独自の承認モードと変更レビュー機能を備えており、小規模なWebアプリ開発においてエージェントの暴走を防ぎつつ柔軟なイテレーションを可能にする。 AIのコード生成能力を安全に活用したい開発者にとって、自前で環境を管理できる強力な選択肢となる。",
-    "translations": {
-      "ja": {
-        "title": "セルフホスト型ADE「TaroBird」登場：チャットUIでターミナルエージェントを制御し、承認モードと変更レビューでWebページを安全に育てる",
-        "summary": "TaroBirdは、Claude CodeやDeepSeek等のターミナルエージェントをチャットUIから制御可能なオープンソースのセルフホスト型ADEだ。 「バイブコーディング」を実現するこの環境は、独自の承認モードと変更レビュー機能を備えており、小規模なWebアプリ開発においてエージェントの暴走を防ぎつつ柔軟なイテレーションを可能にする。 AIのコード生成能力を安全に活用したい開発者にとって、自前で環境を管理できる強力な選択肢となる。"
-      },
-      "en": {
-        "title": "TaroBird Launches as an Open-Source, Self-Hosted ADE for Controlling Terminal Agents with Approval Modes and Code Reviews",
-        "summary": "TaroBird is a new open-source, self-hosted Agent Development Environment (ADE) designed to bridge the gap between terminal-based AI agents like Claude Code or DeepSeek and a user-friendly chat interface. By implementing granular approval modes and dedicated \"change review\" workflows, TaroBird allows developers to practice \"vibe coding\" on small web applications without losing control over the generated output. This architecture ensures that AI-driven iterations remain safe and transparent, effectively mitigating the risks of automated code generation. For builders aiming to leverage AI agents for rapid development, TaroBird provides the necessary guardrails to maintain code quality while accelerating the build process, offering a fully self-hosted alternative to existing walled-garden agent tools."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-03T04:17:22.979Z"
-  },
-  {
     "id": "art-1796271434053-oktz3",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -13038,33 +13116,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-03T01:18:01.468Z"
-  },
-  {
-    "id": "art-1796260645717-k52l9",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
-    "published_at": "2026-12-03T00:03:28.000Z",
-    "og_image_url": null,
-    "title_ja": "AI監視システムのFlock、プライバシー懸念による反発で従業員の30%削減を発表―テック企業の社会的責任とリスク管理の教訓",
-    "summary_ja": "AI監視カメラを展開するFlockが、同社の技術に対する「監視国家」化という批判を受け、従業員の30%を削減する方針を固めた。 当局へのデータ提供プロセスにおけるプライバシー保護と透明性の欠如が、ビジネスの存続を脅かす事態に発展した事例だ。 AIを活用した公共サービスや監視技術を手がけるスタートアップにとって、倫理的ガバナンスと社会的合意の形成は、単なる機能開発以上に市場参入の成否を分ける致命的なボトルネックとなり得る。",
-    "translations": {
-      "ja": {
-        "title": "AI監視システムのFlock、プライバシー懸念による反発で従業員の30%削減を発表―テック企業の社会的責任とリスク管理の教訓",
-        "summary": "AI監視カメラを展開するFlockが、同社の技術に対する「監視国家」化という批判を受け、従業員の30%を削減する方針を固めた。 当局へのデータ提供プロセスにおけるプライバシー保護と透明性の欠如が、ビジネスの存続を脅かす事態に発展した事例だ。 AIを活用した公共サービスや監視技術を手がけるスタートアップにとって、倫理的ガバナンスと社会的合意の形成は、単なる機能開発以上に市場参入の成否を分ける致命的なボトルネックとなり得る。"
-      },
-      "en": {
-        "title": "AI Surveillance Startup Flock Cuts 30% of Workforce Following Public Backlash Over Privacy and Ethical Risks",
-        "summary": "Flock, a prominent developer of AI-powered surveillance systems, is slashing 30% of its workforce after facing intense public criticism regarding its role in creating a \"surveillance state.\" The backlash highlights how privacy concerns and a perceived lack of transparency can quickly cripple business operations, regardless of the underlying technical efficacy. For builders and founders working with sensitive data or public infrastructure, this serves as a harsh reminder that ethics and public trust are not optional features. If your product roadmap ignores societal impact and privacy governance, you risk external resistance that can jeopardize your entire business model, proving that ethical risk management is just as critical as shipping features."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-03T01:17:25.717Z"
   },
   {
     "id": "art-1796259714103-s3vtz",
@@ -16021,32 +16072,6 @@
     "created_at": "2026-12-02T10:34:43.150Z"
   },
   {
-    "id": "art-1796206707050-em9ax",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/sboai_tech/articles/88546d9c319459",
-    "published_at": "2026-12-01T23:04:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--yzuXJOSu--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258B%2595%25E3%2581%258B%25E3%2581%25AA%25E3%2581%2584%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2581%25A8%25E5%25A4%25A7%25E9%2587%258F%25E3%2581%25AE%25E3%2583%2589%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%2520%25E2%2580%2595%25E2%2580%2595%2520AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25EF%25BC%2588AIDD%25EF%25BC%2589%25E3%2581%25AE%25E8%2590%25BD%25E3%2581%25A8%25E3%2581%2597%25E7%25A9%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:KentoKubo%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MwOGM3ZDMyZjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_40%2Cl_default:og-publication-connect-mark-v1_hx1oxd%2Cw_40%2Cx_214%2Cy_155/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:SB%2520OAI%2520Japan%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I2MTBkYjVmZTcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AI駆動開発の「動かないコード」とドキュメントの落とし穴：GAS自動化プロジェクトで見えた要件定義と実環境の乖離",
-    "summary_ja": "AI駆動開発（AIDD）は短時間でコードやドキュメントを作成できるが、それが必ずしも「使える製品」になるとは限らない。 SB OAI Japanの会議資料自動管理プロジェクト（GAS）を通じ、AIが生成したコードが実環境の制約や曖昧な要件に対応できず、結局動かない事態に陥るケースを解説する。 開発者は、AIによる高速生成だけに頼らず、業務フローの深い理解と実行環境への適合性を自ら検証することが不可欠だ。",
-    "translations": {
-      "ja": {
-        "title": "AI駆動開発の「動かないコード」とドキュメントの落とし穴：GAS自動化プロジェクトで見えた要件定義と実環境の乖離",
-        "summary": "AI駆動開発（AIDD）は短時間でコードやドキュメントを作成できるが、それが必ずしも「使える製品」になるとは限らない。 SB OAI Japanの会議資料自動管理プロジェクト（GAS）を通じ、AIが生成したコードが実環境の制約や曖昧な要件に対応できず、結局動かない事態に陥るケースを解説する。 開発者は、AIによる高速生成だけに頼らず、業務フローの深い理解と実行環境への適合性を自ら検証することが不可欠だ。"
-      },
-      "en": {
-        "title": "The Pitfalls of AI-Driven Development: Why Generated Code and Documentation Often Fail in Real-World GAS Automation Environments",
-        "summary": "AI-Driven Development (AIDD) enables rapid creation of code and documentation, but speed rarely guarantees a functional product. Drawing from a Google Apps Script automation project for managing meeting materials at SB OAI Japan, this post details why AI-generated code frequently falters due to vague requirements and mismatching execution environments. Even when AI produces seemingly correct scripts for tasks like file management, developers often face a reality gap where the implementation doesn't align with operational constraints. The key takeaway for builders is that relying solely on AI's output creates an illusion of progress; true delivery requires deep understanding of business workflows and rigorous manual verification against the target environment, rather than treating code generation as a complete solution."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-02T10:18:27.050Z"
-  },
-  {
     "id": "art-1796206640125-yqo40",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -17840,33 +17865,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-02T00:47:02.082Z"
-  },
-  {
-    "id": "art-1796171543258-l3lbq",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/taski_app/articles/17-supabase-single-active-session",
-    "published_at": "2026-12-02T00:27:14.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0kkBJYya--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BASaaS%25E3%2580%2591Free%25E3%2583%2597%25E3%2583%25A9%25E3%2583%25B3%25E3%2581%25AE%25E3%2582%25A2%25E3%2582%25AB%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2588%25E4%25BD%25BF%25E3%2581%2584%25E5%259B%259E%25E3%2581%2597%25E3%2582%2592%25E9%2598%25B2%25E3%2581%2590%25EF%25BC%259ASupabase%25E3%2581%25A7%25E3%2580%258C%25E5%25BE%258C%25E5%258B%259D%25E3%2581%25A1%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%25AB%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E5%2588%25B6%25E5%25BE%25A1%25E3%2580%258D%25E3%2582%2592...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A8%25E3%2582%2582%2520%252F%2520Taski%25E9%2596%258B%25E7%2599%25BA%25E8%2580%2585%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJiZDZkNDFmYTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発SaaSの弱点を突くアカウント共有を阻止：Supabaseで「後勝ち」シングルセッション制御を実装し不正利用を防止する方法",
-    "summary_ja": "プロジェクト管理SaaS「Taski」において、Freeプランの5名利用制限を回避するためのアカウント使い回しを防ぐ「シングルセッション制御」を実装した。 SupabaseのAuth機能とRDBMSを組み合わせ、ログイン時に発行されるセッションをDB側で強制的に更新する「後勝ち」方式を採用することで、同一メールアドレスによる同時ログインを技術的に遮断している。 個人開発の有料プラン契約を促すためには、こうした性悪説に基づく制限機能が不可欠だ。",
-    "translations": {
-      "ja": {
-        "title": "個人開発SaaSの弱点を突くアカウント共有を阻止：Supabaseで「後勝ち」シングルセッション制御を実装し不正利用を防止する方法",
-        "summary": "プロジェクト管理SaaS「Taski」において、Freeプランの5名利用制限を回避するためのアカウント使い回しを防ぐ「シングルセッション制御」を実装した。 SupabaseのAuth機能とRDBMSを組み合わせ、ログイン時に発行されるセッションをDB側で強制的に更新する「後勝ち」方式を採用することで、同一メールアドレスによる同時ログインを技術的に遮断している。 個人開発の有料プラン契約を促すためには、こうした性悪説に基づく制限機能が不可欠だ。"
-      },
-      "en": {
-        "title": "Preventing Account Sharing in Indie SaaS: Implementing 'Last-Write-Wins' Single Session Control via Supabase for Better Monetization",
-        "summary": "The developer behind Taski, a project management SaaS, implemented a strict single-session control mechanism to prevent users from bypassing free-tier seat limits by sharing accounts. By leveraging Supabase Auth alongside PostgreSQL, the system enforces a 'last-write-wins' policy where a new login effectively invalidates any existing active session for that specific user ID. This technical restriction prevents credential sharing across teams, forcing users to adhere to tier limits rather than exploiting account loopholes. For indie builders running subscription-based services, this implementation is a vital defensive layer to protect revenue. The architecture ensures that only one device remains authenticated, compelling team expansion through legitimate upgrades rather than password sharing, which is essential for sustaining long-term growth in resource-constrained SaaS environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-02T00:32:23.258Z"
   },
   {
     "id": "art-1796171529671-0gvqi",
