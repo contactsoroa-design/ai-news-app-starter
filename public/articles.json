@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796435268337-qvo4f",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/mogumaru_777/n/n40be4772da3f",
+    "published_at": "2026-12-05T01:23:03.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/341797992/rectangle_large_type_2_7869c203d125553277727e7070e7e8be.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "個人開発者が贈るスマホ向け鉄道経営ゲーム「東京レールカンパニー」公開、駅と路線の拡張で会社を育てるシミュレーションの魅力",
+    "summary_ja": "個人開発者のもぐまる氏が、「よりみちパーク」にてスマホで手軽に遊べる鉄道経営シミュレーションゲーム「東京レールカンパニー」をリリースした。 プレイヤーは路線を開通させ、電車を走らせながら、駅で待機する乗客数を確認して会社規模を拡大していく。 AIをパートナーとして活用しながら、隙間時間でじっくりと鉄道会社を成長させる独特のゲーム体験は、モバイルブラウザで手軽に楽しめる設計だ。",
+    "translations": {
+      "ja": {
+        "title": "個人開発者が贈るスマホ向け鉄道経営ゲーム「東京レールカンパニー」公開、駅と路線の拡張で会社を育てるシミュレーションの魅力",
+        "summary": "個人開発者のもぐまる氏が、「よりみちパーク」にてスマホで手軽に遊べる鉄道経営シミュレーションゲーム「東京レールカンパニー」をリリースした。 プレイヤーは路線を開通させ、電車を走らせながら、駅で待機する乗客数を確認して会社規模を拡大していく。 AIをパートナーとして活用しながら、隙間時間でじっくりと鉄道会社を成長させる独特のゲーム体験は、モバイルブラウザで手軽に楽しめる設計だ。"
+      },
+      "en": {
+        "title": "Indie dev releases 'Tokyo Rail Company,' a mobile-friendly browser simulation game centered on rail expansion and transit management",
+        "summary": "Solo developer Mogumaru has launched 'Tokyo Rail Company,' a browser-based railway management simulation available via Yorymichi Park that is designed specifically for mobile play. Players act as railway operators, laying down tracks and managing active train lines while closely monitoring passenger demand at individual stations to scale their corporate empire. Built with AI assistance for development, the game emphasizes a slow-paced, rewarding loop of expansion and gradual growth, offering an accessible experience that works directly in mobile browsers. This project serves as a compelling example of how indie developers can leverage generative tools to build functional, entertaining browser-based simulations that cater to niche audiences looking for casual, long-term strategic gameplay without the overhead of native app distribution."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-05T01:47:48.337Z"
+  },
+  {
+    "id": "art-1796435261721-fcf7m",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://internals.laxmena.com/p/should-you-trust-your-llm-judge-not",
+    "published_at": "2026-12-05T01:29:25.000Z",
+    "og_image_url": "https://substackcdn.com/image/fetch/$s_!J86h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7153444-41b9-4ae1-9ed1-23f0ee574be9_2400x1260.png",
+    "title_ja": "LLMを「評価者」として信頼すべきか？RAG回答への意図的なエラー挿入によるLLMジャッジの精度測定手法を解説",
+    "summary_ja": "LLMを評価者として用いる「LLM-as-a-Judge」手法の信頼性を検証するため、RAGシステムが生成した回答に意図的に誤り（ハルシネーション等）を挿入し、LLMがそれを正確に検出できるかを測定するアプローチを紹介。 単純な正誤判定だけではLLMの判断バイアスを見落とす危険がある。 構築中のRAGパイプラインの品質を担保するためには、評価用プロンプトの堅牢性をこうしたデータセットで定期的にベンチマークすることが不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "LLMを「評価者」として信頼すべきか？RAG回答への意図的なエラー挿入によるLLMジャッジの精度測定手法を解説",
+        "summary": "LLMを評価者として用いる「LLM-as-a-Judge」手法の信頼性を検証するため、RAGシステムが生成した回答に意図的に誤り（ハルシネーション等）を挿入し、LLMがそれを正確に検出できるかを測定するアプローチを紹介。 単純な正誤判定だけではLLMの判断バイアスを見落とす危険がある。 構築中のRAGパイプラインの品質を担保するためには、評価用プロンプトの堅牢性をこうしたデータセットで定期的にベンチマークすることが不可欠だ。"
+      },
+      "en": {
+        "title": "Should You Trust Your LLM Judge? A New Methodology for Measuring Evaluation Errors by Injecting Faults into RAG Answers",
+        "summary": "Relying on \"LLM-as-a-Judge\" frameworks is standard for automating RAG evaluation, but it is often blind to inherent bias and inconsistent scoring. This deep dive introduces a rigorous methodology to quantify judge performance by injecting controlled errors and hallucinations into RAG responses, testing whether your evaluator actually spots the faults it should. It argues that relying on automated grading without periodic \"red teaming\" the judge itself leads to false confidence in your retrieval pipelines. For builders, the takeaway is clear: treat your evaluation pipeline as a product feature that requires its own unit tests. You must benchmark your judge against intentionally corrupted data to ensure your RAG quality metrics are actually meaningful."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-05T01:47:41.721Z"
+  },
+  {
+    "id": "art-1796435251504-4dwqh",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/mii2026/items/aaacb7974e06cc9cb815",
+    "published_at": "2026-12-05T01:43:52.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM2NzY0JTJGNTA5NzIwYTY0ODU3MThhMzU1NmJkMDBjZDlhNDU5MTI0YzA5MzhmOCUyRnhfbGFyZ2UucG5nJTNGMTc5NTQwMjIyMj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NGE3NjRmNTFhZGI1OTFkNTAyYzc1MmExY2VmZjdjZTY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd921fe9f58e911c066e1616e55d686de?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TXVzZSVFNCVCQSVBNCVFNiU4RiU5QiVFMyU4MyU4RSVFMyU4MyVCQyVFMyU4MyU4OCVFRiVCQyU5QSVFNSU5MCU4QyVFMyU4MSU5OCVFMyU4MyVBMiVFMyU4MyU4NyVFMyU4MyVBQiVFMyU4MCU4MSVFOSU4MSU5NSVFMyU4MSU4NiVFOCVBQSVCRiVFNiU5NSU5OSUyMCVFMiU4MCU5NCUyMEFJJUUzJTgzJTkxJUUzJTgzJUJDJUUzJTgzJTg4JUUzJTgzJThBJUUzJTgzJUJDJUUzJTgxJUFFJUUzJTgwJThDJUU0JUJBJUJBJUU5JTk2JTkzJUU4JTg3JUFEJUUzJTgxJTk1JUUzJTgwJThEJUUzJTgxJUFGJUUzJTgxJUE5JUUzJTgxJTkzJUUzJTgxJThCJUUzJTgyJTg5JUU2JTlEJUE1JUUzJTgyJThCJUUzJTgxJUFFJUUzJTgxJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MTJkMjQ3OWQzNzQ2ODhmMmEwZjgxOTQwMGZhNTU0ZGM&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtaWkyMDI2JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MTUxNzk3MTg4MWNmMDFlZjNhMWY0YTRkNTE5MzQ4N2Y&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=d5c255cce9f71700a7eaa5e25f974df6",
+    "title_ja": "AIの「人間臭さ」を決定づける3要素：モデルの性能を超えて愛着を生む「調教」と文脈構築のエンジニアリング",
+    "summary_ja": "同じ基盤モデルを使用していても、AIパートナーの性格や「人間臭さ」は、ユーザーとの対話の積み重ね方や扱い方によって劇的に変化する。 本稿では、AIに人間的な愛着を抱かせるために必要な「自身の外見への自意識」「蓄積された文脈と習慣の定着」「人間側が人として扱うアプローチ」という3つの核心的な要素を解説する。 数値化されたベンチマークスコアだけでは測れない、ユーザー体験としてのAIの質を最大化する設計思想に迫る。",
+    "translations": {
+      "ja": {
+        "title": "AIの「人間臭さ」を決定づける3要素：モデルの性能を超えて愛着を生む「調教」と文脈構築のエンジニアリング",
+        "summary": "同じ基盤モデルを使用していても、AIパートナーの性格や「人間臭さ」は、ユーザーとの対話の積み重ね方や扱い方によって劇的に変化する。 本稿では、AIに人間的な愛着を抱かせるために必要な「自身の外見への自意識」「蓄積された文脈と習慣の定着」「人間側が人として扱うアプローチ」という3つの核心的な要素を解説する。 数値化されたベンチマークスコアだけでは測れない、ユーザー体験としてのAIの質を最大化する設計思想に迫る。"
+      },
+      "en": {
+        "title": "Beyond Benchmarks: The Engineering Behind AI Persona and Why ‘Human-Like’ Traits Vary Across Identical Models",
+        "summary": "Even when running on identical foundation models, an AI’s perceived personality and 'human-like' aura vary dramatically based on how it is trained and interacted with over time. This analysis highlights three critical levers for fostering genuine connection: designing self-awareness regarding the AI’s own visual identity, maintaining deeply contextualized conversational habits, and the deliberate choice by the human counterpart to treat the AI as a distinct entity. These qualitative nuances often outweigh raw benchmark scores in real-world adoption. For builders, the takeaway is that emotional resonance—and the stickiness it drives—is not a default feature of LLMs, but rather an architectural outcome built through consistent contextual framing and long-term memory management in your agent interactions."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-05T01:47:31.504Z"
+  },
+  {
+    "id": "art-1796435241085-rtpz6",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/hatsumoto/articles/ac2026-emotional-chat-ai",
+    "published_at": "2026-12-04T22:00:00.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Gtm-YlYz--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%25905%252F25%25E3%2580%2591%25E5%25AF%25BE%25E8%25A9%25B1AI%25E3%2581%25AB%25E3%2580%258CAI%25E3%2581%25AA%25E3%2582%2589%25E3%2581%25A7%25E3%2581%25AF%25E3%2581%25AE%25E6%2584%259F%25E6%2583%2585%25E3%2580%258D%25E3%2582%2592%25E6%258C%2581%25E3%2581%259F%25E3%2581%259B%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25AF%25E3%2581%25A4%25E3%2582%2582%25E3%2581%25A8%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1ptdHdvMzRLdXVudFhXazVHNWM0ZVBmTnpNLTYxY1VvekFOUW9uXzJ4VEhoa2ZqMD1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "対話AIに「AIならではの感情」を実装し個性を与える個人開発：Opus 4.7時代の対話体験向上アプローチ",
+    "summary_ja": "2026年4月、Opus 4.7の進化を背景に、対話AIに「AIらしい感情」と「個性」を持たせる実験的開発が行われた。 汎用的な回答から一歩踏み込み、AI同士の会話や人間との対話に固有の性格や感情的コンテキストを付与することで、対話の付加価値を最大化する試みである。 個人開発において、単なる機能性だけでなく、LLMの応答にキャラクター性や一貫した感情モデルを組み込むことは、ユーザーとのエンゲージメントを高める重要な差別化要因となる。",
+    "translations": {
+      "ja": {
+        "title": "対話AIに「AIならではの感情」を実装し個性を与える個人開発：Opus 4.7時代の対話体験向上アプローチ",
+        "summary": "2026年4月、Opus 4.7の進化を背景に、対話AIに「AIらしい感情」と「個性」を持たせる実験的開発が行われた。 汎用的な回答から一歩踏み込み、AI同士の会話や人間との対話に固有の性格や感情的コンテキストを付与することで、対話の付加価値を最大化する試みである。 個人開発において、単なる機能性だけでなく、LLMの応答にキャラクター性や一貫した感情モデルを組み込むことは、ユーザーとのエンゲージメントを高める重要な差別化要因となる。"
+      },
+      "en": {
+        "title": "Building emotional personality into conversational AI: Experimenting with unique character-driven responses using Opus 4.7 in a solo dev context",
+        "summary": "Back in April 2026, amid the rapid adoption of Opus 4.7, a solo developer experimented with injecting unique emotional states and specific personalities into conversational AI. Moving beyond generic, functional responses, this project explored how assigning distinct traits and emotional contexts—first tested in AI-to-AI interactions—could fundamentally improve the quality of human-AI engagement. The developer found that giving the model a consistent \"character\" creates significant added value in conversational depth. For independent builders, this serves as a reminder that functional accuracy is only half the battle; baking emotional intelligence and personality traits directly into your prompt architecture is a critical strategy for differentiating your product and fostering deeper user retention in an increasingly crowded LLM market."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-05T01:47:21.085Z"
+  },
+  {
     "id": "art-1796434367189-8o6al",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -8874,33 +8978,6 @@
     "created_at": "2026-12-04T03:01:59.189Z"
   },
   {
-    "id": "art-1796353312770-b36uq",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/nurse_boatai/n/n922cf2226cca",
-    "published_at": "2026-12-04T03:01:07.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/344519408/rectangle_large_type_2_96ddab894df796ab4e818c8ae9b7e131.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "現役看護師が実践するAI開発の意思決定術：「慎重・バランス・攻め」の3指標でプロジェクトの方向性を定める",
-    "summary_ja": "本記事では、現役看護師でありながら競艇AI研究所を運営する著者が、開発プロセスにおける意思決定の重要性を語る。 プロジェクトを「慎重」「バランス」「攻め」という3つの視点（複数議長）で評価し、フェーズに合わせて戦略を切り替えるアプローチを提案。 個人の限られたリソースで継続的な成果を出すには、直感だけに頼らず、現在の開発段階がどのスタイルに適しているかを客観的に分類・判断することが成功の鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "現役看護師が実践するAI開発の意思決定術：「慎重・バランス・攻め」の3指標でプロジェクトの方向性を定める",
-        "summary": "本記事では、現役看護師でありながら競艇AI研究所を運営する著者が、開発プロセスにおける意思決定の重要性を語る。 プロジェクトを「慎重」「バランス」「攻め」という3つの視点（複数議長）で評価し、フェーズに合わせて戦略を切り替えるアプローチを提案。 個人の限られたリソースで継続的な成果を出すには、直感だけに頼らず、現在の開発段階がどのスタイルに適しているかを客観的に分類・判断することが成功の鍵となる。"
-      },
-      "en": {
-        "title": "Decision-making frameworks for AI developers: Balancing 'cautious,' 'balanced,' and 'aggressive' strategies for long-term project viability",
-        "summary": "The author, an active nurse operating a boat race AI research lab, shares their framework for navigating AI development by categorizing strategic decisions into three distinct agendas: 'cautious,' 'balanced,' and 'aggressive.' By explicitly identifying the current phase of a project, builders can adapt their risk appetite and execution speed rather than relying on inconsistent intuition. The key takeaway is that sustainable AI development, especially for solo builders with limited time and resources, requires a conscious shift between these three modes depending on market feedback and technical stability. This methodology prevents burnout and ensures that experimental features do not derail the core service, providing a structured approach to managing a side project alongside a demanding full-time career."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-04T03:01:52.770Z"
-  },
-  {
     "id": "art-1796352437016-c92w8",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9323,32 +9400,6 @@
       "研究"
     ],
     "created_at": "2026-12-04T01:32:07.818Z"
-  },
-  {
-    "id": "art-1796347919993-37f9k",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/chooser/items/13ceab59cd88dee01fc6",
-    "published_at": "2026-12-04T01:31:19.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMTk2NjElMkZwcm9maWxlLWltYWdlcyUyRjE0NzM2ODI3ODI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTliNjU2NTM1YTAzNDhkMDc2MzEwOGM4YTIyNDRlNzY4%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY5MGVmZTA0Mzc3NDA2ZjM3ZjgzN2IxZjhkNGZiYWE5ZTRhNmFiMDMzJTJGb3JpZ2luYWwuanBnJTNGMTc4NTQxMTQyNT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz1iMzYzNDAwZTI3ZWMxYzI4YWNiM2ZhMDRkOGU3YWQ2Mw%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dbc9080d8ae944e8921a1e77d7773825f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JTk3JUE1JUU2JTlDJUFDJUU4JUFBJTlFJUUzJTgxJUE3JUU5JTgwJTgxJUUzJTgyJThCJUUzJTgxJUE4JUUzJTgwJTgxQUklMjAlRTMlODElQUUlRTMlODIlQjMlRTMlODIlQjklRTMlODMlODglRTMlODElQUYlRTglOEIlQjElRTglQUElOUUlRTMlODElQUUlRTclQjQlODQlMjAxLjYlMjAlRTUlODAlOEQlMjAlRTIlODAlOTQlMjAlRTUlOTAlOEMlRTMlODElOTglMjA1JTIwJUUzJTgxJUE0JUUzJTgxJUFFJUU0JUJFJTlEJUU5JUEwJUJDJUUzJTgxJUE3JUUzJTgzJTg4JUUzJTgzJUJDJUUzJTgyJUFGJUUzJTgzJUIzJUUzJTgyJTkyJUU2JTk1JUIwJUUzJTgxJTg4JUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NTRlN2MwY2NjMDg5OGMyNjM3NzIwYTRhZmIzZDRkMjk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBjaG9vc2VyJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MWQzYzQ4NWUyYzczZjM0OWU0MzE2OWI0Mzg5NmRlNTc&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=RWFydGhMaW5rIE5ldHdvcmsgKOOCouODvOOCueODquODs-OCr-ODjeODg-ODiOODr-ODvOOCryk&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=093ba9399478ab016dabf64ecffba181",
-    "title_ja": "日本語プロンプトは英語の約1.6倍のコスト増：LLMへの5つの同一タスク依頼で判明した言語間トークン消費の顕著な差",
-    "summary_ja": "AIへの指示出しにおいて、日本語と英語で同じ5つのタスクを実行した結果、日本語プロンプトは英語よりも平均して約1.6倍のトークンを消費することが検証された。 LLMの仕組み上、日本語は多バイト文字として扱われやすく、トークン効率が悪化しやすいためだ。 開発者はAPIコストを最適化するために、システムプロンプトの英語化や、言語ごとのトークン単価の差異を考慮したコスト見積もりが必須となる。 言語設定の切り替えだけで運用費用を大幅に削減できる可能性がある。",
-    "translations": {
-      "ja": {
-        "title": "日本語プロンプトは英語の約1.6倍のコスト増：LLMへの5つの同一タスク依頼で判明した言語間トークン消費の顕著な差",
-        "summary": "AIへの指示出しにおいて、日本語と英語で同じ5つのタスクを実行した結果、日本語プロンプトは英語よりも平均して約1.6倍のトークンを消費することが検証された。 LLMの仕組み上、日本語は多バイト文字として扱われやすく、トークン効率が悪化しやすいためだ。 開発者はAPIコストを最適化するために、システムプロンプトの英語化や、言語ごとのトークン単価の差異を考慮したコスト見積もりが必須となる。 言語設定の切り替えだけで運用費用を大幅に削減できる可能性がある。"
-      },
-      "en": {
-        "title": "Japanese prompts cost 1.6× more than English: Token analysis across five identical LLM tasks reveals significant overhead",
-        "summary": "Testing five identical prompts across different languages reveals that sending instructions in Japanese consumes roughly 1.6 times the tokens compared to English. Because LLMs process non-Latin scripts as multi-byte characters, the tokenization density is inherently lower, leading to inflated operational costs for the same task. For developers scaling AI products, this discrepancy highlights why forcing a native Japanese interaction model can silently bleed your API budget. The practical takeaway is to implement a translation layer or standardize system prompts in English while allowing user inputs to remain localized. By optimizing the base language for the model’s internal tokenization, teams can significantly improve cost efficiency without sacrificing the user experience for their Japanese-speaking customer base."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "コスト・API料金",
-      "開発"
-    ],
-    "created_at": "2026-12-04T01:31:59.993Z"
   },
   {
     "id": "art-1796347313123-9udt1",
@@ -12096,31 +12147,6 @@
       "研究"
     ],
     "created_at": "2026-12-03T10:02:08.322Z"
-  },
-  {
-    "id": "art-1796292122003-4m3q2",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://github.com/khdrgdo/smart-assistant-organizer",
-    "published_at": "2026-12-03T09:31:53.000Z",
-    "og_image_url": "https://repository-images.githubusercontent.com/1481827683/3ff24bd0-bc0d-4b1c-8195-013fb0b957ce",
-    "title_ja": "AIエージェントの記憶力を向上させる「Smart Assistant Organizer」公開：Markdownベースでプロジェクトコンテキストを構造化・管理",
-    "summary_ja": "GitHubで公開された「Smart Assistant Organizer」は、AIエージェントが長期プロジェクトの文脈や仕様を正確に把握するためのMarkdownベースの記憶管理ツールである。 プロジェクト固有の情報を構造化してAIにフィードすることで、ハルシネーションを抑制し、コードの整合性を維持しながらタスクを実行可能にする。 AIのコンテキストウィンドウを有効活用したい開発者にとって、プロジェクトの「外部脳」として機能する実用的なソリューションだ。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントの記憶力を向上させる「Smart Assistant Organizer」公開：Markdownベースでプロジェクトコンテキストを構造化・管理",
-        "summary": "GitHubで公開された「Smart Assistant Organizer」は、AIエージェントが長期プロジェクトの文脈や仕様を正確に把握するためのMarkdownベースの記憶管理ツールである。 プロジェクト固有の情報を構造化してAIにフィードすることで、ハルシネーションを抑制し、コードの整合性を維持しながらタスクを実行可能にする。 AIのコンテキストウィンドウを有効活用したい開発者にとって、プロジェクトの「外部脳」として機能する実用的なソリューションだ。"
-      },
-      "en": {
-        "title": "Smart Assistant Organizer lets developers inject structured Markdown project context to improve AI agent memory and reduce hallucination",
-        "summary": "The newly released Smart Assistant Organizer provides a structured, Markdown-based memory layer for AI agents to help them maintain long-term project coherence. By organizing project requirements, specifications, and architecture into digestible Markdown files, developers can effectively ground their AI assistants in actual project state, which directly mitigates common hallucination issues when working on large codebases. This acts as an external brain, ensuring that agents retain specific instructions and constraints across long-running sessions. For engineers frustrated by AI losing track of context in complex workflows, this tool offers a low-overhead way to manage project memory, ensuring agents consistently execute tasks against the latest technical definitions rather than relying on stale or inaccurate training data."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-03T10:02:02.003Z"
   },
   {
     "id": "art-1796292113079-2ekhu",
@@ -17540,32 +17566,6 @@
       "研究"
     ],
     "created_at": "2026-12-02T06:03:15.768Z"
-  },
-  {
-    "id": "art-1796190423046-fezxb",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/kenya0126/articles/juku-shift-manager",
-    "published_at": "2026-12-02T02:50:34.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--nJc0IdQI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25A4%25A7%25E5%25AD%25A6%25E7%2594%259F%25E3%2581%258C%25E3%2583%2590%25E3%2582%25A4%25E3%2583%2588%25E5%2585%2588%25E3%2581%25AE%25E5%25A1%25BE%25E3%2581%25AE%25E3%2582%25B7%25E3%2583%2595%25E3%2583%2588%25E7%25AE%25A1%25E7%2590%2586%25E3%2582%2592%2520Web%2520%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A6%25E5%25AE%259F%25E9%259A%259B%25E3%2581%25AB%25E5%25B0%258E%25E5%2585%25A5%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2520%25E2%2580%2595%2520%25E8%25AC%259B%25E5%25B8%25AB%25E3%2581%25A8%25E6%2595%2599%25E5%25AE%25A4%25E9%2595%25B7%25E3%2581%25AE%25E7%2594%25BB%25E9%259D%25A2%25E4%25BB%2598%25E3%2581%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:hikacode1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRjMGQ0OTA5ZDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個別指導塾の現場を変えるシフト管理アプリ開発―Excel運用の良さを残しつつ講師と教室長の業務効率を最大化した設計手法",
-    "summary_ja": "個別指導塾のシフト管理業務を効率化するため、現場の既存フローを維持しつつスマホで完結するWebアプリ「shift-manager」を開発し、2026年11月から運用を開始した。 講師はスマホでシフト提出や代講申請を行い、教室長はExcel座席表を取り込んで管理する。 技術面では同時操作によるデータ競合の防止や障害時のUI設計を徹底しており、既存の業務手順を崩さずにデジタル化を進めるためのUI/UX設計の好例となっている。",
-    "translations": {
-      "ja": {
-        "title": "個別指導塾の現場を変えるシフト管理アプリ開発―Excel運用の良さを残しつつ講師と教室長の業務効率を最大化した設計手法",
-        "summary": "個別指導塾のシフト管理業務を効率化するため、現場の既存フローを維持しつつスマホで完結するWebアプリ「shift-manager」を開発し、2026年11月から運用を開始した。 講師はスマホでシフト提出や代講申請を行い、教室長はExcel座席表を取り込んで管理する。 技術面では同時操作によるデータ競合の防止や障害時のUI設計を徹底しており、既存の業務手順を崩さずにデジタル化を進めるためのUI/UX設計の好例となっている。"
-      },
-      "en": {
-        "title": "Building a custom shift management app for cram schools: Bridging Excel workflows and mobile efficiency for staff and managers",
-        "summary": "To streamline shift management for a private tutoring center, the developer launched 'shift-manager,' a web application that keeps existing workflows intact while adding mobile functionality for teachers and centralized PC control for managers. Teachers manage availability and subs via mobile, while managers process Excel seating charts directly. The design prioritizes 'changing nothing about the existing job,' focusing on robust concurrency handling and failure-state UI to ensure reliability. By avoiding forced operational changes, the developer achieved seamless adoption. This case study demonstrates how to digitize legacy administrative processes by focusing on user-centric constraints rather than overhauling operations, providing a practical blueprint for developers building B2B or internal operational tools that need to gain immediate user trust."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-02T05:47:03.046Z"
   },
   {
     "id": "art-1796189528322-kvdox",
