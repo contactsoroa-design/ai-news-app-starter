@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1796452383951-z0jzy",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/tosh1000950/articles/58417a70de0d17",
+    "published_at": "2026-12-05T03:22:14.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--hmA4zptf--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E3%2580%258C%25E6%25BB%2585%25E3%2581%25BC%25E3%2581%2595%25E3%2582%258C%25E3%2582%258B%25E3%2580%258D%25E3%2581%25AE%25E4%25B8%25BB%25E4%25BD%2593%25E3%2582%2592%25E5%258F%2596%25E3%2582%258A%25E9%2581%2595%25E3%2581%2588%25E3%2582%2589%25E3%2582%258C%25E3%2581%259F%25E8%25A9%25B1%2520%25E2%2580%2595%2520%25E4%25BA%258B%25E4%25BB%25B6%25E3%2581%258B%25E3%2582%2589%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F2%25E3%2581%25A4%25E3%2581%25AE%25E9%2581%258B%25E7%2594%25A8%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25AB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Tosh1000950%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUhOSnkwcjAxaWdic0JKVGtkcTN1VktHek04Z3N2UGFZMk9LZHN2S2lGcGFOSXFBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの指示ミスを防ぐ運用ルール：日本語の省略が生む「意図の取り違え」と対策",
+    "summary_ja": "AIエージェントとの協働作業において、日本語特有の主語や目的語の省略が「誰の作業か」という意図の誤解を招く。 著者はClaudeを用いた5週間の開発運用から、指示の曖昧さを排除する「判例ベースの確認フロー」と、他AIへ要約を渡す際の制約という2つのルールを策定した。 AIが自律的に動くほど静かに失敗するリスクに対し、事後検証ではなく「聞く仕組み」と「明文化された前例」で構造的に防ぐ手法を公開する。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの指示ミスを防ぐ運用ルール：日本語の省略が生む「意図の取り違え」と対策",
+        "summary": "AIエージェントとの協働作業において、日本語特有の主語や目的語の省略が「誰の作業か」という意図の誤解を招く。 著者はClaudeを用いた5週間の開発運用から、指示の曖昧さを排除する「判例ベースの確認フロー」と、他AIへ要約を渡す際の制約という2つのルールを策定した。 AIが自律的に動くほど静かに失敗するリスクに対し、事後検証ではなく「聞く仕組み」と「明文化された前例」で構造的に防ぐ手法を公開する。"
+      },
+      "en": {
+        "title": "How to Stop AI Agents From Misunderstanding Intent: Two Operational Rules for Handling Ambiguous Instructions",
+        "summary": "Working with AI agents like Claude often leads to subtle failures where linguistic omissions in Japanese—specifically dropped subjects or objects—cause the model to misattribute intent. Over five weeks of building, the author encountered incidents where the AI silently misunderstood who was responsible for specific tasks. To mitigate this, they developed two operational rules: implementing a forced clarification protocol for ambiguous queries, and using 'precedent' files to guide future agent reasoning instead of relying on flawed summaries. Rather than chasing down individual AI errors, this approach treats agent communication as a structured engineering problem. For developers relying on AI agents to handle complex workflows, the takeaway is to hardcode guardrails that force context restoration before executing high-stakes task handoffs."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化",
+      "研究"
+    ],
+    "created_at": "2026-12-05T06:33:03.951Z"
+  },
+  {
+    "id": "art-1796452376947-c8j92",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://news.ycombinator.com/item?id=50770821",
+    "published_at": "2026-12-05T06:12:23.000Z",
+    "og_image_url": null,
+    "title_ja": "AIエージェントの支出を0.04ミリ秒で遮断する決定論的ファイアウォール「MIT」公開、APIコスト暴走を未然に防止",
+    "summary_ja": "MITが開発した「Deterministic Firewall」は、AIエージェントが実行される直前に支出を監視し、わずか0.04ミリ秒で過剰なAPI消費を遮断する軽量なソリューションだ。 エージェントが無限ループやプロンプトインジェクションにより予算を使い果たすリスクを低減する。 開発者はこのファイアウォールを統合することで、AIサービスの運用コストをリアルタイムで厳密に制御できる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの支出を0.04ミリ秒で遮断する決定論的ファイアウォール「MIT」公開、APIコスト暴走を未然に防止",
+        "summary": "MITが開発した「Deterministic Firewall」は、AIエージェントが実行される直前に支出を監視し、わずか0.04ミリ秒で過剰なAPI消費を遮断する軽量なソリューションだ。 エージェントが無限ループやプロンプトインジェクションにより予算を使い果たすリスクを低減する。 開発者はこのファイアウォールを統合することで、AIサービスの運用コストをリアルタイムで厳密に制御できる。"
+      },
+      "en": {
+        "title": "MIT releases deterministic AI agent firewall that prevents API cost spikes in 0.04ms execution",
+        "summary": "MIT has introduced a deterministic firewall designed to safeguard AI agents by blocking unauthorized or excessive spending in just 0.04 milliseconds before execution. By placing this lightweight guardrail ahead of LLM calls, developers can effectively mitigate the risk of runaway API costs caused by infinite loops, hallucinations, or malicious prompt injection attacks. This solution is specifically engineered to provide low-latency, real-time expenditure control, making it a critical infrastructure layer for any agent-based architecture relying on expensive models. By catching budget-breaking anomalies instantly, the firewall ensures predictable operational costs and prevents the financial devastation often associated with unconstrained autonomous agent workflows. It is a essential proactive defense mechanism for builders managing production-grade AI services at scale."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "コスト・API料金",
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-05T06:32:56.947Z"
+  },
+  {
+    "id": "art-1796452370408-ae91c",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/tenui_dd/n/ndb544f0afabe",
+    "published_at": "2026-12-05T05:57:51.000Z",
+    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/34ac9bacf4e35507bff0559751bfb41d7c8197c4.png",
+    "title_ja": "LLMの指示文（プロンプト）だけではシステムは安定しない—「動く」と「信頼できる」の境界線とエンジニアが取るべき検証戦略",
+    "summary_ja": "AIアプリケーション構築において、単にシステムプロンプトでルールを記述するだけでは、運用上の信頼性を担保するには不十分だ。 LLM特有の確率的な挙動を制御するには、厳格な入力バリデーションや出力の評価ループ（Evals）、エッジケースを網羅するテスト自動化が不可欠となる。 単なる指示出しから脱却し、予測不能な出力を制御可能な範囲に収めるためのアーキテクチャ設計こそが、プロダクト開発の現場でエンジニアに求められている。",
+    "translations": {
+      "ja": {
+        "title": "LLMの指示文（プロンプト）だけではシステムは安定しない—「動く」と「信頼できる」の境界線とエンジニアが取るべき検証戦略",
+        "summary": "AIアプリケーション構築において、単にシステムプロンプトでルールを記述するだけでは、運用上の信頼性を担保するには不十分だ。 LLM特有の確率的な挙動を制御するには、厳格な入力バリデーションや出力の評価ループ（Evals）、エッジケースを網羅するテスト自動化が不可欠となる。 単なる指示出しから脱却し、予測不能な出力を制御可能な範囲に収めるためのアーキテクチャ設計こそが、プロダクト開発の現場でエンジニアに求められている。"
+      },
+      "en": {
+        "title": "Why System Prompts Alone Fail: Moving From Instruction-Based AI Development to Robust Verification and Reliable Evaluation Architectures",
+        "summary": "Relying exclusively on system prompts to dictate AI behavior is insufficient for building production-grade reliability. Because LLMs are inherently probabilistic, engineers cannot simply codify rules and expect consistent results; they must implement rigorous validation layers, automated evaluation loops (Evals), and comprehensive test suites to manage edge cases effectively. Moving beyond basic prompting to robust system architecture is the only way to constrain unpredictable outputs and ensure product stability. For developers, the practical takeaway is that prompt engineering is a starting point, not a solution. Real reliability requires building an infrastructure that can systematically verify outputs, iterate on failures, and treat LLM behavior with the same engineering rigor as traditional code."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-05T06:32:50.408Z"
+  },
+  {
+    "id": "art-1796452361885-k482x",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/Hideki_Tamae/items/fcd3edadc880094a2b09",
+    "published_at": "2026-12-05T06:26:31.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY4NjE4MTklMkZkMTFjOTk3Njk1YzJhMjllZGMyODE0NDExYTgwZmFhMjk4NjMxOGY5JTJGbGFyZ2UucG5nJTNGMTc4NjYzMjg0NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Yzg2ZGNkZGZhNWVjOWM4OGFiZDRmYWQyOTUwYTc0Yzk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3c05a654f042bcae6086e153002a07fe?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9MCVFMyU4MCU4MlByZWZlY3QlRTMlODElOEMlRTMlODAlOEUlRTUlQUUlOEMlRTYlODglOTAlRTMlODElOTclRTMlODElOUYlRTglQTYlOEIlRTMlODElOUYlRTclOUIlQUUlRTMlODElQUUlRTUlODclQkElRTUlOEElOUIlRTMlODElQTAlRTMlODElOTElRTMlODElOEMlRTYlQUUlOEIlRTMlODIlOEElRTMlODAlODElRTklODAlOTQlRTQlQjglQUQlRTMlODElQTclRTQlQkElQkElRTMlODElOEMlRTYlQUQlQTIlRTMlODElQkUlRTMlODIlOEMlRTMlODIlOEIlRTclODIlQjklRTMlODElOEMlRTMlODElQUElRTMlODElODQlRTMlODAlOEYlRTMlODElQTglRTglQUElQjIlRTklQTElOEMlRTglQTYlOTYlRTMlODElOTclRTMlODElQTZUaHJ1V2lyZSVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPThmYjMwOWEwN2I5OWZiMGVmMzYzZjE0N2U1MmM2YTc1&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBIaWRla2lfVGFtYWUmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xOThkYTFkYzQ3ZmNhMWVmNzA2Y2JiNmVkOWIzNThkNw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a54b7e23b5bb6218877882773d643ccd",
+    "title_ja": "データパイプラインのブラックボックス化を防ぐ：PrefectによるThruWire買収が示す「途中経過の可視化」と「外部検証」の重要性",
+    "summary_ja": "Prefectは、データパイプラインの途中経過がブラックボックス化し、人間による検証が困難であるという課題を解消するため、ThruWireを買収した。 自動化プロセスの各ステップで、外部から検証可能な実行ログや中間状態を残す設計思想は、複雑なワークフローを構築する開発者にとって必須のベストプラクティスだ。 パイプラインが最終結果だけを出力する構造では、障害発生時のデバッグや品質保証が機能しないことを示唆している。",
+    "translations": {
+      "ja": {
+        "title": "データパイプラインのブラックボックス化を防ぐ：PrefectによるThruWire買収が示す「途中経過の可視化」と「外部検証」の重要性",
+        "summary": "Prefectは、データパイプラインの途中経過がブラックボックス化し、人間による検証が困難であるという課題を解消するため、ThruWireを買収した。 自動化プロセスの各ステップで、外部から検証可能な実行ログや中間状態を残す設計思想は、複雑なワークフローを構築する開発者にとって必須のベストプラクティスだ。 パイプラインが最終結果だけを出力する構造では、障害発生時のデバッグや品質保証が機能しないことを示唆している。"
+      },
+      "en": {
+        "title": "Why Prefect acquired ThruWire: Fixing the black-box problem in data pipelines to enable external verification",
+        "summary": "Prefect acquired ThruWire to solve a persistent observability gap: data pipelines often result in a final output while hiding the execution steps, leaving humans with no way to verify intermediate state. The acquisition highlights the critical need for pipelines to generate externally verifiable artifacts at every stage, rather than just returning a binary success or failure. For developers building complex workflows, this serves as a reminder that automated processes are brittle if they lack granular, human-readable records during execution. If your pipeline fails to document step-by-step progress, debugging becomes impossible during production outages. The practical lesson is to treat intermediate verification as a primary architectural requirement, not an optional logging afterthought."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-05T06:32:41.885Z"
+  },
+  {
     "id": "art-1796451476342-ndkm0",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -10115,59 +10221,6 @@
     "created_at": "2026-12-04T03:02:11.551Z"
   },
   {
-    "id": "art-1796353325238-c3gjj",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://risemsr.github.io/blog/2026-12-03-resolve-megakernels/",
-    "published_at": "2026-12-04T02:43:07.000Z",
-    "og_image_url": null,
-    "title_ja": "AI向けGPUカーネルの誤作動を完全排除する「RESOLVE」：複雑なメガカーネルを数学的に検証する新手法",
-    "summary_ja": "RISE Labは、超大規模なAI向けGPUカーネルの挙動を数学的に証明する検証フレームワーク「RESOLVE」を公開した。 テスト、簡略化、証明の3ステップにより、複雑なメガカーネル内に潜む非決定的なバグを自動的に検出・排除する。 GPU計算の信頼性がAIモデルの精度に直結する昨今、カーネルの安全性確保は性能向上と並ぶ最重要課題となっており、堅牢なシステム設計を目指す開発者にとって必見の手法である。",
-    "translations": {
-      "ja": {
-        "title": "AI向けGPUカーネルの誤作動を完全排除する「RESOLVE」：複雑なメガカーネルを数学的に検証する新手法",
-        "summary": "RISE Labは、超大規模なAI向けGPUカーネルの挙動を数学的に証明する検証フレームワーク「RESOLVE」を公開した。 テスト、簡略化、証明の3ステップにより、複雑なメガカーネル内に潜む非決定的なバグを自動的に検出・排除する。 GPU計算の信頼性がAIモデルの精度に直結する昨今、カーネルの安全性確保は性能向上と並ぶ最重要課題となっており、堅牢なシステム設計を目指す開発者にとって必見の手法である。"
-      },
-      "en": {
-        "title": "RESOLVE introduces mathematical verification for complex AI GPU kernels to eliminate non-deterministic bugs",
-        "summary": "The RISE Lab has unveiled RESOLVE, a rigorous validation framework designed to mathematically prove the correctness of massive, complex GPU kernels used in modern AI workloads. The system operates through a three-stage pipeline—Test, Reduce, and Prove—that systematically isolates and eliminates non-deterministic bugs often hidden within monolithic 'mega-kernels.' As AI models rely increasingly on highly optimized GPU instructions, the ability to guarantee kernel safety is becoming as critical as raw throughput performance. For engineers building foundational AI infrastructure, RESOLVE offers a practical path toward eliminating catastrophic failures in compute-heavy environments. It shifts the burden of finding race conditions and logic errors from simple runtime testing to formal verification, ensuring that optimization does not come at the cost of system-wide stability."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-04T03:02:05.238Z"
-  },
-  {
-    "id": "art-1796352437016-c92w8",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://github.com/linedesk/linedesk",
-    "published_at": "2026-12-04T02:29:01.000Z",
-    "og_image_url": "https://repository-images.githubusercontent.com/1454141963/18a03377-85d2-4a17-9010-e293199cb1a0",
-    "title_ja": "オープンソースのAI電話受付システム「Linedesk」公開—自前サーバーで構築可能な通話自動応答ソリューション",
-    "summary_ja": "GitHubで公開された「Linedesk」は、AIを活用したオープンソースの電話受付システムであり、Twilio等のサービスと連携して自前サーバーへホスティングできる。 顧客からの着信に対してAIがリアルタイムで対話・要約を行う仕組みを備えており、SaaSの電話代行サービスに頼らずにコストを抑えながら独自の自動受付フローを構築したい個人開発者にとって有力な選択肢となる。",
-    "translations": {
-      "ja": {
-        "title": "オープンソースのAI電話受付システム「Linedesk」公開—自前サーバーで構築可能な通話自動応答ソリューション",
-        "summary": "GitHubで公開された「Linedesk」は、AIを活用したオープンソースの電話受付システムであり、Twilio等のサービスと連携して自前サーバーへホスティングできる。 顧客からの着信に対してAIがリアルタイムで対話・要約を行う仕組みを備えており、SaaSの電話代行サービスに頼らずにコストを抑えながら独自の自動受付フローを構築したい個人開発者にとって有力な選択肢となる。"
-      },
-      "en": {
-        "title": "Linedesk launches as an open-source AI phone receptionist you can self-host for custom automation",
-        "summary": "Linedesk has emerged as a new open-source project designed to act as an AI-powered phone receptionist that developers can self-host. By integrating with telephony providers like Twilio, the platform enables builders to route inbound calls through AI agents that can handle inquiries and provide summaries in real-time. This project offers a compelling alternative to expensive SaaS call-handling services, giving builders full control over their telephony stack and the specific logic governing automated responses. For developers looking to minimize operational costs while maintaining high-quality customer service workflows, Linedesk provides a modular, privacy-focused foundation that avoids the vendor lock-in typical of proprietary voice automation platforms in the current AI market."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-04T02:47:17.016Z"
-  },
-  {
     "id": "art-1796351555151-p1je6",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -16428,33 +16481,6 @@
     "created_at": "2026-12-02T15:04:48.273Z"
   },
   {
-    "id": "art-1796222056453-qvpiz",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/sktt_panda/books/yfinance-production-handbook",
-    "published_at": "2026-12-02T05:10:16.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--THp5BINJ--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci9hNDliZGRkNjY5LnBuZw==%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE",
-    "title_ja": "yfinance本番運用で詰む前に：日本株データ取得の落とし穴と12の回避策（バッチ処理の安定化とデータ品質担保）",
-    "summary_ja": "yfinanceは手軽ですが、本番環境のバッチ処理に組み込むと、例外を投げないエラーやMultiIndexの不整合、NaNの発生などで静かに崩壊します。 本書はyfinance 1.8.0のソース解析に基づき、日本株の価格・財務・ニュース取得時に発生する代表的な「罠」と、レート制限、監視、テストを含む12の対処法を体系化しました。 安定したデータパイプラインを構築し、将来的な有料データへの移行判断基準までを網羅した、個人開発者のための実戦的な技術指南書です。",
-    "translations": {
-      "ja": {
-        "title": "yfinance本番運用で詰む前に：日本株データ取得の落とし穴と12の回避策（バッチ処理の安定化とデータ品質担保）",
-        "summary": "yfinanceは手軽ですが、本番環境のバッチ処理に組み込むと、例外を投げないエラーやMultiIndexの不整合、NaNの発生などで静かに崩壊します。 本書はyfinance 1.8.0のソース解析に基づき、日本株の価格・財務・ニュース取得時に発生する代表的な「罠」と、レート制限、監視、テストを含む12の対処法を体系化しました。 安定したデータパイプラインを構築し、将来的な有料データへの移行判断基準までを網羅した、個人開発者のための実戦的な技術指南書です。"
-      },
-      "en": {
-        "title": "Production-Ready yfinance: Avoiding 12 Common Pitfalls When Scraping Japanese Stock Data for Your Automated Trading Backends",
-        "summary": "While yfinance is convenient for scripts, integrating it into production batches causes silent failures through unthrown exceptions, messy MultiIndex headers, and erratic NaN values. This guide, based on yfinance version 1.8.0, catalogs 12 specific technical traps encountered when scraping Japanese stock prices, financial statements, and news. It provides battle-tested workarounds for handling rate limits, implementing robust monitoring, and structuring unit tests to detect data corruption early. Beyond mere patching, the author details criteria for when to abandon free scrapers in favor of professional financial data APIs. For developers building stock screeners or financial dashboards, this is the definitive playbook for transforming fragile scraping code into a resilient, production-grade data pipeline that won't break overnight."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "アップデート"
-    ],
-    "created_at": "2026-12-02T14:34:16.453Z"
-  },
-  {
     "id": "art-1796221968329-xibz6",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -16753,32 +16779,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-02T13:47:25.878Z"
-  },
-  {
-    "id": "art-1796219236048-8sfvy",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/kumataro_sasaki/articles/fe96b9befe07b8",
-    "published_at": "2026-12-02T11:50:33.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Hk6rcFYF--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E8%25AB%25A6%25E3%2582%2581%25E3%2581%259F%25E3%2582%2589QR%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E8%25BB%25A2%25E9%2580%2581%25E3%2581%258C%25E7%2594%259F%25E3%2581%25BE%25E3%2582%258C%25E3%2581%25A6%25E3%2580%2581%25E5%2588%25A5%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25BD%2590%25E3%2580%2585%25E6%259C%25A8%25E3%2580%2580%25E7%2586%258A%25E5%25A4%25AA%25E9%2583%258E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyNDBiN2RjMjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "スマホアプリ開発を断念して辿り着いた「QRコード転送」という解。レシート管理アプリの副産物が独立製品「簡単ファイル転送」に成長するまでの開発の軌跡",
-    "summary_ja": "レシート管理アプリを開発する際、スマホアプリとの連携を前提としていたが、開発の複雑さを懸念しスマホアプリ自体を断念。 「スマホはカメラとブラウザだけでいい」という発想の転換により、QRコードでPCへ画像を転送する仕組みが誕生した。 この転送機構が汎用性の高いツールであると気付き、独立したアプリ「簡単ファイル転送」として切り出した事例。",
-    "translations": {
-      "ja": {
-        "title": "スマホアプリ開発を断念して辿り着いた「QRコード転送」という解。レシート管理アプリの副産物が独立製品「簡単ファイル転送」に成長するまでの開発の軌跡",
-        "summary": "レシート管理アプリを開発する際、スマホアプリとの連携を前提としていたが、開発の複雑さを懸念しスマホアプリ自体を断念。 「スマホはカメラとブラウザだけでいい」という発想の転換により、QRコードでPCへ画像を転送する仕組みが誕生した。 この転送機構が汎用性の高いツールであると気付き、独立したアプリ「簡単ファイル転送」として切り出した事例。"
-      },
-      "en": {
-        "title": "Pivoting from native mobile to a QR code transfer workflow: How one developer solved OCR constraints by turning a utility into a standalone product",
-        "summary": "While building a receipt management app, the developer initially hit a wall with OCR accuracy disparities between desktop webcams and smartphone cameras. Deciding to scrap the native mobile app entirely, they pivoted to a \"smartphone as a camera\" workflow using simple QR code transfers to bridge the device gap. This transition eventually revealed that the transfer mechanism itself was a valuable, standalone utility, leading to the launch of \"Easy File Transfer.\" By identifying a specific friction point and abstracting the core utility into a separate product, the developer transformed a technical workaround into a marketable tool. For indie builders, this emphasizes that the \"side effect\" of solving a complex dev hurdle often holds more market potential than the original application itself."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-02T13:47:16.048Z"
   },
   {
     "id": "art-1796219222807-09gnt",
