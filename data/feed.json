@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796437985095-wr349",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/hopbase/articles/5ebbc0967df58a",
+    "published_at": "2026-12-04T18:01:19.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--C5sMi4QR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Kling%25204.0%25E3%2583%25BBSeedance%25202.5%25E3%2583%25BBMidjourney%2520v8.2%25E3%2582%2592Python%25E3%2581%25A7%25E9%259D%259E%25E5%2590%258C%25E6%259C%259F%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%2599%25E3%2582%258BAPI%25E8%25A8%25AD...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:HopBase%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3BPNDFIN21lYThGeTdfZUY4c29OUGpVcnNINzJkWXVBU19WeUE3UmxJamkzaFpRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Kling 4.0やMidjourney v8.2等の動画・画像生成AIを本番環境で扱うPython非同期API実装術とコスト試算の勘所",
+    "summary_ja": "動画生成AIや高精細な画像生成モデルをワークフローに組み込む際、テキスト系LLMのような同期的なクライアント実装では本番運用で破綻を招く。 Kling 4.0、Seedance 2.5、Midjourney v8.2といった最新モデルを活用するには、非同期API設計への切り替えが不可欠だ。 単なる並列処理の実装だけでなく、モデルごとに異なるトークン消費やクレジット料金体系を正確に見積もることで、開発環境と本番運用におけるコスト予実管理の精度を高められる。",
+    "translations": {
+      "ja": {
+        "title": "Kling 4.0やMidjourney v8.2等の動画・画像生成AIを本番環境で扱うPython非同期API実装術とコスト試算の勘所",
+        "summary": "動画生成AIや高精細な画像生成モデルをワークフローに組み込む際、テキスト系LLMのような同期的なクライアント実装では本番運用で破綻を招く。 Kling 4.0、Seedance 2.5、Midjourney v8.2といった最新モデルを活用するには、非同期API設計への切り替えが不可欠だ。 単なる並列処理の実装だけでなく、モデルごとに異なるトークン消費やクレジット料金体系を正確に見積もることで、開発環境と本番運用におけるコスト予実管理の精度を高められる。"
+      },
+      "en": {
+        "title": "Implementing Async Python APIs for Kling 4.0, Seedance 2.5, and Midjourney v8.2 Pipelines: Architecture and Cost Analysis",
+        "summary": "Integrating media generation models like Kling 4.0, Seedance 2.5, and Midjourney v8.2 into production pipelines requires moving beyond the synchronous client patterns commonly used with text-based LLMs. Attempting to manage high-latency media generation via standard synchronous Python calls inevitably causes pipeline bottlenecks and failures under load. Developers must instead adopt robust asynchronous API designs that handle polling or webhook-based task completion effectively. Furthermore, precise cost modeling is critical; because these modern generative models operate on unique credit-based billing structures rather than simple input-output tokens, failing to calculate per-request expenses accurately leads to runaway budgets. For builders, mastering the balance between async architectural robustness and detailed cost forecasting is the difference between a viable product and a doomed operational pilot."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金",
+      "動画"
+    ],
+    "created_at": "2026-12-05T02:33:05.095Z"
+  },
+  {
+    "id": "art-1796437973327-36gn1",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/KoheiYamashita1/items/36c0185b14a7527112b0",
+    "published_at": "2026-12-05T02:30:45.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjU5MTM1JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzMzMTA2MDU2P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1mMzdiMDBjZWQ1NDQ1OWRhZjc4YmE5MmJmMjQzMjc3NQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9b9cd5d303be0bf55fb3e8d9b8de9801?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJThBJUUzJTgxJTk4JUUzJTgxJTk1JUUzJTgyJTkzJUUzJTgxJTlGJUUzJTgxJUExJUUzJTgxJThDJUU2JTlDJTgwJUU2JTk2JUIwJUUzJTgxJUFFQUklRTclOTQlQTglRTglQUElOUUlRTMlODElQUIlRTMlODElQTQlRTMlODElODQlRTMlODElQTYlRTMlODElODQlRTMlODElOEYlRTMlODElOUYlRTMlODIlODElRTMlODElQUUlRTQlQkMlOUElRTglQTklQjElRTglQTElOTMmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0wOWIwOGY3ZmI3OTBhMjAxYjY2MzBiYjJkYjFmN2RlYQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBLb2hlaVlhbWFzaGl0YTEmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz00N2ViYzE3ODYwYjg1MmI1ZmVhN2NkODU5NzViZDEyNw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=37d54aab28b8d5b693776b0d5a7af072",
+    "title_ja": "エンジニアの現場で飛び交う最新AI用語への対処法：コンテキストやサブエージェント等の複雑な専門用語を理解し、円滑な技術交流を実現する会話術",
+    "summary_ja": "「コンテキスト」「サブエージェント」「レート制限」など、近年のエンジニア界隈ではAI技術の進化に伴い、横文字の専門用語が急増している。 本稿は、こうした新しい技術用語に戸惑うベテランエンジニアや管理職に向け、文脈を捉えて自然に会話へ溶け込むための適応策を提示する。 単なる用語の丸暗記ではなく、AI開発の現場で具体的にどの技術が何を指しているのか、概念的な繋がりを理解することで、若手エンジニアとも対等な議論を交わせるようになる。",
+    "translations": {
+      "ja": {
+        "title": "エンジニアの現場で飛び交う最新AI用語への対処法：コンテキストやサブエージェント等の複雑な専門用語を理解し、円滑な技術交流を実現する会話術",
+        "summary": "「コンテキスト」「サブエージェント」「レート制限」など、近年のエンジニア界隈ではAI技術の進化に伴い、横文字の専門用語が急増している。 本稿は、こうした新しい技術用語に戸惑うベテランエンジニアや管理職に向け、文脈を捉えて自然に会話へ溶け込むための適応策を提示する。 単なる用語の丸暗記ではなく、AI開発の現場で具体的にどの技術が何を指しているのか、概念的な繋がりを理解することで、若手エンジニアとも対等な議論を交わせるようになる。"
+      },
+      "en": {
+        "title": "How senior engineers can master the latest AI terminology to navigate complex technical discussions in modern software development workflows",
+        "summary": "Modern engineering conversations have become dense with complex AI terminology like 'context windows,' 'sub-agents,' and 'rate limits,' leaving some senior developers feeling left behind. This guide helps veteran engineers bridge the knowledge gap, offering a practical framework for interpreting current AI jargon without feeling overwhelmed. Rather than just memorizing buzzwords, the article teaches builders how to map these terms to specific system architectures and developer workflows. By understanding the conceptual foundation of these new AI patterns, you can effectively facilitate communication between teams, mentor junior talent, and maintain authority in technical debates. Ultimately, keeping pace with these terms ensures you remain a vital contributor to modern AI-integrated software delivery processes."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-05T02:32:53.327Z"
+  },
+  {
+    "id": "art-1796437966258-4zdgf",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/kind_gibbon6128/n/nb0fd32105c1f",
+    "published_at": "2026-12-05T02:31:13.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/344959038/rectangle_large_type_2_1b9522de84073e1aa06e85a11261efed.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "Wix×AIサイト開発記：スマホ版UI改善と舞台裏を見せる『CRAFT』ページ実装でユーザー体験を最適化する思考法",
+    "summary_ja": "WixとAIを活用したWebサイト「Mamiku’s Supple Bar」の開発過程において、モバイル版のメニュー表示における課題からUI改善を敢行。 さらに、制作工程や試行錯誤を透明化する「CRAFT」ページを新設し、ユーザーとの信頼関係を深めるためのコンテンツ戦略を実践した。 完成品だけでなく制作プロセス自体をコンテンツ化し、読み物として価値を高める手法は、個人開発者が自身のプロダクトにファンをつけるための有効なアプローチとなる。",
+    "translations": {
+      "ja": {
+        "title": "Wix×AIサイト開発記：スマホ版UI改善と舞台裏を見せる『CRAFT』ページ実装でユーザー体験を最適化する思考法",
+        "summary": "WixとAIを活用したWebサイト「Mamiku’s Supple Bar」の開発過程において、モバイル版のメニュー表示における課題からUI改善を敢行。 さらに、制作工程や試行錯誤を透明化する「CRAFT」ページを新設し、ユーザーとの信頼関係を深めるためのコンテンツ戦略を実践した。 完成品だけでなく制作プロセス自体をコンテンツ化し、読み物として価値を高める手法は、個人開発者が自身のプロダクトにファンをつけるための有効なアプローチとなる。"
+      },
+      "en": {
+        "title": "Wix and AI Web Development: Improving Mobile UI and Crafting 'CRAFT' Pages to Showcase Behind-the-Scenes Processes",
+        "summary": "During the development of the 'Mamiku’s Supple Bar' website using Wix and AI, a critical focus was placed on refining the mobile user interface to resolve navigation frustrations, specifically addressing issues with the hamburger menu. Beyond interface fixes, the creator launched a 'CRAFT' page that transparently documents the trial-and-error process behind the site's creation. By treating the development journey as content itself rather than just polishing the final product, the project successfully fosters deeper trust and engagement with visitors. For solo developers, this strategy of building in public effectively transforms technical maintenance into storytelling, ultimately converting functional documentation into compelling narrative assets that build a loyal audience for niche web projects."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-05T02:32:46.258Z"
+  },
+  {
+    "id": "art-1796437958422-nmi08",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/umunet/articles/91d15127ba679f",
+    "published_at": "2026-12-04T23:00:07.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--HOHlmcrr--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Firestore%2520%25E3%2581%25AE%25E8%25A4%2587%25E5%2590%2588%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B966%25E6%259C%25AC%25E3%2582%2592%25E3%2580%2581%25E6%2589%258B%25E3%2581%25A7%25E6%259B%25B8%25E3%2581%258B%25E3%2581%259A%25E3%2581%25AB%25E7%2594%259F%25E6%2588%2590%25E3%2581%2597%25E3%2581%25A6%2520CI%2520%25E3%2581%25A7%25E7%25AA%2581%25E3%2581%258D%25E5%2590%2588%25E3%2582%258F%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kentaro%2520Onishi%2520%257C%2520%25E5%25A4%25A7...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkxnWkUxMENIU0gweEVjZEJYMklMYm9KUWVsRDhJWUppRThJLUphRVl1NVUyby13PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Firestoreの複合インデックス66本を自動生成・CIで突き合わせる管理術：手動メンテの限界を突破する",
+    "summary_ja": "個人開発のメモアプリでFirestoreの複合インデックスが66本に達し、手動管理が困難になったため、スクリプトによる自動生成とCIでの検証フローを導入した。 クエリの組み合わせをコードベースで直接生成することで、設定漏れや人為的ミスを防ぐ仕組みを構築している。 自動化後の運用で発生した「テストは通過するが実際には機能しない」という罠への対策を含め、Firestoreを大規模利用する開発者が直面するインデックス管理のベストプラクティスを解説する。",
+    "translations": {
+      "ja": {
+        "title": "Firestoreの複合インデックス66本を自動生成・CIで突き合わせる管理術：手動メンテの限界を突破する",
+        "summary": "個人開発のメモアプリでFirestoreの複合インデックスが66本に達し、手動管理が困難になったため、スクリプトによる自動生成とCIでの検証フローを導入した。 クエリの組み合わせをコードベースで直接生成することで、設定漏れや人為的ミスを防ぐ仕組みを構築している。 自動化後の運用で発生した「テストは通過するが実際には機能しない」という罠への対策を含め、Firestoreを大規模利用する開発者が直面するインデックス管理のベストプラクティスを解説する。"
+      },
+      "en": {
+        "title": "Managing 66 Firestore composite indexes: Automating generation and CI validation to replace error-prone manual updates",
+        "summary": "As a personal memo app grew, managing 66 individual Firestore composite indexes manually became impossible, necessitating a move toward scripted generation and CI-based verification. By generating the index configuration directly from the query requirements in code, the author effectively prevents configuration drift and manual errors during deployment. The piece details the full pipeline architecture, including a critical failure mode where tests passed while production queries remained broken, providing a roadmap for debugging complex index validation. For builders struggling with Firestore's strict indexing limits and overhead, this approach demonstrates why treating index definitions as generated code—rather than static config—is essential for long-term scalability and system reliability in production-grade Firebase applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-05T02:32:38.422Z"
+  },
+  {
     "id": "art-1796437070391-ueb2i",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9239,32 +9344,6 @@
     "created_at": "2026-12-04T02:32:14.600Z"
   },
   {
-    "id": "art-1796351522483-omy71",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/good59548/items/8e68529fcca6e3b85f9a",
-    "published_at": "2026-12-04T02:29:10.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoNC5nb29nbGV1c2VyY29udGVudC5jb20lMkYtSDR2MEtncE9uUkElMkZBQUFBQUFBQUFBSSUyRkFBQUFBQUFBQVJZJTJGV3ZCZEJ5T1MzWXMlMkZwaG90by5qcGclM0ZzeiUzRDUwP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0xZDkzMWVjZDE4ODk4OThkZGIzMGZmMGMxZTg3ZDRhMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D29dbae4286eb7639e77f2b5ea1a9bb72?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUIlRTMlODElOEElRTMlODElOTElRTMlODIlOEIlRTMlODIlQTIlRTMlODMlQUIlRTMlODIlQjQlRTMlODMlQUElRTMlODIlQkElRTMlODMlQTAlRTMlODElQUUlRTUlOUYlQkElRTclQTQlOEUlRTMlODIlOTIlRTMlODIlQjMlRTMlODMlQkMlRTMlODMlODklRTMlODIlOTIlRTQlQkQlQkYlRTMlODElQTMlRTMlODElQTYlRTglQTclQTMlRTglQUElQUMmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz00M2I5NDdkZDE5Y2NjNmQ0NTIwMWQ3Y2JiN2ViNjc2ZA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBnb29kNTk1NDgmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01NWY1YmQ5ZDcxY2I0NTVlMmM0NjU3YzM1YTZjZDM0Yg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=093cd2e224f914893cf3210156d8c961",
-    "title_ja": "AIアルゴリズムの核心：予測・誤差算出・パラメータ調整の反復サイクルと「学習」のメカニズムをコードで徹底解説",
-    "summary_ja": "AIの機械学習や深層学習におけるアルゴリズムの基本は、「データから予測する」「誤差を計測する」「パラメータを微調整する」という3ステップの反復プロセスに集約される。 人間がルールを直接記述するのではなく、データと誤差情報をもとに最適な重み（重みパラメータ）を自動で収束させていく仕組みこそがAIの本質だ。 コードを通じて学習プロセスの裏側を理解することは、モデルの挙動を制御し、効率的なチューニングを行うためのエンジニアの必須教養となる。",
-    "translations": {
-      "ja": {
-        "title": "AIアルゴリズムの核心：予測・誤差算出・パラメータ調整の反復サイクルと「学習」のメカニズムをコードで徹底解説",
-        "summary": "AIの機械学習や深層学習におけるアルゴリズムの基本は、「データから予測する」「誤差を計測する」「パラメータを微調整する」という3ステップの反復プロセスに集約される。 人間がルールを直接記述するのではなく、データと誤差情報をもとに最適な重み（重みパラメータ）を自動で収束させていく仕組みこそがAIの本質だ。 コードを通じて学習プロセスの裏側を理解することは、モデルの挙動を制御し、効率的なチューニングを行うためのエンジニアの必須教養となる。"
-      },
-      "en": {
-        "title": "Decoding AI Fundamentals: How Code Implementation Reveals the Core Iterative Cycle of Prediction, Error Measurement, and Weight Optimization",
-        "summary": "At the core of machine learning and deep learning algorithms lies a foundational, three-step iterative cycle: making predictions, calculating the magnitude of errors, and adjusting internal parameters to minimize those inaccuracies. Instead of hard-coding explicit rules, AI systems thrive by allowing data and feedback loops to automatically converge on optimal weights. By deconstructing this learning mechanism through code, engineers can demystify the 'black box' and gain a clearer intuition for how models actually improve. Mastering this fundamental loop—moving from initial input to refined parameter weights—is not just academic theory; it is an essential skill for builders looking to debug model performance, optimize training stability, and exert genuine control over the output of intelligent systems."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-04T02:32:02.483Z"
-  },
-  {
     "id": "art-1796350653557-ju578",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -15077,32 +15156,6 @@
     "created_at": "2026-12-02T20:32:23.922Z"
   },
   {
-    "id": "art-1796242690318-679oy",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/everyinfra/articles/openai-agents-api-review-monitoring-agent",
-    "published_at": "2026-12-02T18:43:52.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--BDQGjWCb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:OpenAI%2520Agents%2520API%25E3%2581%25A7%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%2592%25E7%259B%25A3%25E8%25A6%2596%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A5%25E3%2581%25A4%25E3%2581%25AE%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2581%258B%25E3%2582%2589%25E4%25BD%258E%25E8%25A9%2595%25E4%25BE%25A1%25E3%2581%25AE%25E9%2580%25B1%25E6%25AC%25A1%25E3%2583%25AC%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2588%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:EveryInfra%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU1NjdhOWEzNmQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "OpenAI Agents API活用事例：TrustpilotやApp Storeなど5大サイトのレビューを自動監視し週次レポートを作成する技術",
-    "summary_ja": "OpenAIのAgents APIを活用し、TrustpilotやGoogle Playを含む5つの主要レビューサイトから低評価を自動収集・分析するパイプラインを構築。 NotionとClickUpを対象にした実証実験では、週次レポート作成にかかる呼び出しコストをわずか0.007ドル以下に抑えることに成功した。 単純な価格よりもAPIのカバレッジ管理が構築の鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "OpenAI Agents API活用事例：TrustpilotやApp Storeなど5大サイトのレビューを自動監視し週次レポートを作成する技術",
-        "summary": "OpenAIのAgents APIを活用し、TrustpilotやGoogle Playを含む5つの主要レビューサイトから低評価を自動収集・分析するパイプラインを構築。 NotionとClickUpを対象にした実証実験では、週次レポート作成にかかる呼び出しコストをわずか0.007ドル以下に抑えることに成功した。 単純な価格よりもAPIのカバレッジ管理が構築の鍵となる。"
-      },
-      "en": {
-        "title": "Automating weekly review analysis across 5 major platforms using OpenAI Agents API for actionable brand monitoring",
-        "summary": "This technical case study outlines a pipeline leveraging OpenAI's Agents API to automatically fetch and analyze negative feedback from five major platforms, including Trustpilot, G2, Capterra, the App Store, and Google Play. By targeting services like Notion and ClickUp, the implementation demonstrates that weekly monitoring can be achieved for less than 0.01 dollars in API data costs. The author highlights that the true challenge in automated review monitoring is maintaining comprehensive service coverage rather than managing low API expenses. For developers looking to build scalable intelligence layers for their SaaS products, this workflow offers a blueprint for turning scattered public data into actionable weekly reports without incurring significant overhead or operational complexity."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-02T20:18:10.318Z"
-  },
-  {
     "id": "art-1796242674837-e95qb",
     "source_id": "source-openai",
     "source_name": "OpenAI 公式",
@@ -17512,32 +17565,6 @@
       "開発"
     ],
     "created_at": "2026-12-02T06:17:17.192Z"
-  },
-  {
-    "id": "art-1796191403839-cqjxj",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/kirbykaito/articles/06d19bb00114ca",
-    "published_at": "2026-12-01T16:44:00.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--3ZR_3upP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25B8%258A%25E6%259D%2589%25E3%2582%25A8%25E3%2583%25AA%25E3%2582%25A2242%25E4%25BB%25B6%25E3%2582%2592%25E9%259B%2586%25E8%25A8%2588%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E6%2598%25BC%25E3%2581%25AF%25E4%25B8%25AD%25E5%25BF%2583%25E9%2583%25A8%25E4%25BE%25A1%25E6%25A0%25BC%25E3%2583%25BB%25E5%25A4%259C%25E3%2581%25AF%25E4%25BD%258F%25E5%25AE%2585%25E5%259C%25B0%25E4%25BE%25A1%25E6%25A0%25BC%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kirbykaito%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FkYzYzMmIzZmQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "仙台・上杉エリアの駐車場242件を徹底分析、官庁街と住宅地が混在するエリアの「昼は中心部・夜は住宅地」という価格特性を公開",
-    "summary_ja": "仙台の官庁街近くに位置する上杉エリアについて、半径800メートル圏内の駐車場242件（合計5,206台分）のデータを集計・分析した。 平日の昼間最大料金の中央値は1,300円と仙台駅周辺に次ぐ高水準だが、一方で住宅街としての側面も持つため、エリアごとの需給バランスが価格に色濃く反映されている。",
-    "translations": {
-      "ja": {
-        "title": "仙台・上杉エリアの駐車場242件を徹底分析、官庁街と住宅地が混在するエリアの「昼は中心部・夜は住宅地」という価格特性を公開",
-        "summary": "仙台の官庁街近くに位置する上杉エリアについて、半径800メートル圏内の駐車場242件（合計5,206台分）のデータを集計・分析した。 平日の昼間最大料金の中央値は1,300円と仙台駅周辺に次ぐ高水準だが、一方で住宅街としての側面も持つため、エリアごとの需給バランスが価格に色濃く反映されている。"
-      },
-      "en": {
-        "title": "Analyzing 242 parking lots in Sendai's Kamisugi district reveals pricing dynamics spanning business hub and residential sectors",
-        "summary": "A new data analysis of 242 parking lots in Sendai’s Kamisugi district—encompassing 5,206 total spaces within an 800-meter radius—highlights a unique pricing tension between its government-heavy business center and surrounding residential blocks. Data shows the median daytime maximum rate is 1,300 yen, placing it just behind Sendai Station and Ichibancho hubs, illustrating how the area’s mixed-use nature dictates specific pricing power. For indie developers building hyper-local databases, this study serves as a masterclass in adding value; instead of simply listing raw geolocation data, mapping pricing trends and sector-specific behaviors transforms a standard directory into actionable local intelligence that provides real utility for residents and commuters alike, proving that niche data needs context to truly resonate."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-02T06:03:23.839Z"
   },
   {
     "id": "art-1796191395768-ra9oa",
@@ -54328,33 +54355,5 @@
       "研究"
     ],
     "created_at": "2026-11-05T02:35:17.902Z"
-  },
-  {
-    "id": "art-1793845985003-0hiny",
-    "source_id": "source-bolt",
-    "source_name": "Bolt.new Blog",
-    "url": "https://bolt.new/blog/how-to-build-an-mvp-without-an-engineering-team",
-    "published_at": "2026-11-04T00:00:00.000Z",
-    "og_image_url": "https://bolt.new/public-page-assets/media/solutions/how-to-build-an-mvp-without-an-engineering-team/build_mvp.webp",
-    "title_ja": "Bolt.new活用術：エンジニアチーム不在でMVPを最速開発する「ノーコード以上・フルスタック未満」の構築戦略",
-    "summary_ja": "Bolt.newを活用すれば、エンジニア不在の環境でもブラウザ上のプロンプトだけでWebアプリのMVPを構築可能だ。 本稿では、UI設計からバックエンド接続、デプロイまでを一気通貫で自動化するワークフローを解説する。 開発リソースを抱えない個人や非エンジニアの起業家にとって、既存のSaaS APIを組み合わせるこの手法は、アイデアを数時間で製品化するための強力な武器となる。",
-    "translations": {
-      "ja": {
-        "title": "Bolt.new活用術：エンジニアチーム不在でMVPを最速開発する「ノーコード以上・フルスタック未満」の構築戦略",
-        "summary": "Bolt.newを活用すれば、エンジニア不在の環境でもブラウザ上のプロンプトだけでWebアプリのMVPを構築可能だ。 本稿では、UI設計からバックエンド接続、デプロイまでを一気通貫で自動化するワークフローを解説する。 開発リソースを抱えない個人や非エンジニアの起業家にとって、既存のSaaS APIを組み合わせるこの手法は、アイデアを数時間で製品化するための強力な武器となる。"
-      },
-      "en": {
-        "title": "Building an MVP without an engineering team: A strategic guide to using Bolt.new for rapid prototyping",
-        "summary": "Bolt.new provides a path for non-technical founders to ship a functional MVP directly from the browser without needing a dedicated engineering team. The guide demonstrates a streamlined workflow where AI-driven prompts handle everything from initial UI scaffolding to integrating backend APIs and managing deployment. For solo founders or non-technical entrepreneurs, leveraging Bolt.new effectively replaces the need for a full-time dev squad by automating the coding of complex stacks. By stitching together existing SaaS tools and focusing on logic rather than boilerplate, this approach allows creators to move from a raw idea to a testable, live product in a matter of hours, fundamentally changing how early-stage startups handle technical constraints and launch velocity."
-      }
-    },
-    "tool_tags": [
-      "Bolt"
-    ],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-11-05T02:33:05.004Z"
   }
 ]
