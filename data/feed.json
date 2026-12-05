@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796496489477-as4ya",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/everyinfra/articles/qwen-agent-mcp-ecommerce-review-analyst",
+    "published_at": "2026-12-05T09:36:40.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--7MhFuFMn--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Qwen%2520Agent%2520MCP%25E3%2581%25A7%25E3%2580%2581Taobao%25E3%2580%2581JD%25E3%2580%2581Xianyu%25E3%2581%25AE%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%2592%25E5%2588%2586%25E6%259E%2590%25E3%2581%2599%25E3%2582%258B%25E3%2582%25A2%25E3%2583%258A%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:EveryInfra%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU1NjdhOWEzNmQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Qwen AgentとMCPでECサイト検索結果を検証する「分析アナリスト」構築術：LLMのハルシネーションを防ぐデータ処理の要諦",
+    "summary_ja": "ECサイト（淘宝・京東・閑魚）の検索結果をLLMが鵜呑みにすると、意図しない商品情報や誤った価格を掴むリスクがある。 本稿では、Qwen AgentとMCPを活用し、LLMが取得したデータを自ら再検証する「ECレビュー分析アナリスト」の構築手法を解説する。 単なるAPI連携に留まらず、推論段階でデータの整合性をチェックするフローを組み込むことが、実用的なエージェント開発の鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "Qwen AgentとMCPでECサイト検索結果を検証する「分析アナリスト」構築術：LLMのハルシネーションを防ぐデータ処理の要諦",
+        "summary": "ECサイト（淘宝・京東・閑魚）の検索結果をLLMが鵜呑みにすると、意図しない商品情報や誤った価格を掴むリスクがある。 本稿では、Qwen AgentとMCPを活用し、LLMが取得したデータを自ら再検証する「ECレビュー分析アナリスト」の構築手法を解説する。 単なるAPI連携に留まらず、推論段階でデータの整合性をチェックするフローを組み込むことが、実用的なエージェント開発の鍵となる。"
+      },
+      "en": {
+        "title": "Building an E-commerce Review Analyst with Qwen Agent and MCP: Preventing LLM Data Hallucinations in Search Results",
+        "summary": "When LLMs blindly parse e-commerce search results from platforms like Taobao, JD, or Xianyu, they often accept irrelevant data—such as misidentifying investment books as toy listings—leading to flawed business insights. This article demonstrates how to engineer an 'E-commerce Review Analyst' using Qwen Agent and Model Context Protocol (MCP) that explicitly validates scraped data before performing analysis. Rather than relying on raw output, the architecture implements a rigorous verification flow that checks for data consistency during the reasoning loop. For developers building autonomous agents, the core takeaway is that trusting model output without built-in verification layers is a recipe for failure; you must force your agents to query, validate, and retry when data quality is suspect."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-05T18:48:09.477Z"
+  },
+  {
+    "id": "art-1796496481565-822rt",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/yoru_build/articles/4f7902b935a18d",
+    "published_at": "2026-12-05T13:05:28.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--IHh0GDCe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Python%25E3%2581%25A7%25E4%25BE%25A1%25E6%25A0%25BC%25E5%25B1%25A5%25E6%25AD%25B4%25E3%2582%2592CSV%25E3%2581%25AB%25E6%25BA%259C%25E3%2582%2581%25E3%2582%258B%253A%25E8%25BF%25BD%25E8%25A8%2598%25E3%2581%25AE%25E8%25A8%2598%25E9%258C%25B2%25E4%25BF%2582%25E3%2581%25A8%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%2586%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2581%25AE%25E7%25AE%25A1%25E7%2590%2586%25E4%25BF%2582%2528%25E8%2587%25AA%25E5%258B%2595%25E5%25A3%25B2%25E8%25B2%25B7%2529%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2588%25E3%2582%258B%25E3%2583%2593%25E3%2583%25AB%25E3%2583%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NiZTFmNTU5NmUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Python自動売買のデータ基盤：価格履歴をCSVへ追記保存し、肥大化を防ぐログローテーションの構築テクニック",
+    "summary_ja": "自動売買のバックテストや機械学習に不可欠な時系列データの蓄積手法を解説。 単なるファイルの上書きではなく、タイムスタンプ付きでCSVにデータを追記する仕組みを実装し、さらにログが肥大化した際に古いデータを別ファイルへ退避させるローテーション管理の設計までを網羅する。 継続的な価格監視が必要な個人開発では、ストレージ容量を最適化しつつ、過去データの整合性を維持するこの実装パターンが必須となる。",
+    "translations": {
+      "ja": {
+        "title": "Python自動売買のデータ基盤：価格履歴をCSVへ追記保存し、肥大化を防ぐログローテーションの構築テクニック",
+        "summary": "自動売買のバックテストや機械学習に不可欠な時系列データの蓄積手法を解説。 単なるファイルの上書きではなく、タイムスタンプ付きでCSVにデータを追記する仕組みを実装し、さらにログが肥大化した際に古いデータを別ファイルへ退避させるローテーション管理の設計までを網羅する。 継続的な価格監視が必要な個人開発では、ストレージ容量を最適化しつつ、過去データの整合性を維持するこの実装パターンが必須となる。"
+      },
+      "en": {
+        "title": "Building a Python-based price history tracker for automated trading with automated log rotation and CSV appending",
+        "summary": "To enable effective backtesting and machine learning for automated trading bots, developers must move beyond overwriting single-price files. This guide details how to build a robust data logging system that appends price points with timestamps into a CSV stream. Crucially, it demonstrates how to implement automated log rotation to archive older data, preventing local storage from inflating uncontrollably while keeping historical datasets accessible. For solo developers building trading infrastructure, this design pattern is essential for balancing system resource usage with data integrity. Mastering this archival flow allows for accurate strategy validation and ensures your analytical models always have access to a consistent, chronologically ordered pipeline of market behavior data."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-05T18:48:01.565Z"
+  },
+  {
+    "id": "art-1796496475125-tdias",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/google-deepmind/formal-papers",
+    "published_at": "2026-12-05T18:38:28.000Z",
+    "og_image_url": null,
+    "title_ja": "Google DeepMind、数学・CS論文をLean 4で検証する大規模ライブラリ「Formal Papers」を公開",
+    "summary_ja": "Google DeepMindは、複雑な数学定理や計算機科学の証明をLean 4形式で再構築したオープンソースライブラリ「Formal Papers」を公開した。 AIが生成した証明の正確性を自動検証可能な形式に変換することで、LLMによる推論ミスの特定や数学的証明の信頼性向上を目指している。 AIによるコード生成や推論能力が実用レベルに達する中、このような検証基盤は将来的な信頼できるAIシステム構築における必須コンポーネントとなるだろう。",
+    "translations": {
+      "ja": {
+        "title": "Google DeepMind、数学・CS論文をLean 4で検証する大規模ライブラリ「Formal Papers」を公開",
+        "summary": "Google DeepMindは、複雑な数学定理や計算機科学の証明をLean 4形式で再構築したオープンソースライブラリ「Formal Papers」を公開した。 AIが生成した証明の正確性を自動検証可能な形式に変換することで、LLMによる推論ミスの特定や数学的証明の信頼性向上を目指している。 AIによるコード生成や推論能力が実用レベルに達する中、このような検証基盤は将来的な信頼できるAIシステム構築における必須コンポーネントとなるだろう。"
+      },
+      "en": {
+        "title": "Google DeepMind releases Formal Papers, a repository of AI-verified math and CS proofs in Lean 4",
+        "summary": "Google DeepMind has open-sourced 'Formal Papers,' a comprehensive library of complex mathematical theorems and computer science proofs formalized in the Lean 4 language. By converting AI-generated reasoning into machine-checkable proofs, the project aims to identify logical flaws in LLM outputs and improve the overall reliability of mathematical verification. As AI agent capabilities continue to advance, the ability to mathematically verify model reasoning becomes increasingly critical for high-stakes applications. For developers building on top of LLMs, this work highlights the shift toward formal methods as a practical strategy for mitigating hallucinations and ensuring rigorous correctness in autonomous systems, moving beyond simple probabilistic validation towards verifiable, deterministic truth."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-05T18:47:55.125Z"
+  },
+  {
+    "id": "art-1796496468682-zfqwo",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/koechannel_jp/n/nfa59f7a7cfe2",
+    "published_at": "2026-12-05T18:46:15.000Z",
+    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/14f6414671a457a1c950297cfd5c64921b129e95.png",
+    "title_ja": "Node.jsとFFmpegで自作した音声共有サイト「声ちゃんねる」の技術スタック公開：40秒の録音配信からVPS運用まで",
+    "summary_ja": "「声ちゃんねる」は、Node.jsとPostgreSQL、FFmpegを活用して構築された音声共有プラットフォームだ。 最大40秒のショート音声はゲストでも即座に投稿・共有可能で、アカウント作成により長尺投稿にも対応する。 本記事では、ブラウザベースの録音実装や、音声データを効率的に配信するためのパイプライン、そしてVPSを用いた運用の全体像を解説する。 個人開発で音声を扱う際のシステム設計を知りたいエンジニアにとって、実戦的な構成例として役立つ。",
+    "translations": {
+      "ja": {
+        "title": "Node.jsとFFmpegで自作した音声共有サイト「声ちゃんねる」の技術スタック公開：40秒の録音配信からVPS運用まで",
+        "summary": "「声ちゃんねる」は、Node.jsとPostgreSQL、FFmpegを活用して構築された音声共有プラットフォームだ。 最大40秒のショート音声はゲストでも即座に投稿・共有可能で、アカウント作成により長尺投稿にも対応する。 本記事では、ブラウザベースの録音実装や、音声データを効率的に配信するためのパイプライン、そしてVPSを用いた運用の全体像を解説する。 個人開発で音声を扱う際のシステム設計を知りたいエンジニアにとって、実戦的な構成例として役立つ。"
+      },
+      "en": {
+        "title": "Building 'Koe-channel': A custom voice sharing platform using Node.js, PostgreSQL, and FFmpeg for seamless audio streaming",
+        "summary": "Koe-channel is a browser-based voice sharing platform built using a stack of Node.js, PostgreSQL, and FFmpeg. The service allows users to record and share audio clips up to 40 seconds long as guests, with longer uploads enabled through account authentication. This breakdown explores the technical implementation, covering how the browser handles native recording, how the backend processes and streams audio data via FFmpeg, and the architecture used for VPS deployment. For developers and indie builders looking to incorporate user-generated audio into their apps, this article offers a practical look at managing audio pipelines from capture to delivery without relying on heavy third-party media infrastructure. It is a solid blueprint for handling user-uploaded audio content efficiently."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-05T18:47:48.682Z"
+  },
+  {
     "id": "art-1796495556956-u151w",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -8859,32 +8963,6 @@
     "created_at": "2026-12-04T19:47:08.685Z"
   },
   {
-    "id": "art-1796413619375-zelsf",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/legal_minnow6581/n/n8ddac215c67c",
-    "published_at": "2026-12-04T19:44:06.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/344845082/rectangle_large_type_2_84eaf1d517c38b2f9f43a50ebcb57d19.jpg?fit=bounds&quality=85&width=1280",
-    "title_ja": "SNS投稿を忘れがちな個人開発者が実践、AI活用と自動化による「ひとり仕事」SNS運用を仕組み化する方法",
-    "summary_ja": "個人開発者がX（旧Twitter）での発信を開始する際、最大の壁となる「投稿忘れ」を防ぐための運用体制を構築した。 AIを活用してコンテンツ生成を効率化し、予約投稿ツールを組み合わせて投稿プロセスを自動化することで、人的リソースをかけずに「ひとり仕事の研究室」としての発信を継続する仕組みを紹介する。 属人性を排除しシステムで運用を回すことで、開発者自身の作業時間を圧迫せずにSNSの影響力を最大化する実践的なアプローチである。",
-    "translations": {
-      "ja": {
-        "title": "SNS投稿を忘れがちな個人開発者が実践、AI活用と自動化による「ひとり仕事」SNS運用を仕組み化する方法",
-        "summary": "個人開発者がX（旧Twitter）での発信を開始する際、最大の壁となる「投稿忘れ」を防ぐための運用体制を構築した。 AIを活用してコンテンツ生成を効率化し、予約投稿ツールを組み合わせて投稿プロセスを自動化することで、人的リソースをかけずに「ひとり仕事の研究室」としての発信を継続する仕組みを紹介する。 属人性を排除しシステムで運用を回すことで、開発者自身の作業時間を圧迫せずにSNSの影響力を最大化する実践的なアプローチである。"
-      },
-      "en": {
-        "title": "Solo Developer Solves Content Consistency by Automating X Account Operations Through AI Generation and Scheduled Posting Workflows",
-        "summary": "Solo developer 'Yuno' launched an X account for their 'Solo Work Lab' but immediately faced the challenge of maintaining consistent posting habits. To overcome this, they implemented a system that leverages AI for content creation, paired with automated scheduling tools to handle publication. This setup ensures that updates regarding AI experimentation, development insights, and product showcases continue without requiring constant manual intervention. By treating SNS management as a structural system rather than a daily chore, the developer effectively eliminates human error and scheduling friction. This workflow serves as a blueprint for builders seeking to amplify their projects and personal brand on social platforms without sacrificing their core focus on development and research time."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "マーケ・集客・ASO"
-    ],
-    "created_at": "2026-12-04T19:46:59.375Z"
-  },
-  {
     "id": "art-1796413609336-11gzj",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -8935,33 +9013,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-04T19:32:46.723Z"
-  },
-  {
-    "id": "art-1796412751583-rjspf",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.anthropic.com/research/honeytokens",
-    "published_at": "2026-12-04T19:24:53.000Z",
-    "og_image_url": "https://assets.claude.com/bbd42fcb9ac2bb3428c9f9a0d5c23085c81d32b5.jpg",
-    "title_ja": "Anthropicが提唱するAIエージェントのセキュリティ対策：ハニートークンを用いた攻撃検知と隔離の技術的アプローチ",
-    "summary_ja": "Anthropicは、AIエージェントが権限を逸脱したり、不正アクセスを行ったりした際に即座に検知する「ハニートークン」の活用手法を公開した。 機密情報に偽の認証情報を混ぜ込み、その使用をトリガーに悪意ある動作を特定・ブロックする仕組みだ。 AIの自律性が高まる中、厳格なアクセス制御に加え、境界防御としてハニートークンを導入することは、予期せぬエージェントの暴走を防ぐ実効性の高い多層防御策となる。",
-    "translations": {
-      "ja": {
-        "title": "Anthropicが提唱するAIエージェントのセキュリティ対策：ハニートークンを用いた攻撃検知と隔離の技術的アプローチ",
-        "summary": "Anthropicは、AIエージェントが権限を逸脱したり、不正アクセスを行ったりした際に即座に検知する「ハニートークン」の活用手法を公開した。 機密情報に偽の認証情報を混ぜ込み、その使用をトリガーに悪意ある動作を特定・ブロックする仕組みだ。 AIの自律性が高まる中、厳格なアクセス制御に加え、境界防御としてハニートークンを導入することは、予期せぬエージェントの暴走を防ぐ実効性の高い多層防御策となる。"
-      },
-      "en": {
-        "title": "Anthropic details how honeytokens can detect and contain malicious or misbehaving AI agents effectively in production environments",
-        "summary": "Anthropic has released a technical framework for using honeytokens as a defensive layer to monitor and contain AI agents that stray from their intended permissions or act maliciously. By embedding fake credentials or sensitive data traps within the agent’s operating environment, developers can trigger alerts the moment an agent attempts unauthorized access, allowing for immediate isolation or termination of the session. As AI autonomy increases, traditional access controls are no longer sufficient on their own. Integrating honeytokens provides a critical early-warning system that adds an essential layer of visibility, helping builders proactively identify compromised agent behaviors before they escalate into significant data breaches or unauthorized system operations across distributed infrastructure."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-04T19:32:31.583Z"
   },
   {
     "id": "art-1796412737803-1m6q2",
@@ -14426,33 +14477,6 @@
     "created_at": "2026-12-03T13:17:23.613Z"
   },
   {
-    "id": "art-1796302953476-zf5q6",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/deloitte_jp_eng/articles/f55eb02fe8423c",
-    "published_at": "2026-12-03T07:59:15.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--pdBANYMd--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%25A9%25E3%2581%2586%25E5%25AE%259F%25E7%258F%25BE%25E3%2581%2599%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%2520%25E2%2580%2595%2520AI%2520%25E3%2581%25B8%25E3%2581%25AE%25E4%25BB%25BB%25E3%2581%259B%25E6%2596%25B9%25E3%2581%25A8%25E3%2580%2581%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AE%25E6%2596%25B0%25E3%2581%2597%25E3%2581%2584%25E5%25BD%25B9%25E5%2589%25B2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E6%25AD%25A6%25E7%2594%25B0%25E4%25BA%25AE%25E5%25AD%2590%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY1NTMwMzBmNzYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%2587%25E3%2583%25AD%25E3%2582%25A4%25E3%2583%2588%25E3%2583%2588%25E3%2583%25BC%25E3%2583%259E%25E3%2583%2584%25E3%2582%25B0%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2597%25E3%2580%2580%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSTJBMS1TNFJ4RkdiME82NFdBWDUwUlRHa0plNGFXbk5PVEJzU245bHpXN0JZNFJBPXMyNTAtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Agentic BPR連載第3回：AIへの業務委任レベルとMCPを用いた実装設計、エンジニアの役割変容",
-    "summary_ja": "本記事は、業務プロセスをAIエージェントに実装するための「Agentic BPR」連載の第3回目。 単なる業務の切り出しから一歩進み、AIへの任せ方（レベル）を定義し、MCPやSkillsを駆使した具体的な実装方法を解説する。 例えば、経費精算業務においてAIが「案出し」に留まるか、「システムへの直接登録」まで完遂するかによって、開発アーキテクチャは根本から変わる。",
-    "translations": {
-      "ja": {
-        "title": "Agentic BPR連載第3回：AIへの業務委任レベルとMCPを用いた実装設計、エンジニアの役割変容",
-        "summary": "本記事は、業務プロセスをAIエージェントに実装するための「Agentic BPR」連載の第3回目。 単なる業務の切り出しから一歩進み、AIへの任せ方（レベル）を定義し、MCPやSkillsを駆使した具体的な実装方法を解説する。 例えば、経費精算業務においてAIが「案出し」に留まるか、「システムへの直接登録」まで完遂するかによって、開発アーキテクチャは根本から変わる。"
-      },
-      "en": {
-        "title": "Agentic BPR Part 3: Architecting AI delegation levels and leveraging MCP for system-wide automation",
-        "summary": "This third installment of the Agentic BPR series moves from theoretical design to technical execution, detailing how to implement business processes within AI agent workflows. The article defines specific delegation levels—ranging from simple AI-assisted suggestions to full-scale autonomous actions like direct financial system entry—and demonstrates how to bridge these workflows using Skills and the Model Context Protocol (MCP). The central argument is that the engineer's role is shifting fundamentally; rather than just writing code, developers must now act as workflow architects who define the interface between LLM capabilities and legacy systems. Building effective agents requires a deep understanding of these implementation layers to ensure that AI does not just assist but genuinely executes reliable business outcomes."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "アップデート"
-    ],
-    "created_at": "2026-12-03T13:02:33.476Z"
-  },
-  {
     "id": "art-1796296704432-z8ntg",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -14926,33 +14950,6 @@
       "開発"
     ],
     "created_at": "2026-12-03T08:16:50.512Z"
-  },
-  {
-    "id": "art-1796285021443-xlxr6",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/stagea_tech/articles/20261203-pj8-devlog",
-    "published_at": "2026-12-02T23:40:56.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--8NrM-K3Y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E6%2597%25A5%25E6%259C%25AC%25E6%25A0%25AA%25E5%2588%2586%25E6%259E%2590%25E3%2583%2597%25E3%2583%25A9%25E3%2583%2583%25E3%2583%2588%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E3%2580%2591%25E5%25A4%259C%25E9%2596%2593%25E3%2581%25AE%25E5%25AE%259A%25E6%2599%2582%25E5%2587%25A6%25E7%2590%2586%25E3%2581%25A0%25E3%2581%2591%25E3%2580%2581%25E4%25BC%259A%25E7%25A4%25BE%25E4%25B8%2580%25E8%25A6%25A7%25E3%2581%25AE%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%2592%25E4%25BF%259D%25E5%25AD%2598%25E3%2581%25A7%25E3%2581%258D%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%25282026-12-03%2529%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:StageA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "日本株分析PFの夜間バッチで発生した「キャッシュ保存漏れ」の特定と修正——開発環境と本番環境のEDINETデータ処理の差異が原因",
-    "summary_ja": "日本株の財務指標を公開する分析サービスにおいて、EDINETの提出者一覧を用いた会社紐付け処理が、手動実行時には成功するものの夜間定時バッチでは失敗するという事象が発生した。 調査の結果、原因は夜間処理におけるキャッシュ保存機能の未実装と、環境差異によるデータ取得ロジックの不整合であった。",
-    "translations": {
-      "ja": {
-        "title": "日本株分析PFの夜間バッチで発生した「キャッシュ保存漏れ」の特定と修正——開発環境と本番環境のEDINETデータ処理の差異が原因",
-        "summary": "日本株の財務指標を公開する分析サービスにおいて、EDINETの提出者一覧を用いた会社紐付け処理が、手動実行時には成功するものの夜間定時バッチでは失敗するという事象が発生した。 調査の結果、原因は夜間処理におけるキャッシュ保存機能の未実装と、環境差異によるデータ取得ロジックの不整合であった。"
-      },
-      "en": {
-        "title": "Debugging a nighttime batch failure in a Japanese stock analysis platform: Why cached company data missed the production pipeline",
-        "summary": "A developer building a Japanese stock analysis platform discovered a critical failure where company mapping data, derived from EDINET, successfully cached during manual testing but silently failed during scheduled nighttime batch processes. The root cause traced back to missing persistence logic in the automated script and subtle differences between the manual execution environment and the production pipeline. This incident highlights a common trap for solo builders: assuming that if a script runs perfectly during manual debugging, it will function identically in an automated environment. For developers maintaining data-heavy services, this underscores the necessity of strictly isolating initialization logic and verifying cache persistence within automated tasks, rather than relying on successful manual runs to confirm system stability in production."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-03T08:03:41.443Z"
   },
   {
     "id": "art-1796284958717-xhgl3",
