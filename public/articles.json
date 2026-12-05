@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1796495556956-u151w",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://medium.com/the-pipeline-ai-ml-and-cloud/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft-0c9800f76706",
+    "published_at": "2026-12-05T18:20:25.000Z",
+    "og_image_url": null,
+    "title_ja": "CPUのみのKubernetesでLLMを高速化：15倍の初回トークン時間短縮を実現した「プレフィックス親和性ルーティング」の仕組み",
+    "summary_ja": "GPUなしのCPUのみのKubernetes環境でLlama.cppを活用し、初回トークン時間（TTFT）を15倍に短縮する技術が解説された。 鍵となったのは「プレフィックス親和性ルーティング」の導入で、入力プロンプトの共通部分をキャッシュし、リクエストを適切なワーカーへ効率的に割り振ることで計算負荷を最適化した。 GPUリソースに頼らず大規模言語モデルを推論する際、キャッシュの局所性を高める設計がスループット向上とレイテンシ低減に不可欠であることを示している。",
+    "translations": {
+      "ja": {
+        "title": "CPUのみのKubernetesでLLMを高速化：15倍の初回トークン時間短縮を実現した「プレフィックス親和性ルーティング」の仕組み",
+        "summary": "GPUなしのCPUのみのKubernetes環境でLlama.cppを活用し、初回トークン時間（TTFT）を15倍に短縮する技術が解説された。 鍵となったのは「プレフィックス親和性ルーティング」の導入で、入力プロンプトの共通部分をキャッシュし、リクエストを適切なワーカーへ効率的に割り振ることで計算負荷を最適化した。 GPUリソースに頼らず大規模言語モデルを推論する際、キャッシュの局所性を高める設計がスループット向上とレイテンシ低減に不可欠であることを示している。"
+      },
+      "en": {
+        "title": "Optimizing LLM inference on CPU-only Kubernetes: How prefix-affinity routing slashed time-to-first-token by 15×",
+        "summary": "The article details a clever architectural optimization for serving LLMs on CPU-only Kubernetes clusters using Llama.cpp, specifically demonstrating how to cut time-to-first-token (TTFT) by a staggering 15×. By implementing a mechanism called 'prefix-affinity routing,' the system effectively caches common prompt prefixes and routes incoming requests to the specific worker nodes holding the relevant key-value cache states. This strategy minimizes redundant re-computation of prompt tokens, dramatically boosting inference performance on standard commodity hardware. For engineers building cost-effective AI backends, this serves as a critical reminder that maximizing cache locality and request routing intelligence can often bypass the need for expensive GPU clusters, unlocking massive gains in throughput and responsiveness even on restricted CPU resources."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-05T18:32:36.956Z"
+  },
+  {
+    "id": "art-1796495550314-3gi40",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/mrmrmr/items/7770546ec3f99aa0e125",
+    "published_at": "2026-12-05T18:21:51.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MzI3NDE5JTJGMTJmOWI5NDdmYWQxMDJmMzI1ZTdhM2MxY2I1YTNmOTc2OWRjYjY4ZCUyRmxhcmdlLnBuZyUzRjE3NzM1Nzk2NTY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTg4ZjQ2OWIxYjE5MmE2NWQ5MWIxOTc1NDc4ZDcwYjhj%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De95bedc85e3356abe6a208a41038b450?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwJUU1JUIwJThGJUU1JUFEJUE2NSVFNSVCOSVCNCVFNyU5NCU5RiVFMyU4MSVBNyVFMyU4MiU4MiVFMyU4MiU4RiVFMyU4MSU4QiVFMyU4MiU4QiVFMyU4MCU5MUVVJTIwQUklRTglQTYlOEYlRTUlODglQjYlRTYlQjMlOTUlRTMlODElQTMlRTMlODElQTYlRTMlODElQUElRTMlODElQUIlRUYlQkMlOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0xNTRiY2E4MjBmODA4NWUyOGNlZmFiMGE3MWJiMTYzNw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtcm1ybXImdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05NWIwMjVjOTJjZjhmZjExZjU4NzhmZDc0M2JhOTQ4ZA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9285a2a40e42b66e2ca66393b324fde1",
+    "title_ja": "EU AI規制法が2024年に全面施行：開発者が押さえるべき「高リスクAI」の要件と罰則ルールを徹底解説",
+    "summary_ja": "2024年に成立したEU AI規制法は、世界初の包括的なAI法規制として注目されている。 AIのリスクを「禁止」「高リスク」「低リスク」の4段階に分類し、特に高リスクAIには透明性や人的監督、データガバナンスなど厳格な要件を課す。 世界で事業を展開する開発者や企業にとって、これらの要件を満たさない場合の巨額な制裁金リスクは避けられない。 法規制の全体像を理解し、開発の初期段階からコンプライアンス設計を組み込むことが不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "EU AI規制法が2024年に全面施行：開発者が押さえるべき「高リスクAI」の要件と罰則ルールを徹底解説",
+        "summary": "2024年に成立したEU AI規制法は、世界初の包括的なAI法規制として注目されている。 AIのリスクを「禁止」「高リスク」「低リスク」の4段階に分類し、特に高リスクAIには透明性や人的監督、データガバナンスなど厳格な要件を課す。 世界で事業を展開する開発者や企業にとって、これらの要件を満たさない場合の巨額な制裁金リスクは避けられない。 法規制の全体像を理解し、開発の初期段階からコンプライアンス設計を組み込むことが不可欠だ。"
+      },
+      "en": {
+        "title": "EU AI Act Explained: Key Compliance Requirements for High-Risk Models and Financial Penalties Every Developer Must Know",
+        "summary": "The EU AI Act, enacted in 2024, represents the world's first comprehensive legal framework for governing artificial intelligence. It categorizes AI systems into four tiers of risk—ranging from prohibited to minimal—with particularly stringent compliance burdens placed on high-risk AI, including requirements for transparency, human oversight, and rigorous data governance. For global developers and organizations, ignoring these rules carries severe financial penalties that can threaten business viability. The takeaway for builders is clear: regulatory compliance can no longer be an afterthought. Integrating governance frameworks into the product architecture from the earliest design stages is now a core requirement for any team deploying AI-powered services within the European market to avoid costly legal friction later."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス",
+      "研究"
+    ],
+    "created_at": "2026-12-05T18:32:30.314Z"
+  },
+  {
+    "id": "art-1796495543640-69x3h",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/hiromin_ai/n/n6a163714bec4",
+    "published_at": "2026-12-05T18:24:35.000Z",
+    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/6cacab8201c7d94b663938eaaf60b8ba9b6e72f2.png",
+    "title_ja": "AI競馬予想ソフト開発の知見：市場の「賢さ」は直前5分で急上昇、期待値モデルの構築で考慮すべきデータ特性",
+    "summary_ja": "個人開発の競馬予想AI「Horse AI」の開発ログから、オッズ市場の挙動を分析。 過去約1,600レースの時系列データを検証した結果、発走30分前と直前の確率精度差の約8割が、締め切り前の5分間（発走6分前〜1分前）に収束していることが判明した。 市場は締め切り直前に急激に最適化されるため、期待値ベースのモデル構築において発走直前のオッズを単純に学習へ組み込むことは、バックテストと本番環境の乖離を招くリスクがある。",
+    "translations": {
+      "ja": {
+        "title": "AI競馬予想ソフト開発の知見：市場の「賢さ」は直前5分で急上昇、期待値モデルの構築で考慮すべきデータ特性",
+        "summary": "個人開発の競馬予想AI「Horse AI」の開発ログから、オッズ市場の挙動を分析。 過去約1,600レースの時系列データを検証した結果、発走30分前と直前の確率精度差の約8割が、締め切り前の5分間（発走6分前〜1分前）に収束していることが判明した。 市場は締め切り直前に急激に最適化されるため、期待値ベースのモデル構築において発走直前のオッズを単純に学習へ組み込むことは、バックテストと本番環境の乖離を招くリスクがある。"
+      },
+      "en": {
+        "title": "AI Horse Racing Predictions: Market Odds 'Smartness' Spikes in Final 5 Minutes, Impacting Value-Based Model Calibration",
+        "summary": "Analyzing the internals of a custom-built AI horse racing software, the developer discovered that market odds become significantly more accurate in the final minutes before a race. By backtesting 1,600 races, the data reveals that nearly 80% of the prediction accuracy gap between the 30-minute mark and post-time closes during the critical five-minute window leading up to the start. Because market odds undergo rapid optimization in these final moments, builders training value-based models must be wary of using real-time odds that aren't replicable in actual betting scenarios. Relying on pre-race data without accounting for this hyper-volatile five-minute window creates a dangerous disconnect between backtest performance and real-world returns. For AI developers, calibrating models for this late-stage market intelligence is essential for maximizing ROI."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-05T18:32:23.640Z"
+  },
+  {
+    "id": "art-1796495534531-2wrk0",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/calistree-com",
+    "published_at": "2026-12-04T09:00:59+00:00",
+    "og_image_url": null,
+    "title_ja": "自重トレ特化型SNS「Calistree」創業者が語る、ニッチな熱狂コミュニティをゼロから立ち上げてユーザーを獲得するまでのグロース戦略と継続の秘訣",
+    "summary_ja": "自重トレーニング愛好家向けの専門SNS「Calistree」は、トレーニングの記録共有やランキング機能を通じ、世界中のファンを繋ぐニッチなプラットフォームとして成長した。 創業者は機能過多を避け、熱量の高いユーザーが本当に必要とするツールに絞り込むことで、定着率を高めることに成功している。 開発者は、広範なユーザーではなく特定の熱狂的グループに向けた設計が、初期の獲得コストを抑えつつ持続可能なコミュニティを作る最短ルートであると語る。",
+    "translations": {
+      "ja": {
+        "title": "自重トレ特化型SNS「Calistree」創業者が語る、ニッチな熱狂コミュニティをゼロから立ち上げてユーザーを獲得するまでのグロース戦略と継続の秘訣",
+        "summary": "自重トレーニング愛好家向けの専門SNS「Calistree」は、トレーニングの記録共有やランキング機能を通じ、世界中のファンを繋ぐニッチなプラットフォームとして成長した。 創業者は機能過多を避け、熱量の高いユーザーが本当に必要とするツールに絞り込むことで、定着率を高めることに成功している。 開発者は、広範なユーザーではなく特定の熱狂的グループに向けた設計が、初期の獲得コストを抑えつつ持続可能なコミュニティを作る最短ルートであると語る。"
+      },
+      "en": {
+        "title": "How the founder of Calistree scaled a niche fitness social network by focusing on community engagement and user-specific training tools",
+        "summary": "Calistree, a social platform specifically designed for calisthenics athletes, successfully scaled by focusing on the unique needs of niche fitness communities rather than chasing broad appeal. By prioritizing features that allow athletes to track progress and compare routines with peers globally, the founder cultivated a highly engaged user base from scratch. The journey highlights a critical lesson for solo builders: obsessing over the core utility for a small, passionate group significantly improves retention metrics and creates a more defensible product than broad-market alternatives. Instead of building features for everyone, the team found that solving one specific problem perfectly for a loyal audience is the most sustainable way to bootstrap a platform in a crowded social space."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-05T18:32:14.531Z"
+  },
+  {
     "id": "art-1796494753439-pzk3r",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -8831,32 +8937,6 @@
     "created_at": "2026-12-04T19:32:46.723Z"
   },
   {
-    "id": "art-1796412759031-db7ps",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/devEric_ai/items/cc1db49c6301522ec009",
-    "published_at": "2026-12-04T16:29:05.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM5NTA0JTJGYWFmMjJhYjJlNWYzMzlmMGZhMjNkOTQ2NWQzMjU3YWQ4MmEwNGU2OSUyRnhfbGFyZ2UucG5nJTNGMTc5NjAwMjg0Mz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NjgyNTM2OTZiNDAxZWRkNjY4OTUwNjQ1MTMwYjhmNGI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0fee121665cfd4484ec70f246802a31b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSUyMCVFMyU4MiVCQiVFMyU4MyU4MyVFMyU4MiVCNyVFMyU4MyVBNyVFMyU4MyVCMyUyMCVFNSU4NiU4RCVFOSU5NiU4QiVFMyU4MSVBRSVFMyU4MiU4NCVFMyU4MiU4QSVFNiU5NiVCOSVFRiVCQyU5QSVFNSU4NSVBQyVFNSVCQyU4RiVFMyU4MSVBRSVFNyVCNiU5QSVFMyU4MSU5MSVFNiU5NiVCOSVFMyU4MSVBOCVFMyU4MCU4MSVFMyU4MiVCOSVFMyU4MyU5RSVFMyU4MyU5QiVFMyU4MSU4QiVFMyU4MiU4OSVFMyU4MiU4MiVFNSU5MCU4QyVFMyU4MSU5OCVFNCVCQyU5QSVFOCVBOSVCMSVFMyU4MiU5MiVFNyVCNiU5QSVFMyU4MSU5MSVFMyU4MiU4QiVFMyU4MiVCQiVFMyU4MyVBQiVFMyU4MyU5NSVFMyU4MyU5QiVFMyU4MiVCOSVFMyU4MyU4OCVFNSU5RSU4QiUyMCVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTgzNmI0NGNiYmEzOTI2MTBhNjdkZjU4MTFhYTVlMDgz&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBkZXZFcmljX2FpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MjcyZjZkOWMxMWJjMzU0YmNlOGFkYmM3NzAwOTFkMmY&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=46ae9f63f634438dca32651d190620a2",
-    "title_ja": "Claude Codeのセッション再開テクニック：CLIコマンドとセルフホスト環境での継続的な会話運用術",
-    "summary_ja": "Claude Codeで作業を中断した後、前回の文脈を保持したまま再開するには「claude --resume」コマンドを適切に使う必要がある。 本稿では、基本的なCLI操作に加え、端末や環境を変えても会話セッションを継続させるための具体的な運用ワークフローを解説。 AIコーディングエージェントを開発ワークフローに組み込む際、セッション管理の仕様を正しく理解し、作業のコンテキストを分断させない工夫が重要となる。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeのセッション再開テクニック：CLIコマンドとセルフホスト環境での継続的な会話運用術",
-        "summary": "Claude Codeで作業を中断した後、前回の文脈を保持したまま再開するには「claude --resume」コマンドを適切に使う必要がある。 本稿では、基本的なCLI操作に加え、端末や環境を変えても会話セッションを継続させるための具体的な運用ワークフローを解説。 AIコーディングエージェントを開発ワークフローに組み込む際、セッション管理の仕様を正しく理解し、作業のコンテキストを分断させない工夫が重要となる。"
-      },
-      "en": {
-        "title": "Mastering Claude Code Session Resumption: Command-Line Workflows and Strategies for Keeping Context Across Different Environments",
-        "summary": "Resuming a Claude Code session requires understanding how the CLI manages state, specifically using the 'claude --resume' command to re-establish your previous development context. This guide covers essential command execution patterns and practical strategies for maintaining continuity when switching between terminals or self-hosted environments. Effectively managing these AI coding agent sessions is critical; losing context forces unnecessary re-prompting and breaks the developer's momentum. For builders integrating AI agents into long-term projects, mastering how to safely persist and reconnect to active sessions ensures that your coding assistant stays productive across multi-session tasks. Proper session management effectively turns a transient chat into a persistent, project-aware coding partner that understands your codebase over time."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-04T19:32:39.031Z"
-  },
-  {
     "id": "art-1796412751583-rjspf",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -8964,32 +9044,6 @@
     "created_at": "2026-12-04T19:17:22.443Z"
   },
   {
-    "id": "art-1796411820827-hqrpd",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://endwork.ai/why",
-    "published_at": "2026-12-04T19:12:31.000Z",
-    "og_image_url": null,
-    "title_ja": "AIによる雇用代替への不安を可視化する新プラットフォーム登場、対話形式で深刻な社会課題を浮き彫りに",
-    "summary_ja": "開発者が公開した「AI Displacement」は、AIによる労働環境の変化という複雑な社会問題を、家族間のカジュアルな会話を通じて可視化する試みです。 従来の解説記事や動画形式では伝わりきらなかったAIへの感情的な違和感や雇用代替の恐怖を、人間味のある対話で表現しています。 技術の進歩を語るだけでなく、それによって失われる感情的な側面や生活の質に焦点を当てることで、テクノロジーが社会に与える本質的な影響を再考させるプロジェクトです。",
-    "translations": {
-      "ja": {
-        "title": "AIによる雇用代替への不安を可視化する新プラットフォーム登場、対話形式で深刻な社会課題を浮き彫りに",
-        "summary": "開発者が公開した「AI Displacement」は、AIによる労働環境の変化という複雑な社会問題を、家族間のカジュアルな会話を通じて可視化する試みです。 従来の解説記事や動画形式では伝わりきらなかったAIへの感情的な違和感や雇用代替の恐怖を、人間味のある対話で表現しています。 技術の進歩を語るだけでなく、それによって失われる感情的な側面や生活の質に焦点を当てることで、テクノロジーが社会に与える本質的な影響を再考させるプロジェクトです。"
-      },
-      "en": {
-        "title": "New platform 'AI Displacement' humanizes the social anxiety of automation through casual family dialogue",
-        "summary": "The creator of 'AI Displacement' is attempting to move beyond dry technical documentation and dense YouTube tutorials by using candid, family-style conversations to explore the visceral impact of AI-driven labor disruption. By framing the loss of employment and role shifts as an intimate emotional narrative rather than just data points, the project successfully makes abstract technological displacement feel tangible and immediate. This initiative argues that standard explainers often fail to capture the real psychological friction caused by AI integration. For builders and developers, the core takeaway is that grounding high-level technical shifts in human-centric storytelling is an essential strategy for communicating the real-world consequences of the tools we design."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-04T19:17:00.827Z"
-  },
-  {
     "id": "art-1796410923623-sr3m4",
     "source_id": "source-simonwillison",
     "source_name": "Simon Willison's Weblog",
@@ -9068,32 +9122,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-04T18:47:25.928Z"
-  },
-  {
-    "id": "art-1796410023397-sa5pl",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/honest_bobcat779/n/n9f0538c8700f",
-    "published_at": "2026-12-04T18:37:44.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/344838038/rectangle_large_type_2_fb86a3229d4a1aa3d1ba55beca2636a4.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "個人開発ゲーム『MINE SWEAPER DANGEON』の制作進捗――マインスイーパーにキャラと敗北の物語を組み合わせてSteamストア公開へ",
-    "summary_ja": "誰でも知る古典的ゲーム「マインスイーパー」の基本ルールに、独自のキャラクターや敗北時のストーリー演出を融合させた個人開発ゲーム『MINE SWEAPER DANGEON』がSteamストア公開に向けて開発中だ。 既存の定番ゲームに新たなフレーバーを追加することで、シンプルながらも独自の体験を提供する試みである。 個人開発において既存の認知度が高いジャンルを独自解釈し、リプレイ性を高める手法は、ニッチなファン層を掴む有効な戦略になりうる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発ゲーム『MINE SWEAPER DANGEON』の制作進捗――マインスイーパーにキャラと敗北の物語を組み合わせてSteamストア公開へ",
-        "summary": "誰でも知る古典的ゲーム「マインスイーパー」の基本ルールに、独自のキャラクターや敗北時のストーリー演出を融合させた個人開発ゲーム『MINE SWEAPER DANGEON』がSteamストア公開に向けて開発中だ。 既存の定番ゲームに新たなフレーバーを追加することで、シンプルながらも独自の体験を提供する試みである。 個人開発において既存の認知度が高いジャンルを独自解釈し、リプレイ性を高める手法は、ニッチなファン層を掴む有効な戦略になりうる。"
-      },
-      "en": {
-        "title": "Indie Developer Builds MINE SWEAPER DANGEON, Adding Narrative and Character Layers to the Classic Minesweeper Formula for Steam Release",
-        "summary": "An indie developer is preparing for a Steam store launch with \"MINE SWEAPER DANGEON,\" a creative reinterpretation that injects character-driven elements and narrative stakes—specifically a \"defeat story\"—into the rigid mechanics of the classic Minesweeper puzzle game. By layering personality onto a universally recognized, simple logic puzzle, the project attempts to differentiate itself within the crowded indie market. For solo developers, this strategy highlights the power of taking well-understood, high-retention mechanics and applying a thematic twist to foster deeper player engagement. It is a compelling example of how low-complexity codebases can be transformed into narrative-rich experiences through smart design choices, turning simple logic loops into unique intellectual property that stands out on digital storefronts."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-04T18:47:03.397Z"
   },
   {
     "id": "art-1796409163524-x1gnk",
@@ -15031,32 +15059,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-03T07:32:01.591Z"
-  },
-  {
-    "id": "art-1796282305228-gbq8u",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/itaraiguma/articles/theme-deploy-bak-left-in-public",
-    "published_at": "2026-12-03T00:01:00.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ixwRkpli--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258F%258D%25E6%2598%25A0%25E6%25BC%258F%25E3%2582%258C%25E3%2582%2592%25E9%2598%25B2%25E3%2581%2590%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E8%2587%25AA%25E5%258B%2595%25E5%258C%2596%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E5%2585%25AC%25E9%2596%258B%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25AC%25E3%2582%25AF%25E3%2583%2588%25E3%2583%25AA%25E3%2581%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2581%258C%25E6%25BA%259C%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:IT%25E3%2582%25A2%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25B0%25E3%2583%259E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFlZmMxMmY2MTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "WordPress運用のデプロイ自動化で陥った落とし穴：公開ディレクトリにバックアップが溢れ出すセキュリティ事故",
-    "summary_ja": "WordPressの子テーマ更新を自動化した際、従来の手動作業プロセスをそのままスクリプト化したことで、重大なミスが発生した。 上書き時に公開ディレクトリ内にバックアップファイルを生成する処理が自動化により頻発し、気づかぬうちに公開ディレクトリが不要なバックアップで埋め尽くされていたのだ。 デプロイの自動化は単に作業をスクリプトへ置き換えるのではなく、生成される不要ファイルのクリーンアップや配置場所の最適化といった「環境の整理」が不可欠である。",
-    "translations": {
-      "ja": {
-        "title": "WordPress運用のデプロイ自動化で陥った落とし穴：公開ディレクトリにバックアップが溢れ出すセキュリティ事故",
-        "summary": "WordPressの子テーマ更新を自動化した際、従来の手動作業プロセスをそのままスクリプト化したことで、重大なミスが発生した。 上書き時に公開ディレクトリ内にバックアップファイルを生成する処理が自動化により頻発し、気づかぬうちに公開ディレクトリが不要なバックアップで埋め尽くされていたのだ。 デプロイの自動化は単に作業をスクリプトへ置き換えるのではなく、生成される不要ファイルのクリーンアップや配置場所の最適化といった「環境の整理」が不可欠である。"
-      },
-      "en": {
-        "title": "WordPress Deployment Automation Gone Wrong: How Scripting Manual Backups Created an Unintended Public Exposure Security Risk",
-        "summary": "When automating WordPress child theme deployments to fix missed updates, the developer blindly scripted their old manual routine: creating a backup file in the public directory before every overwrite. Because the automated script triggered these backups constantly, the public directory became bloated with redundant files, creating a significant, overlooked security exposure. This serves as a critical warning for builders: automating a process is not merely about converting manual steps into a script. You must actively re-evaluate the architecture, specifically regarding file placement and automated cleanup, to ensure you are not creating new attack vectors. For production environments, never allow deployment logic to write transient backup files directly into publicly accessible directories; always sanitize your CI/CD output paths."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-03T07:18:25.228Z"
   },
   {
     "id": "art-1796282203444-xqzzr",
