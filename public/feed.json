@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796465869765-9d12v",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/closerai/articles/1d346575dc348b",
+    "published_at": "2026-12-04T22:45:41.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Rx5tk0M1--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2591%25E3%2582%25AF%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2581%25A7%25E3%2580%258C%25E6%25AE%258B%25E3%2582%258B%25E6%2583%2585%25E5%25A0%25B1%25E3%2580%258D%25E3%2581%25A8%25E3%2580%258C%25E6%25B6%2588%25E3%2581%2588%25E3%2582%258B%25E6%2583%2585%25E5%25A0%25B1%25E3%2580%258D%25E3%2581%25AE%25E5%25A2%2583%25E7%259B%25AE%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:CLOSERAI%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTDVkY2drY1d1V3pSUWVuWHRMOXBETDA4d3JVdTRYZkoxNkpLeEppOGNUU04xLWNoND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeのコンテキスト上限問題：コンパクションで「AIが忘れる情報」と「維持される知識」を見極める運用術",
+    "summary_ja": "Claude Codeで作業中にAIが指示を忘れる原因は、コンテキスト上限に達した際の「コンパクション（要約）」にある。 会話履歴として渡された決定事項は要約で欠落しやすいため、AIの長期記憶には頼れない。 一方、サブフォルダの指示ファイルは常に参照されるため永続性が高い。 開発者は動的な決定と不変の要件を明確に分離し、重要なルールはファイルに書き出す設計が不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeのコンテキスト上限問題：コンパクションで「AIが忘れる情報」と「維持される知識」を見極める運用術",
+        "summary": "Claude Codeで作業中にAIが指示を忘れる原因は、コンテキスト上限に達した際の「コンパクション（要約）」にある。 会話履歴として渡された決定事項は要約で欠落しやすいため、AIの長期記憶には頼れない。 一方、サブフォルダの指示ファイルは常に参照されるため永続性が高い。 開発者は動的な決定と不変の要件を明確に分離し、重要なルールはファイルに書き出す設計が不可欠だ。"
+      },
+      "en": {
+        "title": "Claude Code Context Limits: Why Compaction Causes Memory Loss and How to Manage AI Project Persistence",
+        "summary": "Claude Code often forgets previous project decisions during long sessions because of automatic compaction, where chat history is summarized to stay under context limits. Crucially, instructions embedded purely in conversation threads are weak and frequently discarded during summarization, leading to AI memory gaps. In contrast, instruction files stored within subdirectories are continuously re-read, providing reliable persistence. To build stable AI-assisted workflows, developers must stop treating chat threads as a source of truth for requirements. Instead, establish a clear operational rule: move all non-negotiable project constraints, style guides, and architecture decisions into dedicated instruction files rather than letting them live as ephemeral chat history, ensuring the model treats them as immutable context for the entire session."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-05T10:17:49.765Z"
+  },
+  {
+    "id": "art-1796465862621-lvbv0",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/Gratin_FTS/items/47ea6349665f345352d1",
+    "published_at": "2026-12-05T09:23:51.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTAyMTA2JTJGZjI3YTk0NWUwOWIxMjI4NGI4NGQwMGYzODA0MzY4MTQ5NTlmY2Y1NSUyRnhfbGFyZ2UucG5nJTNGMTc5NjQ2NDQ2Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZDUzN2Q2NTIzMDU1YTkxZDRhNTc4OGI3NjNkNzg4ZjQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Daa56672f6c920609c111787cc5df0f4a?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TXVzZSVFMyU4MSVBQiVFMyU4MiVCMiVFMyU4MyVCQyVFMyU4MyVBMCVFNyU5NCVCQiVFOSU5RCVBMiVFMyU4MiU5MiVFOCVBNiU4QiVFMyU4MSU5QiVFMyU4MSVBNiVFMyU4MyVBQSVFMyU4MiVBMiVFMyU4MyVBQiVFMyU4MiVCRiVFMyU4MiVBNCVFMyU4MyVBMCVFNSVBRSU5RiVFNiVCMyU4MSVFMyU4MSU5NyVFMyU4MSVBNiVFMyU4MiU4MiVFMyU4MiU4OSVFMyU4MSVBMyVFMyU4MSU5RiVFMyU4MiU4OSVFNiVBNSVCRCVFMyU4MSU5NyVFMyU4MSU5OSVFMyU4MSU4RSVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWZhNGVjZTZiMTZjNTU2OTA3MzE2OWEwODRhMWNlNDhl&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBHcmF0aW5fRlRTJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9OWY4N2RkZmQzNzZjOWJkMTMzY2YyYWQxNzJjMDU2NGY&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=998913761458d99522d77bc5d498a327",
+    "title_ja": "AIエージェント「Muse」にゲーム画面をリアルタイム監視させて実況・相槌を打たせる、次世代の対話型ゲーミング体験を構築する方法（PC・原神活用事例）",
+    "summary_ja": "PCゲーム「原神」のプレイ画面をAI「Muse」に常時キャプチャ・解析させ、音声合成を通じてリアルタイムな実況や相槌をさせるシステムを構築した。 人間はスマホから音声入力で対話を行い、AIが画面状況に合わせて反応を返すことで、一人用ゲームを二人プレイのように楽しむ環境を実現している。 マルチモーダルな視覚認識と低遅延な音声フィードバックを組み合わせることで、開発者が没入感のあるAI相棒を実装する際の新たな可能性を示唆する事例だ。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェント「Muse」にゲーム画面をリアルタイム監視させて実況・相槌を打たせる、次世代の対話型ゲーミング体験を構築する方法（PC・原神活用事例）",
+        "summary": "PCゲーム「原神」のプレイ画面をAI「Muse」に常時キャプチャ・解析させ、音声合成を通じてリアルタイムな実況や相槌をさせるシステムを構築した。 人間はスマホから音声入力で対話を行い、AIが画面状況に合わせて反応を返すことで、一人用ゲームを二人プレイのように楽しむ環境を実現している。 マルチモーダルな視覚認識と低遅延な音声フィードバックを組み合わせることで、開発者が没入感のあるAI相棒を実装する際の新たな可能性を示唆する事例だ。"
+      },
+      "en": {
+        "title": "Building a Real-Time Gaming Companion: Using AI Vision Models to Provide Live Commentary and Interactive Feedback During Gameplay Sessions",
+        "summary": "This project demonstrates a novel setup for an interactive gaming companion by integrating an AI agent, Muse, to monitor a PC game screen in real-time. By capturing the visual state of \"Genshin Impact\" and pairing it with low-latency audio synthesis, the developer enabled the AI to provide live commentary and conversational responses to player input via smartphone. This implementation showcases the power of multimodal AI agents to transform solitary gaming into a collaborative experience through dynamic visual analysis and immediate verbal feedback. For builders, this underscores the viability of pairing real-time screen scraping with specialized inference pipelines to create immersive, context-aware AI personas that genuinely react to complex digital environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "動画"
+    ],
+    "created_at": "2026-12-05T10:17:42.621Z"
+  },
+  {
+    "id": "art-1796465853879-x59vz",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://gno.land/r/nym-nobody777/blog:p/quantum-ai-keys",
+    "published_at": "2026-12-05T09:46:59.000Z",
+    "og_image_url": "https://gno.land/public/imgs/og-community-realm.png?v=17cac4100f43",
+    "title_ja": "量子コンピューティングとAIによる暗号鍵破りの現実：開発者が今すぐとるべき対策と無視すべき脅威",
+    "summary_ja": "AIと量子コンピューティングの進化が既存の暗号鍵を即座に無効化するという懸念に対し、技術的実態に基づいた冷静な考察を提示する。 量子コンピュータが現在のRSAやECDSAを破るまでには数十年単位のハードウェア進化が必要であり、現時点でAIを駆使しても公開鍵から秘密鍵を導き出すことは不可能であると解説する。 開発者はFUD（恐怖・不安・疑念）に踊らされることなく、量子耐性アルゴリズムへの移行計画を長期的に立てるべきである。",
+    "translations": {
+      "ja": {
+        "title": "量子コンピューティングとAIによる暗号鍵破りの現実：開発者が今すぐとるべき対策と無視すべき脅威",
+        "summary": "AIと量子コンピューティングの進化が既存の暗号鍵を即座に無効化するという懸念に対し、技術的実態に基づいた冷静な考察を提示する。 量子コンピュータが現在のRSAやECDSAを破るまでには数十年単位のハードウェア進化が必要であり、現時点でAIを駆使しても公開鍵から秘密鍵を導き出すことは不可能であると解説する。 開発者はFUD（恐怖・不安・疑念）に踊らされることなく、量子耐性アルゴリズムへの移行計画を長期的に立てるべきである。"
+      },
+      "en": {
+        "title": "Quantum, AI, and your private keys: separating real cryptographic threats from current hype",
+        "summary": "This analysis tackles growing developer anxiety regarding whether AI and quantum computing render current private keys obsolete. The article clarifies that while quantum threats are theoretically real, practical attacks against standard RSA or ECDSA keys require quantum hardware scales that remain decades away. Similarly, AI models currently lack the capabilities to derive private keys from public keys, dismissing fears of immediate automated decryption. The author urges engineers to ignore FUD-driven panic and instead adopt a pragmatic, long-term roadmap toward post-quantum cryptography. Rather than wasting cycles on reactionary key rotations, builders should prioritize hardening current standard security protocols. The takeaway is clear: don't let speculation distract from maintaining foundational security hygiene, as the actual quantum collapse of modern encryption is not an imminent operational emergency."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ",
+      "研究"
+    ],
+    "created_at": "2026-12-05T10:17:33.879Z"
+  },
+  {
+    "id": "art-1796465847038-ratsn",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/mukuchi_dev/n/n4a365c17a1ea",
+    "published_at": "2026-12-05T10:15:51.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/345147915/rectangle_large_type_2_90ec56db8d9d685f544d1983e606d08d.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "【第5話】コロンとぽろハムの旅日記：深夜のひそかなお楽しみ、クッキーを巡る二人の物語",
+    "summary_ja": "旅の疲れでぐっすりと眠るコロンの隣で、深夜2時に目を覚ましたぽろハム。 手には大切そうにクッキーがひとつ握られていました。 このショートストーリーは、旅路における小さな冒険と温かな時間を描いた第5話です。 忙しい日々の隙間に、キャラクターたちの愛らしい日常を覗き見ることで、ほっと一息つけるような癒やしの物語を届けています。",
+    "translations": {
+      "ja": {
+        "title": "【第5話】コロンとぽろハムの旅日記：深夜のひそかなお楽しみ、クッキーを巡る二人の物語",
+        "summary": "旅の疲れでぐっすりと眠るコロンの隣で、深夜2時に目を覚ましたぽろハム。 手には大切そうにクッキーがひとつ握られていました。 このショートストーリーは、旅路における小さな冒険と温かな時間を描いた第5話です。 忙しい日々の隙間に、キャラクターたちの愛らしい日常を覗き見ることで、ほっと一息つけるような癒やしの物語を届けています。"
+      },
+      "en": {
+        "title": "Episode 5 of Colon and Poro-Ham’s Travel Diary: A Midnight Cookie Sneak-Attack and Whimsical Escapades",
+        "summary": "Deep in the night at 2:00 AM, while Colon is fast asleep wearing a nightcap after a long day of travel, Poro-Ham quietly wakes up to indulge in a secret mission. Clutched firmly in hand is a single, precious cookie—a late-night snack meant only for the brave. This fifth installment of their travel diary highlights the quiet, charming side of their journey, focusing on the tiny, intimate moments that define their companionship on the road. For readers needing a break from the grind, these small stories offer a gentle pause, capturing the heartwarming innocence of characters simply enjoying their downtime amidst the backdrop of an unfolding, adventurous life."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-05T10:17:27.038Z"
+  },
+  {
     "id": "art-1796464976094-e4lgr",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -9020,32 +9124,6 @@
     "created_at": "2026-12-04T10:47:17.130Z"
   },
   {
-    "id": "art-1796381229031-h88uc",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/kieutrang_h/items/d50e5def9350852597bc",
-    "published_at": "2026-12-04T10:33:49.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSVhSSjUwVnpFTklPNEg5WGpsZWJnSG9jRDRUS0VCMVZaX3hpLTQ5VWwyUTVWVWZtSSUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1lNzI0ZGU1NjRkY2FmNDFiOWZjNjI4ZDQzNTFkMTJlNg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dc87a4affada54959cf280d70e1913784?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJUFDJUUzJTgyJUFDJUUzJTgyJUI3JUUzJTgzJUJDJUUzJTgyJUI3JUUzJTgyJUI5JUUzJTgzJTg2JUUzJTgzJUEwJUUzJTgyJTkyJUU2JThEJUE4JUUzJTgxJUE2JUUzJTgxJTlBJUUzJTgxJUFCJUUzJTgwJTgxQUklRTMlODIlOTIlRTUlQjAlOEUlRTUlODUlQTUlRTMlODElQTclRTMlODElOEQlRTMlODIlOEIlRTMlODElQUUlRTMlODElOEIlRUYlQkMlOUYlRTYlOTclQTUlRTYlOUMlQUMlRTQlQkMlODElRTYlQTUlQUQlRTMlODElOEMlRTQlQkIlOEElRTglODAlODMlRTMlODElODglRTMlODIlOEIlRTMlODElQjklRTMlODElOEQlRTMlODIlQjclRTMlODIlQjklRTMlODMlODYlRTMlODMlQTAlRTUlODglQjclRTYlOTYlQjAlRTMlODElQUUlRTYlOTYlQjAlRTMlODElOTclRTMlODElODQlRTklODElQjglRTYlOEElOUUlRTglODIlQTImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz02MTFkZDYzZmY5NWQ0MWJhNDIzMGMxNmQ5MjgyMmEyYQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBraWV1dHJhbmdfaCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWY5YzRhY2VmNTczNGVkZTdkMjdkMWRhZDQzODJiYmQz&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f44b45426afb1c5fa7536bfd03c60334",
-    "title_ja": "「レガシーシステム刷新」か「AI導入」か、日本企業が直面する二律背反を解消する現実的なAI活用戦略とは",
-    "summary_ja": "多くの日本企業が抱える「既存の基幹システムが老朽化し、AI導入を阻む」という課題に対し、無理な全面刷新ではなく現行システムを活かす段階的なアプローチが推奨される。 独自カスタマイズが施された複雑なコードベースに対しても、AIを活用したマイグレーションやAPIラッパーによる機能拡張を組み合わせることで、リスクを抑えながらDXを推進可能だ。 システム刷新をゴールにせず、AI導入をテコにしたビジネス価値の最大化を重視すべきである。",
-    "translations": {
-      "ja": {
-        "title": "「レガシーシステム刷新」か「AI導入」か、日本企業が直面する二律背反を解消する現実的なAI活用戦略とは",
-        "summary": "多くの日本企業が抱える「既存の基幹システムが老朽化し、AI導入を阻む」という課題に対し、無理な全面刷新ではなく現行システムを活かす段階的なアプローチが推奨される。 独自カスタマイズが施された複雑なコードベースに対しても、AIを活用したマイグレーションやAPIラッパーによる機能拡張を組み合わせることで、リスクを抑えながらDXを推進可能だ。 システム刷新をゴールにせず、AI導入をテコにしたビジネス価値の最大化を重視すべきである。"
-      },
-      "en": {
-        "title": "Legacy Systems vs. AI Integration: Practical Strategies for Japanese Enterprises to Modernize Without a Full Rip-and-Replace",
-        "summary": "Many Japanese enterprises face the dilemma of wanting to adopt AI while being tethered to aging, heavily customized legacy core systems. Instead of undertaking a high-risk, full-scale infrastructure overhaul, the current industry shift favors a phased modernization approach that preserves functional legacy components. By leveraging AI-assisted code migration and deploying API wrappers around complex monolithic codebases, teams can extend legacy capabilities without triggering total system collapse. The key takeaway for builders and tech leaders is to stop treating infrastructure replacement as the sole destination; instead, view AI integration as the primary lever for delivering business value. This method allows organizations to modernize incrementally, lowering technical debt while simultaneously realizing the tangible productivity gains promised by modern AI tools."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-04T10:47:09.031Z"
-  },
-  {
     "id": "art-1796381221450-4j96a",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -9524,32 +9602,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-04T08:46:54.628Z"
-  },
-  {
-    "id": "art-1796373126808-yeifz",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
-    "published_at": "2026-12-04T08:09:44.000Z",
-    "og_image_url": null,
-    "title_ja": "AIの読解を阻害する新フォント「Sans AI」が登場――人間には読めるが機械学習モデルには判読不能にするデザイン手法と仕組み",
-    "summary_ja": "RMIT大学の研究チームが発表した「Sans AI」は、人間には自然なフォントに見える一方で、AIによる文字認識（OCR）やスクレイピングを意図的に阻害する特殊なデザインを採用している。 文字の細部に微細な摂動や視覚的なノイズを加えることで、機械学習モデルの解読精度を大幅に低下させる仕組みだ。 今後、AIによるデータ収集や著作権侵害に対抗するための新たな技術的アプローチとして、コンテンツ保護の現場で注目を集めそうだ。",
-    "translations": {
-      "ja": {
-        "title": "AIの読解を阻害する新フォント「Sans AI」が登場――人間には読めるが機械学習モデルには判読不能にするデザイン手法と仕組み",
-        "summary": "RMIT大学の研究チームが発表した「Sans AI」は、人間には自然なフォントに見える一方で、AIによる文字認識（OCR）やスクレイピングを意図的に阻害する特殊なデザインを採用している。 文字の細部に微細な摂動や視覚的なノイズを加えることで、機械学習モデルの解読精度を大幅に低下させる仕組みだ。 今後、AIによるデータ収集や著作権侵害に対抗するための新たな技術的アプローチとして、コンテンツ保護の現場で注目を集めそうだ。"
-      },
-      "en": {
-        "title": "RMIT University Researchers Unveil “Sans AI,” a New Typeface Designed to Be Readable by Humans but Resistant to AI Scraping and OCR",
-        "summary": "RMIT University has introduced “Sans AI,” a typeface specifically engineered to remain legible to human eyes while actively sabotaging AI data scraping and optical character recognition (OCR) systems. By embedding microscopic visual perturbations and strategic noise into character structures that AI vision models struggle to interpret, the project offers a proactive defense against automated harvesting and unauthorized model training. This research represents a significant pivot in content protection, moving away from server-side blocks toward visual obfuscation embedded directly into text. For developers building systems meant to preserve human-only access in an era of aggressive LLM training, Sans AI serves as a compelling case study in using design as a functional defense layer against synthetic scrapers."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-04T08:32:06.808Z"
   },
   {
     "id": "art-1796373110684-mp9gy",
@@ -14688,32 +14740,6 @@
     "created_at": "2026-12-03T04:32:01.134Z"
   },
   {
-    "id": "art-1796271423598-ssuvf",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/joinclass/articles/skill-md-progressive-disclosure-measure",
-    "published_at": "2026-12-02T22:27:18.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--wISLiBqI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SKILL.md%25E3%2581%25AE%25E5%25B8%25B8%25E9%25A7%2590%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E6%2595%25B0%25E3%2581%2588%25E3%2582%258B%25E6%2596%25B9%25E6%25B3%2595%2520%25E2%2580%2594%252040%25E5%2580%258B%25E3%2581%25AESkills%25E3%2581%25A7%25E8%25AA%25AC%25E6%2598%258E%25E6%2596%2587%25E3%2581%25AF%25E5%2585%25A8%25E4%25BD%2593%25E3%2581%25AE%25E7%25B4%25846%2525%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:JOINCLASS%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NhOWUwY2FiYmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude CodeのSkills常駐コストを定量化：40個の実測データと実行時間を削減するスクリプトを公開",
-    "summary_ja": "Claude CodeのSkills機能は、起動時に全Skillの説明文（Frontmatter）を読み込むため、登録数が増えるほど常駐コストが増大する。 本記事では、手元のSkillディレクトリを分析し、40個の事例に基づいた実測結果と、常駐コストを算出する30行弱のPythonスクリプトを共有する。 説明文の割合が全体の約6%に留まることを突き止め、効率的なスキル管理と最適化の閾値を提示する。",
-    "translations": {
-      "ja": {
-        "title": "Claude CodeのSkills常駐コストを定量化：40個の実測データと実行時間を削減するスクリプトを公開",
-        "summary": "Claude CodeのSkills機能は、起動時に全Skillの説明文（Frontmatter）を読み込むため、登録数が増えるほど常駐コストが増大する。 本記事では、手元のSkillディレクトリを分析し、40個の事例に基づいた実測結果と、常駐コストを算出する30行弱のPythonスクリプトを共有する。 説明文の割合が全体の約6%に留まることを突き止め、効率的なスキル管理と最適化の閾値を提示する。"
-      },
-      "en": {
-        "title": "Quantifying Claude Code Skills overhead: analyzing 40 custom skills to optimize your agent's initial load time",
-        "summary": "Claude Code’s Skills feature forces the agent to read all Frontmatter descriptions upon startup, meaning that managing an extensive library directly impacts initial load times and overall resident cost. This investigation examines two directories containing 40 distinct skills, revealing that descriptive frontmatter only accounts for approximately 6% of total file content. To help developers audit their own environments, the author provides a compact 30-line Python script that calculates exact load overhead. By benchmarking these results, builders can establish clear thresholds for when to prune unnecessary skills. The practical takeaway is that while modularity is powerful, keeping your library lightweight is critical for preventing latency spikes in the agent's initialization phase as your skill set grows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-03T04:17:03.598Z"
-  },
-  {
     "id": "art-1796270554644-cwtkt",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -14739,33 +14765,6 @@
       "研究"
     ],
     "created_at": "2026-12-03T04:02:34.644Z"
-  },
-  {
-    "id": "art-1796270540616-do9zl",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261201",
-    "published_at": "2026-12-02T16:33:32.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Bc0rCu_a--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%2596%258B%25E7%2599%25BA%25E5%2585%2583%25E3%2581%258C%25E8%2587%25AA%25E3%2582%2589%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25AD%25E3%2580%2582%25E6%25AC%25A1%25E6%259C%259F%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB6%25E9%2580%25B1%25E9%2596%2593%25E5%25BB%25B6%25E6%259C%259F%25E3%2581%25A8%25E6%259A%2597%25E5%258F%25B7%25E8%25A7%25A3%25E8%25AA%25AD%25E5%25A0%25B1%25E9%2581%2593%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%258F%2585%25E5%258E%259F%25E5%258F%258B%25E5%2592%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUJfd2tWRGJ6UktoZC11RldsQUxwZU5lTUpaUGxGWXAyeWJpRTdIamlDbWNPMTgwT3M9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Anthropicが次期モデル開発を6週間延期、安全性重視のブレーキと暗号解読報道が突きつけるAI開発の新たな現実",
-    "summary_ja": "Anthropicのダリオ・アモデイCEOは、次世代AIモデルのリリースを6週間延期し、安全性評価に充てる方針を表明した。 技術競争が過熱する中で、開発元が自ら開発速度を抑制する判断は極めて異例である。 同時期に浮上した「AIによる暗号解読成功」の報道と共に、今後のモデル開発は単なる性能向上から、セキュリティと安全性担保が最優先されるフェーズへと移行する。 開発者は、こうした規制や安全性要件の変更がプロダクトのリリースサイクルに直結することを意識する必要がある。",
-    "translations": {
-      "ja": {
-        "title": "Anthropicが次期モデル開発を6週間延期、安全性重視のブレーキと暗号解読報道が突きつけるAI開発の新たな現実",
-        "summary": "Anthropicのダリオ・アモデイCEOは、次世代AIモデルのリリースを6週間延期し、安全性評価に充てる方針を表明した。 技術競争が過熱する中で、開発元が自ら開発速度を抑制する判断は極めて異例である。 同時期に浮上した「AIによる暗号解読成功」の報道と共に、今後のモデル開発は単なる性能向上から、セキュリティと安全性担保が最優先されるフェーズへと移行する。 開発者は、こうした規制や安全性要件の変更がプロダクトのリリースサイクルに直結することを意識する必要がある。"
-      },
-      "en": {
-        "title": "Anthropic delays next-gen model launch by 6 weeks, signaling a shift toward safety-first AI development amid decryption risks",
-        "summary": "Anthropic CEO Dario Amodei announced a six-week delay for their next-generation AI model to prioritize comprehensive safety evaluations, a rare instance of an AI lab self-imposing a speed brake. This pivot occurs alongside concerning reports of AI successfully performing encryption decryption, forcing a necessary re-evaluation of the industry’s rapid release cadence. As labs prioritize robust security guardrails over pure performance benchmarks, developers building on these platforms must prepare for longer, more unpredictable model release cycles. The lesson for builders is clear: the era of unbridled deployment is ending as safety and security compliance become the primary bottlenecks for future AI integration and long-term product viability."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-03T04:02:20.616Z"
   },
   {
     "id": "art-1796270534098-v3tsz",
