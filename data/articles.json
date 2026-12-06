@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1796586450907-o5w3y",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/atopos/articles/ai-memory-temporal-corrections",
+    "published_at": "2026-12-06T16:16:46.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--YtWFMhar--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%25AA%25E3%2581%25AE%25E8%25A8%2582%25E6%25AD%25A3%25E3%2582%2592%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259ASQLite%25E3%2581%25A7%25E3%2580%258C%25E5%25BD%2593%25E6%2599%2582%25E3%2581%25AE%25E8%25A8%2598%25E9%258C%25B2%25E3%2580%258D%25E3%2581%25A8%25E3%2580%258C%25E8%25A8%2582%25E6%25AD%25A3%25E5%25BE%258C%25E3%2581%25AE%25E8%25A8%2598%25E9%258C%25B2%25E3%2580%258D%25E3%2582%2592%25E5%2588%2586%25E3%2581%2591%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AtoposDB%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg4YTRlMDUwYTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの「記憶」を再考する：SQLiteで実装する過去のコンテキストを保護するデータ訂正設計手法",
+    "summary_ja": "AIエージェントの記憶を単純な値の上書きで更新すると、過去の実行時に参照された入力データが失われ、遡及的な検証が困難になる。 本稿では、SQLiteを用いて「Valid Time（事実発生時刻）」と「System Time（記録時刻）」を分離し、訂正前後の記録を共存させる手法を解説する。 開発者は、単なるCRUD操作を超えた「履歴を保持するデータ設計」を取り入れることで、AIの推論プロセスにおける再現性と信頼性を担保できる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの「記憶」を再考する：SQLiteで実装する過去のコンテキストを保護するデータ訂正設計手法",
+        "summary": "AIエージェントの記憶を単純な値の上書きで更新すると、過去の実行時に参照された入力データが失われ、遡及的な検証が困難になる。 本稿では、SQLiteを用いて「Valid Time（事実発生時刻）」と「System Time（記録時刻）」を分離し、訂正前後の記録を共存させる手法を解説する。 開発者は、単なるCRUD操作を超えた「履歴を保持するデータ設計」を取り入れることで、AIの推論プロセスにおける再現性と信頼性を担保できる。"
+      },
+      "en": {
+        "title": "Designing AI memory correction: Using SQLite to preserve historical context and audit trails for agent reliability",
+        "summary": "Simply overwriting values in an AI agent's memory destroys crucial context, as past inputs often relied on those specific states during inference. This article proposes a robust pattern using SQLite to separate 'Valid Time' (when the fact was true) from 'System Time' (when it was recorded), ensuring both current and historical states coexist. By adopting this bitemporal data design, developers can trace exactly what inputs were fed to an agent at any point in the past, enabling verifiable audits. For builders developing sophisticated agentic systems, the takeaway is clear: stop treating database state as a simple CRUD operation. Instead, design your memory layers to treat history as a first-class citizen, preserving the sequence of reality over time."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-06T19:47:30.907Z"
+  },
+  {
+    "id": "art-1796586444671-wqmlo",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/mild_coyote5129/n/n8e9d5de5ed70",
+    "published_at": "2026-12-06T18:11:25.000Z",
+    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/f9378c7c166df2553806f4ead17e03b7125776cc.png",
+    "title_ja": "海外の個人開発者やクリエイターの収益モデルを探求する—個人開発者が「note」で発信を始める理由と目的",
+    "summary_ja": "海外の個人開発者やクリエイターがどのように収益を上げているのか、その仕組みを調査・研究し発信を始めることにした。 元々は「世の中の人はどうやって稼いでいるのか」という単純な好奇心が起点となっている。 SNSや個人開発界隈の知見を深めながら、学びを共有することで、開発者としての視点を言語化し、自身の成長とコミュニティへの貢献を目指す。 継続的なアウトプットを通じて、自分自身の開発プロセスや収益化のヒントを整理していく方針だ。",
+    "translations": {
+      "ja": {
+        "title": "海外の個人開発者やクリエイターの収益モデルを探求する—個人開発者が「note」で発信を始める理由と目的",
+        "summary": "海外の個人開発者やクリエイターがどのように収益を上げているのか、その仕組みを調査・研究し発信を始めることにした。 元々は「世の中の人はどうやって稼いでいるのか」という単純な好奇心が起点となっている。 SNSや個人開発界隈の知見を深めながら、学びを共有することで、開発者としての視点を言語化し、自身の成長とコミュニティへの貢献を目指す。 継続的なアウトプットを通じて、自分自身の開発プロセスや収益化のヒントを整理していく方針だ。"
+      },
+      "en": {
+        "title": "Exploring monetization models of global indie hackers and creators—why I started documenting my journey on 'note'",
+        "summary": "I have officially started writing on 'note' to document my research into how indie hackers and digital creators around the world build sustainable monetization models. This journey is driven by a fundamental curiosity about how people successfully generate income in the modern digital economy. By diving deep into the strategies and workflows of global developers, I intend to synthesize my findings, sharpen my own perspectives, and share practical insights with the community. This platform will serve as my primary space to articulate the lessons I learn, refine my development process, and ultimately turn scattered observations into a cohesive roadmap for growth and potential revenue generation."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-06T19:47:24.671Z"
+  },
+  {
+    "id": "art-1796586438150-axg7k",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://sbondar.com/variety",
+    "published_at": "2026-12-06T19:40:00.000Z",
+    "og_image_url": "https://sbondar.com/images/variety-cover-en-og.png",
+    "title_ja": "AI時代の複雑性に立ち向かう：システム理論を応用しAIとの対話能力を最適化するガイドブック「Requisite Variety」",
+    "summary_ja": "システム理論における「制御に必要な多様性」を応用し、AIとの対話精度を飛躍的に高めるためのガイドブック「Requisite Variety」が公開された。 複雑な問題解決やプロンプトエンジニアリングにおいて、AIへの入力情報の多様性をどう設計・調整すべきかを理論的背景とともに解説する。 単なる小手先のテクニックではなく、システム制御の観点からAIの出力を予測可能にするアプローチは、複雑なワークフローを構築するエンジニアにとって実用的な示唆に富んでいる。",
+    "translations": {
+      "ja": {
+        "title": "AI時代の複雑性に立ち向かう：システム理論を応用しAIとの対話能力を最適化するガイドブック「Requisite Variety」",
+        "summary": "システム理論における「制御に必要な多様性」を応用し、AIとの対話精度を飛躍的に高めるためのガイドブック「Requisite Variety」が公開された。 複雑な問題解決やプロンプトエンジニアリングにおいて、AIへの入力情報の多様性をどう設計・調整すべきかを理論的背景とともに解説する。 単なる小手先のテクニックではなく、システム制御の観点からAIの出力を予測可能にするアプローチは、複雑なワークフローを構築するエンジニアにとって実用的な示唆に富んでいる。"
+      },
+      "en": {
+        "title": "Requisite Variety: A Systems Theory Approach to Optimizing AI Interactions and Managing Model Complexity",
+        "summary": "The author has released \"Requisite Variety,\" a technical guide applying classical systems theory concepts to improve AI interaction accuracy. By leveraging the law of requisite variety, the book explains how developers must design input diversity to effectively control AI model outputs when solving complex, open-ended tasks. Rather than relying on trial-and-error prompt engineering, the framework provides a structured methodology to match the internal variety of the AI system with the complexity of the problems being solved. This shift in perspective is crucial for builders constructing robust LLM-based pipelines, offering a disciplined engineering approach to reduce hallucination and ensure predictable performance when dealing with unpredictable or highly varied user queries."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-06T19:47:18.150Z"
+  },
+  {
     "id": "art-1796585590727-5qno4",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -6942,32 +7020,6 @@
     "created_at": "2026-12-06T01:47:50.393Z"
   },
   {
-    "id": "art-1796521664295-buz6b",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/shun_ai_code/n/n537b3b53fa80",
-    "published_at": "2026-12-06T01:45:36.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/345433491/rectangle_large_type_2_116c61152dce6f548be6020953613839.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "コード不要でX分析ツールを4週間で構築：AI×スプレッドシート活用による個人開発の全貌を公開",
-    "summary_ja": "コードが書けない個人開発者が、AIを活用した「バイブコーディング」手法でX分析ツールを開発した。 スプレッドシートをデータベースやバックエンドの基盤として利用し、API連携やデータ処理をAIに生成させることで、わずか4週間での完成を実現した。 技術スタックを単純化し、ノーコードツールとAIを組み合わせることで、プログラミング未経験者でも複雑な分析アプリケーションを構築できることを実証している。",
-    "translations": {
-      "ja": {
-        "title": "コード不要でX分析ツールを4週間で構築：AI×スプレッドシート活用による個人開発の全貌を公開",
-        "summary": "コードが書けない個人開発者が、AIを活用した「バイブコーディング」手法でX分析ツールを開発した。 スプレッドシートをデータベースやバックエンドの基盤として利用し、API連携やデータ処理をAIに生成させることで、わずか4週間での完成を実現した。 技術スタックを単純化し、ノーコードツールとAIを組み合わせることで、プログラミング未経験者でも複雑な分析アプリケーションを構築できることを実証している。"
-      },
-      "en": {
-        "title": "Building an X Analytics Tool in 4 Weeks Without Coding: Using AI and Spreadsheets for Indie Projects",
-        "summary": "A non-technical developer successfully built a functional X analytics tool in just four weeks by utilizing AI-powered \"vibe coding\" techniques. The project relies on Google Sheets as the core database and backend engine, with AI handling the complex API integrations and data processing logic that typically require extensive manual coding. This approach demonstrates that complex analytics applications are achievable for indie hackers who leverage AI as a primary development partner rather than relying on traditional software engineering paths. For aspiring builders, the project highlights how simplifying the tech stack and treating spreadsheets as a robust data layer can drastically shorten the time-to-market for personal software projects, proving that technical limitations are no longer a barrier."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-06T01:47:44.295Z"
-  },
-  {
     "id": "art-1796521658166-gs9kg",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -10895,32 +10947,6 @@
       "開発"
     ],
     "created_at": "2026-12-05T05:02:15.671Z"
-  },
-  {
-    "id": "art-1796446123073-y2f6j",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
-    "published_at": "2026-12-04T23:00:06.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--872Kv79t--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25A7%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2582%25E3%2581%25AE%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kenshiro%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNiM2M1MjhkNjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:GENDA%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg2Y2FkOWYzZWMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "エンジニアが「Difyセルフホスト」や「監視基盤」をあえて捨てる決断——開発者が学んだコスト対効果と運用の現実",
-    "summary_ja": "株式会社GENDAのエンジニアが、検証目的で立ち上げたDifyセルフホスト環境や店舗通信ログの監視基盤を運用終了した経験を公開した。 当初の期待を超えるコストと運用負荷が発生したことが主因であり、維持よりもクラウド移行や廃止の判断が合理的と結論づけた。 作り続けるだけではなく、ビジネスの持続可能性やROIの観点から「やめる勇気」を持つことが、エンジニアリングをスケールさせる上で重要である。",
-    "translations": {
-      "ja": {
-        "title": "エンジニアが「Difyセルフホスト」や「監視基盤」をあえて捨てる決断——開発者が学んだコスト対効果と運用の現実",
-        "summary": "株式会社GENDAのエンジニアが、検証目的で立ち上げたDifyセルフホスト環境や店舗通信ログの監視基盤を運用終了した経験を公開した。 当初の期待を超えるコストと運用負荷が発生したことが主因であり、維持よりもクラウド移行や廃止の判断が合理的と結論づけた。 作り続けるだけではなく、ビジネスの持続可能性やROIの観点から「やめる勇気」を持つことが、エンジニアリングをスケールさせる上で重要である。"
-      },
-      "en": {
-        "title": "Why one engineer killed their self-hosted Dify and custom monitoring stack to favor operational efficiency",
-        "summary": "An engineer at GENDA shared a candid post-mortem on why they decided to sunset their self-hosted Dify instance and custom monitoring infrastructure. Despite initial success in development, the operational overhead and ongoing costs quickly ballooned, far exceeding the benefits of full control. The author explains that maintaining these systems became a bottleneck, proving that cloud-managed services are often a more pragmatic choice for sustainable engineering. The core takeaway is that a developer’s job is not just to build, but to ruthlessly evaluate ROI; knowing when to shut down a pet project is just as critical for scaling technical strategy as building the initial prototype. True engineering maturity involves prioritizing business sustainability over personal technical curiosity."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-05T04:48:43.073Z"
   },
   {
     "id": "art-1796446099764-3vf48",
@@ -54281,33 +54307,5 @@
       "ビジネス"
     ],
     "created_at": "2026-11-06T20:31:40.631Z"
-  },
-  {
-    "id": "art-1793994421551-iudk8",
-    "source_id": "source-elevenlabs",
-    "source_name": "ElevenLabs Blog",
-    "url": "https://elevenlabs.io/blog/soundcloud",
-    "published_at": "2026-11-06T12:00:00.000Z",
-    "og_image_url": null,
-    "title_ja": "ElevenLabsがSoundCloudとの連携を開始、生成AI音楽を直接投稿可能に。SoundCloud Pro会員には3ヶ月の無料特典も提供",
-    "summary_ja": "ElevenLabsは音楽生成機能「ElevenMusic」から作成したトラックを、SoundCloudへ直接エクスポートできる新機能を発表した。 数クリックで楽曲を公開できるシームレスなワークフローを実現しており、クリエイターの作業負荷を軽減する。 さらに、SoundCloud Artist ProメンバーにはElevenMusicを3ヶ月間無料で利用できる特典も付与される。",
-    "translations": {
-      "ja": {
-        "title": "ElevenLabsがSoundCloudとの連携を開始、生成AI音楽を直接投稿可能に。SoundCloud Pro会員には3ヶ月の無料特典も提供",
-        "summary": "ElevenLabsは音楽生成機能「ElevenMusic」から作成したトラックを、SoundCloudへ直接エクスポートできる新機能を発表した。 数クリックで楽曲を公開できるシームレスなワークフローを実現しており、クリエイターの作業負荷を軽減する。 さらに、SoundCloud Artist ProメンバーにはElevenMusicを3ヶ月間無料で利用できる特典も付与される。"
-      },
-      "en": {
-        "title": "ElevenLabs Integrates with SoundCloud for Direct Publishing, Offers Three Months Free Access to Pro Members",
-        "summary": "ElevenLabs has introduced a direct integration with SoundCloud, allowing users to publish their AI-generated ElevenMusic tracks directly to the platform with just a few clicks. This workflow removes the tedious process of downloading and re-uploading audio files, significantly lowering the barrier for creators to showcase their generative work. Additionally, SoundCloud Artist Pro members can now claim three months of ElevenMusic access for free, incentivizing professional musicians to experiment with generative AI tools. For builders and creators, this collaboration demonstrates the increasing importance of frictionless distribution pipelines in AI creative suites. By connecting generative outputs directly to established streaming platforms, ElevenLabs is effectively positioning its platform as a critical entry point in the modern music production pipeline."
-      }
-    },
-    "tool_tags": [
-      "ElevenLabs"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "音声"
-    ],
-    "created_at": "2026-11-06T19:47:01.551Z"
   }
 ]
