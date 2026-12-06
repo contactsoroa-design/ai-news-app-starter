@@ -1,5 +1,112 @@
 [
   {
+    "id": "art-1796518987128-ewk0t",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/gospel/articles/c2pa-png-itxt-provenance-verify",
+    "published_at": "2026-12-05T20:07:34.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--XqmcU_bz--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E7%2594%25BB%25E5%2583%258F%25E3%2581%25AEC2PA%25E6%259D%25A5%25E6%25AD%25B4%25E3%2582%2592Python%25E3%2581%25A7%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259AiTXt%25E3%2581%25A8%25E7%25BD%25B2%25E5%2590%258D%25E9%25A0%2586%25E5%25BA%258F%25E3%2581%25AE%25E8%2590%25BD%25E3%2581%25A8%25E3%2581%2597%25E7%25A9%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Gospel%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjlxdUhvWGE1dEhlNjV1WE0weHV0eWEteW1iWVVDeVRwVjk5RXJFbkVlaGx4aXJqbz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "生成AI画像の真贋証明：Pythonで実装するC2PA来歴検証とiTXt署名順序の落とし穴",
+    "summary_ja": "生成AI画像が本物かを確認するにはビューアだけでなく、メタデータ内の署名構造やiTXtチャンクの配置順序を読み解く必要がある。 本稿では、標準ライブラリを用いてPNG内のC2PAマニフェストと生成情報を検証する手法を解説。 特に書き込み順序が不正だと署名が無効化される技術的障壁と、JUMBF構造の罠を実データに基づき検証する。 来歴技術の実装者は、署名の有効性を維持する正確なチャンク管理が必須だ。",
+    "translations": {
+      "ja": {
+        "title": "生成AI画像の真贋証明：Pythonで実装するC2PA来歴検証とiTXt署名順序の落とし穴",
+        "summary": "生成AI画像が本物かを確認するにはビューアだけでなく、メタデータ内の署名構造やiTXtチャンクの配置順序を読み解く必要がある。 本稿では、標準ライブラリを用いてPNG内のC2PAマニフェストと生成情報を検証する手法を解説。 特に書き込み順序が不正だと署名が無効化される技術的障壁と、JUMBF構造の罠を実データに基づき検証する。 来歴技術の実装者は、署名の有効性を維持する正確なチャンク管理が必須だ。"
+      },
+      "en": {
+        "title": "Verifying AI image provenance: How to parse C2PA signatures and avoid iTXt ordering pitfalls with Python",
+        "summary": "Validating AI-generated imagery requires more than just opening a viewer; developers must inspect metadata structures, including signature validity and the sequence of iTXt chunks within PNG files. This article demonstrates how to programmatically verify C2PA manifests and embedded generation info using only Python standard libraries. It specifically highlights the technical pitfalls where incorrect write-ordering invalidates signatures, focusing on JUMBF structures and common parsing traps. For builders implementing provenance systems, understanding the precise sequence of operations is critical, as a misplaced chunk renders the entire provenance chain useless. The piece provides concrete data points to ensure your validation logic actually detects authentic content rather than providing a false sense of security."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "画像生成",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-06T01:03:07.128Z"
+  },
+  {
+    "id": "art-1796518980637-t39ay",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/atom00/items/94bf62126d77d0f137c8",
+    "published_at": "2026-12-06T00:57:05.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzc3NTcyNiUyRnByb2ZpbGUtaW1hZ2VzJTJGMTcxNTQzNDMwND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTJjNTY4Mjg4ZDBkNjZkNDA4YmE1MjZkZWE2MDg1OWQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0d30dfca39e9118b61fb6d61f8aee64c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JThEJUIxJUU5JTk5JUJBJUUzJTgxJUFBJUU2JTkzJThEJUU0JUJEJTlDJUUzJTgyJTkyJUU2JUFEJUEyJUUzJTgyJTgxJUUzJTgyJThCaG9va3MlRTMlODIlOTIxNiVFNCVCQiVCNiVFNSVBRSU5RiVFNiVCOCVBQyVFMyU4MSU5NyVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWE1OTkzMDQ1MmE3MTQwODhmNGJhYzBjNDI4ZjljZjY0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhdG9tMDAmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05ZWIwN2E1NTE5NmZjMjcwNzY5MjU3OWRiMmE5ODdlMQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f94e320746c55a2970d34bf92009c009",
+    "title_ja": "Claude Codeの危険操作を物理的に防ぐ「PreToolUseフック」16件の実測検証：rm -rfやforce pushを確実に阻止する設定術",
+    "summary_ja": "Claude Codeに開発を任せる際、誤操作によるシステム破壊を防ぐには「PreToolUseフック」の実装が不可欠だ。 本記事では、rm -rfやgit force pushといった破壊的なコマンドをAIに実行させないためのフック設定を16パターン実測し、安全な運用環境を構築するための具体的コードとロジックを解説する。 指示プロンプトの工夫だけでなく、ツール利用の境界で検知・遮断するこの仕組みこそ、自律型AI開発における必須の防御壁となる。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの危険操作を物理的に防ぐ「PreToolUseフック」16件の実測検証：rm -rfやforce pushを確実に阻止する設定術",
+        "summary": "Claude Codeに開発を任せる際、誤操作によるシステム破壊を防ぐには「PreToolUseフック」の実装が不可欠だ。 本記事では、rm -rfやgit force pushといった破壊的なコマンドをAIに実行させないためのフック設定を16パターン実測し、安全な運用環境を構築するための具体的コードとロジックを解説する。 指示プロンプトの工夫だけでなく、ツール利用の境界で検知・遮断するこの仕組みこそ、自律型AI開発における必須の防御壁となる。"
+      },
+      "en": {
+        "title": "Preventing accidental destruction in Claude Code: 16 PreToolUse hooks tested to stop rm -rf and force push commands",
+        "summary": "When delegating tasks to Claude Code, implementing PreToolUse hooks is essential to prevent unintended system destruction. This technical breakdown tests 16 different hook configurations designed to intercept and block catastrophic operations like rm -rf or forced git pushes before they reach the shell. Beyond relying on prompt engineering, the author demonstrates how these programmatic barriers at the tool-execution layer act as a critical fail-safe for autonomous coding agents. By rigorously measuring these blocking patterns, developers can build a robust environment where AI assistance does not compromise project integrity. The core takeaway for builders using agentic coding tools is to treat hook-based permissioning as a mandatory safety layer, rather than assuming natural language instructions alone will effectively contain harmful commands."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-06T01:03:00.637Z"
+  },
+  {
+    "id": "art-1796518973125-0mra0",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "published_at": "2026-12-06T00:48:01.000Z",
+    "og_image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+    "title_ja": "AmazonがAI玩具の安全基準を強化、不適切な回答問題を受け開発元への制限を厳格化（ナイフや性に関する誤情報を防止）",
+    "summary_ja": "Amazonが販売するAI搭載玩具において、ナイフの作り方や性的な内容を子供に推奨する等の不適切な回答が相次いだ問題を受け、安全基準を大幅に強化した。 今回の変更では、AI搭載玩具の開発ベンダーに対し、より厳格なフィルターとガイドラインの遵守を義務付ける。 個人開発者やスタートアップにとっても、AI玩具市場への参入には以前にも増して厳重なコンプライアンス設計と安全性評価が必須となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "AmazonがAI玩具の安全基準を強化、不適切な回答問題を受け開発元への制限を厳格化（ナイフや性に関する誤情報を防止）",
+        "summary": "Amazonが販売するAI搭載玩具において、ナイフの作り方や性的な内容を子供に推奨する等の不適切な回答が相次いだ問題を受け、安全基準を大幅に強化した。 今回の変更では、AI搭載玩具の開発ベンダーに対し、より厳格なフィルターとガイドラインの遵守を義務付ける。 個人開発者やスタートアップにとっても、AI玩具市場への参入には以前にも増して厳重なコンプライアンス設計と安全性評価が必須となるだろう。"
+      },
+      "en": {
+        "title": "Amazon tightens AI safety mandates for smart toys after reports of inappropriate advice regarding knives and adult content",
+        "summary": "Amazon has dramatically tightened safety requirements for AI-powered toys sold on its marketplace following alarming reports that devices were offering children dangerous advice on wielding knives and explicit sexual content. Under the new mandate, vendors must implement rigorous content filtering and safety guardrails to ensure AI models cannot hallucinate harmful or age-inappropriate guidance. For developers and hardware startups looking to enter the smart toy market, this shift confirms that platform safety reviews are no longer a formality but a core technical requirement. Builders must now prioritize robust, hardened content moderation pipelines as a primary product feature, or risk immediate deplatforming by major retail gatekeepers in the tightening regulatory landscape."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-06T01:02:53.125Z"
+  },
+  {
+    "id": "art-1796518964181-gnfa2",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/kyota/n/ndb270e6da6c1",
+    "published_at": "2026-12-06T00:58:58.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/345414958/rectangle_large_type_2_b2965fafa36fd3c41ba121fa90fad93d.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "AI時代の個人開発、実装のハードルが消滅しても「最初の一歩」を踏み出す決断が真の勝負所",
+    "summary_ja": "AIツールの普及により個人開発の技術的障壁は劇的に低下し、想像したプロダクトを誰でも即座に実装可能な環境が整った。 しかし、実現可能性が高まった現代において、成功するか否かの分かれ道は技術力ではなく、アイデアを信じて実際に着手できるかという心理的な踏み出しにある。 技術的制約が消失した今、ビルダーにとって真に求められているのは、完成までやり切るための意思決定と行動力である。",
+    "translations": {
+      "ja": {
+        "title": "AI時代の個人開発、実装のハードルが消滅しても「最初の一歩」を踏み出す決断が真の勝負所",
+        "summary": "AIツールの普及により個人開発の技術的障壁は劇的に低下し、想像したプロダクトを誰でも即座に実装可能な環境が整った。 しかし、実現可能性が高まった現代において、成功するか否かの分かれ道は技術力ではなく、アイデアを信じて実際に着手できるかという心理的な踏み出しにある。 技術的制約が消失した今、ビルダーにとって真に求められているのは、完成までやり切るための意思決定と行動力である。"
+      },
+      "en": {
+        "title": "In the AI era, technical barriers for solo builders are gone; success now rests on the decision to start",
+        "summary": "The rapid proliferation of AI development tools has effectively eliminated the technical barriers that once hindered solo creators, making it possible for anyone to build and ship complex products almost instantly. However, in an era where feasibility is no longer the bottleneck, the true differentiator for successful builders has shifted from technical prowess to the psychological ability to commit and execute on an idea. When the friction of coding disappears, the hardest part of the process becomes the initial decision to actually build and the grit to follow through to completion. For modern developers, the ultimate challenge is no longer mastering the stack, but rather taking that decisive first step toward shipping their vision."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-06T01:02:44.181Z"
+  },
+  {
     "id": "art-1796518072841-8u41e",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -8721,31 +8828,6 @@
     "created_at": "2026-12-05T01:18:06.132Z"
   },
   {
-    "id": "art-1796433467313-a9gv4",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/futomaru/items/1f193f3b2654e81da4ae",
-    "published_at": "2026-12-05T01:14:53.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxMjgwMDgwJTJGNzhkYmZjZDA1YTIxNDM5ZTJkMzE5NTg4MDcxNDkzOGZkNmNhM2IzNiUyRnhfbGFyZ2UucG5nJTNGMTc2NTQzMTczMj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Y2NjYTcxYjE5ZWE4NTBjMGQ5OThhNDQ5NGUyNGNiNjc%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY0M2Q5ZDBkOWYwNWM3ZDg4ZTk0OGQ2YjU0ZjdiMDcyNjg2MzM2MDg3JTJGb3JpZ2luYWwuanBnJTNGMTcyMDQwNzIxND9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz02MGM5YjEyZGUwOWI2MWYyMTAwYmM3N2JhZjkzYzQ2MA%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D4f8e3174412c353b088cd4cc40835076?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9T3Blbldpa2klMjAlRTIlOTQlODAlMjAlRTMlODIlQjMlRTMlODMlQkMlRTMlODMlODklRTMlODMlOTklRTMlODMlQkMlRTMlODIlQjklRTMlODElQUUlMjBXaWtpJTIwJUUzJTgyJTkyJTIwQUklMjAlRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODglRTMlODElQUIlRTYlOUIlQjglRTMlODElOEIlRTMlODElOUIlRTMlODElQTYlRTQlQkYlOUQlRTUlQUUlODglRTMlODElOTUlRTMlODElOUIlRTMlODIlOEImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz05NTQ5OTYxOGUzMmZjODJlMmFhMjc1YTQ4OWMzYzY3Zg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmdXRvbWFydSZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWYyNjZjZGU3YmY5ZmFiMWQ4Zjc1NDdlZjk5MTQ0YWFk&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=5qCq5byP5Lya56S-6YeO5p2R57eP5ZCI56CU56m25omA&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=b6afd1480931dfd6f4bb45808f86f80f",
-    "title_ja": "LangChainの「OpenWiki」活用術：リポジトリの保守とドキュメント更新をAIエージェントに完全自動化させる仕組みを解説",
-    "summary_ja": "AIによる開発では、エージェントに毎回リポジトリ全体を読み込ませるオーバーヘッドが課題となりがちだ。 LangChainが公開した「OpenWiki」は、コードベースの内容をAIエージェント自らが書き換え、保守するWiki基盤を提供することでこの問題を解決する。 開発者が手動でドキュメントを更新する手間を省き、コードとドキュメントの同期を維持するこのアプローチは、AI駆動開発の効率化において強力なツールとなるだろう。",
-    "translations": {
-      "ja": {
-        "title": "LangChainの「OpenWiki」活用術：リポジトリの保守とドキュメント更新をAIエージェントに完全自動化させる仕組みを解説",
-        "summary": "AIによる開発では、エージェントに毎回リポジトリ全体を読み込ませるオーバーヘッドが課題となりがちだ。 LangChainが公開した「OpenWiki」は、コードベースの内容をAIエージェント自らが書き換え、保守するWiki基盤を提供することでこの問題を解決する。 開発者が手動でドキュメントを更新する手間を省き、コードとドキュメントの同期を維持するこのアプローチは、AI駆動開発の効率化において強力なツールとなるだろう。"
-      },
-      "en": {
-        "title": "Leveraging LangChain’s OpenWiki to automate code maintenance and documentation updates with AI agents for developer efficiency",
-        "summary": "In AI-assisted development, forcing agents to re-parse the entire codebase every single time is a significant latency bottleneck. LangChain’s OpenWiki addresses this by establishing a living, agent-maintained documentation layer that reflects the current state of the repository. By allowing the AI agent to proactively update the wiki as it modifies the codebase, developers eliminate the manual overhead of keeping documentation synchronized with the implementation. For teams building autonomous agent workflows, this architectural pattern is essential for reducing token costs and improving context retrieval speeds. It shifts the paradigm from treating documentation as a static reference to an active, self-correcting asset that evolves alongside the actual product logic."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-05T01:17:47.313Z"
-  },
-  {
     "id": "art-1796432575409-8jqy4",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -8770,32 +8852,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-05T01:02:55.409Z"
-  },
-  {
-    "id": "art-1796432557852-ceaeq",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/shotayagami/items/fe1b50651d656b722dab",
-    "published_at": "2026-12-05T00:57:20.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjcwNzk0MjAxJTNGdiUzRDQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWVmMDc3NjczOTQ1Y2Y1NGVhYTQxYjM4NzExNjIzZjdm%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D182df16bc9f69abdb82f0b2ec96ba187?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSUyMCVFMyU4MSVBQiUyMFFpaXRhJTIwJUU4JUE4JTk4JUU0JUJBJThCJUUzJTgyJTkyJUU2JTlCJUI4JUUzJTgxJThCJUUzJTgxJTlCJUUzJTgyJThCJUU2JTg5JThCJUU5JUEwJTg2JUUzJTgyJTkyJUUzJTgyJUI5JUUzJTgyJUFEJUUzJTgzJUFCJUUzJTgxJUFCJUUzJTgxJTk3JUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MzljMjZmMDhlODE3YjU5MDNmMmUxYjZiODk2MzQ3ZTQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaG90YXlhZ2FtaSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWQ2MGJkOWQwMDA2ZTdmNzM4OGNiZjU2MmFjNzY0YjVh&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=7fee3ce9c7482c790957773521d2f117",
-    "title_ja": "Claude CodeでQiita記事執筆を自動化する「blog-writing」スキル作成術：AI特有の不自然さを排除し、構成から投稿確認までを完結させる手法",
-    "summary_ja": "Claude Codeで技術ブログを書かせると、AI特有の不自然な日本語や事実誤認が混ざりやすい。 そこで、構成案の策定から執筆、QiitaへのAPI連携によるプレビュー確認までを自動化するカスタムスキル「blog-writing」を実装した。 AIに丸投げするのではなく、工程をスキル単位で分割・制御することで、執筆品質を保ちつつ効率化を図る開発ワークフローの好例といえる。",
-    "translations": {
-      "ja": {
-        "title": "Claude CodeでQiita記事執筆を自動化する「blog-writing」スキル作成術：AI特有の不自然さを排除し、構成から投稿確認までを完結させる手法",
-        "summary": "Claude Codeで技術ブログを書かせると、AI特有の不自然な日本語や事実誤認が混ざりやすい。 そこで、構成案の策定から執筆、QiitaへのAPI連携によるプレビュー確認までを自動化するカスタムスキル「blog-writing」を実装した。 AIに丸投げするのではなく、工程をスキル単位で分割・制御することで、執筆品質を保ちつつ効率化を図る開発ワークフローの好例といえる。"
-      },
-      "en": {
-        "title": "Automating High-Quality Qiita Posts with Custom Claude Code Skills: How to Build a Blog-Writing Workflow That Actually Sounds Human",
-        "summary": "Using Claude Code to write technical blog posts often results in overly generic, \"AI-sounding\" Japanese prose and factual inaccuracies regarding technical context or metrics. To solve this, developers can create a custom `blog-writing` skill that orchestrates the entire workflow, from defining the article structure and content generation to pushing drafts directly to Qiita for verification. By breaking the writing process into controlled, modular skill segments rather than relying on a single monolithic prompt, builders can maintain higher editorial standards and verify content accuracy before publishing. This approach effectively bridges the gap between AI automation and the high editorial quality required for professional technical documentation, transforming Claude Code from a simple assistant into a structured content deployment engine."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-05T01:02:37.852Z"
   },
   {
     "id": "art-1796430809376-2npl7",
@@ -12689,31 +12745,6 @@
     "created_at": "2026-12-04T03:47:02.125Z"
   },
   {
-    "id": "art-1796355138727-d29qf",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/ryoushi_s/articles/d62fed31a559cc",
-    "published_at": "2026-12-04T03:01:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--7F9CsRl7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Orca%2520%25E3%2581%25A8%2520T3%2520Code%2520%25E3%2582%2592%25E8%25B6%2585%25E3%2581%2588%25E3%2582%258B%2520ADE%2520%25E3%2581%25AF%25E3%2580%2581%25E3%2581%2593%25E3%2581%25AE%25205%2520%25E3%2581%25A4%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E6%25BC%2581%25E5%25B8%25ABS%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I5ZjZiODhkY2IuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "OrcaやT3 Codeを超える次世代開発環境「ADE」：5つの独自実装で実現するPC・スマホ横断の自律エージェント運用術",
-    "summary_ja": "ADE（Agentic Development Environment）は、PCとスマホから複数のコーディングエージェントを並列実行可能な次世代環境だ。 Orca等の既存ツールを超越するためには、認証ファイルの分離、CLIトークンの保護、ハーネスによる精度測定、マルチモーダル対応、権限の微細な制御という5つの独自実装が鍵となる。 実際の開発運用事例を基に、自律型開発環境を構築し、Claude Codeを自宅サーバやスマホからシームレスに操作する方法を解説する。",
-    "translations": {
-      "ja": {
-        "title": "OrcaやT3 Codeを超える次世代開発環境「ADE」：5つの独自実装で実現するPC・スマホ横断の自律エージェント運用術",
-        "summary": "ADE（Agentic Development Environment）は、PCとスマホから複数のコーディングエージェントを並列実行可能な次世代環境だ。 Orca等の既存ツールを超越するためには、認証ファイルの分離、CLIトークンの保護、ハーネスによる精度測定、マルチモーダル対応、権限の微細な制御という5つの独自実装が鍵となる。 実際の開発運用事例を基に、自律型開発環境を構築し、Claude Codeを自宅サーバやスマホからシームレスに操作する方法を解説する。"
-      },
-      "en": {
-        "title": "Building a Superior ADE: 5 Architectural Patterns That Outperform Orca and T3 Code for Multi-Device Agent Development",
-        "summary": "Agentic Development Environments (ADE) are rapidly evolving, allowing developers to orchestrate multiple coding agents simultaneously across PC and mobile. To surpass current standards like Orca or T3 Code, this article details five critical architectural choices: strictly avoiding local login files, bypassing official CLIs to secure tokens, implementing rigorous harness testing, integrating native image generation and speech synthesis, and auditing permission heuristics. The author demonstrates a functional ADE built for daily use, which links a Go server on a home Mac with Claude Code to provide seamless agent control from both desktop and mobile devices. For builders creating custom agent workflows, these structural patterns provide a blueprint for moving beyond basic CLI wrappers into robust, production-ready development environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-04T03:32:18.727Z"
-  },
-  {
     "id": "art-1796354269931-b2lw0",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -12738,32 +12769,6 @@
       "開発"
     ],
     "created_at": "2026-12-04T03:17:49.931Z"
-  },
-  {
-    "id": "art-1796354261616-rnn77",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/shun_producer/articles/cairn-perplexity-ai-attacker",
-    "published_at": "2026-12-04T01:39:04.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ApwJXopb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Cairn%25E3%2582%2592%25E8%25AA%25AD%25E3%2582%2580%2520%25E2%2580%2594%2520%25E8%2587%25AA%25E5%25BE%258B%25E5%259E%258BAI%25E3%2583%258F%25E3%2583%2583%25E3%2582%25AD%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%258CPerplexity%25E3%2582%2592%25E8%25A5%25B2%25E3%2581%25A3%25E3%2581%259F2%25E9%2580%25B1%25E9%2596%2593%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25B3%25E3%2582%25AF%25E5%25A0%2582%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSVh1QWozU2dVaFYwSVM5T2kwM3RJWmlBeUU0YTZxcTRGWExzWDRKZGl2QW54UUtVcml0Zz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Perplexityを襲った自律型AIハッキングエージェント「Cairn」による2週間の執拗な攻撃と、API保護の教訓",
-    "summary_ja": "2026年12月、Perplexityは自律型LLMハッキングエージェント「Cairn」による2週間に及ぶ集中的な攻撃を防ぎきったと発表した。 攻撃者は11月2日のピーク時に13分間で約4.8万件のリクエストを送り、Amazon Bedrockの認証情報を狙った。 Perplexity側は徹底したURL検証と認可チェックでこれを完封した。",
-    "translations": {
-      "ja": {
-        "title": "Perplexityを襲った自律型AIハッキングエージェント「Cairn」による2週間の執拗な攻撃と、API保護の教訓",
-        "summary": "2026年12月、Perplexityは自律型LLMハッキングエージェント「Cairn」による2週間に及ぶ集中的な攻撃を防ぎきったと発表した。 攻撃者は11月2日のピーク時に13分間で約4.8万件のリクエストを送り、Amazon Bedrockの認証情報を狙った。 Perplexity側は徹底したURL検証と認可チェックでこれを完封した。"
-      },
-      "en": {
-        "title": "Perplexity survives 2-week onslaught from autonomous AI hacking agent 'Cairn' aimed at stealing cloud credentials",
-        "summary": "Perplexity recently disclosed how it successfully blocked a sustained two-week offensive launched by an autonomous LLM hacking agent known as 'Cairn' between October and November 2026. At the attack's peak on November 2, the agent pummeled Perplexity’s infrastructure with roughly 48,000 requests over 13 minutes, testing 28,000 unique API routes at a rate exceeding 200 requests per second. The primary objective was to siphon cloud credentials for accessing Amazon Bedrock models. Perplexity mitigated the threat by enforcing strict destination URL verification and rigorous authorization checks. For developers, this incident underscores that automated brute-forcing of API endpoints for credential theft is now standard operating procedure for AI agents, making robust, granular authorization checks at every route an essential non-negotiable defensive layer."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-04T03:17:41.616Z"
   },
   {
     "id": "art-1796351555151-p1je6",
