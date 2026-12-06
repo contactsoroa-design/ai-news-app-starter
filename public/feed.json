@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1796585590727-5qno4",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/mimitabu/articles/bd7d3223669d3f",
+    "published_at": "2026-12-06T14:40:53.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--mQZKojxm--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Stripe%2520Connect%2520%25E3%2581%25A7%2520API%2520%25E3%2583%259E%25E3%2583%25BC%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25A4%25E3%2582%25B9%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2580%2581%25E6%259C%25AC%25E7%2595%25AA%25E6%25B1%25BA%25E6%25B8%2588%25E3%2581%25BE%25E3%2581%25A7%25E9%2580%259A%25E3%2581%2597%25E3%2581%259F%25E8%25A8%2598%25E9%258C%25B2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:mimitabu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk4YzMzMzE1MmIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Stripe ConnectでAPI販売プラットフォームを構築した全記録：Managed PaymentsとConnectの併用制限という罠",
+    "summary_ja": "個人開発でAPIを売買できるマーケットプレイス「APIS」を構築した際の実装録。 API提供者は無料公開や有料プランを設定し、利用者はStripe Checkoutを通じて決済を行う。 開発過程で最も苦労したのは、StripeのManaged PaymentsとConnectを併用した際の制限で、これは本番決済まで発覚しなかった。",
+    "translations": {
+      "ja": {
+        "title": "Stripe ConnectでAPI販売プラットフォームを構築した全記録：Managed PaymentsとConnectの併用制限という罠",
+        "summary": "個人開発でAPIを売買できるマーケットプレイス「APIS」を構築した際の実装録。 API提供者は無料公開や有料プランを設定し、利用者はStripe Checkoutを通じて決済を行う。 開発過程で最も苦労したのは、StripeのManaged PaymentsとConnectを併用した際の制限で、これは本番決済まで発覚しなかった。"
+      },
+      "en": {
+        "title": "Building an API marketplace with Stripe Connect: Navigating hidden conflicts between Managed Payments and Connect",
+        "summary": "This technical post details the development of 'APIS,' a solo-built marketplace allowing developers to list and sell APIs via free or subscription-based plans. While leveraging Stripe Checkout for payments and Stripe Connect for payout orchestration, the builder encountered a critical, undocumented restriction: an incompatibility between Stripe Managed Payments and Connect that only surfaced during live production testing. This serves as a cautionary tale for any developer building multi-sided marketplaces. The core takeaway is that stitching together Stripe's platform features requires careful validation of how commercial flows and fee structures interact at the API level, rather than assuming interoperability. For builders, rigorous end-to-end testing of payment flows is non-negotiable before deploying complex financial architecture."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "課金・ペイウォール"
+    ],
+    "created_at": "2026-12-06T19:33:10.727Z"
+  },
+  {
+    "id": "art-1796585583765-xvfqn",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/st1/articles/4122c549fc172f",
+    "published_at": "2026-12-06T15:31:21.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--N499W8_M--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2582%2592%2520AI%2520%25E3%2581%25AB%25E8%25AA%25AD%25E3%2581%25BE%25E3%2581%259B%25E3%2582%258B%25EF%25BC%259AContext.dev%2520%25E3%2581%25A7%25E4%25BD%2595%25E3%2582%2582%25E3%2581%2597%25E3%2581%25AA%25E3%2581%258F%25E3%2581%25A6%25E3%2582%2582%25E5%258B%2595%25E3%2581%258F%25E6%2589%2580%25E3%2581%25A8%25E3%2580%2581%25E3%2581%25A4%25E3%2581%25BE%25E3%2581%259A%25E3%2581%258F%25E6%2589%2580%25E3%2581%25AE%25E7%259B%25B4%25E3%2581%2597%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:st%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUdfaWxmcHZ2QUhyRkVMSkpBdHpldUg1Zi0xR1RfVkhORkppSVktNXRrUGYxd21nPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "日本語WebサイトをAIに読み込ませる「Context.dev」活用術：文字コード・PDF処理の自動化範囲と回避すべき落とし穴",
+    "summary_ja": "Context.devを活用して日本語サイトをAIに読ませる際、Shift_JISのHTMLコンテンツは文字コード処理なしで解析できる一方、JavaScriptによる動的描画やPDF内の行中改行には課題が残る。 本記事では、自動処理で完結する範囲と、除外設定や後処理で改善可能な事例を解説する。 AI検索やデータ収集のパイプラインを構築する際、どこまでツールに任せ、どこから自前でクレンジングすべきかの境界線が把握できる。",
+    "translations": {
+      "ja": {
+        "title": "日本語WebサイトをAIに読み込ませる「Context.dev」活用術：文字コード・PDF処理の自動化範囲と回避すべき落とし穴",
+        "summary": "Context.devを活用して日本語サイトをAIに読ませる際、Shift_JISのHTMLコンテンツは文字コード処理なしで解析できる一方、JavaScriptによる動的描画やPDF内の行中改行には課題が残る。 本記事では、自動処理で完結する範囲と、除外設定や後処理で改善可能な事例を解説する。 AI検索やデータ収集のパイプラインを構築する際、どこまでツールに任せ、どこから自前でクレンジングすべきかの境界線が把握できる。"
+      },
+      "en": {
+        "title": "Using Context.dev for Japanese web scraping: Automating content ingestion, handling encoding, and fixing common rendering pitfalls",
+        "summary": "Integrating Context.dev for Japanese website data ingestion reveals a mixed bag of automated capabilities and necessary manual intervention. While the service effectively parses standard Shift_JIS encoded HTML without additional preprocessing, it struggles with JavaScript-injected text and intra-line breaks within PDFs. This guide categorizes what works out-of-the-box and which edge cases require custom exclusion rules or post-processing scripts to maintain data integrity. For developers building AI-driven knowledge bases or search pipelines, understanding the precise boundary between Context.dev's native handling and the need for upstream sanitization is critical. By isolating these failure modes, builders can optimize their ingestion logic and minimize debugging time when deploying automated scrapers against complex, non-English web architectures."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-06T19:33:03.765Z"
+  },
+  {
+    "id": "art-1796585576926-vqdrv",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/mild_coyote5129/n/nd37e9a574fdd",
+    "published_at": "2026-12-06T18:19:23.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/345839546/rectangle_large_type_2_6e217524c4bedfa83d37ff8520c4831b.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "コードが書けない28歳がAI電子書籍ツールで開発、月4万円の停滞から5ヶ月で月商2,890万円を達成した驚異の成長戦略",
+    "summary_ja": "非エンジニアの28歳が開発したAI電子書籍作成ツールが、月4万円の収益という停滞期を脱し、わずか5ヶ月で月商2,890万円規模へと急拡大した。 成功の背景には、ターゲットを絞り込んだニッチな課題解決と、AIを活用した継続的な機能改善、そしてSNSマーケティングによる熱狂的なファンベースの構築がある。 開発スキルがなくても、特定のユーザー層が抱える深い悩みをAIで解決し続けることで、個人開発でも大規模な収益化が可能であることを証明した事例だ。",
+    "translations": {
+      "ja": {
+        "title": "コードが書けない28歳がAI電子書籍ツールで開発、月4万円の停滞から5ヶ月で月商2,890万円を達成した驚異の成長戦略",
+        "summary": "非エンジニアの28歳が開発したAI電子書籍作成ツールが、月4万円の収益という停滞期を脱し、わずか5ヶ月で月商2,890万円規模へと急拡大した。 成功の背景には、ターゲットを絞り込んだニッチな課題解決と、AIを活用した継続的な機能改善、そしてSNSマーケティングによる熱狂的なファンベースの構築がある。 開発スキルがなくても、特定のユーザー層が抱える深い悩みをAIで解決し続けることで、個人開発でも大規模な収益化が可能であることを証明した事例だ。"
+      },
+      "en": {
+        "title": "How a non-coding founder scaled an AI eBook tool from ¥40k to ¥28.9M monthly revenue in 5 months",
+        "summary": "A 28-year-old non-technical founder achieved a massive breakthrough with their AI-driven eBook creation tool, scaling from a stagnant ¥40,000 monthly income to an impressive ¥28.9 million in just five months. This rapid growth was driven by hyper-focused niche problem solving, agile iteration cycles powered by AI assistance, and aggressive community-building on social media. The success highlights that developers do not need traditional coding skills to compete; instead, the real leverage lies in identifying specific user pain points and delivering solutions that automate complex tasks. By maintaining a tight feedback loop and scaling marketing alongside product utility, this case study proves that solo founders can hit enterprise-level revenue figures by solving concrete, high-value problems with accessible modern AI tooling."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "ビジネス",
+      "アップデート"
+    ],
+    "created_at": "2026-12-06T19:32:56.926Z"
+  },
+  {
+    "id": "art-1796585569752-v79q0",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://itsfoss.com/news/openeuler-as-agentic-os/",
+    "published_at": "2026-12-06T19:18:19.000Z",
+    "og_image_url": "https://itsfoss.com/content/images/2026/12/agentic-os.webp",
+    "title_ja": "AIエージェント専用OSの必要性：openEulerが提唱する自律型システムのための基盤設計と次世代アーキテクチャ",
+    "summary_ja": "AIエージェントの自律的な動作を支えるためには、従来の汎用OSではなく、エージェント特有のメモリ管理やタスクスケジューリングを最適化した専用OSが必要である。 openEulerプロジェクトは、エージェントの推論プロセスとシステムリソースを直接統合する新しいアーキテクチャを提唱している。 開発者にとって重要なのは、単なるアプリケーション層の構築を超え、エージェントがハードウェアとOSレベルでどのように環境を認識・制御できるかというレイヤーにまで関心を広げることだ。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェント専用OSの必要性：openEulerが提唱する自律型システムのための基盤設計と次世代アーキテクチャ",
+        "summary": "AIエージェントの自律的な動作を支えるためには、従来の汎用OSではなく、エージェント特有のメモリ管理やタスクスケジューリングを最適化した専用OSが必要である。 openEulerプロジェクトは、エージェントの推論プロセスとシステムリソースを直接統合する新しいアーキテクチャを提唱している。 開発者にとって重要なのは、単なるアプリケーション層の構築を超え、エージェントがハードウェアとOSレベルでどのように環境を認識・制御できるかというレイヤーにまで関心を広げることだ。"
+      },
+      "en": {
+        "title": "Why AI agents need a purpose-built operating system: The openEuler vision for agentic infrastructure architecture",
+        "summary": "Autonomous AI agents require specialized OS environments, as traditional general-purpose operating systems lack the specific memory isolation, resource scheduling, and context-awareness required for agentic workflows. The openEuler project is currently advocating for an OS architecture where inference processes and system-level resources are fundamentally integrated, rather than treated as external applications. This shift highlights a growing need for developers to move beyond just tweaking the application layer, focusing instead on how agents can natively perceive and manipulate underlying hardware and kernel processes. For builders, the key takeaway is that future-proofing agentic software will eventually require rethinking the entire stack—moving away from cloud wrappers toward deeply integrated, agent-aware operating systems that treat autonomy as a core, first-class system capability."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-06T19:32:49.752Z"
+  },
+  {
     "id": "art-1796584689155-8zg9t",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -6968,32 +7074,6 @@
     "created_at": "2026-12-06T01:32:53.573Z"
   },
   {
-    "id": "art-1796520764136-ezstc",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/kekkai3an/n/n9b35b56edfaf",
-    "published_at": "2026-12-06T01:29:35.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/345428584/rectangle_large_type_2_79c2b0d13a3b514bccb9888866b4c0d2.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "既存アプリの過剰機能にサヨナラを。ノーコードAIで「自分専用の小さな道具」を3分で自作する暮らしのススメ",
-    "summary_ja": "多機能すぎる既存アプリに疲弊した筆者が提唱するのは、アプリを探す時間を捨て「自分専用の小さな道具」を3分で自作するアプローチだ。 ノーコードAIを活用すれば、コードを一行も書かずに粘土をこねるような感覚で生活の小さな不便を次々と解消できる。 広告や不要な機能による「静かな搾取」から脱却し、自分自身のニーズに100%最適化された開発環境を構築することで、個人の生産性とQOLは劇的に向上する。",
-    "translations": {
-      "ja": {
-        "title": "既存アプリの過剰機能にサヨナラを。ノーコードAIで「自分専用の小さな道具」を3分で自作する暮らしのススメ",
-        "summary": "多機能すぎる既存アプリに疲弊した筆者が提唱するのは、アプリを探す時間を捨て「自分専用の小さな道具」を3分で自作するアプローチだ。 ノーコードAIを活用すれば、コードを一行も書かずに粘土をこねるような感覚で生活の小さな不便を次々と解消できる。 広告や不要な機能による「静かな搾取」から脱却し、自分自身のニーズに100%最適化された開発環境を構築することで、個人の生産性とQOLは劇的に向上する。"
-      },
-      "en": {
-        "title": "Stop searching for the perfect app: How to build custom micro-tools in three minutes with AI",
-        "summary": "Tired of bloated, feature-heavy applications that demand more than they deliver, the author advocates a radical shift: stop hunting for the perfect off-the-shelf app and start building custom, single-purpose tools in under three minutes. Using modern no-code AI, anyone can solve daily friction points with the intuitive ease of molding clay, bypassing the need to write a single line of code. This approach frees users from the \"silent exploitation\" of excessive ads and unnecessary features by reclaiming control over their own digital utility. By designing tools that are 100% optimized for personal workflows, builders can achieve significant gains in both productivity and daily quality of life without technical debt."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-06T01:32:44.136Z"
-  },
-  {
     "id": "art-1796519878146-i8o6j",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9135,32 +9215,6 @@
     "created_at": "2026-12-05T17:32:42.427Z"
   },
   {
-    "id": "art-1796491955367-2o4ix",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://twitter.com/anecdotal/status/2129256075581128897",
-    "published_at": "2026-12-05T17:24:44.000Z",
-    "og_image_url": "https://pbs.twimg.com/media/HYyi20aa4AEu0jC?format=webp&name=large",
-    "title_ja": "AIと文学言語を学ぶ：大規模言語モデル時代のテキスト分析とクリエイティブライティングのカリキュラムが公開",
-    "summary_ja": "AIと文学的表現の交差点を探索する新しいシラバスが公開された。 このカリキュラムは、言語モデルがどのように物語の構造や修辞技法を解釈・生成するかに焦点を当て、プロンプトエンジニアリングやAI時代における文学分析の手法を体系的に学べる内容となっている。 AIを活用したクリエイティブな執筆活動や、テキストデータを用いた文学研究に関心のあるエンジニアやクリエイターにとって、AIと人間による言語表現の深層を理解するための貴重なリソースとなるはずだ。",
-    "translations": {
-      "ja": {
-        "title": "AIと文学言語を学ぶ：大規模言語モデル時代のテキスト分析とクリエイティブライティングのカリキュラムが公開",
-        "summary": "AIと文学的表現の交差点を探索する新しいシラバスが公開された。 このカリキュラムは、言語モデルがどのように物語の構造や修辞技法を解釈・生成するかに焦点を当て、プロンプトエンジニアリングやAI時代における文学分析の手法を体系的に学べる内容となっている。 AIを活用したクリエイティブな執筆活動や、テキストデータを用いた文学研究に関心のあるエンジニアやクリエイターにとって、AIと人間による言語表現の深層を理解するための貴重なリソースとなるはずだ。"
-      },
-      "en": {
-        "title": "Exploring AI and Literary Language: New Curriculum Analyzes LLM Capabilities in Creative Writing and Textual Interpretation",
-        "summary": "A new syllabus investigating the intersection of artificial intelligence and literary expression has been released. This curriculum focuses on how language models interpret narrative structures and rhetorical devices, offering a systematic framework for learning prompt engineering alongside computational methods for literary analysis. It provides essential insights into how generative AI impacts creative writing processes and academic text examination. For engineers and creators building with LLMs, this syllabus serves as a critical resource to better understand the nuances of machine-generated text versus human stylistic intent. By bridging traditional literary theory with modern model architecture, the course helps builders refine the qualitative output of their AI writing tools, moving beyond simple generation to more complex, structured narrative synthesis."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-05T17:32:35.368Z"
-  },
-  {
     "id": "art-1796491101440-ca6x7",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -10897,32 +10951,6 @@
     "created_at": "2026-12-05T04:48:19.764Z"
   },
   {
-    "id": "art-1796445165543-w4bf3",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/jodycraft/articles/oss-pr-that-gets-merged",
-    "published_at": "2026-12-05T02:00:45.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--MowUJlDe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A7%25E6%259B%25B8%25E3%2581%2584%25E3%2581%259FPR%25E3%2581%258C%25E5%25A4%2596%25E9%2583%25A8OSS%25E3%2581%25AB3%25E4%25BB%25B6%25E3%2583%259E%25E3%2583%25BC%25E3%2582%25B8%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%2520%25E2%2580%2594%2520C%2523%2520OSS%25E3%2581%25AE%25E3%2580%258C%25E9%2580%259A%25E3%2582%258BPR%25E3%2580%258D%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:JodyCraft%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXdMa1VNVFFwTDF0eFJLblhPTGdmWEhveW52Vmp4UVUzUldWa1h3YUNxdkswdUpPdzlrZz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AI活用でOSSへのコントリビューションを効率化：C#/.NETプロジェクトで3件のマージ実績を達成した「通るPR」作成の設計手法",
-    "summary_ja": "AIコーディングエージェントを活用し、MudBlazorやAngleSharpなど主要なC#/.NET OSSに対して3件のプルリクエスト（PR）をマージさせた実践的アプローチを解説。 AIによる初稿作成後に人間が差分を精査するワークフローが、保守性の高いコードベースへの貢献において不可欠となる。 AIで生成されたコードを単に提出するのではなく、プロジェクトごとのコーディング規約や設計意図を汲み取ることが、高いマージ率を実現する鍵である。",
-    "translations": {
-      "ja": {
-        "title": "AI活用でOSSへのコントリビューションを効率化：C#/.NETプロジェクトで3件のマージ実績を達成した「通るPR」作成の設計手法",
-        "summary": "AIコーディングエージェントを活用し、MudBlazorやAngleSharpなど主要なC#/.NET OSSに対して3件のプルリクエスト（PR）をマージさせた実践的アプローチを解説。 AIによる初稿作成後に人間が差分を精査するワークフローが、保守性の高いコードベースへの貢献において不可欠となる。 AIで生成されたコードを単に提出するのではなく、プロジェクトごとのコーディング規約や設計意図を汲み取ることが、高いマージ率を実現する鍵である。"
-      },
-      "en": {
-        "title": "How to get AI-generated pull requests merged into major C#/.NET OSS projects: A practical guide to contribution success",
-        "summary": "The author shares their methodology for successfully getting AI-generated pull requests merged into high-profile C#/.NET open-source projects like MudBlazor and AngleSharp. Rather than relying on automated submissions, the workflow emphasizes a hybrid approach where AI generates the initial draft, which the contributor then meticulously reviews against specific repository standards before manual submission. This strategy ensures that the proposed changes respect the underlying design philosophy and code style of the target codebase, significantly increasing acceptance rates. For developers using AI coding agents to automate contributions, the practical takeaway is that human oversight and contextual understanding remain the ultimate bottlenecks for successful upstreaming in professional OSS environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-05T04:32:45.543Z"
-  },
-  {
     "id": "art-1796445136487-q4em3",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -11109,33 +11137,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-05T03:02:18.694Z"
-  },
-  {
-    "id": "art-1796438832590-fn8j2",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/edittextimage/articles/03257c1e998dc4",
-    "published_at": "2026-12-04T14:03:32.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--BZZhL3yY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AE%2520App%2520Store%2520%25E3%2582%25B9%25E3%2582%25AF%25E3%2582%25B7%25E3%2583%25A7%25E3%2582%2592%25E5%25A4%259A%25E8%25A8%2580%25E8%25AA%259E%25E5%258C%2596%25E3%2581%2599%25E3%2582%258B%25E6%2596%25B9%25E6%25B3%2595%25EF%25BC%259AFigma%2520%25E4%25BD%259C%25E3%2582%258A%25E7%259B%25B4%25E3%2581%2597%2520vs%2520Fastlane%2520d...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:EditTextImage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3JQdWpmQkFCbklHaS05b0lmZHFjUVhFWmZITmhlRTVwRm5WWWdhNEQ4Nlc3SVpYRT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発アプリのストア用スクリーンショットを多言語化：Figma手動修正vsAI自動変換の最適解とは",
-    "summary_ja": "iOS/Androidアプリで海外売上を伸ばす際、翻訳済みの説明文だけでは不十分で、各言語に合わせたスクリーンショットの多言語化が必須となる。 しかし、数十枚に及ぶ画像をFigmaで手動作成するのは個人開発者には過酷だ。 本記事では、手動リデザインとAIによるテキスト置換ツールの利点を比較し、作業工数を抑えつつストアの転換率を最大化するためのワークフローを解説する。",
-    "translations": {
-      "ja": {
-        "title": "個人開発アプリのストア用スクリーンショットを多言語化：Figma手動修正vsAI自動変換の最適解とは",
-        "summary": "iOS/Androidアプリで海外売上を伸ばす際、翻訳済みの説明文だけでは不十分で、各言語に合わせたスクリーンショットの多言語化が必須となる。 しかし、数十枚に及ぶ画像をFigmaで手動作成するのは個人開発者には過酷だ。 本記事では、手動リデザインとAIによるテキスト置換ツールの利点を比較し、作業工数を抑えつつストアの転換率を最大化するためのワークフローを解説する。"
-      },
-      "en": {
-        "title": "Localizing App Store screenshots for global growth: Weighing manual Figma redesigns against automated AI text-replacement tools",
-        "summary": "Scaling iOS and Android apps globally requires more than just translating metadata; localized screenshots are crucial for maintaining high conversion rates across regions. Manually managing 50 to 80 screenshots across ten languages in Figma creates an unsustainable workload for solo developers. This analysis compares the traditional path of manual redesigns versus leveraging automated AI-based text replacement tools to streamline production. For builders looking to maximize international visibility without burning out on design tasks, the piece breaks down the actual trade-offs in time, asset quality, and maintenance. Adopting an automated workflow is no longer just a luxury, but a strategic necessity to ensure your app store presence effectively resonates with users in diverse markets."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "マーケ・集客・ASO",
-      "開発"
-    ],
-    "created_at": "2026-12-05T02:47:12.590Z"
   },
   {
     "id": "art-1796429840604-bvs24",
