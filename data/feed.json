@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796542355562-n57j3",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/gentle_sage9172/n/n14263b111954",
+    "published_at": "2026-12-06T07:27:19.000Z",
+    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/cdb1654cab87e3834ae87fbbd21390048dfd9408.png",
+    "title_ja": "アプリリニューアルで「データ消滅」を回避するための移行チェックリスト：旧版の保存先を確認し、新旧データの整合性を担保する技術",
+    "summary_ja": "アプリをリニューアルする際、最も恐ろしいのはユーザーデータの喪失だ。 新旧アプリ間でストレージの参照先が異なると、ユーザーには「データが消えた」ように映ってしまう。 空のデータを上書き保存する前に、旧版がどこから何を読み込んでいたかを厳密に検証し、マイグレーションの失敗を防ぐための具体的チェック項目を解説する。 開発者として、新機能の実装以上に既存ユーザーの資産を守る設計を優先すべきだ。",
+    "translations": {
+      "ja": {
+        "title": "アプリリニューアルで「データ消滅」を回避するための移行チェックリスト：旧版の保存先を確認し、新旧データの整合性を担保する技術",
+        "summary": "アプリをリニューアルする際、最も恐ろしいのはユーザーデータの喪失だ。 新旧アプリ間でストレージの参照先が異なると、ユーザーには「データが消えた」ように映ってしまう。 空のデータを上書き保存する前に、旧版がどこから何を読み込んでいたかを厳密に検証し、マイグレーションの失敗を防ぐための具体的チェック項目を解説する。 開発者として、新機能の実装以上に既存ユーザーの資産を守る設計を優先すべきだ。"
+      },
+      "en": {
+        "title": "Avoiding Critical Data Loss During App Refactors: Essential Migration Checks to Ensure User Records Remain Accessible After Rebuilding",
+        "summary": "When rebuilding an app, the biggest nightmare is unintended user data loss caused by broken storage references. If your new version points to a different local path or database schema than the legacy build, the app will appear empty, triggering users to overwrite precious data unintentionally. Before pushing a new architecture, you must audit exactly where the old version persists and reads its records to ensure continuous compatibility. This guide outlines the technical verification steps needed to distinguish between a genuinely empty state and a configuration mismatch. For developers, the practical lesson is clear: prioritizing backward compatibility for existing user assets is just as critical as shipping new features; treat data path consistency as your primary deployment safeguard."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-06T07:32:35.562Z"
+  },
+  {
+    "id": "art-1796542348796-6gfkn",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/wakama1994/items/7b11d5a0901ac870e538",
+    "published_at": "2026-12-06T07:30:45.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyNzI1NTI3JTJGOTM1YWYyNmUxYzdmZjUzNGJkZjcxMGQ4MDI0ZDBiYWNhZTU2OTE3MyUyRnhfbGFyZ2UucG5nJTNGMTczNTg3MzkwOT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MDRjNTUwMzNkOTFmYzBlOTI4ZmM4Y2U5NGVmYTRhMzk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0e131555ccb345066da512a5a9ca9526?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JTIyU2FyYXNoaW5hJTIyJUUzJTgxJUE4JUUzJTgxJUFGJUU0JUJEJTk1JUU4JTgwJTg1JUUzJTgxJThCJUVGJUJDJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZGRjNjc2OTdhM2Y5NjM1NzI5OTUxOTAwYTVjNWVmMDI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB3YWthbWExOTk0JnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NzRkYmI2NWJiNjE4MThiYjQwYmRmMjRhNDQzOGYwNmE&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=74cc4a4f008008c53f259a8259fb2187",
+    "title_ja": "Kaggle界隈で急浮上のAIスタートアップ「Sarashina」とは？データサイエンティストとエンジニアが集う技術特化型組織の全貌",
+    "summary_ja": "Kaggleコミュニティで最近頻繁に名前が挙がるAIスタートアップ「Sarashina」は、データサイエンティストやエンジニアがこぞって参画する注目の企業だ。 同社は高度な技術力を持つ専門家集団として、単なる開発受託に留まらない独自の立ち位置を築いている。 Kaggle上位入賞経験者やトップエンジニアがなぜこの組織を選ぶのか、そのキャリア的な魅力と、彼らが取り組むAI実装の現場における技術的な先進性が多くのエンジニアの関心を集めている。",
+    "translations": {
+      "ja": {
+        "title": "Kaggle界隈で急浮上のAIスタートアップ「Sarashina」とは？データサイエンティストとエンジニアが集う技術特化型組織の全貌",
+        "summary": "Kaggleコミュニティで最近頻繁に名前が挙がるAIスタートアップ「Sarashina」は、データサイエンティストやエンジニアがこぞって参画する注目の企業だ。 同社は高度な技術力を持つ専門家集団として、単なる開発受託に留まらない独自の立ち位置を築いている。 Kaggle上位入賞経験者やトップエンジニアがなぜこの組織を選ぶのか、そのキャリア的な魅力と、彼らが取り組むAI実装の現場における技術的な先進性が多くのエンジニアの関心を集めている。"
+      },
+      "en": {
+        "title": "What is Sarashina? Exploring the AI Startup Rapidly Becoming a Hub for Elite Kaggle Data Scientists and Engineers",
+        "summary": "Sarashina has recently emerged as a focal point within the Japanese Kaggle and AI engineering community, drawing a significant number of top-tier data scientists and elite engineers into its ranks. The company is distinguishing itself not merely as a standard development firm but as a high-density technical collective that prioritizes deep data science expertise. Many practitioners are now joining their team, attracted by the opportunity to work alongside Kaggle Grandmasters and industry veterans on sophisticated AI implementation projects. For engineers watching the talent market, Sarashina represents a shift toward organizations where elite competitive programming and data science backgrounds are the primary criteria for professional growth and engineering excellence in real-world AI applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-06T07:32:28.796Z"
+  },
+  {
+    "id": "art-1796542338384-co78y",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/shu_webtools/articles/669873f58340ef",
+    "published_at": "2026-12-06T07:02:17.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--LSBl7vyv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:TypeScript%25E3%2581%25A7%25E6%25A5%25AD%25E5%258B%2599%25E7%25B3%25BB%25E3%2581%25AE%25E8%25A8%2588%25E7%25AE%2597%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2583%258F%25E3%2583%259E%25E3%2581%25A3%25E3%2581%259F5%25E3%2581%25A4%25E3%2581%25AE%25E5%25A2%2583%25E7%2595%258C%25E6%259D%25A1%25E4%25BB%25B6%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2597%25E3%2582%2585%25E3%2581%2586%25EF%25BD%259C%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M2NTEyODJjNDQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "TypeScript計算ツール開発の罠：インボイス制度や労基法対応で見落としがちな5つの境界条件とテストケース",
+    "summary_ja": "個人開発アプリ「サクッと計算」を通じて明らかになった、業務系計算ツール開発における5つの盲点を紹介する。 特にインボイス制度の税計算や労働基準法に準拠する際、単純な四則演算では対応しきれない複雑なルールが潜んでいる。 本稿では、税抜・税込混在時の端数処理や法的な期間計算など、実装中にハマりやすい境界条件をテストケースと共に解説する。 正確な業務ツールを構築するには、ドメイン知識に基づく例外処理とエッジケースの網羅的なユニットテストが不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "TypeScript計算ツール開発の罠：インボイス制度や労基法対応で見落としがちな5つの境界条件とテストケース",
+        "summary": "個人開発アプリ「サクッと計算」を通じて明らかになった、業務系計算ツール開発における5つの盲点を紹介する。 特にインボイス制度の税計算や労働基準法に準拠する際、単純な四則演算では対応しきれない複雑なルールが潜んでいる。 本稿では、税抜・税込混在時の端数処理や法的な期間計算など、実装中にハマりやすい境界条件をテストケースと共に解説する。 正確な業務ツールを構築するには、ドメイン知識に基づく例外処理とエッジケースの網羅的なユニットテストが不可欠だ。"
+      },
+      "en": {
+        "title": "Common Traps in TypeScript Business Tools: 5 Tricky Boundary Conditions in Tax Calculations and Labor Laws",
+        "summary": "Building professional calculators requires more than basic arithmetic, as shown by the developer of the 'SakuCalc' tool. When implementing business logic—such as Japanese invoice systems or labor standards compliance—developers often hit critical bugs in edge cases that aren't obvious at first glance. This post details five specific boundary conditions, including how to handle mixed tax-inclusive/tax-exclusive items on a single invoice and complex legal date calculations. It provides specific code refactors and unit testing strategies to handle these scenarios correctly. For developers building business-critical tools, the core takeaway is that domain-specific logic, particularly regarding rounding rules and legislative constraints, requires rigorous testing far beyond standard input validation to prevent inaccurate calculations in production."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-06T07:32:18.384Z"
+  },
+  {
+    "id": "art-1796542330484-10753",
+    "source_id": "source-benchlm",
+    "source_name": "BenchLM（モデル動向）",
+    "url": "https://af.net/vote-the-2027-countdown-will-ai-take-your-job/",
+    "published_at": "2026-12-02T12:16:10.000Z",
+    "og_image_url": "https://af.net/wp-content/uploads/ai-jobs-2027-vote-cover-v1.jpg",
+    "title_ja": "2027年までにAIが全分野の専門家を凌駕？AIFODが提示する「AIによる恒久的な失業」という予測とグローバルサウスへの影響",
+    "summary_ja": "AI研究者は、2027年末までにAIがほぼすべての分野で最高レベルの専門家に匹敵し、長期的には多くの労働者が恒久的な失業に直面すると予測している。 本記事は、この労働市場の劇的な変化がグローバルサウスなどの途上国経済にどのような経済的格差や社会課題をもたらすかを問いかけている。 技術開発者や起業家にとって、AIの急速な進化は単なる効率化の手段ではなく、社会構造を根本から変える「雇用の再定義」への準備を急ぐべきシグナルといえる。",
+    "translations": {
+      "ja": {
+        "title": "2027年までにAIが全分野の専門家を凌駕？AIFODが提示する「AIによる恒久的な失業」という予測とグローバルサウスへの影響",
+        "summary": "AI研究者は、2027年末までにAIがほぼすべての分野で最高レベルの専門家に匹敵し、長期的には多くの労働者が恒久的な失業に直面すると予測している。 本記事は、この労働市場の劇的な変化がグローバルサウスなどの途上国経済にどのような経済的格差や社会課題をもたらすかを問いかけている。 技術開発者や起業家にとって、AIの急速な進化は単なる効率化の手段ではなく、社会構造を根本から変える「雇用の再定義」への準備を急ぐべきシグナルといえる。"
+      },
+      "en": {
+        "title": "AI set to match expert-level performance by late 2027: Why researchers predict permanent workforce displacement",
+        "summary": "Prominent AI researchers now project that artificial intelligence will match or exceed expert performance across virtually every domain by the end of 2027, ultimately rendering a significant portion of the human workforce permanently unemployable. This unsettling forecast, discussed in the latest AIFOD review, emphasizes the specific economic toll such a displacement will extract from developing nations in the Global South. For builders and technologists currently shipping agentic workflows and automated systems, this serves as a sober reminder that AI progress is shifting rapidly from task augmentation to fundamental labor replacement. Developers must grapple with the ethical responsibility of building tools that may redefine global labor markets, moving beyond simple efficiency metrics toward preparing for a fundamentally altered economic landscape."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-06T07:32:10.484Z"
+  },
+  {
     "id": "art-1796541468341-ca83w",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -6909,32 +7013,6 @@
     "created_at": "2026-12-05T13:32:57.248Z"
   },
   {
-    "id": "art-1796477570020-l9qss",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/kurayan_note/n/na72b8bcfe767",
-    "published_at": "2026-12-05T13:03:00.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/345224407/rectangle_large_type_2_0e82bffa8641e0e0534c6174291f6842.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "自動化設定を終えて「有効」と確認した後の落とし穴：システムが稼働しない本当の理由と個人開発者が陥りやすい運用上の盲点",
-    "summary_ja": "自動化の設定画面で「有効」のステータスを確認して安心するのは個人開発者が陥りやすい罠だ。 実際にタスクがトリガーされないケースでは、権限の設定ミスや依存関係のデッドロック、あるいはログに出ないサイレントなエラーが背後に潜んでいることが多い。 単にツールを接続して安心するのではなく、初回の実行ログを必ず確認し、失敗時の通知フローを設計することが、真に「手を動かさずに済む」自動化を構築するための不可欠なプロセスとなる。",
-    "translations": {
-      "ja": {
-        "title": "自動化設定を終えて「有効」と確認した後の落とし穴：システムが稼働しない本当の理由と個人開発者が陥りやすい運用上の盲点",
-        "summary": "自動化の設定画面で「有効」のステータスを確認して安心するのは個人開発者が陥りやすい罠だ。 実際にタスクがトリガーされないケースでは、権限の設定ミスや依存関係のデッドロック、あるいはログに出ないサイレントなエラーが背後に潜んでいることが多い。 単にツールを接続して安心するのではなく、初回の実行ログを必ず確認し、失敗時の通知フローを設計することが、真に「手を動かさずに済む」自動化を構築するための不可欠なプロセスとなる。"
-      },
-      "en": {
-        "title": "Beyond the 'Enabled' status: Why your automation setup fails to trigger and how developers can avoid silent operational pitfalls",
-        "summary": "Seeing an 'Enabled' status after configuring an automation often gives developers a false sense of security, but this is a common trap in personal project management. The reality is that systems frequently fail to trigger due to subtle permission misconfigurations, broken dependency chains, or silent errors that never surface in standard logs. Relying on a dashboard interface instead of verifying the initial execution flow leaves builders vulnerable to silent failures. To build truly hands-off automation, you must move beyond the checkmark and rigorously validate first-run logs while implementing robust failure alerts. Only by treating automation as a reliable distributed system—rather than a 'set it and forget it' feature—can you ensure your background tasks actually execute as intended."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-05T13:32:50.020Z"
-  },
-  {
     "id": "art-1796477561644-e45lu",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -7039,31 +7117,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-05T13:17:45.745Z"
-  },
-  {
-    "id": "art-1796476658163-rex13",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/zukkazuzukakka/n/n10eded5b7751",
-    "published_at": "2026-12-05T13:14:04.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/b5ba2161ac6125b73edf2ac65098e341dad8e981.png",
-    "title_ja": "AIキャラクターの存在感を高める演出術：UIデザインとサウンドスケープがユーザー体験に与える影響",
-    "summary_ja": "AIの「存在感」は会話内容だけでなく、画面デザイン、テキストの表示速度、BGMといった「手触り」によって決定される。 本章では、ユーザーが感じる没入感を左右するUIと音響の細かな演出設計を解説。 単なる機能提供に留まらず、体験の空気を構築することで、AIキャラクターの個性をより強く際立たせるための具体的な実装アプローチを学ぶ。",
-    "translations": {
-      "ja": {
-        "title": "AIキャラクターの存在感を高める演出術：UIデザインとサウンドスケープがユーザー体験に与える影響",
-        "summary": "AIの「存在感」は会話内容だけでなく、画面デザイン、テキストの表示速度、BGMといった「手触り」によって決定される。 本章では、ユーザーが感じる没入感を左右するUIと音響の細かな演出設計を解説。 単なる機能提供に留まらず、体験の空気を構築することで、AIキャラクターの個性をより強く際立たせるための具体的な実装アプローチを学ぶ。"
-      },
-      "en": {
-        "title": "Beyond text: Engineering the UI and soundscape to define the presence of an AI character",
-        "summary": "The perceived existence of an AI character is defined not just by its dialogue, but by the tactile elements: the UI frame, text animation timing, and the background soundscape. This chapter explores how to meticulously design these sensory layers to construct a cohesive atmosphere that pulls users deeper into the interaction. For developers building conversational agents, the key takeaway is that functionality alone is insufficient to build a persona; the aesthetic rhythm and ambient audio are the hidden levers that transform a chatbot into a character. By treating UI/UX as a core component of character personality rather than an afterthought, you can achieve a significantly higher level of immersion and narrative consistency for your AI projects."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-05T13:17:38.163Z"
   },
   {
     "id": "art-1796475885615-6bndk",
@@ -8614,32 +8667,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-05T07:33:09.205Z"
-  },
-  {
-    "id": "art-1796455979876-mbbkq",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/ch1hh1/items/e1fa44ef88041c2c2fa7",
-    "published_at": "2026-12-05T07:23:33.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzMjQ5NDIwJTJGODJkZTU1ZWVhMDZiNTg0Zjk1Y2E2MzU5YmE2ZjJjMzUzM2RlYmM4ZSUyRnhfbGFyZ2UucG5nJTNGMTc3Mjc5MjgxNj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZDgzMTkxNzhhODkyYzcxNDVlMTBiZGVjNDc5ZmUyYWM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df05ad52b1ba436ee6ad0e6adf23477b4?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTQlQkQlQkYlRTMlODElQTMlRTMlODElQTYlRTUlOEIlODklRTUlQkMlQjclRTMlODElOTclRTMlODElOUYlRTMlODElOTMlRTMlODElQTglRTMlODElQUUlRTMlODMlQTElRTMlODMlQTIyJUVGJUJDJTlBUElEJTIwMSVFMyU4MSVBRSVFMyU4MyU5NyVFMyU4MyVBRCVFMyU4MiVCQiVFMyU4MiVCOSVFMyU4MSVBQSVFMyU4MiU5MyVFMyU4MSVBNiVFNiU5OSVBRSVFNiVBRSVCNSVFNiU4NCU4RiVFOCVBRCU5OCVFMyU4MSU5OSVFMyU4MiU4QiVFMyU4MSU5MyVFMyU4MSVBOCVFMyU4MSVBRiVFMyU4MSVBQSVFMyU4MSU4NCVFMyU4MSVBMCVFMyU4MiU4RCVFMyU4MSU4NiVFRiVCQyU4OCVFMyU4MyU5NSVFMyU4MyVBOSVFMyU4MiVCMCVFRiVCQyU4OSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWZhZDI5NDdkYzkxNmRkMmE3Yzg2ZjE0MmEwZmI4NDc4&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBjaDFoaDEmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1iNmYwMDc4ODliNDgzOWYwNTQwOTQ4ZTE0OTBiYTRjNA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=4e3656b4be01fdf6e4fa65879ef48d2b",
-    "title_ja": "PID 1プロセスの重要性を再認識：AI活用で深掘りしたLinuxコンテナ実行環境におけるシグナル処理の仕組みと挙動",
-    "summary_ja": "Linuxシステムにおいて起動時に最初に立ち上がる「PID 1」プロセスの役割を、AIによる学習支援を通じて詳細に解説する。 コンテナ実行環境では、PID 1がシグナルを適切に処理しないと、SIGTERMやSIGKILLを受け取った際にプロセスがゾンビ化したり、正常に終了しなかったりするリスクがある。 本稿では、PID 1が果たすべきinitプロセスとしての責務と、DockerやKubernetes環境でなぜ特別な配慮が必要なのかを技術的に考察。",
-    "translations": {
-      "ja": {
-        "title": "PID 1プロセスの重要性を再認識：AI活用で深掘りしたLinuxコンテナ実行環境におけるシグナル処理の仕組みと挙動",
-        "summary": "Linuxシステムにおいて起動時に最初に立ち上がる「PID 1」プロセスの役割を、AIによる学習支援を通じて詳細に解説する。 コンテナ実行環境では、PID 1がシグナルを適切に処理しないと、SIGTERMやSIGKILLを受け取った際にプロセスがゾンビ化したり、正常に終了しなかったりするリスクがある。 本稿では、PID 1が果たすべきinitプロセスとしての責務と、DockerやKubernetes環境でなぜ特別な配慮が必要なのかを技術的に考察。"
-      },
-      "en": {
-        "title": "Revisiting PID 1: How AI study sessions clarify signal handling and process lifecycle in Linux container environments",
-        "summary": "This technical deep-dive, facilitated by AI-assisted study, explores the critical role of the 'PID 1' process within Linux systems, specifically focusing on its behavior in containerized environments. The core issue is that PID 1 processes often fail to handle signals like SIGTERM or SIGKILL correctly, leading to zombie processes or unclean shutdowns in Docker or Kubernetes deployments. The article examines why standard init process responsibilities are amplified in containers and why developers must explicitly configure signal propagation and child reaping to maintain system health. For builders deploying robust backend infrastructure, mastering the relationship between OS-level process management and container orchestration is not merely academic—it is a fundamental requirement for preventing silent production failures and ensuring clean service termination under load."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-05T07:32:59.876Z"
   },
   {
     "id": "art-1796455969658-cj24j",
@@ -12666,32 +12693,6 @@
       "開発"
     ],
     "created_at": "2026-12-04T05:47:00.363Z"
-  },
-  {
-    "id": "art-1796362333530-8ukrq",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/kirbykaito/articles/bbac0af888e1b8",
-    "published_at": "2026-12-04T02:39:14.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--7qkuKR3l--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E5%25AE%259F%25E6%25B8%25AC1.9%25E4%25B8%2587%25E4%25BB%25B6%25E3%2580%2591%25E4%25BB%2599%25E5%258F%25B0%25E3%2581%25AE%25E9%25A7%2590%25E8%25BB%258A%25E5%25A0%25B4%25E3%2580%2581%25E6%25B7%25B7%25E3%2582%2580%25E3%2581%25AE%25E3%2581%25AF%25E3%2580%258C%25E5%25B9%25B3%25E6%2597%25A5%25E3%2581%25AE%25E6%2598%25BC%25E3%2580%258D%25E3%2581%25A8%25E3%2580%258C%25E5%259C%259F%25E6%259B%259C%25E3%2581%25AE%25E5%25A4%259C%25E3%2580%258D%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kirbykaito%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FkYzYzMmIzZmQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "仙台の駐車場1.9万件を個人で徹底調査。混雑の実態は「平日の昼」と「土曜の夜」に集中し、週末昼間は逆に空いているという意外な結論",
-    "summary_ja": "仙台中心部の駐車場32件、約1.9万件の満空データを独自に収集・分析した結果、従来の「週末は混む」という認識が誤りであることが判明した。 実際は平日の日中や土曜夜間に満車率が急増し、週末の昼間は比較的空いているというデータが得られた。 個人開発において、既存の常識を疑い、ニッチな一次データを自ら取得・検証することで、ユーザーに新しい洞察を提供できる可能性を示している。",
-    "translations": {
-      "ja": {
-        "title": "仙台の駐車場1.9万件を個人で徹底調査。混雑の実態は「平日の昼」と「土曜の夜」に集中し、週末昼間は逆に空いているという意外な結論",
-        "summary": "仙台中心部の駐車場32件、約1.9万件の満空データを独自に収集・分析した結果、従来の「週末は混む」という認識が誤りであることが判明した。 実際は平日の日中や土曜夜間に満車率が急増し、週末の昼間は比較的空いているというデータが得られた。 個人開発において、既存の常識を疑い、ニッチな一次データを自ら取得・検証することで、ユーザーに新しい洞察を提供できる可能性を示している。"
-      },
-      "en": {
-        "title": "Developer analyzes 19,000 parking spots in Sendai to prove peak congestion hits on weekday afternoons, not weekends",
-        "summary": "A solo developer scraped occupancy data from 32 parking lots in central Sendai, totaling nearly 19,000 records over two weeks to debunk the assumption that city centers are always packed on weekends. The empirical findings reveal that congestion actually peaks during weekday lunch hours and Saturday nights, while daytime weekends remain surprisingly open. For builders, this project serves as a compelling case study on how gathering unique, granular primary data can overturn conventional wisdom and solve localized information gaps. By focusing on specific, overlooked datasets rather than broad assumptions, indie developers can carve out valuable niches and provide actionable insights that larger, generic platforms often miss entirely in their broad-stroke analysis."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-04T05:32:13.530Z"
   },
   {
     "id": "art-1796362325967-r68sz",
