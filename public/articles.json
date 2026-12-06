@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796600007172-neund",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/o6lvl4/articles/almide-advent-2026-day07",
+    "published_at": "2026-12-06T22:00:06.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--oVqpn60a--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25AE%259F%25E8%25A1%258C%25E6%2599%2582%25E3%2581%25AE%25E6%25A8%25A9%25E9%2599%2590%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25AF%25E3%2580%2581%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%25E8%25A1%258C%25E3%2581%2597%25E3%2581%258B%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%2589%25E3%2582%258C%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:O6lvl4%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcxMWIzNDM4Y2MuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AI前提の言語「Almide」が実現する、実行前静的解析による悪意あるコードの確実な遮断",
+    "summary_ja": "AIによるコーディングを前提とした静的型付き言語「Almide」は、CI/CD環境や手元の環境に依存せず、ビルド時にプログラムの全実行パスを解析する。 これにより、意図しない外部通信などの悪意あるロジックを、実行に至る前に関数呼び出しのトレースと共に検知し、ビルドエラーとして確実に遮断する。 単なる権限チェックではなく、コードの意図と経路を静的に検証することで、AI生成コード特有のリスクを根本から排除する新しいアプローチだ。",
+    "translations": {
+      "ja": {
+        "title": "AI前提の言語「Almide」が実現する、実行前静的解析による悪意あるコードの確実な遮断",
+        "summary": "AIによるコーディングを前提とした静的型付き言語「Almide」は、CI/CD環境や手元の環境に依存せず、ビルド時にプログラムの全実行パスを解析する。 これにより、意図しない外部通信などの悪意あるロジックを、実行に至る前に関数呼び出しのトレースと共に検知し、ビルドエラーとして確実に遮断する。 単なる権限チェックではなく、コードの意図と経路を静的に検証することで、AI生成コード特有のリスクを根本から排除する新しいアプローチだ。"
+      },
+      "en": {
+        "title": "Almide: The AI-native language that prevents malicious code execution via strict build-time path analysis",
+        "summary": "Almide is a statically typed language designed specifically for AI-generated code. Unlike conventional systems that perform runtime permission checks, Almide executes a complete static analysis of all code paths during the build process. If a program attempts an unauthorized external network request—even if that specific branch of code wouldn't be triggered in the local environment—Almide halts the build immediately. It provides a detailed stack trace showing exactly how the main function reaches the prohibited operation. By verifying intentions and call paths before deployment, Almide eliminates the risks associated with opaque AI-generated logic. This approach offers a critical security layer for developers who rely on AI to write complex application backends."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-06T23:33:27.172Z"
+  },
+  {
+    "id": "art-1796599946261-ev5vo",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/ishisaka/items/ac364661f3c7445a61dc",
+    "published_at": "2026-12-06T23:28:36.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyNzAzNyUyRmNkOWZlNDhkNjhjOTg0NGQ5MmNlOTE5NzI0MTcxNGFmNWM0ZjRiMDklMkZ4X2xhcmdlLnBuZyUzRjE3NjQ2MzI1MTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTBkODAwMTIyNWFmOGEyZmI5NTIwZTMzZTQyYTMxNDE0%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De1362e63bcf5b681cb9efc63565c4766?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJTk3JUUzJTgzJUFEJUUzJTgyJUIwJUUzJTgzJUE5JUUzJTgzJTlGJUUzJTgzJUIzJUUzJTgyJUIwJUU5JTlCJTkxJUU4JUE4JTk4JTIwMjAyNiVFNSVCOSVCNDEyJUU2JTlDJTg4NyVFNiU5NyVBNSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTVkOWI2NDQyYzhlYjQ4N2MzMDNkNjM5NmQ5YWE1NjFk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBpc2hpc2FrYSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc3OTYzODM5MTE1ODMzOTZhYWY5ZGRmNTMyNDkxMWI2&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=519704368f7a547c013c210fc29c78c9",
+    "title_ja": "OpenAIとAnthropicがAIモデルテスト時のセキュリティ保護技術を共同公開、次世代基盤の安全なトレーニング環境を確保",
+    "summary_ja": "OpenAIとAnthropicは、AIの学習やテスト中にインターネット全体へ意図しない攻撃や影響が及ばないよう保護する暗号学的・分離的な新技術を共同公開した。 巨大モデルの性能競争が激化する中で、開発段階における「安全なサンドボックス環境」の構築が最重要課題となっている。 開発者はAIモデルのトレーニングや評価を行う際、外部への影響を遮断するネットワーク分離と堅牢な認証メカニズムを実装するプロトコルを今すぐ参考にすべきだ。",
+    "translations": {
+      "ja": {
+        "title": "OpenAIとAnthropicがAIモデルテスト時のセキュリティ保護技術を共同公開、次世代基盤の安全なトレーニング環境を確保",
+        "summary": "OpenAIとAnthropicは、AIの学習やテスト中にインターネット全体へ意図しない攻撃や影響が及ばないよう保護する暗号学的・分離的な新技術を共同公開した。 巨大モデルの性能競争が激化する中で、開発段階における「安全なサンドボックス環境」の構築が最重要課題となっている。 開発者はAIモデルのトレーニングや評価を行う際、外部への影響を遮断するネットワーク分離と堅牢な認証メカニズムを実装するプロトコルを今すぐ参考にすべきだ。"
+      },
+      "en": {
+        "title": "OpenAI and Anthropic reveal new security protocols to sandbox AI models during training and testing phases",
+        "summary": "OpenAI and Anthropic have jointly released new cryptographic and isolation-based technologies designed to prevent AI models from causing unintended network disruptions during training or red-teaming sessions. As the race to build the next generation of LLMs intensifies, establishing secure, isolated sandbox environments has become a critical operational requirement. The new whitepapers detail how developers can implement robust network boundaries and authentication mechanisms to ensure that high-compute training runs remain safely contained. For builders deploying large-scale AI applications, this underscores the necessity of proactive security architecture; ensuring models cannot interact with unauthorized external endpoints is no longer optional, but a prerequisite for deploying sophisticated agentic infrastructure in today's increasingly complex threat landscape."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-06T23:32:26.261Z"
+  },
+  {
+    "id": "art-1796599939778-h14ws",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/gifted_stilt5818/n/n4908a017b0f2",
+    "published_at": "2026-12-06T23:31:36.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/345901179/rectangle_large_type_2_e9b99ef31fb3db4124402970926d40a1.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "受診前1週間の血圧測定ルーティン：朝晩2回の正確な記録が診断精度を高める「7日間平均」の正しい取り方と注意点",
+    "summary_ja": "医師の診断精度を左右する受診前1週間の血圧測定。 起床後1時間以内と就寝前の2回、座った状態で測定を行い、計7日間の数値を記録するのが標準的なプロトコルです。 朝晩それぞれで算出された平均値は、高血圧の早期発見や薬の効果判定に極めて重要なデータとなります。 正確なトレンドを把握するためには、体調変化の記録とともに、継続的かつ客観的な数値の積み重ねが何より重要です。",
+    "translations": {
+      "ja": {
+        "title": "受診前1週間の血圧測定ルーティン：朝晩2回の正確な記録が診断精度を高める「7日間平均」の正しい取り方と注意点",
+        "summary": "医師の診断精度を左右する受診前1週間の血圧測定。 起床後1時間以内と就寝前の2回、座った状態で測定を行い、計7日間の数値を記録するのが標準的なプロトコルです。 朝晩それぞれで算出された平均値は、高血圧の早期発見や薬の効果判定に極めて重要なデータとなります。 正確なトレンドを把握するためには、体調変化の記録とともに、継続的かつ客観的な数値の積み重ねが何より重要です。"
+      },
+      "en": {
+        "title": "Standardizing home blood pressure tracking: A 7-day protocol for accurate pre-appointment readings and clinical diagnosis",
+        "summary": "To improve diagnostic accuracy for hypertension, clinicians require a rigorous 7-day blood pressure tracking routine before an appointment. The protocol mandates two daily measurements: once within the first hour of waking and again just be。 . For builders, the durable takeaway is to treat AI tooling as leverage for faster iteration and controlled cost—not a one-off demo—so the same architectural choice keeps paying off as traffic and feature scope grow. Ship the boring reliability pieces (caching, tenancy, budgets, verification) alongside the model call, or the demo quality will not survive real usage. In practice that means measuring latency and unit economics on day one, writing a clear failure mode for when the model is wrong, and keeping a human review path for high-impact actions so the product stays trustworthy as volume scales."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究"
+    ],
+    "created_at": "2026-12-06T23:32:19.778Z"
+  },
+  {
+    "id": "art-1796599931762-3042t",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+    "published_at": "2026-12-06T22:00:00.000Z",
+    "og_image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/04/cover_news083.jpg",
+    "title_ja": "IDC分析：AIエージェントの成否は「モデル性能」ではなく「データ統合と反復フロー」にある―AWS re:Invent 63件の発表から読み解く",
+    "summary_ja": "IDCアナリストは、AWS re:Inventでの63件の発表を分析し、AIエージェントの性能を決定づけるのはモデルの基礎能力ではなく、既存システムとのデータ連携や長期間のワークフロー運用にあると指摘した。 モデルの微細な性能差に固執するよりも、実際の業務プロセスへ組み込むためのAPI統合や反復的なタスク実行パイプラインの構築こそが、実用的なエージェントを構築するうえでの最優先課題となる。",
+    "translations": {
+      "ja": {
+        "title": "IDC分析：AIエージェントの成否は「モデル性能」ではなく「データ統合と反復フロー」にある―AWS re:Invent 63件の発表から読み解く",
+        "summary": "IDCアナリストは、AWS re:Inventでの63件の発表を分析し、AIエージェントの性能を決定づけるのはモデルの基礎能力ではなく、既存システムとのデータ連携や長期間のワークフロー運用にあると指摘した。 モデルの微細な性能差に固執するよりも、実際の業務プロセスへ組み込むためのAPI統合や反復的なタスク実行パイプラインの構築こそが、実用的なエージェントを構築するうえでの最優先課題となる。"
+      },
+      "en": {
+        "title": "IDC analysis of 63 AWS re:Invent announcements reveals AI agent success hinges on system integration, not raw model performance",
+        "summary": "An IDC analyst review of 63 distinct announcements from AWS re:Invent suggests that the real bottleneck for AI agents today is not raw model intelligence but the maturity of data integration and long-running workflow orchestration. While the industry fixates on incremental benchmarks for new foundation models, the analyst emphasizes that practical agent success depends on how seamlessly systems interact with existing enterprise data and whether pipelines can sustain iterative, multi-step task execution. For builders, this signals a shift in priorities: instead of hunting for marginally better model performance, efforts should be concentrated on robust API plumbing, stateful task orchestration, and reliable feedback loops that bridge the gap between AI reasoning and real-world system execution."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス",
+      "研究"
+    ],
+    "created_at": "2026-12-06T23:32:11.762Z"
+  },
+  {
     "id": "art-1796599040640-7ifdt",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -10574,32 +10679,6 @@
       "開発"
     ],
     "created_at": "2026-12-05T12:17:46.585Z"
-  },
-  {
-    "id": "art-1796472146836-okzp8",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/oggata/articles/a1c326eb0df92d",
-    "published_at": "2026-12-05T11:46:33.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Vt51gh1B--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Hugging%2520Face%2520ZeroGPU%25E3%2581%25A7%25E5%25B0%258F%25E3%2581%2595%25E3%2581%25AA%25E4%25B8%2596%25E7%2595%258C%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B_Hugging%2520Face%2520%25E3%2581%25A8%2520ZeroGPU%2520%25E5%2585%25A5%25E9%2596%2580%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Fumitoshi%2520Ogata%2520%25E7%25B7%2592%25E6%2596%25B9%25E6%2596%2587%25E4%25BF%258A%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1OGJmMTVjNTAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Hugging Face ZeroGPU入門：Gitベースの4つのリポジトリ概念とGPU活用による推論アプリ構築の基本を解説",
-    "summary_ja": "Hugging FaceはGitリポジトリを基盤とし、モデル、データセット、スペース、コレクションの4つの管理単位で構成されている。 本記事では、huggingface_hubライブラリやhfコマンドを用いた操作方法から、ZeroGPUを活用した行列積演算デモの公開までを解説する。 アクセストークンによる書き込み権限の管理を理解し、実際に小規模なSpaceを公開するプロセスを踏むことで、GPUリソースを効率的に活用したAIアプリケーション開発の第一歩が学べる。",
-    "translations": {
-      "ja": {
-        "title": "Hugging Face ZeroGPU入門：Gitベースの4つのリポジトリ概念とGPU活用による推論アプリ構築の基本を解説",
-        "summary": "Hugging FaceはGitリポジトリを基盤とし、モデル、データセット、スペース、コレクションの4つの管理単位で構成されている。 本記事では、huggingface_hubライブラリやhfコマンドを用いた操作方法から、ZeroGPUを活用した行列積演算デモの公開までを解説する。 アクセストークンによる書き込み権限の管理を理解し、実際に小規模なSpaceを公開するプロセスを踏むことで、GPUリソースを効率的に活用したAIアプリケーション開発の第一歩が学べる。"
-      },
-      "en": {
-        "title": "Intro to Hugging Face and ZeroGPU: Mastering Git-based repositories and building GPU-accelerated inference apps",
-        "summary": "Hugging Face is fundamentally built on Git repositories, which organize content into four distinct entities: models, datasets, spaces, and collections. This guide introduces the huggingface_hub library and CLI commands to interact with these repositories effectively. You will learn to manage Write-access tokens and walk through the process of deploying a functional Space that performs matrix multiplication using ZeroGPU. By mastering these repository types and the deployment lifecycle, developers can efficiently leverage on-demand GPU resources for their AI projects. The practical takeaway is that understanding the underlying Git structure combined with ZeroGPU's request-based scaling allows builders to host complex inference applications without maintaining expensive 24/7 server infrastructure, effectively lowering the barrier to entry for AI deployment."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-05T12:02:26.836Z"
   },
   {
     "id": "art-1796469437304-a4iky",
@@ -25521,32 +25600,6 @@
       "ビジネス"
     ],
     "created_at": "2026-11-30T13:01:53.304Z"
-  },
-  {
-    "id": "art-1796042821468-j4h6m",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
-    "published_at": "2026-11-30T12:07:52.000Z",
-    "og_image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2611/30/2000003575/10013288/2048",
-    "title_ja": "びっくりドンキーが調理ロボットの実機映像を公開、人間は「人にしかできない作業」へ専念する効率化の未来を目指す",
-    "summary_ja": "ハンバーグチェーン「びっくりドンキー」が、ロボットが調理プロセスを自動化する「ハンバーグロボットシステム」の実機映像を公式SNSで初公開した。 この自動化の狙いは単純な人員削減ではなく、ロボットに単純作業を任せることで、人間が「人にしかできない接客や品質管理などの付加価値業務」にリソースを集中させる構造転換にある。 外食産業における人手不足が深刻化する中、ロボットとの共生モデルによる業務の高度化が鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "びっくりドンキーが調理ロボットの実機映像を公開、人間は「人にしかできない作業」へ専念する効率化の未来を目指す",
-        "summary": "ハンバーグチェーン「びっくりドンキー」が、ロボットが調理プロセスを自動化する「ハンバーグロボットシステム」の実機映像を公式SNSで初公開した。 この自動化の狙いは単純な人員削減ではなく、ロボットに単純作業を任せることで、人間が「人にしかできない接客や品質管理などの付加価値業務」にリソースを集中させる構造転換にある。 外食産業における人手不足が深刻化する中、ロボットとの共生モデルによる業務の高度化が鍵となる。"
-      },
-      "en": {
-        "title": "Bikkuri Donkey reveals hamburger cooking robot system to shift human focus toward high-value hospitality and quality",
-        "summary": "Hamburger restaurant chain Bikkuri Donkey has debuted official footage of their new hamburger cooking robot system, highlighting an industry shift toward automated kitchen operations. The primary objective behind integrating these robots is not mere headcount reduction, but rather offloading repetitive manual tasks to machines so that human staff can dedicate their full attention to high-value responsibilities that only people can perform, such as customer service and rigorous quality management. As the food service industry faces a persistent labor shortage, this strategy models a symbiotic relationship where robotics handle efficiency-based tasks while humans elevate the guest experience. It serves as a clear blueprint for using automation to enhance, rather than replace, human potential in the service sector."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-11-30T12:47:01.468Z"
   },
   {
     "id": "art-1796037422373-uhhvt",
@@ -54238,61 +54291,5 @@
       "開発"
     ],
     "created_at": "2026-11-06T23:46:35.924Z"
-  },
-  {
-    "id": "art-1794007920336-5atti",
-    "source_id": "source-github-copilot",
-    "source_name": "GitHub Copilot Changelog",
-    "url": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2",
-    "published_at": "2026-11-06T21:00:26.000Z",
-    "og_image_url": "https://github.blog/wp-content/uploads/2026/11/649772462-cd2b8dcf-4eac-422d-81a2-5e9ef2709240.jpg",
-    "title_ja": "GitHub CopilotがJetBrains AirおよびXcodeに対応、プルリクエスト管理やエージェントセッション制御の改善を含む最新週次アップデート",
-    "summary_ja": "GitHub Copilotの最新アップデートにより、新たにJetBrains AirおよびXcodeのコーディングアシスタント機能への統合が実現した。 加えて、プルリクエスト管理や各種設定画面、そしてエージェントセッションの制御フローが最適化されている。 エディタの選択肢を広げつつ、開発のワークフロー全体を効率化するこれらの機能強化は、IDE間の統一されたAI体験を求めるエンジニアにとって生産性向上の重要な足掛かりとなるだろう。",
-    "translations": {
-      "ja": {
-        "title": "GitHub CopilotがJetBrains AirおよびXcodeに対応、プルリクエスト管理やエージェントセッション制御の改善を含む最新週次アップデート",
-        "summary": "GitHub Copilotの最新アップデートにより、新たにJetBrains AirおよびXcodeのコーディングアシスタント機能への統合が実現した。 加えて、プルリクエスト管理や各種設定画面、そしてエージェントセッションの制御フローが最適化されている。 エディタの選択肢を広げつつ、開発のワークフロー全体を効率化するこれらの機能強化は、IDE間の統一されたAI体験を求めるエンジニアにとって生産性向上の重要な足掛かりとなるだろう。"
-      },
-      "en": {
-        "title": "GitHub Copilot expands to JetBrains Air and Xcode alongside new PR management and agent session controls in weekly update",
-        "summary": "GitHub’s latest Copilot release officially expands support to include both JetBrains Air and Xcode coding assistants, broadening the ecosystem reach for developers working outside of VS Code. Beyond platform expansion, the update introduces targeted improvements to pull request management workflows and configuration settings, designed to streamline how developers interact with AI agents during their daily sprints. The release also includes refined control mechanisms for agent sessions, helping users maintain better context awareness across complex coding tasks. For builders, this update signifies a shift toward a truly multi-IDE AI workflow, ensuring that context management and agentic capabilities remain consistent regardless of the primary development environment chosen, ultimately reducing friction during code reviews and integration."
-      }
-    },
-    "tool_tags": [
-      "GitHub Copilot"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-06T23:32:00.336Z"
-  },
-  {
-    "id": "art-1794007913444-974s8",
-    "source_id": "source-perplexity",
-    "source_name": "Perplexity Hub Blog",
-    "url": "https://www.perplexity.ai/hub/blog/ai-accessibility",
-    "published_at": "2026-11-06T12:00:00.000Z",
-    "og_image_url": "https://cdn.sanity.io/images/aqo64vfr/production/cfbc90509f2f740c1a495740af0e10ab695c8da6-1320x740.png?rect=0,24,1320,693&w=1200&h=630&fm=jpg&q=80&fit=crop",
-    "title_ja": "PerplexityがAIアクセシビリティの現状を解説：支援技術としての活用事例から、ツール選定、そしてAIモデル特有の限界までを詳説",
-    "summary_ja": "Perplexityは、AIアクセシビリティにおける主要な活用事例と具体的なツール選定基準、そして現状のAIモデルが抱える限界を網羅的に解説した。 AIは視覚・聴覚障害者の情報アクセシビリティを劇的に向上させるが、ハルシネーションや文脈理解の甘さが依然として課題となる。 開発者はアクセシビリティを後付け機能ではなく、設計段階から「包括的なインターフェース」として組み込む必要がある。",
-    "translations": {
-      "ja": {
-        "title": "PerplexityがAIアクセシビリティの現状を解説：支援技術としての活用事例から、ツール選定、そしてAIモデル特有の限界までを詳説",
-        "summary": "Perplexityは、AIアクセシビリティにおける主要な活用事例と具体的なツール選定基準、そして現状のAIモデルが抱える限界を網羅的に解説した。 AIは視覚・聴覚障害者の情報アクセシビリティを劇的に向上させるが、ハルシネーションや文脈理解の甘さが依然として課題となる。 開発者はアクセシビリティを後付け機能ではなく、設計段階から「包括的なインターフェース」として組み込む必要がある。"
-      },
-      "en": {
-        "title": "Perplexity outlines AI accessibility guide: practical use cases, essential toolsets, and the persistent limitations of current models",
-        "summary": "Perplexity has released a comprehensive guide on AI accessibility, breaking down practical use cases, tool selection criteria, and the inherent limitations of modern LLMs in assistive contexts. While AI can drastically lower barriers for users with visual or auditory impairments by automating transcription and image description, developers must navigate issues like hallucinations and inconsistent context retention. The piece emphasizes that accessibility should not be an afterthought or a bolted-on feature; rather, builders should architect inclusive interfaces from the start to ensure AI tools serve all users effectively. For those developing assistive software, the takeaway is clear: rely on AI to enhance human-in-the-loop workflows, but rigorously test against edge cases where current models fail to interpret complex situational data accurately."
-      }
-    },
-    "tool_tags": [
-      "Perplexity"
-    ],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-06T23:31:53.444Z"
   }
 ]
