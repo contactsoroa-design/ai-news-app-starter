@@ -1,5 +1,112 @@
 [
   {
+    "id": "art-1796615257970-avq1u",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/hach/articles/chat-agent-specialist-handoff-design",
+    "published_at": "2026-12-06T21:08:28.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--deyH_F2V--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25B8%25B8%25E9%25A7%2590%25E5%259E%258BAI%25E3%2583%2581%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2588%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E5%2588%25A5%25E3%2581%25AE%25E5%25B0%2582%25E9%2596%2580%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25B8%25E5%25BC%2595%25E3%2581%258D%25E7%25B6%2599%25E3%2581%2590%25E3%2581%25A8%25E3%2581%258D%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:HACH%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNhZTVlMWI3OTguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "常駐型汎用AIエージェントから専門家AIへ！「文脈を壊さない」スムーズな引き継ぎと状態管理の設計アーキテクチャ",
+    "summary_ja": "汎用AIエージェントが経理や法務など専門エージェントへ会話を引き継ぐ際、ユーザーの文脈を維持するアーキテクチャが重要となる。 引き継ぎ時に文脈が消失して「同じ説明を繰り返す」事態を防ぐには、共有メモリへの履歴保存とエージェント間でのトークン受け渡し設計が不可欠だ。 単なるスイッチングではなく、コンテキストを正確に移植することが、マルチエージェントシステムのUX向上の鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "常駐型汎用AIエージェントから専門家AIへ！「文脈を壊さない」スムーズな引き継ぎと状態管理の設計アーキテクチャ",
+        "summary": "汎用AIエージェントが経理や法務など専門エージェントへ会話を引き継ぐ際、ユーザーの文脈を維持するアーキテクチャが重要となる。 引き継ぎ時に文脈が消失して「同じ説明を繰り返す」事態を防ぐには、共有メモリへの履歴保存とエージェント間でのトークン受け渡し設計が不可欠だ。 単なるスイッチングではなく、コンテキストを正確に移植することが、マルチエージェントシステムのUX向上の鍵となる。"
+      },
+      "en": {
+        "title": "Architecting context-aware handovers between generalist and specialist AI agents for frictionless multi-agent conversational UX",
+        "summary": "As AI architectures evolve toward multi-agent systems, the handover from a generalist chat agent to domain-specific specialists like legal or accounting bots presents significant UX friction. When context is lost during a handoff, users inevitably become frustrated by having to repeat their requirements, effectively breaking the conversation's flow. To solve this, developers must implement shared state management or memory buffers that allow specialized agents to inherit the conversation history seamlessly. This article outlines the critical design patterns for passing context between agents, emphasizing that successful transitions require more than just switching endpoints; they demand precise token management and historical data persistence to ensure the user feels they are interacting with a cohesive, intelligent system."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-07T03:47:37.970Z"
+  },
+  {
+    "id": "art-1796615251612-flrfn",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/ryuji_kokawa/articles/3d05b367df40c6",
+    "published_at": "2026-12-06T23:09:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--aSSzHQIn--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258B%2595%25E7%2594%25BB%25E7%25B7%25A8%25E9%259B%2586%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E3%2582%25BC%25E3%2583%25AD%25E3%2581%25AE%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%258C%25E3%2580%2581Claude%25E3%2581%25AB%25E3%2580%258C%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E7%25B4%25B9%25E4%25BB%258B%25E5%258B%2595%25E7%2594%25BB%25E3%2580%258D%25E3%2582%2592%25E4%25B8%25B8%25E6%258A%2595%25E3%2581%2592%25E3%2581%2597%25E3%2581%25A6%25E4%25BD%259C%25E3%2582%2589%25E3%2581%259B%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E7%25B2%2589%25E5%25B7%259D%2520%25E7%25AB%259C%25E6%25B2%25BB%25EF%25BD%259C%25E5%2590%2588%25E5%2590%258C%25E4%25BC%259A%25E7%25A4%25BE%25E9%25B3%25B3%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0JobjRaSjI5aTlvaU4zbFRyQ1Q2aFhkVlpXMTdXMXVSb2tVcGJQVDU2ckppMDhnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "動画編集スキルゼロの個人開発者がClaudeを駆使してアプリ紹介動画を爆速制作した全手法と舞台裏",
+    "summary_ja": "個人開発者が動画編集ソフトを一切使わず、Claudeへの指示だけでアプリ紹介動画を完成させる手法を公開した。 通常のチャットセッションで構成案から映像生成AIへのプロンプト出しまでを完結させ、外注費や学習コストをゼロに抑えつつ、ストア掲載レベルのクオリティを実現している。 高度な動画編集スキルがなくとも、LLMを活用してプロモーション素材を内製化できることを証明しており、リソースの限られた開発者にとって非常に有益なノウハウだ。",
+    "translations": {
+      "ja": {
+        "title": "動画編集スキルゼロの個人開発者がClaudeを駆使してアプリ紹介動画を爆速制作した全手法と舞台裏",
+        "summary": "個人開発者が動画編集ソフトを一切使わず、Claudeへの指示だけでアプリ紹介動画を完成させる手法を公開した。 通常のチャットセッションで構成案から映像生成AIへのプロンプト出しまでを完結させ、外注費や学習コストをゼロに抑えつつ、ストア掲載レベルのクオリティを実現している。 高度な動画編集スキルがなくとも、LLMを活用してプロモーション素材を内製化できることを証明しており、リソースの限られた開発者にとって非常に有益なノウハウだ。"
+      },
+      "en": {
+        "title": "Solo developer skips video software entirely by leveraging Claude to generate high-quality app promo videos",
+        "summary": "A solo developer has demonstrated a workflow for creating professional app promotional videos without using traditional editing software or external agencies, relying entirely on Claude. By channeling the entire creative process—from initial storyboard planning to drafting prompts for video generation AI—through simple chat interactions, the developer bypassed the steep learning curve of NLE tools and eliminated outsourcing costs. This case study proves that developers can bring promotional asset creation in-house by effectively leveraging LLMs as creative directors. For resource-constrained builders, this highlights a practical shift: instead of fighting with complex video timelines, you can orchestrate high-quality assets simply by mastering LLM-driven prompt engineering, significantly accelerating the path from app deployment to effective marketing."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "動画",
+      "マーケ・集客・ASO"
+    ],
+    "created_at": "2026-12-07T03:47:31.612Z"
+  },
+  {
+    "id": "art-1796615244933-f81ws",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/DesignByH/VFlow-Local-study",
+    "published_at": "2026-12-07T02:53:25.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/1486091967/9e74ab12-1337-43cb-bb2e-0e2903d0be7b",
+    "title_ja": "Windows版ビデオAIで発生するGPUデッドロックの正体：194回のPCIe/WDDM計測で判明した16GB VRAM環境のボトルネック",
+    "summary_ja": "ビデオ生成AI実行時にWindows環境の16GB GPUで発生する突然のフリーズや停止現象について、PCIe帯域とWDDM（Windows Display Driver Model）の挙動を194回に及ぶテストで詳細に検証した。 調査の結果、単なるメモリ不足ではなく、PCIeバスの過負荷とドライバの共有メモリ管理が競合することでデッドロックが誘発されるメカニズムが特定された。",
+    "translations": {
+      "ja": {
+        "title": "Windows版ビデオAIで発生するGPUデッドロックの正体：194回のPCIe/WDDM計測で判明した16GB VRAM環境のボトルネック",
+        "summary": "ビデオ生成AI実行時にWindows環境の16GB GPUで発生する突然のフリーズや停止現象について、PCIe帯域とWDDM（Windows Display Driver Model）の挙動を194回に及ぶテストで詳細に検証した。 調査の結果、単なるメモリ不足ではなく、PCIeバスの過負荷とドライバの共有メモリ管理が競合することでデッドロックが誘発されるメカニズムが特定された。"
+      },
+      "en": {
+        "title": "Why 16GB Windows GPUs deadlock on video AI: 194-run study reveals PCIe and WDDM bottlenecks",
+        "summary": "This investigation analyzes why 16GB Windows GPUs frequently freeze or deadlock when running resource-heavy video AI workloads, relying on 194 unique benchmark runs tracking PCIe bandwidth and WDDM behavior. The data reveals that these crashes are rarely caused by simple VRAM exhaustion; instead, they stem from bus saturation and conflict within Windows display driver memory management, which trigger fatal deadlocks under specific PCIe traffic patterns. For developers running high-resolution video generation locally, the research concludes that maximizing VRAM capacity is insufficient if PCIe throughput and driver-level memory scheduling remain unoptimized. The practical takeaway is that system stability in local video AI pipelines requires aggressive tuning of both data transfer lanes and driver settings to prevent OS-level kernel deadlocks."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究",
+      "動画"
+    ],
+    "created_at": "2026-12-07T03:47:24.933Z"
+  },
+  {
+    "id": "art-1796615237317-l3x85",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+    "published_at": "2026-12-07T03:00:00.000Z",
+    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/07/2000003717/10013784/2048",
+    "title_ja": "生成AIで業務時間を短縮しても生産性は向上しない？韓国銀行の1.6万人調査が明かしたAI活用の「不都合な真実」",
+    "summary_ja": "韓国銀行の研究チームが1.6万人の労働者を対象に行った調査によれば、生成AIによるタスク時間短縮は必ずしも生産性の向上には直結していない。 短縮された時間は業務効率化ではなく、より高度な付加価値業務や余暇へ適切に再配分されず、単に「仕事を調整する」だけで終わっている可能性が示唆された。 AIで時短しても成果が増えない現状を打破するには、創出した時間をどのように「高付加価値なクリエイティブなタスク」へ意識的に転換できるかが、組織と個人の生存戦略において最大の課題となる。",
+    "translations": {
+      "ja": {
+        "title": "生成AIで業務時間を短縮しても生産性は向上しない？韓国銀行の1.6万人調査が明かしたAI活用の「不都合な真実」",
+        "summary": "韓国銀行の研究チームが1.6万人の労働者を対象に行った調査によれば、生成AIによるタスク時間短縮は必ずしも生産性の向上には直結していない。 短縮された時間は業務効率化ではなく、より高度な付加価値業務や余暇へ適切に再配分されず、単に「仕事を調整する」だけで終わっている可能性が示唆された。 AIで時短しても成果が増えない現状を打破するには、創出した時間をどのように「高付加価値なクリエイティブなタスク」へ意識的に転換できるかが、組織と個人の生存戦略において最大の課題となる。"
+      },
+      "en": {
+        "title": "Why generative AI saves time but fails to boost productivity: Insights from a 16,000-worker study",
+        "summary": "A new study by the Bank of Korea analyzing 16,000 workers reveals a jarring disconnect between generative AI adoption and actual productivity gains. While AI effectively shortens task completion times, the research suggests that the reclaimed hours are rarely reallocated toward more high-value, creative work or meaningful leisure. Instead, workers often simply adjust their workloads or remain stagnant, failing to capitalize on the time-savings provided by these tools. For builders and knowledge workers alike, this highlights a critical trap: achieving efficiency is meaningless if the saved time is not intentionally reinvested into high-leverage outputs. The fundamental challenge remains shifting cultural habits and individual workflows to ensure AI time-savings translate into tangible, bottom-line results rather than just operational drift."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-07T03:47:17.317Z"
+  },
+  {
     "id": "art-1796614381619-vm4kh",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9843,32 +9950,6 @@
     "created_at": "2026-12-05T22:47:42.688Z"
   },
   {
-    "id": "art-1796509964415-2ic02",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-    "published_at": "2026-12-02T11:52:13.000Z",
-    "og_image_url": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
-    "title_ja": "「苦い教訓」がAIアプリ開発を食いつぶす：APIラッパーを超えた付加価値のないAIプロダクトに未来はあるか",
-    "summary_ja": "AI界隈の「苦い教訓」とは、計算量と学習のスケールこそが全てを凌駕するという教えだ。 この記事は、単なる既存モデルのAPIラッパーに過ぎない多くのAI製品が、モデル自体の急速な進化によりいかに無価値化しつつあるかを論じている。 独自データや深いワークフロー統合を持たないAIスタートアップは、技術の進歩と共に市場での優位性を失うリスクが高い。",
-    "translations": {
-      "ja": {
-        "title": "「苦い教訓」がAIアプリ開発を食いつぶす：APIラッパーを超えた付加価値のないAIプロダクトに未来はあるか",
-        "summary": "AI界隈の「苦い教訓」とは、計算量と学習のスケールこそが全てを凌駕するという教えだ。 この記事は、単なる既存モデルのAPIラッパーに過ぎない多くのAI製品が、モデル自体の急速な進化によりいかに無価値化しつつあるかを論じている。 独自データや深いワークフロー統合を持たないAIスタートアップは、技術の進歩と共に市場での優位性を失うリスクが高い。"
-      },
-      "en": {
-        "title": "The Bitter Lesson consumed your AI factory: Why API wrappers lack competitive moat against rapid model evolution",
-        "summary": "The AI community's \"Bitter Lesson\" dictates that scale and computation will always outpace clever architectural design. This article argues that the current surge of AI startups building simple API wrappers is doomed, as foundation models rapidly absorb every feature set they offer. Without proprietary data or deep, sticky workflow integration, these AI wrappers are effectively walking dead businesses that vanish the moment model providers update their core capabilities. The author contends that builders must pivot from relying on third-party models as their primary value proposition toward creating truly irreplaceable, domain-specific vertical integrations. For developers, the lesson is clear: your product must provide value that cannot be replicated by a simple model prompt update, or your entire business will soon become obsolete."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-05T22:32:44.415Z"
-  },
-  {
     "id": "art-1796506368745-1ch5x",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -10634,33 +10715,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-05T16:32:38.052Z"
-  },
-  {
-    "id": "art-1796487470531-age6q",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/xblacktea/articles/fb7ef219fcbe38",
-    "published_at": "2026-12-05T08:52:41.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--vyPlqukD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E4%25BD%25BF%25E7%2594%25A8%25E9%2587%258F%25E3%2581%25AF%25E3%2580%25811%25E6%2599%2582%25E9%2596%2593%25E3%2581%2582%25E3%2581%2591%25E3%2581%259F%25E6%25AC%25A1%25E3%2581%25AE%25E8%25BF%2594%25E4%25BA%258B%25E3%2581%25A7%25E5%25A2%2597%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:xBlackTea%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXB6V011QTVFNEtrUXdibTRzOVV1V1VYdmJtWjRxSXhWeGJiam1COEgwMk5PSzl3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeの利用料を抑える分析：1時間以上放置後の初回プロンプトが消費量を押し上げるメカニズムと対策",
-    "summary_ja": "Claude Codeの利用ログを分析したところ、会話の長さよりも「1時間以上操作を空けてから再開する際の初回返答」が使用量（トークン消費）に大きく影響していることが判明した。 公式のキャッシュ保持仕様により、長時間アイドル後の再開時には再ロードに近いコストが発生するようだ。 会話をこまめにリセットするよりも、操作間隔を意識してセッションを維持する方が、定額プラン内での効率的な利用につながるだろう。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeの利用料を抑える分析：1時間以上放置後の初回プロンプトが消費量を押し上げるメカニズムと対策",
-        "summary": "Claude Codeの利用ログを分析したところ、会話の長さよりも「1時間以上操作を空けてから再開する際の初回返答」が使用量（トークン消費）に大きく影響していることが判明した。 公式のキャッシュ保持仕様により、長時間アイドル後の再開時には再ロードに近いコストが発生するようだ。 会話をこまめにリセットするよりも、操作間隔を意識してセッションを維持する方が、定額プラン内での効率的な利用につながるだろう。"
-      },
-      "en": {
-        "title": "Claude Code Usage Analysis: Why Your First Prompt After an Hour of Inactivity Spikes Consumption",
-        "summary": "A detailed analysis of Claude Code usage logs reveals that the first response after an idle period of over one hour consumes significantly more tokens than simple conversation length. Due to the underlying caching mechanics, restarting a session after an extended break forces a reload that creates a noticeable spike in usage, rather than the cumulative cost of a long chat history. Instead of frequently resetting conversations to save on limits—a common but ineffective strategy—developers should prioritize maintaining consistent session flow. Understanding these idle-timeout triggers allows builders to optimize their workflow and manage quota usage much more effectively within capped pricing plans, ensuring they get the most value from their subscription without hitting artificial limits."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金",
-      "アップデート"
-    ],
-    "created_at": "2026-12-05T16:17:50.531Z"
   },
   {
     "id": "art-1796487463867-88pjm",
@@ -11451,33 +11505,6 @@
       "開発"
     ],
     "created_at": "2026-12-05T07:48:04.676Z"
-  },
-  {
-    "id": "art-1796455969658-cj24j",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/kobako_lab/articles/gemini-free-tier-daily-batch",
-    "published_at": "2026-12-05T02:21:22.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--A2glK4Ga--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2584%25A1%25E6%2596%2599%25E6%259E%25A0%25E3%2581%25AEGemini%2520API%25E3%2581%25A7%25E3%2580%2581%25E6%25AF%258E%25E6%259C%259D%25E3%2581%25AE%25E3%2583%2590%25E3%2583%2583%25E3%2583%2581%25E3%2582%2592%25E8%2590%25BD%25E3%2581%25A8%25E3%2581%2595%25E3%2581%25AA%25E3%2581%2584%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E3%2582%2584%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2593%25E3%2581%25B0%25E3%2581%2593%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M2MjM2YWZlYmEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Gemini API無料枠でニュース要約botを安定運用―API制限回避とsystemdタイマーを活用した自動リトライの仕組み",
-    "summary_ja": "Gemini APIの無料枠を活用してニュース要約botを運用する際、API制限や一時的なエラーで停止しないための堅牢な運用手法を解説。 systemdのユーザータイマーを1日3回に設定し、既存の要約データがあれば処理をスキップする冪等な設計を導入することで、特定の時間帯で失敗しても後続のバッチが自動的にリカバリする仕組みを実現した。 APIの無料枠を最大限活用するには、単一の処理に依存せず、後追いでデータを補完できる冗長性の高いワークフロー設計が重要だ。",
-    "translations": {
-      "ja": {
-        "title": "Gemini API無料枠でニュース要約botを安定運用―API制限回避とsystemdタイマーを活用した自動リトライの仕組み",
-        "summary": "Gemini APIの無料枠を活用してニュース要約botを運用する際、API制限や一時的なエラーで停止しないための堅牢な運用手法を解説。 systemdのユーザータイマーを1日3回に設定し、既存の要約データがあれば処理をスキップする冪等な設計を導入することで、特定の時間帯で失敗しても後続のバッチが自動的にリカバリする仕組みを実現した。 APIの無料枠を最大限活用するには、単一の処理に依存せず、後追いでデータを補完できる冗長性の高いワークフロー設計が重要だ。"
-      },
-      "en": {
-        "title": "Stabilizing free-tier Gemini API bots: Using systemd timers and idempotent processing for automated failure recovery",
-        "summary": "Running a news summarization bot on the free tier of the Gemini API requires a robust strategy to handle rate limits and transient errors. To ensure reliability, this implementation utilizes systemd user timers to trigger runs three times daily while incorporating idempotent logic that skips execution if the summary for that day already exists. By structuring the workflow so that failed morning runs are naturally superseded by subsequent midday attempts, the system recovers automatically without manual intervention. For developers building on free tiers, this pattern proves that you do not need paid enterprise limits if you design your data pipeline with high redundancy and backfill capability, ensuring data consistency even when individual API calls periodically fail."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-05T07:32:49.658Z"
   },
   {
     "id": "art-1796451458728-8yg8a",
@@ -24272,32 +24299,6 @@
       "開発"
     ],
     "created_at": "2026-11-30T23:47:10.567Z"
-  },
-  {
-    "id": "art-1796080613362-5w0b6",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
-    "published_at": "2026-11-30T22:52:34.000Z",
-    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/01/2000003580/10013310/2048",
-    "title_ja": "Google、検索・マップ履歴のAI学習利用を拒否する新設定を導入へ――履歴保存は維持したまま個別に除外可能に",
-    "summary_ja": "Googleは、検索、マップ、ショッピングなどのユーザー履歴データを、生成AIモデルのトレーニング利用から除外できる新たな設定を追加すると発表した。 これまでは履歴の保存と学習利用が一体となっていたが、今後は履歴機能を維持したまま学習データとしての利用のみを拒否することが可能になる。 この機能は今後数カ月をかけて世界中に順次展開される予定であり、AI時代のデータプライバシー管理における重要な選択肢となる。",
-    "translations": {
-      "ja": {
-        "title": "Google、検索・マップ履歴のAI学習利用を拒否する新設定を導入へ――履歴保存は維持したまま個別に除外可能に",
-        "summary": "Googleは、検索、マップ、ショッピングなどのユーザー履歴データを、生成AIモデルのトレーニング利用から除外できる新たな設定を追加すると発表した。 これまでは履歴の保存と学習利用が一体となっていたが、今後は履歴機能を維持したまま学習データとしての利用のみを拒否することが可能になる。 この機能は今後数カ月をかけて世界中に順次展開される予定であり、AI時代のデータプライバシー管理における重要な選択肢となる。"
-      },
-      "en": {
-        "title": "Google introduces new setting to opt out of search and map history for AI training while keeping data stored",
-        "summary": "Google has announced a new privacy setting that allows users to opt out of having their Google Search, Maps, and Shopping history used for training generative AI models without needing to delete their activity logs. Previously, maintaining personal search history often meant implicitly consenting to data usage for model training. This update decouples the two, ensuring users can retain the convenience of stored history while specifically blocking its use in AI development. The feature will be rolled out globally over the coming months. For developers and users concerned with AI data sovereignty, this represents a crucial shift in control, offering a granular approach to data usage policies that balances personalization with emerging privacy standards in the AI-driven ecosystem."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-30T23:16:53.362Z"
   },
   {
     "id": "art-1796079707489-7j0pa",
