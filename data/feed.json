@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1796608072114-zecpp",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/xtm_blog/articles/e2e-natural-language-e2e-vs-playwright",
+    "published_at": "2026-12-07T00:00:08.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--WLJdXjNe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25BB%25E3%2583%25AB%25E3%2583%2595%25E3%2583%2592%25E3%2583%25BC%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2581%2599%25E3%2582%258B%2520E2E%2520%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AF%25E3%2580%2581%25E3%2583%2590%25E3%2582%25B0%25E3%2582%2582%25E3%2580%258C%25E4%25BF%25AE%25E5%25BE%25A9%25E3%2580%258D%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2597%25E3%2581%25BE%25E3%2581%2586%25E3%2581%25AE%25E3%2581%258B%25EF%25BC%259Ae2e%2520%25E3%2582%2592%2520Playwright%2520%25E3%2581%25A8%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Kenji%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I3NDdiNWU1YTcuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%25BB%25E3%2583%259E%25E3%2583%258D%25E3%2582%25B8%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%25EF%25BC%2588KUA%2520%25E4%25BA%25AC%25E9%2583%25BD...%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUxtNXd1MlN4cjktQkZsdTRfQU8tMlNuT0wwSUJwRkhSX0RlTXc5MXN0a1c9czk2LWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "セルフヒーリング機能を持つE2Eテストは運用を楽にするのか？Playwrightと比較検証した結果と限界",
+    "summary_ja": "UI変更時にテストコードを自動修復する「セルフヒーリング」対応のE2Eテストフレームワークを導入し、業界標準のPlaywrightと比較検証した知見を共有する。 要素のセレクタ変化に追従しテストを継続できる点は強力だが、副作用として本来のバグを見逃すリスクや、修正内容が不透明になる運用上の課題も浮き彫りとなった。 自動化の恩恵を最大化するには、ヒーリングへの過度な依存を避け、テストの堅牢性と保守性のバランスを見極める必要がある。",
+    "translations": {
+      "ja": {
+        "title": "セルフヒーリング機能を持つE2Eテストは運用を楽にするのか？Playwrightと比較検証した結果と限界",
+        "summary": "UI変更時にテストコードを自動修復する「セルフヒーリング」対応のE2Eテストフレームワークを導入し、業界標準のPlaywrightと比較検証した知見を共有する。 要素のセレクタ変化に追従しテストを継続できる点は強力だが、副作用として本来のバグを見逃すリスクや、修正内容が不透明になる運用上の課題も浮き彫りとなった。 自動化の恩恵を最大化するには、ヒーリングへの過度な依存を避け、テストの堅牢性と保守性のバランスを見極める必要がある。"
+      },
+      "en": {
+        "title": "Can self-healing E2E test frameworks actually reduce maintenance burden? Real-world comparison against Playwright reveals hidden risks",
+        "summary": "This technical deep-dive investigates E2E test frameworks that feature 'self-healing' capabilities, pitting them against industry-standard Playwright to see if they truly simplify UI testing. While self-healing successfully adapts to changing UI selectors and prevents test breakage, the author highlights significant downsides: the risk of masked bugs and the opacity of automatic code modifications. The investigation reveals that while these tools reduce immediate maintenance toil, they can obscure underlying product issues, necessitating a careful balance. For developers, the takeaway is that automated healing is a double-edged sword; reliance on it without rigorous manual verification can lead to a fragile testing suite that masks regressions instead of catching them effectively in rapid development cycles."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-07T01:47:52.114Z"
+  },
+  {
+    "id": "art-1796608065127-p8l23",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+    "published_at": "2026-12-07T01:28:35.000Z",
+    "og_image_url": null,
+    "title_ja": "理論物理学の最前線に迫るAIの波：複雑な計算を自動化し、数式を超えた新たな科学的発見を加速させる可能性",
+    "summary_ja": "AIはこれまで人間が数ヶ月かけていた複雑な理論物理学の計算をわずか数秒で処理し、新たな知見を導き出そうとしている。 物理学者らは、AIが単なる計算ツールに留まらず、人間が予期しなかった法則やパターンを発見する「共創パートナー」へと進化すると予測する。 計算コストの劇的な削減と探索空間の拡大により、物理学研究の進展速度は飛躍的に向上するだろう。",
+    "translations": {
+      "ja": {
+        "title": "理論物理学の最前線に迫るAIの波：複雑な計算を自動化し、数式を超えた新たな科学的発見を加速させる可能性",
+        "summary": "AIはこれまで人間が数ヶ月かけていた複雑な理論物理学の計算をわずか数秒で処理し、新たな知見を導き出そうとしている。 物理学者らは、AIが単なる計算ツールに留まらず、人間が予期しなかった法則やパターンを発見する「共創パートナー」へと進化すると予測する。 計算コストの劇的な削減と探索空間の拡大により、物理学研究の進展速度は飛躍的に向上するだろう。"
+      },
+      "en": {
+        "title": "Theoretical physicists prepare for AI-driven transformation, expecting automation of complex calculations to accelerate novel scientific discovery beyond human capability",
+        "summary": "Artificial intelligence is rapidly reshaping theoretical physics by processing complex equations in seconds that previously required months of human labor, unlocking entirely new avenues for scientific inquiry. Leading physicists anticipate that AI will evolve from a mere computational utility into a true collaborative partner, capable of identifying patterns and laws that humans might never intuitively conceptualize. By dramatically reducing computational overhead and expanding the accessible search space for new theories, AI promises to exponentially increase the velocity of breakthrough research. For the scientific community, the core challenge is shifting from manual calculation to a more advanced role: rigorously validating AI-generated hypotheses and providing the critical conceptual frameworks needed to translate raw machine outputs into validated physical reality."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-07T01:47:45.127Z"
+  },
+  {
+    "id": "art-1796608058303-ynqzp",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/fsheinsya/items/37acab4dad5db1e856cd",
+    "published_at": "2026-12-07T01:35:11.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzOTI5MTM4JTJGM2U5YTY4ODU4ZThkNjFiYjI1OGQxYTY5N2Q2MmNmOWI0MTUzYmYwNyUyRnhfbGFyZ2UucG5nJTNGMTczMzc1NDk5Mz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Njk5N2I0OWM3MjZlNGE1ODA3NjM4Nzc0NGUzZjU1MmU%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dee3c3fbeec0e636ea2b6d0197c46d9b5?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJUFCJUUzJTgzJUJDJUUzJTgzJUFCJUUzJTgzJTk5JUUzJTgzJUJDJUUzJTgyJUI5JUUzJTgyJTkyJUU1JThGJTk2JUUzJTgyJThBJUU1JTg1JUE1JUUzJTgyJThDJUUzJTgxJTlGJUUzJTgyJUIyJUUzJTgzJUJDJUUzJTgzJUEwJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJUU4JUE5JUIxJTI4VU5ERVJTSURFJUUzJTgxJUFFJUU0JUJEJTlDJUU2JTg4JTkwJUUzJTgyJTkyJUU2JThDJUFGJUUzJTgyJThBJUU4JUJGJTk0JUUzJTgyJThCJTI5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZDZhNjg3OWExYTJkMWJjNTZhOWM1ZDllZThmOTE0MWY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmc2hlaW5zeWEmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xMDZmNDUxZmU4N2U1OWEwZGM4YTBhMWI0NGQxNDk1Yg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a262e4820166a3a4a2eae005f637c153",
+    "title_ja": "ルールベースAIを活用したゲーム開発事例：UNDERSIDE制作を通じたロジック実装と「AI」としての定義の再考",
+    "summary_ja": "あらかじめ定義されたロジックで動作する「ルールベースAI」をゲーム開発に採用し、まるで自律的に動いているかのような挙動を実装した『UNDERSIDE』の制作体験。 機械学習モデルと異なり、明示的なルール記述こそが開発者が意図した挙動を確実に制御できる強みを持つ。 複雑なモデルを用いずとも、ルールセットの設計次第でAIの「知性」は十分に構築可能であり、個人開発者にとっては制御可能な挙動こそがゲームの面白さに直結する重要な要素である。",
+    "translations": {
+      "ja": {
+        "title": "ルールベースAIを活用したゲーム開発事例：UNDERSIDE制作を通じたロジック実装と「AI」としての定義の再考",
+        "summary": "あらかじめ定義されたロジックで動作する「ルールベースAI」をゲーム開発に採用し、まるで自律的に動いているかのような挙動を実装した『UNDERSIDE』の制作体験。 機械学習モデルと異なり、明示的なルール記述こそが開発者が意図した挙動を確実に制御できる強みを持つ。 複雑なモデルを用いずとも、ルールセットの設計次第でAIの「知性」は十分に構築可能であり、個人開発者にとっては制御可能な挙動こそがゲームの面白さに直結する重要な要素である。"
+      },
+      "en": {
+        "title": "Building Games with Rule-Based AI: Reflections on UNDERSIDE and the Case for Deterministic Game Logic",
+        "summary": "Reflecting on the development of the game UNDERSIDE, this case study explores implementing rule-based systems to simulate autonomous AI behavior. Unlike modern machine learning models, deterministic rule-based systems offer developers granular control, ensuring behavior aligns strictly with specific design intentions. The author argues that rule-based systems qualify as 'AI' and possess a distinct advantage: reliability. For individual developers, avoiding the unpredictability of black-box models is not a limitation but a design feature. The project demonstrates that complex, emergent behavior is achievable through thoughtful logic design rather than heavy inference models, proving that maintainability and predictable game loops often provide a better player experience than black-box solutions in solo development."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-07T01:47:38.303Z"
+  },
+  {
+    "id": "art-1796608051591-p417f",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/curiosity_log/n/n3e866afe0a9b",
+    "published_at": "2026-12-07T01:43:06.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/345939314/rectangle_large_type_2_6a14d7718c9feb2a0370aa6873a6a4f7.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "Claudeでどこまで3Dゲームが作れるのか？生成AIを活用したゲーム開発の限界と実践的ワークフローを徹底検証する",
+    "summary_ja": "Webやアプリ開発でのAI活用が標準化する中、3Dゲーム開発への応用可能性を探る。 Claudeを活用したプロトタイピングの限界、Three.js等のライブラリを用いた実装手順、そしてAIが生成するコードの品質管理までを実践的に解説する。 AIを単なるコーディングアシスタントとしてではなく、ゲームエンジンの一部として組み込む開発戦略を提案する。",
+    "translations": {
+      "ja": {
+        "title": "Claudeでどこまで3Dゲームが作れるのか？生成AIを活用したゲーム開発の限界と実践的ワークフローを徹底検証する",
+        "summary": "Webやアプリ開発でのAI活用が標準化する中、3Dゲーム開発への応用可能性を探る。 Claudeを活用したプロトタイピングの限界、Three.js等のライブラリを用いた実装手順、そしてAIが生成するコードの品質管理までを実践的に解説する。 AIを単なるコーディングアシスタントとしてではなく、ゲームエンジンの一部として組み込む開発戦略を提案する。"
+      },
+      "en": {
+        "title": "Can Claude actually build functional 3D games? Exploring the boundaries and practical workflows of AI-assisted game development",
+        "summary": "As AI-assisted web and application development shifts from novelty to standard practice, a new question emerges: just how capable is Claude when tasked with complex 3D game development? This guide investigates the boundaries of AI coding by walking through practical implementations using libraries like Three.js. It covers essential workflows for prototyping, managing complex codebases, and mitigating the hallucinations that frequently plague 3D logic. Instead of treating AI as a simple script generator, the article proposes a strategy for integrating large language models as core components of the game engine architecture. For developers, this represents a shift in thinking: effectively leveraging AI in 3D projects requires a robust architectural scaffolding to support the code it generates."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-07T01:47:31.591Z"
+  },
+  {
     "id": "art-1796607178766-r78e5",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -8859,33 +8963,6 @@
     "created_at": "2026-12-06T01:17:41.994Z"
   },
   {
-    "id": "art-1796519855680-r0gwj",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/duck_ahiru_Z/items/69e55090d22d3659eb1b",
-    "published_at": "2026-12-06T01:16:03.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjI5NjA4JTJGOTFkZWNhYTMxNzgyZGE5Y2Q2Zjg4MGVlYjY3MDM5YzUzNGVlNTU3OCUyRmxhcmdlLnBuZyUzRjE3NjA5NjcxMjI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTRkZjViYTFlOGQ1ZDNlMzkyOTM4MWNlNzQ0ODY3NTI3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D7ea1f31871797ef84316c90ada9593f1?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JTIwQUklRTMlODElQTclRTUlQTQlQTclRTklODclOEYlRTMlODElQUIlRTklOTYlOEIlRTclOTklQkElRTMlODElQTclRTMlODElOEQlRTMlODIlOEIlRTYlOTklODIlRTQlQkIlQTMlRTMlODElQTAlRTMlODElOEIlRTMlODIlODklRTMlODElOTMlRTMlODElOUQlRTMlODAlODElRTclQTclODElRTMlODElQUYlRTMlODAlOEMlRTQlQkQlOUMlRTMlODIlOEElRTMlODElOTklRTMlODElOEUlRTMlODElQUElRTMlODElODQlRTklOTYlOEIlRTclOTklQkElRTMlODAlOEQlRTMlODIlOTIlRTklODElQjglRTMlODElQjYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1jNTI5MmJjZTRkNDU0YWFiZDg4NzJjZDBkYzc1OTRiZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBkdWNrX2FoaXJ1X1omdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0zNjdhMzBmOTJlM2E2MmUwYjdlYTZiYzY1ZjFiNThjMg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=4aa0fda289234712fce8be6731ab862b",
-    "title_ja": "AIによる大量開発時代の最適解：個人開発者が陥る「作りすぎ」の罠を避け、持続可能なプロダクトを磨く戦略とは",
-    "summary_ja": "AIコーディングの普及により開発速度は飛躍的に向上したが、機能過多で埋もれるアプリが増えている。 筆者はAIを武器にしつつも、あえて「作らない機能」を選択し、限られたリソースをユーザー価値に集中させることで、開発の複雑性と保守コストを最小限に抑える重要性を説く。 単なる量産ではなく、市場の反応に基づいたミニマルな機能追加こそが、個人開発者が生き残るための持続可能な成長戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "AIによる大量開発時代の最適解：個人開発者が陥る「作りすぎ」の罠を避け、持続可能なプロダクトを磨く戦略とは",
-        "summary": "AIコーディングの普及により開発速度は飛躍的に向上したが、機能過多で埋もれるアプリが増えている。 筆者はAIを武器にしつつも、あえて「作らない機能」を選択し、限られたリソースをユーザー価値に集中させることで、開発の複雑性と保守コストを最小限に抑える重要性を説く。 単なる量産ではなく、市場の反応に基づいたミニマルな機能追加こそが、個人開発者が生き残るための持続可能な成長戦略となる。"
-      },
-      "en": {
-        "title": "Building less in an era of AI: Why selective development and feature restraint define long-term product success",
-        "summary": "AI coding tools have drastically lowered the barrier to building software, creating an era where shipping is trivial. However, this ease of production often traps solo developers into building excessive, low-impact features that dilute the core value proposition. The author argues that true leverage comes from restraint—deliberately choosing not to build specific features to focus limited attention on genuine user needs. Instead of chasing feature parity through automated output, successful indie hackers should prioritize a minimalist philosophy that minimizes technical debt and maintenance overhead. By treating development as a subtractive process rather than an additive one, builders can ensure their projects remain nimble, manageable, and fundamentally aligned with market feedback, ultimately securing long-term sustainability over short-term code volume."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-06T01:17:35.680Z"
-  },
-  {
     "id": "art-1796518987128-ewk0t",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9601,32 +9678,6 @@
       "開発"
     ],
     "created_at": "2026-12-05T21:32:35.601Z"
-  },
-  {
-    "id": "art-1796505458828-42pcn",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://aran.dev/mcp/",
-    "published_at": "2026-12-05T20:42:07.000Z",
-    "og_image_url": null,
-    "title_ja": "MCPでウェブサイトをAIに接続：Claude等のAIエージェントがコンテンツを直接読解・操作可能にする導入ガイド（aran.dev）",
-    "summary_ja": "「Model Context Protocol (MCP)」を活用し、自身のウェブサイトをAIエージェントから直接読み取り・操作可能な状態にするための導入プロジェクトが公開された。 MCPサーバーを設置することで、Claudeなどの対応AIがサイト内の構造化データを理解し、コンテキストとして利用できるようになる。 単なるスクレイピングを超えて、AIに自社プロダクトやドキュメントを直接「接続」させる手法は、今後エージェント時代のサイト運営における必須の標準技術となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "MCPでウェブサイトをAIに接続：Claude等のAIエージェントがコンテンツを直接読解・操作可能にする導入ガイド（aran.dev）",
-        "summary": "「Model Context Protocol (MCP)」を活用し、自身のウェブサイトをAIエージェントから直接読み取り・操作可能な状態にするための導入プロジェクトが公開された。 MCPサーバーを設置することで、Claudeなどの対応AIがサイト内の構造化データを理解し、コンテキストとして利用できるようになる。 単なるスクレイピングを超えて、AIに自社プロダクトやドキュメントを直接「接続」させる手法は、今後エージェント時代のサイト運営における必須の標準技術となるだろう。"
-      },
-      "en": {
-        "title": "Connect your website to AI agents using Model Context Protocol to enable direct content access and comprehension",
-        "summary": "This new guide demonstrates how to transform any website into an AI-ready resource using the Model Context Protocol (MCP). By deploying a lightweight MCP server, developers can allow AI agents like Claude to directly read, query, and interpret site content rather than relying on unreliable scraping. This approach moves beyond simple LLM context windows by exposing site architecture as structured, actionable data that agents can navigate in real-time. For builders, this is a critical shift: instead of hoping your site ranks in search, you are now actively plugging your knowledge base directly into the AI’s toolset, fundamentally changing how users and agents discover your product."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-05T21:17:38.828Z"
   },
   {
     "id": "art-1796505451294-aypgl",
@@ -10659,58 +10710,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-05T14:32:44.231Z"
-  },
-  {
-    "id": "art-1796480287966-pj2rn",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/tatsuackey/articles/33cbecbe961524",
-    "published_at": "2026-12-05T11:40:36.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--HQ7hedXQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AE%25E3%2583%25A5%25E3%2583%25A9%25E3%2583%25AA%25E3%2583%2586%25E3%2582%25A3%25E3%2581%25AE3%25E5%25B1%25A4%25E5%2588%2586%25E9%25A1%259E%25E3%2581%25A8%25E3%2580%258C%25E5%25AF%25BF%25E5%2591%25BD%25E8%2584%25B1%25E5%2587%25BA%25E8%25AA%2595%25E7%2594%259F%25E5%25B9%25B4%25EF%25BC%2588LEBY%25EF%25BC%2589%25E3%2580%258D%25E3%2581%25AE%25E5%25AE%259A%25E5%25BC%258F%25E5%258C%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2582%25E3%2581%25A3%25E3%2581%258D%25E3%2583%25BC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS2x2UjF6Q3pHQ1hBRjM1OWN2QnpKN1dCdWtJQXdBWE9iM0tmSnF6aGRieWdSdERwND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "シンギュラリティを3層に分類する「技術的特異点」の定義と寿命脱出誕生年（LEBY）の数理モデルが提唱される",
-    "summary_ja": "シンギュラリティという言葉が持つ多義性を解消するため、知能、経済、生物学的側面に分解する3層分類法が提案された。 特に「寿命脱出誕生年（LEBY）」を定式化し、加齢による死を克服する技術的転換点がいつ訪れるかを数理モデルで予測している。 単なる未来予測の議論から一歩進み、自身の生存戦略をデータに基づいて設計するための新たな指標として注目される。",
-    "translations": {
-      "ja": {
-        "title": "シンギュラリティを3層に分類する「技術的特異点」の定義と寿命脱出誕生年（LEBY）の数理モデルが提唱される",
-        "summary": "シンギュラリティという言葉が持つ多義性を解消するため、知能、経済、生物学的側面に分解する3層分類法が提案された。 特に「寿命脱出誕生年（LEBY）」を定式化し、加齢による死を克服する技術的転換点がいつ訪れるかを数理モデルで予測している。 単なる未来予測の議論から一歩進み、自身の生存戦略をデータに基づいて設計するための新たな指標として注目される。"
-      },
-      "en": {
-        "title": "Researchers Propose Three-Tier Taxonomy of the Singularity and Mathematical Model for Longevity Escape Birth Year",
-        "summary": "To clear up the vague usage of the term 'Singularity,' this research proposes a three-tier taxonomy that separates the concept into intelligence, economic, and biological dimensions. The study introduces the Longevity Escape Birth Year (LEBY), providing a formal mathematical model to calculate the specific timeframe when technological interventions might realistically overcome aging and death. By moving away from speculative sci-fi rhetoric, the authors establish a framework for understanding the transition to a post-aging society. For builders and researchers, this model serves as a rigorous baseline to analyze how rapid advancements in biotechnology might shift our survival strategies, turning the vague promise of immortality into a calculable timeline for long-term health span optimization."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-05T14:18:07.966Z"
-  },
-  {
-    "id": "art-1796479330597-gokn7",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/waz/articles/81a0540844aff2",
-    "published_at": "2026-12-05T09:23:36.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--HZUWKRTr--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Anthropic%25E3%2581%25AE%25E8%25AA%258D%25E5%25AE%259A%25E8%25B3%2587%25E6%25A0%25BC%25E3%2580%2581Developer%252FArchitect%2520Professional%25E5%258F%2596%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258D%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:waz%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzEwY2EzYTM4YzcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Anthropic認定資格取得レポート：Claudeの上位エンジニア向け試験で問われる実務スキルと2026年12月以降の試験体系変更点",
-    "summary_ja": "Anthropicが提供するClaude認定資格（Developer/Architect Professional）の取得体験と対策ポイントを解説。 試験内容は2026年12月7日から問題数が70問に刷新されるため、最新の試験ガイド確認が必須となる。 資格を通じてLLMアプリケーションのアーキテクチャ設計やClaudeの特性を深く学べる点は、AI導入を主導するエンジニアにとって実務的な強みとなる。",
-    "translations": {
-      "ja": {
-        "title": "Anthropic認定資格取得レポート：Claudeの上位エンジニア向け試験で問われる実務スキルと2026年12月以降の試験体系変更点",
-        "summary": "Anthropicが提供するClaude認定資格（Developer/Architect Professional）の取得体験と対策ポイントを解説。 試験内容は2026年12月7日から問題数が70問に刷新されるため、最新の試験ガイド確認が必須となる。 資格を通じてLLMアプリケーションのアーキテクチャ設計やClaudeの特性を深く学べる点は、AI導入を主導するエンジニアにとって実務的な強みとなる。"
-      },
-      "en": {
-        "title": "Deep dive into Anthropic's Claude certification: Exam insights, professional takeaways, and upcoming December 2026 test structure changes",
-        "summary": "This breakdown explores the experience of earning Anthropic’s Developer and Architect Professional certifications, highlighting the core competencies tested for LLM integration. Crucially, the exam structure is set to refresh on December 7, 2026, increasing to 70 questions, making it essential for prospective candidates to review the latest official guidelines. Beyond mere certification, the process provides an invaluable framework for understanding Claude’s unique architecture and designing robust, scalable AI systems. For builders, this credential serves as more than a resume booster; it validates the deep expertise required to deploy production-grade AI solutions effectively. If you are aiming to lead AI implementation projects, systematic preparation for these exams offers a significant edge in demonstrating technical authority and practical system design proficiency."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-05T14:02:10.597Z"
   },
   {
     "id": "art-1796479323617-403jv",
