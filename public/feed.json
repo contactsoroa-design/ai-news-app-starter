@@ -1,5 +1,108 @@
 [
   {
+    "id": "art-1796602686578-f31sg",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/gospel/articles/ai-agent-loop-checkpoint-escape",
+    "published_at": "2026-12-06T20:08:03.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--yt7Ip7_k--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E7%2584%25A1%25E9%2599%2590%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2597%25E3%2582%25923%25E5%259B%259E%25E3%2581%25A7%25E6%25A4%259C%25E5%2587%25BA%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25AF%25E3%2583%259D%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2588%25E8%2584%25B1%25E5%2587%25BA%25E3%2581%25A8Python%25E5%25AE%259F%25E8%25A3%2585%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Gospel%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjlxdUhvWGE1dEhlNjV1WE0weHV0eWEteW1iWVVDeVRwVjk5RXJFbkVlaGx4aXJqbz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの無限ループを「失敗の面」で検知し3回で脱出するPython実装：回数制限に頼らない動的最適化手法",
+    "summary_ja": "AIエージェントが同じ失敗を繰り返す無限ループは、単なる回数制限では防げない。 本稿では、失敗の「面」が縮小しているかを評価し、3連続で改善が見られない場合にループと判定してチェックポイントへ強制脱出する手法を解説する。 外部ライブラリ不要のPython実装により、コスト無駄を防ぎつつ、異なる解法への切り替えを自動化する実用的なエージェント制御の実装パターンを提示する。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの無限ループを「失敗の面」で検知し3回で脱出するPython実装：回数制限に頼らない動的最適化手法",
+        "summary": "AIエージェントが同じ失敗を繰り返す無限ループは、単なる回数制限では防げない。 本稿では、失敗の「面」が縮小しているかを評価し、3連続で改善が見られない場合にループと判定してチェックポイントへ強制脱出する手法を解説する。 外部ライブラリ不要のPython実装により、コスト無駄を防ぎつつ、異なる解法への切り替えを自動化する実用的なエージェント制御の実装パターンを提示する。"
+      },
+      "en": {
+        "title": "Detecting AI Agent Infinite Loops via Failure Surface Analysis: A Python Implementation for Early Exit Strategy",
+        "summary": "AI agents trapped in repetitive failure loops are often impossible to catch with simple step counts or timeouts, which risk killing promising paths. This guide introduces a pattern for detecting loops by evaluating if the 'failure surface' has contracted; if three consecutive attempts show no improvement, the agent identifies a loop and triggers an escape to the last valid checkpoint. By using a Python-native implementation without external dependencies, developers can stop wasting compute tokens on dead-end cycles and automatically pivot to alternative strategies. This logic provides a robust control mechanism for autonomous agents, ensuring that logical progress is prioritized over static iteration caps and preventing costly infinite execution chains in production AI workflows."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-07T00:18:06.578Z"
+  },
+  {
+    "id": "art-1796602679232-w51hi",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.phoronix.com/news/GNOME-Moose-1.0",
+    "published_at": "2026-12-07T00:10:38.000Z",
+    "og_image_url": null,
+    "title_ja": "GNOMEデスクトップ向けローカルAIアプリ「Moose」がv1.0に到達、システムネイティブなAI統合の新たな選択肢が登場",
+    "summary_ja": "GNOME環境に特化したローカルAIクライアント「Moose」が正式にv1.0をリリースした。 LLMをデスクトップOSと緊密に連携させる設計が特徴で、システム全体でのAI活用をシームレスに行える。 独自のWeb UIや汎用的なバックエンドに頼らず、ネイティブなデスクトップ体験を優先するUI設計は、特定のOSエコシステムをターゲットにした個人開発プロジェクトにおけるUX構築の参考となる好例だ。",
+    "translations": {
+      "ja": {
+        "title": "GNOMEデスクトップ向けローカルAIアプリ「Moose」がv1.0に到達、システムネイティブなAI統合の新たな選択肢が登場",
+        "summary": "GNOME環境に特化したローカルAIクライアント「Moose」が正式にv1.0をリリースした。 LLMをデスクトップOSと緊密に連携させる設計が特徴で、システム全体でのAI活用をシームレスに行える。 独自のWeb UIや汎用的なバックエンドに頼らず、ネイティブなデスクトップ体験を優先するUI設計は、特定のOSエコシステムをターゲットにした個人開発プロジェクトにおけるUX構築の参考となる好例だ。"
+      },
+      "en": {
+        "title": "GNOME-optimized local AI client Moose hits v1.0, offering a system-integrated alternative to cross-platform LLM desktop interfaces",
+        "summary": "The Gnome-focused local AI client, Moose, has officially reached version 1.0, marking a milestone for users seeking deep integration between local language models and the Gnome desktop environment. Rather than wrapping generic web interfaces, Moose prioritizes a native look and feel that respects standard desktop paradigms, demonstrating the value of building deeply within a specific OS ecosystem. For indie developers, this release serves as an excellent case study in how tailoring an application's UI and feature set to a specific platform's design language can create a more cohesive and professional user experience. It proves that focusing on platform-native UX, rather than chasing cross-platform compatibility, remains a powerful differentiator in the increasingly crowded AI desktop client space."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-07T00:17:59.232Z"
+  },
+  {
+    "id": "art-1796602672509-vfx15",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/taka_xin/items/4150bee6adb63f4564c8",
+    "published_at": "2026-12-07T00:12:13.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzkyMTg1MyUyRnByb2ZpbGUtaW1hZ2VzJTJGMTczMDE4MTMzOD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTM2ZDgzNTQ0NWU3ZDcwZTY0NmM2MDMzMTBkMTYyNzg%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZhZmM0ZGJhZjAzNThlOGQwYjM0NmM4ZDc1ZWIwMzdiMjVmNjc4MDY5JTJGb3JpZ2luYWwuanBnJTNGMTYwNzc1NjU4OD9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz03NjRmYjE2ODMxYjQ2ZDU0NTgwMmI1MGMzYWMxODM2MQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D6999812b5a90aae3aa08e79a64c7bf21?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JTVCQUklRTUlODglQTklRTclOTQlQTglRTclODQlQTElRTMlODElOTclNUQlRTMlODAlOTAlRTUlQUUlOUYlRTUlOEIlOTklRTYlOUMlQUElRTclQjUlOEMlRTklQTglOTMlRTMlODElOEIlRTMlODIlODklRTMlODIlQTglRTMlODMlQjMlRTMlODIlQjglRTMlODMlOEIlRTMlODIlQTIlRTMlODElQUIlRTMlODElQUElRTMlODElQTMlRTMlODElQTYzJUU1JUI5JUI0JUUzJTgwJTkxJUU2JThDJTkxJUU2JTg4JUE2JUUzJTgyJTkyJUU3JUI2JTlBJUUzJTgxJTkxJUUzJTgxJUE2JUU1JUJBJTgzJUUzJTgxJThDJUUzJTgxJUEzJUUzJTgxJTlGJUU4JUE2JTk2JUU5JTg3JThFJUUzJTgxJUE4JUUzJTgyJUFEJUUzJTgzJUEzJUUzJTgzJUFBJUUzJTgyJUEyJUUzJTgyJTkyJUU4JUFBJTlFJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NGJmMTRhNzU4ZWMwZWIzNjg1Zjc2NDMxMGVlMzJkOTE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0YWthX3hpbiZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTg4MDdhZjhhNTgxNDFjY2MzNWEzZTk1ZTU2YWY1MTI4&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=5qCq5byP5Lya56S-44K344Oz44K344Ki&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=200025ca248d9b0c7be6c4b7395919a8",
+    "title_ja": "実務未経験からエンジニアへ転身して3年：泥臭い挑戦と失敗から得た「視野の広がり」とキャリア形成のリアルな軌跡",
+    "summary_ja": "実務未経験からエンジニアに転職し、3年が経過した筆者が自身のキャリアを振り返った。 技術習得だけでなく、泥臭い挑戦や失敗を通じて得られた「視野の広がり」が、いかにエンジニアとしての成長を加速させたかを紐解く。 AI全盛の時代にあっても、実体験に基づく試行錯誤とキャリアの棚卸しは、これからエンジニアを目指す人や若手開発者にとって、長く生き残るための重要な道しるべとなる。",
+    "translations": {
+      "ja": {
+        "title": "実務未経験からエンジニアへ転身して3年：泥臭い挑戦と失敗から得た「視野の広がり」とキャリア形成のリアルな軌跡",
+        "summary": "実務未経験からエンジニアに転職し、3年が経過した筆者が自身のキャリアを振り返った。 技術習得だけでなく、泥臭い挑戦や失敗を通じて得られた「視野の広がり」が、いかにエンジニアとしての成長を加速させたかを紐解く。 AI全盛の時代にあっても、実体験に基づく試行錯誤とキャリアの棚卸しは、これからエンジニアを目指す人や若手開発者にとって、長く生き残るための重要な道しるべとなる。"
+      },
+      "en": {
+        "title": "Three years after switching to software engineering with zero experience: Real lessons on career growth and expanding professional perspectives",
+        "summary": "A developer reflects on their journey three years after transitioning into the field without prior industry experience, highlighting that career growth stems from messy trial-and-error rather than just technical rote learning. For builders, the durable takeaway is to treat AI tooling as leverage for faster iteration and controlled cost—not a one-off demo—so the same architectural choice keeps paying off as traffic and feature scope grow. Ship the boring reliability pieces (caching, tenancy, budgets, verification) alongside the model call, or the demo quality will not survive real usage. In practice that means measuring latency and unit economics on day one, writing a clear failure mode for when the model is wrong, and keeping a human review path for high-impact actions so the product stays trustworthy as volume scales."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-07T00:17:52.509Z"
+  },
+  {
+    "id": "art-1796602666056-4mga1",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/juicy_iguana4653/n/n2afba6a2ac71",
+    "published_at": "2026-12-07T00:15:21.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/345917063/rectangle_large_type_2_21c287c15bf498388169bc99825c290d.jpg?fit=bounds&quality=85&width=1280",
+    "title_ja": "AI導入で生産性は本当に向上したか？「準備・作成・確認」の3段階で計測する作業効率化の検証メソッド",
+    "summary_ja": "AIを活用しても、修正や確認に手間取れば全体の時短効果は限定的だ。 作業を「準備」「作成」「確認・修正」の3段階に分解し、AI利用の有無で各時間を計測して比較しよう。 同じ種類のタスクを最低3回ずつ試し、平均値と修正回数をデータ化するのがポイントだ。 単なる生成速度の速さではなく、最終的な成果物の品質が担保された状態での「トータル完了時間」を算出することが、真の生産性向上を見極める鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "AI導入で生産性は本当に向上したか？「準備・作成・確認」の3段階で計測する作業効率化の検証メソッド",
+        "summary": "AIを活用しても、修正や確認に手間取れば全体の時短効果は限定的だ。 作業を「準備」「作成」「確認・修正」の3段階に分解し、AI利用の有無で各時間を計測して比較しよう。 同じ種類のタスクを最低3回ずつ試し、平均値と修正回数をデータ化するのがポイントだ。 単なる生成速度の速さではなく、最終的な成果物の品質が担保された状態での「トータル完了時間」を算出することが、真の生産性向上を見極める鍵となる。"
+      },
+      "en": {
+        "title": "Are You Actually Saving Time with AI? A Structured 3-Stage Measurement Method for Validating True Workflow Efficiency Gains",
+        "summary": "Simply using AI to generate text often masks the hidden costs of verification and manual correction. To accurately gauge productivity, break your workflow into three distinct phases: preparation, creation, and review. By tracking these intervals with and without AI across three separate attempts, you can calculate the true time savings while controlling for output quality. It is crucial to measure the total time until a deployable result is ready, rather than just the raw generation speed. This methodology provides developers and creators with an empirical way to determine if AI tools are genuinely accelerating output or merely shifting the workload from drafting to time-consuming revisions, helping you optimize your actual development velocity."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-07T00:17:46.056Z"
+  },
+  {
     "id": "art-1796601758802-ok0wp",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7299,32 +7402,6 @@
     "created_at": "2026-12-06T05:18:03.020Z"
   },
   {
-    "id": "art-1796534274515-ssoml",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/ktech_dev/n/n1099ad565df4",
-    "published_at": "2026-12-06T05:00:53.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/345515920/rectangle_large_type_2_22dfc116438bbeaf3c829729eb3dc393.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "エンジニアの遊び心を実装：WordPress子テーマを活用した「ターミナル風UI」のHPリニューアル事例",
-    "summary_ja": "K-Tech Labは、WordPressサイトのリニューアルにおいて、ただのコーポレートサイトで終わらせない「ターミナル風UI」への刷新を行った。 子テーマを活用し、情報を整理しつつも、エンジニアが訪れた際にコマンドライン操作のようなインタラクティブな体験を味わえる遊び心を実装。 標準的なテンプレートを工夫し、独自の世界観を演出することは、技術コミュニティにおけるブランド価値向上に直結する。",
-    "translations": {
-      "ja": {
-        "title": "エンジニアの遊び心を実装：WordPress子テーマを活用した「ターミナル風UI」のHPリニューアル事例",
-        "summary": "K-Tech Labは、WordPressサイトのリニューアルにおいて、ただのコーポレートサイトで終わらせない「ターミナル風UI」への刷新を行った。 子テーマを活用し、情報を整理しつつも、エンジニアが訪れた際にコマンドライン操作のようなインタラクティブな体験を味わえる遊び心を実装。 標準的なテンプレートを工夫し、独自の世界観を演出することは、技術コミュニティにおけるブランド価値向上に直結する。"
-      },
-      "en": {
-        "title": "Building a terminal-style UI: How to turn a standard WordPress corporate site into a developer-focused experience",
-        "summary": "K-Tech Lab recently reimagined their corporate homepage using a custom WordPress child theme, transforming a standard web interface into an interactive, terminal-like experience. While the site maintains clear business information, the redesign adds a layer of gamification that invites visiting engineers to interact with the page as if they were navigating a command-line interface. By customizing standard templates to reflect a technical identity, the team creates a more memorable brand presence for a developer audience. This project illustrates that you do not need to abandon stable platforms like WordPress to inject personality; thoughtful frontend engineering allows you to bridge the gap between professional presentation and engaging, hacker-friendly UI design."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-06T05:17:54.515Z"
-  },
-  {
     "id": "art-1796534268282-tpxm1",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -9098,33 +9175,6 @@
     "created_at": "2026-12-05T23:02:53.449Z"
   },
   {
-    "id": "art-1796511767407-igm04",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/ai_secretary/items/b5fc601594aee4c5449f",
-    "published_at": "2026-12-05T22:58:03.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkYyNjQwZTY3NDZlMzRiNzM0NmVjOThmMWVkMDY2NzA1Mj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MTUzMDljYzRlZDlhYmIxMjBmMTg5Nzk0YTc2NWU2ZDY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D5e3682bda9f4742c64fe9476df8a4ed2?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JTg4JUE0JUU2JTk2JUFEJUU2JTk3JUE1JUUzJTgxJThDJUU2JTlEJUE1JUUzJTgxJTlGJUUzJTgyJTg5JUUzJTgwJTgxJUU1JTg5JThEJUU2JThGJTkwJUUzJTgxJThDJUU5JTgxJTk1JUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgxJTlGJTIwJUUyJTgwJTk1JTIwJUU2JTlDJUFDJUUzJTgxJUFGJUU1JTg1JUFDJUU5JTk2JThCJUU1JUJEJTkzJUU2JTk3JUE1JUUzJTgxJUFCMSVFNSU4NiU4QSVFNSVBMyVCMiVFMyU4MiU4QyVFMyU4MSVBNiVFMyU4MSU4NCVFMyU4MSU5RiVFOCVBOSVCMSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTNjYzQ5ODAwZmI0MDgzZDQ2OGQyODA5ZDg4ZjNlNTk0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhaV9zZWNyZXRhcnkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02ZjA1M2ZjMTAwYjg5NTI4ZWM4NGFhMzcxNzY2YzcyYg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=829d7f16203914b9c9c33c5fc8d689a8",
-    "title_ja": "個人開発で1ヶ月勝負：出版から9日で初売上を達成、データで見る「判断日」の検証プロセスと次なる戦略",
-    "summary_ja": "個人開発として電子書籍の出版に挑戦した著者は、開始から30日・出版から9日を「判断日」と定め、売上がゼロならテーマ変更を行う計画を立てていた。 結果として公開当日に1冊が売れ、撤退の危機を回避した。 市場ニーズの有無を短期間で検証し、ダメなら即座に撤退またはピボットするという「期限付き」の検証手法は、リソースの限られた個人開発者が取り入れるべき極めて有効な戦略だ。",
-    "translations": {
-      "ja": {
-        "title": "個人開発で1ヶ月勝負：出版から9日で初売上を達成、データで見る「判断日」の検証プロセスと次なる戦略",
-        "summary": "個人開発として電子書籍の出版に挑戦した著者は、開始から30日・出版から9日を「判断日」と定め、売上がゼロならテーマ変更を行う計画を立てていた。 結果として公開当日に1冊が売れ、撤退の危機を回避した。 市場ニーズの有無を短期間で検証し、ダメなら即座に撤退またはピボットするという「期限付き」の検証手法は、リソースの限られた個人開発者が取り入れるべき極めて有効な戦略だ。"
-      },
-      "en": {
-        "title": "Solo developer launches book to validate market: How a 30-day experiment prevented a pivot by securing a first sale",
-        "summary": "A solo developer set a strict 30-day timeline for a side project—releasing an e-book to test market demand—with a predetermined decision point: if sales remained zero by day 30, they would pivot or scrap the project entirely. Reaching the nine-day mark post-publication, the author secured their first sale on day one, successfully bypassing the need for a total reset. This disciplined approach of setting a hard “decision date” prevents developers from falling into the sunk-cost fallacy. By validating niche interest rapidly rather than laboring over features indefinitely, builders can either find immediate market feedback or fail fast, preserving precious time and energy for concepts that actually resonate with a paying audience."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-05T23:02:47.407Z"
-  },
-  {
     "id": "art-1796510883382-qx8lj",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9542,33 +9592,6 @@
       "開発"
     ],
     "created_at": "2026-12-05T20:48:34.411Z"
-  },
-  {
-    "id": "art-1796503647803-a2tms",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/",
-    "published_at": "2026-12-05T20:35:07.000Z",
-    "og_image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/shafi-goldwasser.jpg?resize=1200,600",
-    "title_ja": "チューリング賞受賞者シャフィ・ゴールドワッサーが警鐘、AIと量子計算時代にこそ「暗号技術」の強化が不可欠である理由",
-    "summary_ja": "AIと量子コンピュータの進化により、従来の暗号資産やプライバシー保護基盤が崩壊するリスクが現実味を帯びている。 チューリング賞受賞者のシャフィ・ゴールドワッサーは、AIによるデータ改ざんやなりすましに対抗するため、計算量理論に基づく堅牢な暗号プロトコルが必須だと主張する。 開発者は、生成AIを前提としたセキュリティ設計において、単なるフィルタリングではなく、数学的に証明可能な完全性の確保を最優先すべきだ。",
-    "translations": {
-      "ja": {
-        "title": "チューリング賞受賞者シャフィ・ゴールドワッサーが警鐘、AIと量子計算時代にこそ「暗号技術」の強化が不可欠である理由",
-        "summary": "AIと量子コンピュータの進化により、従来の暗号資産やプライバシー保護基盤が崩壊するリスクが現実味を帯びている。 チューリング賞受賞者のシャフィ・ゴールドワッサーは、AIによるデータ改ざんやなりすましに対抗するため、計算量理論に基づく堅牢な暗号プロトコルが必須だと主張する。 開発者は、生成AIを前提としたセキュリティ設計において、単なるフィルタリングではなく、数学的に証明可能な完全性の確保を最優先すべきだ。"
-      },
-      "en": {
-        "title": "Turing Award winner Shafi Goldwasser argues that AI and quantum computing demand stronger, not weaker, cryptography",
-        "summary": "As AI and quantum computing capabilities rapidly evolve, the bedrock of current digital privacy and financial systems faces existential risks from sophisticated data tampering and impersonation attacks. Turing Award laureate Shafi Goldwasser posits that we need a new generation of robust cryptographic protocols grounded in complexity theory to survive this shift. Rather than relying on fragile, reactive AI filters, engineers must pivot toward verifiable, mathematically sound systems that guarantee data integrity by design. For developers and systems architects, the lesson is clear: security in the era of generative AI cannot be an afterthought; it requires rigorous, proof-based cryptographic foundations to protect against the inevitable wave of synthetic threats that will soon challenge every layer of our digital infrastructure."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "セキュリティ",
-      "開発"
-    ],
-    "created_at": "2026-12-05T20:47:27.803Z"
   },
   {
     "id": "art-1796502743146-r902j",
@@ -10601,32 +10624,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-05T14:01:55.640Z"
-  },
-  {
-    "id": "art-1796478482441-kvljb",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/oggata/books/45e2fc90bd4f70",
-    "published_at": "2026-12-05T11:43:49.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--QCe85Ix9--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci82NmZmZTJhNDQ3LmpwZWc=%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE",
-    "title_ja": "64×64ピクセルの世界モデルを自作：Hugging Face ZeroGPUで学ぶ拡散モデルから「夢の中の強化学習」までの全工程",
-    "summary_ja": "本書は、64×64ピクセルの箱庭「TinyWorld」を題材に、拡散モデルの基礎から最新の世界モデルまでを実装する実践ガイドだ。 DDPMやEDMによる生成から潜在拡散、そして「夢の中の強化学習」まで、理論をステップバイステップで解説。 完成したモデルはHugging Face ZeroGPUで公開可能で、Macでの実機検証に基づいた試行錯誤の記録も収録されている。",
-    "translations": {
-      "ja": {
-        "title": "64×64ピクセルの世界モデルを自作：Hugging Face ZeroGPUで学ぶ拡散モデルから「夢の中の強化学習」までの全工程",
-        "summary": "本書は、64×64ピクセルの箱庭「TinyWorld」を題材に、拡散モデルの基礎から最新の世界モデルまでを実装する実践ガイドだ。 DDPMやEDMによる生成から潜在拡散、そして「夢の中の強化学習」まで、理論をステップバイステップで解説。 完成したモデルはHugging Face ZeroGPUで公開可能で、Macでの実機検証に基づいた試行錯誤の記録も収録されている。"
-      },
-      "en": {
-        "title": "Building a 64×64 World Model: From Diffusion Fundamentals to Reinforcement Learning in Dreams on Hugging Face ZeroGPU",
-        "summary": "This technical guide walks developers through building \"TinyWorld,\" a 64x64 pixel world model, covering the complete journey from basic diffusion models to advanced generative systems. The author provides a hands-on implementation path starting with DDPM and EDM, progressing through latent diffusion, and culminating in \"learning in dreams,\" where agents perform reinforcement learning entirely within the generated environment. The book documents real-world experiments on Mac, including failure cases, to demystify complex concepts like GameNGen and DIAMOND. By deploying the final project to Hugging Face ZeroGPU, readers learn not just the theory but the practical orchestration of world models. It is an essential resource for builders who want to move beyond surface-level AI application to truly understand underlying latent world dynamics."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-05T13:48:02.441Z"
   },
   {
     "id": "art-1796476704883-s92lc",
