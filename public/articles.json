@@ -1,5 +1,115 @@
 [
   {
+    "id": "art-1796755689245-4v5g0",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/ariseanalytics/articles/gcp-multi-agent-03-fault-injection",
+    "published_at": "2026-12-08T11:54:32.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--LrIZxFWt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ADK%25E3%2581%25AE%25E3%2583%259E%25E3%2583%25AB%25E3%2583%2581%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E9%259A%259C%25E5%25AE%25B3%25E6%2599%2582%25E3%2581%25AE%25E6%258C%2599%25E5%258B%2595%25E3%2581%25AB%25E3%2581%25A4%25E3%2581%2584%25E3%2581%25A6%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%2597%25E3%2581%25A6%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:handy%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBlOTdlNjkwMWEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2520ARISE%2520analytics%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q4YWFiZWRjYWQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Google製ADKでマルチエージェントを構築する際、構成部品の障害がシステム全体に及ぼす影響と挙動を検証した結果を報告",
+    "summary_ja": "Googleの「Agent Development Kit（ADK）」を用いてマルチエージェントシステムを構築し、各コンポーネントで障害が発生した際の挙動を実証実験した。 オーケストレーター、専門エージェント、DB、モデルAPIといった各部品が個別に停止した際、システム全体が全停止するわけではなく、特定のパスを通るクエリのみが失敗することが分かった。",
+    "translations": {
+      "ja": {
+        "title": "Google製ADKでマルチエージェントを構築する際、構成部品の障害がシステム全体に及ぼす影響と挙動を検証した結果を報告",
+        "summary": "Googleの「Agent Development Kit（ADK）」を用いてマルチエージェントシステムを構築し、各コンポーネントで障害が発生した際の挙動を実証実験した。 オーケストレーター、専門エージェント、DB、モデルAPIといった各部品が個別に停止した際、システム全体が全停止するわけではなく、特定のパスを通るクエリのみが失敗することが分かった。"
+      },
+      "en": {
+        "title": "Testing Google's Agent Development Kit: Analyzing how individual component failures impact multi-agent system behavior during operation",
+        "summary": "Using Google's Agent Development Kit (ADK), this investigation verifies how a multi-agent system behaves when specific modules encounter failures. By intentionally triggering errors across orchestrators, specialized agents, session databases, and model APIs, the experiment demonstrates that the entire system does not collapse uniformly; instead, only requests routing through the affected components fail. This analysis highlights that modern multi-agent architectures often support partial service degradation rather than total failure. For engineers architecting complex AI workflows, the key takeaway is that identifying single points of failure is insufficient. Developers must proactively design for graceful degradation, ensuring that system resilience is maintained even when non-critical sub-agents or storage layers become temporarily unavailable during live operation."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-08T18:48:09.245Z"
+  },
+  {
+    "id": "art-1796755682541-vtejq",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/427harinn/articles/dd45264f37b2c1",
+    "published_at": "2026-12-08T12:44:08.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--VvbcQU4U--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ChatGPT%25E3%2581%25A8Codex%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%2594%25E3%2583%259A%25E5%25BE%2580%25E5%25BE%25A9%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2581%25A6%25E3%2580%2581%25E6%258C%2587%25E7%25A4%25BA%25E3%2582%2592%25E6%2596%2587%25E6%259B%25B8%25E3%2581%25A7%25E6%25AE%258B%25E3%2581%2599%25E6%2589%258B%25E6%25B3%2595%25E3%2581%25AB%25E5%25A4%2589%25E3%2581%2588%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25AF%25E3%2582%258B%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJhMmRlM2UzN2IuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "ChatGPTとCodexのコピペ往復を廃止。AI開発の並行作業を支える「指示文書」主導のワークフロー構築術",
+    "summary_ja": "ChatGPTとCodexの間でコードを手動コピペする開発スタイルは、並行開発が増えると文脈管理が破綻しやすい。 著者は相談役のAIと実装役のAIという役割分担を明確にし、コピペではなく「指示書」を介してAIと対話する手法へ移行した。 これにより、複数のAIとのやり取りを履歴として資産化し、実装状況のトラッキングを自動化・可視化することに成功した。",
+    "translations": {
+      "ja": {
+        "title": "ChatGPTとCodexのコピペ往復を廃止。AI開発の並行作業を支える「指示文書」主導のワークフロー構築術",
+        "summary": "ChatGPTとCodexの間でコードを手動コピペする開発スタイルは、並行開発が増えると文脈管理が破綻しやすい。 著者は相談役のAIと実装役のAIという役割分担を明確にし、コピペではなく「指示書」を介してAIと対話する手法へ移行した。 これにより、複数のAIとのやり取りを履歴として資産化し、実装状況のトラッキングを自動化・可視化することに成功した。"
+      },
+      "en": {
+        "title": "Ditching AI Copy-Paste: How to Build a Documentation-First Workflow for Managing Parallel Development",
+        "summary": "Manually copy-pasting code between chatbot interfaces like ChatGPT and Codex creates a bottleneck that inevitably collapses as concurrent projects scale, leading to fragmented context and lost history. The author solved this by separating roles between a 'consultant' AI and an 'implementer' AI, replacing chaotic manual transfers with a structured, document-first communication protocol. By treating these AI instructions as persistent assets rather than ephemeral chat messages, the developer successfully automated implementation tracking and eliminated the need to juggle dozens of open tabs. For solo developers, the key lesson is redefining AI interaction from simple back-and-forth prompts into a robust, document-centric project management workflow that keeps complex, multi-agent development cycles organized and verifiable over time."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-08T18:48:02.541Z"
+  },
+  {
+    "id": "art-1796755674460-5ef43",
+    "source_id": "source-firecrawl",
+    "source_name": "Firecrawl Releases / Blog",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.909",
+    "published_at": "2026-12-08T18:01:56.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+    "title_ja": "Firecrawlがバージョン2.11.909を公開、APIイメージのリリースで自前サーバーへの展開プロセスを効率化",
+    "summary_ja": "Webスクレイピング基盤のFirecrawlがバージョン2.11.909をリリースし、新たにAPIイメージの提供を開始した。 この更新により、Docker環境等でのセットアップが簡素化され、開発者は自前環境への導入スピードを大幅に向上できる。 スクレイピング環境のコンテナ化は、安定性とスケーラビリティを担保する上で不可欠であり、今回のAPIイメージ配布は、高頻度なデータ収集パイプラインを構築する開発者にとって運用の手間を削減する重要な改善となる。",
+    "translations": {
+      "ja": {
+        "title": "Firecrawlがバージョン2.11.909を公開、APIイメージのリリースで自前サーバーへの展開プロセスを効率化",
+        "summary": "Webスクレイピング基盤のFirecrawlがバージョン2.11.909をリリースし、新たにAPIイメージの提供を開始した。 この更新により、Docker環境等でのセットアップが簡素化され、開発者は自前環境への導入スピードを大幅に向上できる。 スクレイピング環境のコンテナ化は、安定性とスケーラビリティを担保する上で不可欠であり、今回のAPIイメージ配布は、高頻度なデータ収集パイプラインを構築する開発者にとって運用の手間を削減する重要な改善となる。"
+      },
+      "en": {
+        "title": "Firecrawl Rolls Out v2.11.909 with New API Image to Streamline Self-Hosted Deployment and Scaling Workflows",
+        "summary": "Firecrawl has officially released version 2.11.909, introducing a dedicated API image designed to streamline the deployment of scraping infrastructure. This update significantly simplifies the setup process within containerized environments like Docker, allowing developers to spin up reliable, self-hosted crawling pipelines with minimal configuration overhead. For builders managing high-volume data extraction, standardizing the deployment artifact via a dedicated image is a critical operational improvement that ensures environment consistency across development and production stages. By reducing the friction involved in orchestrating these services, Firecrawl enables engineering teams to focus less on infrastructure management and more on the logic of their data processing pipelines. This release marks a key step in simplifying scalable web scraping workflows."
+      }
+    },
+    "tool_tags": [
+      "Firecrawl"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-08T18:47:54.460Z"
+  },
+  {
+    "id": "art-1796755666385-l3n6g",
+    "source_id": "source-claude-platform",
+    "source_name": "Claude Platform Release Notes",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#centralized-management",
+    "published_at": "2026-12-08T00:00:00.000Z",
+    "og_image_url": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+    "title_ja": "Claude、組織一元管理機能が正式リリース—エンタープライズ管理者向けAPIキーで複数組織を一括操作可能に",
+    "summary_ja": "Anthropicは、Claudeの「Centralized Management」機能をベータ版から正式リリースした。 これにより、親組織に登録されたEnterpriseアカウントは、admin.claude.com経由で組織横断型の管理者APIキーを発行できるようになった。 従来のような単一組織に限定されるキーではなく、一元的な権限管理が可能になるため、大規模導入時の運用コストとガバナンス管理が大幅に効率化される。",
+    "translations": {
+      "ja": {
+        "title": "Claude、組織一元管理機能が正式リリース—エンタープライズ管理者向けAPIキーで複数組織を一括操作可能に",
+        "summary": "Anthropicは、Claudeの「Centralized Management」機能をベータ版から正式リリースした。 これにより、親組織に登録されたEnterpriseアカウントは、admin.claude.com経由で組織横断型の管理者APIキーを発行できるようになった。 従来のような単一組織に限定されるキーではなく、一元的な権限管理が可能になるため、大規模導入時の運用コストとガバナンス管理が大幅に効率化される。"
+      },
+      "en": {
+        "title": "Claude launches Centralized Management with new multi-org Admin API keys for Enterprise deployments",
+        "summary": "Anthropic has officially graduated its Centralized Management feature from beta, enabling enterprise organizations to streamline governance across multiple accounts. By enrolling a parent organization, admins can now generate organization-spanning API keys via admin.claude.com rather than being restricted to keys confined to single Claude consoles. This update simplifies complex administrative workflows, allowing developers and IT teams to manage permissions centrally instead of toggling between disparate organization keys. While legacy keys continue to function as intended, the new API infrastructure provides the scale and granular oversight necessary for large-scale enterprise deployments. For builders and platform engineers, this shift significantly reduces the overhead of managing access controls and compliance across diverse internal team environments."
+      }
+    },
+    "tool_tags": [
+      "Claude"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-08T18:47:46.385Z"
+  },
+  {
     "id": "art-1796754791656-5btxn",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -14464,32 +14574,6 @@
     "created_at": "2026-12-06T09:33:01.808Z"
   },
   {
-    "id": "art-1796549575275-72caa",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/wangalexdev/articles/9d310dafa9da00",
-    "published_at": "2026-12-06T03:16:22.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--92yNlUws--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%2520Antigravity%2520Pro%25E3%2581%25AE146%25E6%2599%2582%25E9%2596%2593%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%25E5%258E%259F%25E5%259B%25A0%25E3%2581%25A819%25E5%259B%259E%25E3%2581%25AE%25E5%2585%25A8%25E4%25BD%2593%25E3%2583%25AA%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%25E5%25B1%25A5%25E6%25AD%25B4%25E3%2582%2592JSON%252FMCP%25E3%2581%25A7%25E8%25BF%25BD%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Alex%2520Wang%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS2d1NWd5U19pY0U4dUlKcUpfamhUcGJrTmRjSFd3RkE5M09mZmIwcGhyeU5fbk5RPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Google Antigravity Proの146時間ロックを可視化する「Antigravity Resets」、MCPで全リセット履歴を追跡・解消を補助",
-    "summary_ja": "Google Antigravity Proで頻発する146時間の突然のクールダウン問題を解消するため、個人開発のトラッカー「Antigravity Resets」を構築。 ログイン不要で公式発表を一次ソースとし、MCP（Model Context Protocol）を活用して19回におよぶ全体リセット履歴を追跡可能にした。 公式発表の確認コストを削減し、制限解除のタイミングを即座に把握したいパワーユーザー向けの構築事例。",
-    "translations": {
-      "ja": {
-        "title": "Google Antigravity Proの146時間ロックを可視化する「Antigravity Resets」、MCPで全リセット履歴を追跡・解消を補助",
-        "summary": "Google Antigravity Proで頻発する146時間の突然のクールダウン問題を解消するため、個人開発のトラッカー「Antigravity Resets」を構築。 ログイン不要で公式発表を一次ソースとし、MCP（Model Context Protocol）を活用して19回におよぶ全体リセット履歴を追跡可能にした。 公式発表の確認コストを削減し、制限解除のタイミングを即座に把握したいパワーユーザー向けの構築事例。"
-      },
-      "en": {
-        "title": "Google Antigravity Resets tracker uses MCP to monitor 146-hour cooldown locks and global reset history",
-        "summary": "Google Antigravity Pro users often face frustrating 146-hour cooldowns triggered by single agent executions. To solve the repetitive manual checks for official status updates, this independently developed tracker, Antigravity Resets, centralizes the nineteen recorded global reset events without requiring Google account integration. By providing a login-free interface and leveraging the Model Context Protocol (MCP) to ingest primary sources, the tool allows builders and power users to instantly track system availability and reset status. It serves as a practical example of building utility tools around platform limitations to reduce operational overhead for developers who rely on heavily throttled AI services, ultimately turning fragmented status alerts into a clear, queryable timeline of system health."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-06T09:32:55.275Z"
-  },
-  {
     "id": "art-1796547779591-n9zk7",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -14619,32 +14703,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-06T08:17:42.917Z"
-  },
-  {
-    "id": "art-1796544162987-86qw8",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/rtneg_fuwa/articles/watchdog-2005-polling-interval",
-    "published_at": "2026-12-06T07:59:17.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ndiWFmS0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A6%258B%25E5%25BC%25B5%25E3%2582%258A%25E3%2581%25AF%25E3%2580%258C%25E5%25A4%25B1%25E6%2595%2597%25E3%2581%25AE%25E3%2581%25A8%25E3%2581%258D%25E3%2581%25A0%25E3%2581%2591%25E7%259F%25A5%25E3%2582%2589%25E3%2581%259B%25E3%2582%258B%25E3%2580%258D%25E2%2580%2595%252020%253A05%25E3%2581%25AE%25E9%2596%258B%25E5%25A7%258B%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%25A8%25E3%2583%259D%25E3%2583%25BC%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E9%2596%2593%25E9%259A%2594%25E3%2581%25AE%25E8%25AA%25BF%25E6%2595%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:fuwa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTGVCeS1Ic2tZT21OWjRkN1hQazlSekVWT05VNWtldS16TzlTSXUxbjg1QWZjZlZ3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発AI配信を支えるOCI Always Freeの最適化術：監視通知の絞り込みとポーリング間隔のチューニング手法",
-    "summary_ja": "個人開発で水彩画風ボール配信を行う「ボールの池」プロジェクトでは、OCI Always Free（A1インスタンス）を活用してYouTubeの夜間自動配信を実装している。 サーバー監視において、正常時は通知せず「失敗時のみ」検知する仕組みを構築し、ポーリング間隔を調整することでリソースの安定稼働と運用コストの抑制を両立させた。 無料枠というリソース制限下で長期安定運用を行うには、通知頻度の最小化と適切なプロセス管理が鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発AI配信を支えるOCI Always Freeの最適化術：監視通知の絞り込みとポーリング間隔のチューニング手法",
-        "summary": "個人開発で水彩画風ボール配信を行う「ボールの池」プロジェクトでは、OCI Always Free（A1インスタンス）を活用してYouTubeの夜間自動配信を実装している。 サーバー監視において、正常時は通知せず「失敗時のみ」検知する仕組みを構築し、ポーリング間隔を調整することでリソースの安定稼働と運用コストの抑制を両立させた。 無料枠というリソース制限下で長期安定運用を行うには、通知頻度の最小化と適切なプロセス管理が鍵となる。"
-      },
-      "en": {
-        "title": "Optimizing AI livestreams on Oracle Cloud Always Free: Reducing noise with selective alerting and adjusted polling",
-        "summary": "For the 'Ball Pond' project, a creator automated an AI-generated watercolor livestream on YouTube using an Oracle Cloud Infrastructure Always Free A1 instance. To maximize the utility of this limited resource, they moved away from constant status checks to a 'failure-only' alert model, significantly reducing notification fatigue. By carefully tuning polling intervals, they ensured consistent performance without exceeding the strict limitations of the free tier. The core takeaway for solo builders is that when deploying on low-cost or free infrastructure, operational stability depends on minimizing background noise and optimizing process loops, rather than just raw server power. This granular control allows for long-term automation without unexpected outages or resource spikes."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-06T08:02:42.987Z"
   },
   {
     "id": "art-1796544156582-ng5ns",
@@ -34921,34 +34979,6 @@
     "created_at": "2026-11-24T06:17:49.528Z"
   },
   {
-    "id": "art-1795500172365-0q3iy",
-    "source_id": "source-firecrawl",
-    "source_name": "Firecrawl Releases / Blog",
-    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.822",
-    "published_at": "2026-11-23T20:47:43.000Z",
-    "og_image_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
-    "title_ja": "Firecrawlが最新バージョンv2.11.822をリリース：ウェブスクレイピングとLLM向けデータ変換の安定性とAPI基盤の信頼性を強化",
-    "summary_ja": "Firecrawlは最新バージョンv2.11.822をリリースし、APIイメージの更新を含めた安定性の向上を実施しました。 ウェブサイトのコンテンツをLLM学習やコンテキスト用にクリーンなMarkdownへ変換する同ツールにおいて、今回の更新はクロールの正確性とパイプライン処理の信頼性を高める重要な一歩となります。 開発者は最新イメージへ移行することで、大規模なデータ収集タスクにおけるエラー削減とレスポンスの安定化が期待できます。",
-    "translations": {
-      "ja": {
-        "title": "Firecrawlが最新バージョンv2.11.822をリリース：ウェブスクレイピングとLLM向けデータ変換の安定性とAPI基盤の信頼性を強化",
-        "summary": "Firecrawlは最新バージョンv2.11.822をリリースし、APIイメージの更新を含めた安定性の向上を実施しました。 ウェブサイトのコンテンツをLLM学習やコンテキスト用にクリーンなMarkdownへ変換する同ツールにおいて、今回の更新はクロールの正確性とパイプライン処理の信頼性を高める重要な一歩となります。 開発者は最新イメージへ移行することで、大規模なデータ収集タスクにおけるエラー削減とレスポンスの安定化が期待できます。"
-      },
-      "en": {
-        "title": "Firecrawl releases v2.11.822 with updated API image to improve web scraping reliability and LLM-ready data conversion performance",
-        "summary": "Firecrawl has pushed version v2.11.822, rolling out an updated API image that focuses on core stability and more reliable data processing pipelines. As an essential utility for turning dynamic web content into clean, LLM-ready Markdown, these refinements help ensure that crawling operations remain consistent even under complex structural changes. For engineers building data-intensive AI agents, updating to this latest image is recommended to reduce potential ingestion errors and stabilize long-running scrape jobs. This release reinforces the tool's infrastructure for high-throughput data extraction, ensuring that your context-aware LLM pipelines receive accurate and well-formatted information without the typical friction found in custom-built web scrapers."
-      }
-    },
-    "tool_tags": [
-      "Firecrawl"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-24T06:02:52.365Z"
-  },
-  {
     "id": "art-1795500148990-50y3e",
     "source_id": "source-aismiley",
     "source_name": "AISmiley（AIニュース）",
@@ -45799,33 +45829,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-11-16T16:47:01.078Z"
-  },
-  {
-    "id": "art-1794846803967-9nugy",
-    "source_id": "source-aws-ml",
-    "source_name": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/use-prompt-caching-with-open-weight-models-on-amazon-bedrock/",
-    "published_at": "2026-11-16T15:42:41.000Z",
-    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/04/ML-22160-featured-image.png",
-    "title_ja": "AWSがAmazon Bedrockでの「プロンプトキャッシュ」対応を発表、オープンウェイトモデルの入力コスト削減とレイテンシ改善を実現",
-    "summary_ja": "AWSはAmazon Bedrockにて、オープンウェイトモデルを対象とした「プロンプトキャッシュ」機能の提供を開始した。 これにより、繰り返し使用する長いコンテキストをキャッシュし、APIリクエストごとの入力処理を最適化することで、コスト削減と応答速度の向上が可能になる。 Chat Completions APIを通じた暗黙的・明示的な実装を学ぶことで、コーディングエージェントなどの文脈依存型アプリケーションにおいて、効率的な推論パイプラインを構築できる。",
-    "translations": {
-      "ja": {
-        "title": "AWSがAmazon Bedrockでの「プロンプトキャッシュ」対応を発表、オープンウェイトモデルの入力コスト削減とレイテンシ改善を実現",
-        "summary": "AWSはAmazon Bedrockにて、オープンウェイトモデルを対象とした「プロンプトキャッシュ」機能の提供を開始した。 これにより、繰り返し使用する長いコンテキストをキャッシュし、APIリクエストごとの入力処理を最適化することで、コスト削減と応答速度の向上が可能になる。 Chat Completions APIを通じた暗黙的・明示的な実装を学ぶことで、コーディングエージェントなどの文脈依存型アプリケーションにおいて、効率的な推論パイプラインを構築できる。"
-      },
-      "en": {
-        "title": "Amazon Bedrock adds prompt caching for open-weight models to cut input costs and lower request latency",
-        "summary": "AWS has launched prompt caching for open-weight models on Amazon Bedrock, allowing developers to cache frequently reused long-context inputs. This feature significantly lowers input costs and improves response latency by avoiding redundant processing for static data on every API call. The update covers both implicit and explicit caching strategies via the Chat Completions API, providing a practical blueprint for implementing these optimizations in stateful applications like coding agents. For builders managing high-volume inference, mastering these caching mechanisms is critical to maintaining performant, cost-effective AI agents. By properly leveraging cached prompts, teams can scale complex, context-heavy workflows without incurring the full input price penalty on every turn, effectively turning long-context overhead into a reusable asset."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "コスト・API料金",
-      "開発"
-    ],
-    "created_at": "2026-11-16T16:33:23.967Z"
   },
   {
     "id": "art-1794846789343-p993k",
