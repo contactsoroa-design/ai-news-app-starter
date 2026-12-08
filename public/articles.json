@@ -1,5 +1,87 @@
 [
   {
+    "id": "art-1796690869037-ie3tj",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/sigsigsigma/articles/yoshinani-introduction",
+    "published_at": "2026-12-07T23:00:06.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--mtmGqtRh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E3%2581%2593%25E3%2582%258C%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2580%2581%25E3%2582%2588%25E3%2581%2597%25E3%2581%25AA%25E3%2581%25AB%25E3%2580%258D%25E2%2594%2580%25E2%2594%2580%2520%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%258B%25E3%2582%2589%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%25BE%25E3%2581%25A7%25E8%2587%25AA%25E8%25B5%25B0%25E3%2581%2595%25E3%2581%259B%25E3%2582%258BAntigravity%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%25E3%2582%25A4%25E3%2583%25B3%2520Yoshinani%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2597%25E3%2581%2590%25E3%2581%25BE%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg4ZjhhNmRkNGMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの交通整理を自動化する「Yoshinani」プラグイン登場：計画立案から実装・検証までの全工程を自走させる新アーキテクチャ",
+    "summary_ja": "AIコーディングの普及でコード記述速度は向上したが、依然として計画立案や進捗管理など「交通整理」に人間の工数が割かれている。 この課題に対し、実装から検証までを自走させるAntigravityプラグイン「Yoshinani」が開発された。 AIに開発を任せるための複雑な分岐管理を自動化し、人間が保守作業に追われる現状からの脱却を目指す。 開発者がAIの管理者ではなく、本来の設計や創造に集中するための実用的なフレームワークと言える。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの交通整理を自動化する「Yoshinani」プラグイン登場：計画立案から実装・検証までの全工程を自走させる新アーキテクチャ",
+        "summary": "AIコーディングの普及でコード記述速度は向上したが、依然として計画立案や進捗管理など「交通整理」に人間の工数が割かれている。 この課題に対し、実装から検証までを自走させるAntigravityプラグイン「Yoshinani」が開発された。 AIに開発を任せるための複雑な分岐管理を自動化し、人間が保守作業に追われる現状からの脱却を目指す。 開発者がAIの管理者ではなく、本来の設計や創造に集中するための実用的なフレームワークと言える。"
+      },
+      "en": {
+        "title": "Yoshinani: An Antigravity plugin that automates the human ‘traffic control’ of AI agents from planning through to verification",
+        "summary": "While AI coding agents have dramatically accelerated raw output, developers often remain bogged down in the cognitive overhead of project management—assigning tasks, confirming plans, and coordinating reviews. To solve this, the Yoshinani Antigravity plugin automates the entire loop, allowing agents to self-navigate from implementation to testing and verification without human intervention. Instead of builders becoming manual maintainers of complex decision-tree logic just to manage their agents, Yoshinani streamlines the workflow, effectively reducing the need for constant human traffic control during the dev cycle. It transforms the AI agent from a code generator into a autonomous partner that handles its own orchestration, letting builders focus on high-level architecture rather than micromanaging every step of the agentic process."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-08T00:47:49.037Z"
+  },
+  {
+    "id": "art-1796690862331-7nlj6",
+    "source_id": "source-openrouter",
+    "source_name": "OpenRouter Announcements",
+    "url": "https://openrouter.ai/blog/tutorials/llm-refusal-fallback/",
+    "published_at": "2026-12-08T00:00:00.000Z",
+    "og_image_url": "https://openrouter.ai/blog/images/llm-refusal-fallback.png",
+    "title_ja": "OpenRouter解説：HTTP 200で返るLLMの「拒否応答」を検知し、自動で別モデルへフォールバックさせる実装戦略",
+    "summary_ja": "LLMが要求を拒否する際、HTTPエラーではなくステータスコード200とfinish_reason: \"stop\"が返される場合が多く、従来のフォールバック処理では検知できない。 OpenRouterは、応答テキストを解析して拒否シグナルを特定し、別のモデルへ自動的に切り替える実装を推奨している。 単なる通信成功だけでなく、モデルの回答内容を検証することが、AIアプリケーションの信頼性を維持する上で不可欠なエンジニアリングだ。",
+    "translations": {
+      "ja": {
+        "title": "OpenRouter解説：HTTP 200で返るLLMの「拒否応答」を検知し、自動で別モデルへフォールバックさせる実装戦略",
+        "summary": "LLMが要求を拒否する際、HTTPエラーではなくステータスコード200とfinish_reason: \"stop\"が返される場合が多く、従来のフォールバック処理では検知できない。 OpenRouterは、応答テキストを解析して拒否シグナルを特定し、別のモデルへ自動的に切り替える実装を推奨している。 単なる通信成功だけでなく、モデルの回答内容を検証することが、AIアプリケーションの信頼性を維持する上で不可欠なエンジニアリングだ。"
+      },
+      "en": {
+        "title": "OpenRouter explains how to detect silent LLM refusals that return HTTP 200 and trigger automatic model fallbacks",
+        "summary": "Many LLM refusals fail to trigger standard API errors, returning HTTP 200 with a \"stop\" finish reason instead of a helpful answer. This deceptive success state bypasses naive error-handling logic, allowing refusals to surface directly to end users. To solve this, developers must implement content-aware validation that parses the model’s response text for refusal indicators before deciding if a request truly succeeded. By layering this semantic check alongside traditional connectivity monitoring, you can automate transitions to fallback models when the primary choice hits a refusal barrier. Building robust AI agents today requires moving beyond simple connectivity checks and adopting deep content verification, ensuring that the system reliably recovers from non-technical, semantic failures without interrupting the user experience."
+      }
+    },
+    "tool_tags": [
+      "OpenRouter"
+    ],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-08T00:47:42.331Z"
+  },
+  {
+    "id": "art-1796690852875-2jzl6",
+    "source_id": "source-notion",
+    "source_name": "Notion API Changelog (Agent / MCP)",
+    "url": "https://developers.notion.com/page/changelog#december-4-2026",
+    "published_at": "2026-12-04T00:00:00.000Z",
+    "og_image_url": "https://notion-demo.mintlify.site/images/og-image.png",
+    "title_ja": "Notion API、MCPの「複数データソースクエリツール」を廃止し「notion-query-data-sources」へ一本化",
+    "summary_ja": "NotionはMCP（Model Context Protocol）における複数データソースクエリツールを廃止し、SQLモードを備えた「notion-query-data-sources」へ機能を統合した。 今後は同ツールにdata_source_urlsを渡すことで、従来の複数クエリ機能と同様の結合や集計処理をSQLとして実行できる。 現在は旧API名でも動作するが、将来的には停止されるため、早期の移行が推奨される。",
+    "translations": {
+      "ja": {
+        "title": "Notion API、MCPの「複数データソースクエリツール」を廃止し「notion-query-data-sources」へ一本化",
+        "summary": "NotionはMCP（Model Context Protocol）における複数データソースクエリツールを廃止し、SQLモードを備えた「notion-query-data-sources」へ機能を統合した。 今後は同ツールにdata_source_urlsを渡すことで、従来の複数クエリ機能と同様の結合や集計処理をSQLとして実行できる。 現在は旧API名でも動作するが、将来的には停止されるため、早期の移行が推奨される。"
+      },
+      "en": {
+        "title": "Notion API deprecates multiple data source query tool in MCP in favor of unified SQL mode",
+        "summary": "Notion has officially deprecated its dedicated multiple data source query tool within the Model Context Protocol (MCP), forcing a migration to the unified 'notion-query-data-sources' endpoint. To replicate the functionality of the old tool, developers must now utilize the SQL mode, passing multiple data source URLs directly to the primary query tool. This update consolidates logic, allowing complex joins, unions, and aggregations to be handled via standard SQL execution rather than separate tools. While legacy calls will temporarily continue to function by routing automatically, this is a stopgap measure. Builders should immediately update their MCP implementations to leverage the new parameter structure for SQL mode to ensure ongoing stability and compatibility with future API releases."
+      }
+    },
+    "tool_tags": [
+      "Notion"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-08T00:47:32.875Z"
+  },
+  {
     "id": "art-1796689954684-4zr5q",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -12648,33 +12730,6 @@
     "created_at": "2026-12-06T03:02:46.761Z"
   },
   {
-    "id": "art-1796525245462-qefmd",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/yoxi957/articles/7864dea4366547",
-    "published_at": "2026-12-06T02:30:18.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--aJISuWmC--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258B%259D%25E3%2581%25A1%25E3%2582%25AF%25E3%2583%25AA%25E3%2582%25A8%25E3%2582%25A4%25E3%2583%2586%25E3%2582%25A3%25E3%2583%2596%25E3%2581%25AE%25E3%2583%25A2%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%2592%25E5%259B%25BA%25E5%25AE%259A%25E3%2581%2597%25E3%2581%25A6%25E5%25BA%2583%25E5%2591%258A%25E3%2583%2590%25E3%2583%25AA%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%2592%25E9%2587%258F%25E7%2594%25A3%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A%25E5%258F%2582%25E7%2585%25A7%25E5%258B%2595%25E7%2594%25BB%25E3%2583%2599%25E3%2583%25BC%25E3%2582%25B9%25E3%2581%25AE%25E5%258B%2595%25E7%2594%25BB%25E5%25BA%2583%25E5%2591%258A%25E3%2583%25AA%25E3%2583%259F%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E5%25AE%259F%25E8%25B7%25B5%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%2520Visual%2520Notes%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUdpYlBBMkNsQnJvM3RPQnFlTUI0ZTBoSk00dWNSRzIwVzlRMzhWWkdRTmd4VVRZaz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "広告クリエイティブを量産する「参照動画ベース」の制作術：勝ちモーションを固定しABテストを効率化するリミックス手法",
-    "summary_ja": "動画広告のABテストにおいて、プロンプト生成に頼らず勝ちクリエイティブの「冒頭モーション」と「カット割り」をアンカーとして固定する制作フローが有効だ。 AdMultiplier等のツールを活用し、1本の参照動画に別キャラや画像を差し替えるリミックスを行えば、再撮影なしで高精度なバリエーションを量産できる。 テキスト指示だけの生成は毎回リズムやカメラワークが崩れやすいため、検証済みクリエイティブの骨格を再利用し、構成要素のみを差し替えるアプローチが広告運用では必須となる。",
-    "translations": {
-      "ja": {
-        "title": "広告クリエイティブを量産する「参照動画ベース」の制作術：勝ちモーションを固定しABテストを効率化するリミックス手法",
-        "summary": "動画広告のABテストにおいて、プロンプト生成に頼らず勝ちクリエイティブの「冒頭モーション」と「カット割り」をアンカーとして固定する制作フローが有効だ。 AdMultiplier等のツールを活用し、1本の参照動画に別キャラや画像を差し替えるリミックスを行えば、再撮影なしで高精度なバリエーションを量産できる。 テキスト指示だけの生成は毎回リズムやカメラワークが崩れやすいため、検証済みクリエイティブの骨格を再利用し、構成要素のみを差し替えるアプローチが広告運用では必須となる。"
-      },
-      "en": {
-        "title": "Scaling High-Performance Video Ads: Using Reference-Based Motion Anchors to Remix Winning Creatives Without Reshooting",
-        "summary": "For effective A/B testing in video advertising, relying on text-based prompts often causes inconsistent camera work and pacing, undermining valid experiments. A more robust workflow involves fixing the 'anchor' elements—specifically the initial motion and cut rhythms of proven creative assets—and then remixing those frames using tools like AdMultiplier. By swapping out characters or product imagery while preserving the verified hook and visual flow, builders can produce dozens of high-quality, resolution-consistent ad variations without needing to reshoot. The practical takeaway is that for iterative growth, reusing the structural skeleton of a successful video creative is far more efficient and reliable than generating every variation from scratch using raw text-to-video models."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "動画",
-      "マーケ・集客・ASO",
-      "開発"
-    ],
-    "created_at": "2026-12-06T02:47:25.462Z"
-  },
-  {
     "id": "art-1796522553780-pumby",
     "source_id": "source-openai-changelog",
     "source_name": "OpenAI API Changelog",
@@ -13048,32 +13103,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-05T19:17:46.745Z"
-  },
-  {
-    "id": "art-1796497364844-qwah9",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/kabu_vibe/articles/4c57f262ce4a0e",
-    "published_at": "2026-12-05T11:55:40.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--P0GZbKqf--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E6%2594%25B9%25E8%25A8%2582%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E6%2598%2594%25E3%2581%25AE%25E7%25B4%2584%25E6%259D%259F%25E3%2581%258C%25E3%2581%2593%25E3%2581%25A3%25E3%2581%259D%25E3%2582%258A%25E6%25B6%2588%25E3%2581%2588%25E3%2582%258B%25E2%2594%2580%25E2%2594%2580621%25E4%25BB%25B6%25E3%2581%25AE%25E6%25B1%25BA%25E3%2582%2581%25E4%25BA%258B%25E3%2582%25921%25E8%25A1%258CJSONL%25E3%2581%25A8%25E6%25A9%259F%25E6%25A2%25B0%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25A7%25E5%25AE%2588%25E3%2582%258B%25E9%2581%258B%25E7%2594%25A8%25E3%2583%2591%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25B3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2581%258C%25E6%259B%25B8%25E3%2581%2591%25E3%2581%25AA%25E3%2581%258452%25E6%25AD%25B3%25E3%2581%25AE%25E8%2587%25AA%25E5%258B%2595%25E5%25A3%25B2%25E8%25B2%25B7%25E6%2597%25A5%25E8%25AA%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmOWJkOTIxN2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "52歳AI開発者が直面した「AIの忘却問題」：621件のルールを1行JSONLと機械チェックで強制維持する保守運用術",
-    "summary_ja": "110万行規模の自動売買システムをAIのみで開発する中で、修正のたびに過去の仕様が上書きされる「AIの忘却問題」が深刻化。 著者はこれを解決するため、重要な制約や決め事を1行JSONLファイルに集約し、AIへのプロンプトに動的に注入する仕組みを構築した。 さらにテスト関数を活用した機械的なチェックを導入することで、AIが指示に忠実であるあまり過去の重要な約束を破壊するのを防いでいる。 コードを書かない個人開発者が、複雑なシステムを長期間保守するための強力な手法だ。",
-    "translations": {
-      "ja": {
-        "title": "52歳AI開発者が直面した「AIの忘却問題」：621件のルールを1行JSONLと機械チェックで強制維持する保守運用術",
-        "summary": "110万行規模の自動売買システムをAIのみで開発する中で、修正のたびに過去の仕様が上書きされる「AIの忘却問題」が深刻化。 著者はこれを解決するため、重要な制約や決め事を1行JSONLファイルに集約し、AIへのプロンプトに動的に注入する仕組みを構築した。 さらにテスト関数を活用した機械的なチェックを導入することで、AIが指示に忠実であるあまり過去の重要な約束を破壊するのを防いでいる。 コードを書かない個人開発者が、複雑なシステムを長期間保守するための強力な手法だ。"
-      },
-      "en": {
-        "title": "Solving AI's 'Memory Loss': How one dev enforces 621 hard rules in a 1.1M-line codebase using line-based JSONL",
-        "summary": "While building a 1.1-million-line automated trading system using only AI, the author hit a frustrating barrier: AI models frequently deleted past hard-won specifications when applying new patches. To stop this regression, they consolidated 621 critical system constraints into a single-line JSONL file that gets dynamically injected into every AI prompt. By combining this context injection with rigorous mechanical checks via thousands of automated test functions, the author prevents the AI from inadvertently breaking established rules while trying to follow new instructions. This pattern offers a robust blueprint for non-coding solo builders managing complex, evolving codebases, proving that structural constraints are more reliable than hoping an LLM remembers previous context on its own."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-05T19:02:44.844Z"
   },
   {
     "id": "art-1796495534531-2wrk0",
@@ -27870,32 +27899,6 @@
       "アップデート"
     ],
     "created_at": "2026-11-29T14:31:36.805Z"
-  },
-  {
-    "id": "art-1795961912961-hvtiu",
-    "source_id": "source-starterstory",
-    "source_name": "Starter Story (Solo Developer)",
-    "url": "https://www.starterstory.com/stories/music-for-pets-breakdown",
-    "published_at": "2026-11-28T15:41:42+00:00",
-    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/1r83ralpuu3dhworv53im0u3ubfi",
-    "title_ja": "「Music For Pets」創業物語：ペット用癒やし音楽で収益化し、7桁ドル（数億円）規模のExitを達成したコンテンツ特化型ビジネスの成長戦略",
-    "summary_ja": "ペットの不安を解消する専用音楽を制作・配信する「Music For Pets」は、創業者のアマンダ＆リカルド・シルバ夫妻により、YouTubeを中心としたニッチなコンテンツ戦略で数億円規模の7桁ドルExitを達成しました。 単なる広告収益モデルではなく、特定の課題（ペットの不安）に寄り添った専門性の高いブランドを築いたことが買収成功の要因です。",
-    "translations": {
-      "ja": {
-        "title": "「Music For Pets」創業物語：ペット用癒やし音楽で収益化し、7桁ドル（数億円）規模のExitを達成したコンテンツ特化型ビジネスの成長戦略",
-        "summary": "ペットの不安を解消する専用音楽を制作・配信する「Music For Pets」は、創業者のアマンダ＆リカルド・シルバ夫妻により、YouTubeを中心としたニッチなコンテンツ戦略で数億円規模の7桁ドルExitを達成しました。 単なる広告収益モデルではなく、特定の課題（ペットの不安）に寄り添った専門性の高いブランドを築いたことが買収成功の要因です。"
-      },
-      "en": {
-        "title": "How Music For Pets built a multi-million dollar business by creating specialized soothing audio content for anxious animals and achieved a successful exit",
-        "summary": "Founders Amanda and Ricardo Silva transformed a simple idea—calming music for anxious pets—into a lucrative multi-million dollar venture, ultimately securing a significant seven-figure acquisition. By mastering content-led growth on platforms like YouTube, they built a massive community of pet owners who valued specialized audio content over generic playlists. This case study highlights the power of hyper-niche product differentiation in a crowded media landscape. For solopreneurs, the core takeaway is that building a defendable brand asset around a specific pain point allows for higher valuation and strategic exit opportunities, rather than relying solely on ad revenue. It proves that even the most unconventional niches can scale into massive, high-value operations with the right audience-first strategy."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-29T14:18:32.961Z"
   },
   {
     "id": "art-1795961903795-0yr4o",
