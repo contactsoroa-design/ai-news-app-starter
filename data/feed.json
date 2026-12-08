@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796692729314-4z9x3",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/gospel/articles/ai-agent-eval-silence-is-not-approval",
+    "published_at": "2026-12-07T20:10:18.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0dJRKexB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E8%25A9%2595%25E4%25BE%25A1%25E3%2581%25A7%25E3%2580%258C%25E6%25B2%2588%25E9%25BB%2599%25EF%25BC%259D%25E6%2589%25BF%25E8%25AA%258D%25E3%2580%258D%25E3%2581%258C%25E7%25A0%25B4%25E7%25B6%25BB%25E3%2581%2599%25E3%2582%258B%25E7%2590%2586%25E7%2594%25B1%25EF%25BC%259AJCS%25E6%258C%2587%25E6%25A8%2599%25E3%2581%25A81%252C572%25E4%25BB%25B6%25E3%2581%25AE%25E5%25AE%259F%25E6%25B8%25AC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Gospel%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjlxdUhvWGE1dEhlNjV1WE0weHV0eWEteW1iWVVDeVRwVjk5RXJFbkVlaGx4aXJqbz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェント評価で陥る「沈黙＝承認」の罠：1,572件の実測に基づく誤読を防ぐ正しい指標設計と「iLang v5」の実装事例",
+    "summary_ja": "AIエージェントの評価において、運用者の沈黙を「承認」と見なす誤った指標設計が、稼働後のトラブルを招いている。 本記事では公開仕様「iLang v5」の11次元ベクトル判別と決定論的カスケードを例に、沈黙が承認を意味しないことを実測値1,572件で証明。 ラベルの読み方を定義し直し、評価指標から「正解」のバイアスを排除することで、本番環境でのミスマッチを防ぐための設計思想を解説する。 開発者は、単なる合格率ではなく、運用者の意図を正確に捕捉するメトリクス実装が不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェント評価で陥る「沈黙＝承認」の罠：1,572件の実測に基づく誤読を防ぐ正しい指標設計と「iLang v5」の実装事例",
+        "summary": "AIエージェントの評価において、運用者の沈黙を「承認」と見なす誤った指標設計が、稼働後のトラブルを招いている。 本記事では公開仕様「iLang v5」の11次元ベクトル判別と決定論的カスケードを例に、沈黙が承認を意味しないことを実測値1,572件で証明。 ラベルの読み方を定義し直し、評価指標から「正解」のバイアスを排除することで、本番環境でのミスマッチを防ぐための設計思想を解説する。 開発者は、単なる合格率ではなく、運用者の意図を正確に捕捉するメトリクス実装が不可欠だ。"
+      },
+      "en": {
+        "title": "The Silence Equals Approval Fallacy in AI Agent Benchmarking: Lessons from 1,572 Real-World Tests and iLang v5 Implementation",
+        "summary": "AI agent benchmarks often fail because developers treat operator silence as implicit approval, leading to critical mismatches when systems go live. This piece dissects why that assumption is flawed, using 1,572 real-world measurements and the iLang v5 specification to demonstrate how improper label interpretation skews evaluation data. By shifting from simplistic pass rates to a deterministic cascade model that distinguishes 'recorded actions' from 'validated outcomes,' the article offers a technical blueprint for robust metric design. For builders, the key takeaway is that silence is never approval; you must explicitly define intent within your evaluation framework rather than relying on false positives, or your AI agents will drift dangerously from user expectations during actual production operations."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-08T01:18:49.314Z"
+  },
+  {
+    "id": "art-1796692714295-f9i4v",
+    "source_id": "source-simonwillison",
+    "source_name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/",
+    "published_at": "2026-12-07T23:57:32.000Z",
+    "og_image_url": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
+    "title_ja": "LLM CLIツールが進化：推論トークンの表示機能とOpenAI互換エンドポイントの直接接続機能を0.32で実装",
+    "summary_ja": "Simon Willison氏のCLIツール「LLM」がバージョン0.32で大きくアップデートされた。 モデルの思考過程（推論トークン）を標準エラー出力でリアルタイムに可視化できるほか、新コマンド「llm openai」によって、OpenAI互換のあらゆるAPIエンドポイントへ即座にプロンプトを送信可能になった。 Datasetteエコシステムを活用する開発者にとって、環境構築の手間なくLLMを柔軟に操作できる強力なCLIインターフェースとなる。",
+    "translations": {
+      "ja": {
+        "title": "LLM CLIツールが進化：推論トークンの表示機能とOpenAI互換エンドポイントの直接接続機能を0.32で実装",
+        "summary": "Simon Willison氏のCLIツール「LLM」がバージョン0.32で大きくアップデートされた。 モデルの思考過程（推論トークン）を標準エラー出力でリアルタイムに可視化できるほか、新コマンド「llm openai」によって、OpenAI互換のあらゆるAPIエンドポイントへ即座にプロンプトを送信可能になった。 Datasetteエコシステムを活用する開発者にとって、環境構築の手間なくLLMを柔軟に操作できる強力なCLIインターフェースとなる。"
+      },
+      "en": {
+        "title": "Simon Willison updates LLM CLI tool with native reasoning token support and direct OpenAI-compatible API endpoint connections",
+        "summary": "Simon Willison has significantly updated his LLM command-line interface, introducing critical features in version 0.32 designed for modern model interaction. The update now natively supports reasoning tokens, displaying them as grey text on standard error during execution to provide transparency into how models think. Furthermore, the new 'llm openai' command allows developers to route prompts directly to any OpenAI-compatible API endpoint without additional configuration. With the integration of 'uvx', users can now execute these operations immediately without a full local installation. This development represents a massive quality-of-life upgrade for developers working within the Datasette ecosystem, enabling seamless switching between model providers and deeper observability into reasoning-capable LLMs directly from the terminal."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-08T01:18:34.295Z"
+  },
+  {
+    "id": "art-1796692681897-gz174",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/mikan_919/articles/oriel-durable-objects-cost",
+    "published_at": "2026-12-07T15:00:06.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--xxLGgOu9--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Cloudflare%25E3%2581%25AE%25E7%2584%25A1%25E6%2596%2599%25E6%259E%25A0%25E3%2581%25A7%25E6%25AD%25A2%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%25E8%2587%25AA%25E4%25BD%259C%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E3%2580%2581Durable%2520Objects%25E3%2581%25AE%25E8%25AA%25AD%25E3%2581%25BF%25E5%258F%2596%25E3%2582%258A%25E8%25A1%258C%25E6%2595%25B0%25E3%2582%2592%25E6%25B8%25AC%25E3%2581%25A3%25E3%2581%25A6%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E6%2591%2598%25E6%259E%259C%25E3%2581%25BF%25E3%2581%258B%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSmJtSTAwaXoydDVQd3hiUnkzNGowbl9TeUhyZEdnR1d6ZEtSY1V4d284WXZUUjkyR2s9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Cloudflare Durable Objectsの無料枠制限を突破：Oriel開発で直面した「1日500万行」読み取りエラーの最適化とアーキテクチャ刷新",
+    "summary_ja": "個人開発ツール「Oriel」で、Cloudflare Durable Objectsの無料枠（1日500万行）の上限に達し処理が停止するトラブルが発生した。 原因は状態管理の非効率な読み取り操作にあり、SQLクエリの最適化と不要なDOアクセスの削減を徹底することでエラーを回避した。 個人開発においてサーバーレスの制限は収益化前の大きな壁となるが、DOの消費量を可視化し、読み取り回数を最小限に抑える設計に転換することがコストを抑えて安定稼働させるための最重要プラクティスだ。",
+    "translations": {
+      "ja": {
+        "title": "Cloudflare Durable Objectsの無料枠制限を突破：Oriel開発で直面した「1日500万行」読み取りエラーの最適化とアーキテクチャ刷新",
+        "summary": "個人開発ツール「Oriel」で、Cloudflare Durable Objectsの無料枠（1日500万行）の上限に達し処理が停止するトラブルが発生した。 原因は状態管理の非効率な読み取り操作にあり、SQLクエリの最適化と不要なDOアクセスの削減を徹底することでエラーを回避した。 個人開発においてサーバーレスの制限は収益化前の大きな壁となるが、DOの消費量を可視化し、読み取り回数を最小限に抑える設計に転換することがコストを抑えて安定稼働させるための最重要プラクティスだ。"
+      },
+      "en": {
+        "title": "Optimizing Cloudflare Durable Objects: Scaling Oriel from 5M read limits to production stability without hitting free-tier caps",
+        "summary": "Developer tool Oriel recently hit the daily 5 million SQL read limit within Cloudflare Durable Objects, causing critical failures for users. By auditing internal data access patterns, the developer identified inefficient queries and excessive DO lookups as the root causes, subsequently restructuring the state management to drastically lower consumption. This case study underscores how serverless limits can become invisible operational traps for individual developers early in their scaling journey. The key takeaway for builders is to treat Durable Objects not just as persistent storage, but as a resource with strict, granular consumption budgets. Implementing aggressive caching and query optimization is not merely about performance; it is a necessity for keeping apps operational within free-tier constraints while avoiding unexpected service interruptions."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-08T01:18:01.897Z"
+  },
+  {
+    "id": "art-1796692672238-4xzm8",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/centerriverstud/n/nd0cc6e81c9b3",
+    "published_at": "2026-12-08T01:16:56.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/346414676/rectangle_large_type_2_f34360c3d001e38dbd38add491a40b4c.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "Flutterでメールリンクからアプリを開く「App Links」実装の落とし穴――設定ミスで黙って機能不全に陥る3つのポイントと解決策",
+    "summary_ja": "Flutterアプリにてメールリンク経由の起動を実現する「Android App Links」は、設定が一つでも誤るとエラーなしで黙って動作しなくなる厄介な仕様がある。 筆者は散歩アプリ「てくしぇあ」の開発経験を通じ、特にドメイン認証やintent-filter周りなど、嵌まりやすい3つの落とし穴を特定した。",
+    "translations": {
+      "ja": {
+        "title": "Flutterでメールリンクからアプリを開く「App Links」実装の落とし穴――設定ミスで黙って機能不全に陥る3つのポイントと解決策",
+        "summary": "Flutterアプリにてメールリンク経由の起動を実現する「Android App Links」は、設定が一つでも誤るとエラーなしで黙って動作しなくなる厄介な仕様がある。 筆者は散歩アプリ「てくしぇあ」の開発経験を通じ、特にドメイン認証やintent-filter周りなど、嵌まりやすい3つの落とし穴を特定した。"
+      },
+      "en": {
+        "title": "Common traps in Flutter Android App Links implementation: Three critical misconfigurations that cause silent failures when opening app from email links",
+        "summary": "Implementing Android App Links to handle deep linking from email verification or password reset flows in Flutter often leads to silent failures where the app fails to launch, defaulting instead to a browser dead-end. The author details three specific, error-free pitfalls encountered while building the walking app 'Tekushare,' emphasizing that minor oversights in intent-filter declarations and domain verification files effectively break deep linking without triggering standard error logs. Because App Links frequently fail over to browsers when misconfigured, developers must enforce strict validation against OS requirements and ensure precise alignment between assetlinks.json and manifest configurations. The core takeaway is that deep link reliability requires proactive OS-level testing rather than relying on standard code debugging."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-08T01:17:52.239Z"
+  },
+  {
     "id": "art-1796691852385-wvxfr",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -12759,32 +12864,6 @@
     "created_at": "2026-12-06T03:18:07.981Z"
   },
   {
-    "id": "art-1796526166761-iiinn",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/ai_shihan/articles/7c7ef5e035fe17",
-    "published_at": "2026-12-05T17:36:31.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--QkRNX0xB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%2520Stop%2520%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25A7%25E3%2580%2581%25E6%2589%25BF%25E8%25AA%258D%25E3%2581%2597%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25AB%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25AA%25E3%2581%2584%25E4%25BD%259C%25E6%25A5%25AD%25E3%2581%25AB%25E6%25B0%2597%25E3%2581%25A5%25E3%2581%2584%25E3%2581%259F%2520%25E2%2580%2594%25E2%2580%2594%2520%25E5%258F%2597%25E4%25BF%25A1%25E7%25AE%25B1%25E3%2581%25AF%25E7%25A9%25BA%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ai_shihan%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvYS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeの「Stopフック」活用で承認済みタスクの実行漏れを防止——AIエージェントの非同期運用における検知テクニック",
-    "summary_ja": "Claude Codeにおけるタスク承認フローで「承認したはずが実行されない」問題に対し、Stopフックを用いた独自検知の仕組みを構築した。 通知頼りの運用では見落としが生じるため、実行済みキューと未完了リストを別経路で照合する設計が重要となる。 エージェントに業務を委託する際、判断カードの積層と承認ステータスの自動監視を組み合わせることで、ワークフローの停滞を確実に防げる。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeの「Stopフック」活用で承認済みタスクの実行漏れを防止——AIエージェントの非同期運用における検知テクニック",
-        "summary": "Claude Codeにおけるタスク承認フローで「承認したはずが実行されない」問題に対し、Stopフックを用いた独自検知の仕組みを構築した。 通知頼りの運用では見落としが生じるため、実行済みキューと未完了リストを別経路で照合する設計が重要となる。 エージェントに業務を委託する際、判断カードの積層と承認ステータスの自動監視を組み合わせることで、ワークフローの停滞を確実に防げる。"
-      },
-      "en": {
-        "title": "Preventing stalled AI tasks with Claude Code: Using Stop hooks to audit unexecuted approvals in agent workflows",
-        "summary": "Relying solely on notifications for AI task approval creates a blind spot where stalled operations go unnoticed if a confirmation signal fails to trigger. The author solved this by implementing Claude Code's Stop hooks to cross-reference authorized tasks against execution status, decoupling task verification from the standard notification path. In a setup where agents manage social media outputs via decision cards, this secondary audit layer ensures that approved items are actually processed even if the primary feedback loop breaks. For builders scaling autonomous agent workflows, the key takeaway is to always build an independent reconciliation mechanism—like a Stop hook listener—to catch abandoned tasks that would otherwise remain stuck in the system's buffer."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-06T03:02:46.761Z"
-  },
-  {
     "id": "art-1796522553780-pumby",
     "source_id": "source-openai-changelog",
     "source_name": "OpenAI API Changelog",
@@ -13105,33 +13184,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-05T19:47:42.720Z"
-  },
-  {
-    "id": "art-1796499159084-rx3ch",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/makoshino/articles/vix-term-structure-null",
-    "published_at": "2026-12-05T11:50:13.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--1QhlPcgT--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E3%2582%2582%25E3%2581%25A3%25E3%2581%25A8%25E3%2582%2582%25E3%2582%2589%25E3%2581%2597%25E3%2581%2584%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25AB%25E3%2582%25BF%25E3%2580%258D%25E3%2582%2592%25E8%25B6%25B3%25E3%2581%2599%25E3%2581%25A8%25E7%25B2%25BE%25E5%25BA%25A6%25E3%2581%25AF%25E4%25B8%258A%25E3%2581%258C%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%25E2%2580%2594%25E2%2580%2594VIX%2520%25E6%259C%259F%25E9%2596%2593%25E6%25A7%258B%25E9%2580%25A0%25E3%2581%25A7%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%2520null%2520%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:MakoShino%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSnZHaGwzWWlFN1B1bFhEOTV5NUNGdnZTczZBTnNEOTA3ekhKSnVQRUR6RkFxRlc1TnM9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "トレード戦略に「もっともらしいフィルタ」は効くのか？VIX期間構造を用いたバックテスト検証でnull（非有意）となった教訓",
-    "summary_ja": "トレーダーが戦略改善のために「VIXの期間構造（コンタンゴ/バックワーデーション）」をフィルタとして追加する手法の有効性を、バックテストによって検証した研究記録。 直感的に「精度が上がるはず」と思えるフィルタを追加しても、実際には統計的な有意差は現れず、過剰最適化（オーバーフィッティング）に陥るリスクを示唆している。 安易な条件追加による戦略強化の罠を避けるため、ウォークフォワード分析を通じて堅牢性を確認することの重要性を説く開発者・クオンツ向けの実践的知見。",
-    "translations": {
-      "ja": {
-        "title": "トレード戦略に「もっともらしいフィルタ」は効くのか？VIX期間構造を用いたバックテスト検証でnull（非有意）となった教訓",
-        "summary": "トレーダーが戦略改善のために「VIXの期間構造（コンタンゴ/バックワーデーション）」をフィルタとして追加する手法の有効性を、バックテストによって検証した研究記録。 直感的に「精度が上がるはず」と思えるフィルタを追加しても、実際には統計的な有意差は現れず、過剰最適化（オーバーフィッティング）に陥るリスクを示唆している。 安易な条件追加による戦略強化の罠を避けるため、ウォークフォワード分析を通じて堅牢性を確認することの重要性を説く開発者・クオンツ向けの実践的知見。"
-      },
-      "en": {
-        "title": "Do plausible trading filters actually improve accuracy? Lessons from a null hypothesis test using VIX term structures",
-        "summary": "This research analyzes whether adding 'plausible' filters—specifically VIX term structures like contango or backwardation—to a trading strategy actually boosts performance or simply overfits data. Through systematic backtesting and walk-forward validation, the study reveals that these intuitive conditions failed to generate statistically significant improvements, essentially returning a null result. The analysis serves as a cautionary tale for algorithmic traders who habitually layer extra conditions onto strategies in hopes of higher precision. Instead of relying on heuristic-based filtering, builders should prioritize robust validation methods to distinguish between true market alpha and the mirage of overfitting. It is a critical reminder that complexity often masks fragility in automated trading systems, necessitating rigorous statistical verification before assuming a filter adds any genuine value."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-05T19:32:39.084Z"
   },
   {
     "id": "art-1796495534531-2wrk0",
@@ -49657,59 +49709,6 @@
       "ビジネス"
     ],
     "created_at": "2026-11-11T21:31:39.572Z"
-  },
-  {
-    "id": "art-1794432346927-xbv9z",
-    "source_id": "source-simonwillison",
-    "source_name": "Simon Willison's Weblog",
-    "url": "https://simonwillison.net/2026/Nov/11/aws-emulator/",
-    "published_at": "2026-11-11T21:18:30.000Z",
-    "og_image_url": null,
-    "title_ja": "AWS、AIエージェントが3週間で2.9万コミットしたRust製ローカルエミュレータ「aws-emulator」を公開",
-    "summary_ja": "AWSは、有料APIキーなしでAWSサービスをローカル環境で検証できる公式エミュレータ「aws-emulator」をリリースした。 本作は驚異的な開発スピードを誇り、AIエージェントによる自動生成によって最初の3週間で2万9684コミットを記録し、Rustで実装されている。 現状ではmacOSやWindows上のDocker環境が必須だが、将来的には単一バイナリでの動作が期待される。",
-    "translations": {
-      "ja": {
-        "title": "AWS、AIエージェントが3週間で2.9万コミットしたRust製ローカルエミュレータ「aws-emulator」を公開",
-        "summary": "AWSは、有料APIキーなしでAWSサービスをローカル環境で検証できる公式エミュレータ「aws-emulator」をリリースした。 本作は驚異的な開発スピードを誇り、AIエージェントによる自動生成によって最初の3週間で2万9684コミットを記録し、Rustで実装されている。 現状ではmacOSやWindows上のDocker環境が必須だが、将来的には単一バイナリでの動作が期待される。"
-      },
-      "en": {
-        "title": "AWS releases local 'aws-emulator' written by AI agents, hitting 29,684 commits in just three weeks",
-        "summary": "AWS has launched an official local emulator designed to let developers run tests against AWS services without provisioning paid API keys. Built in Rust, the project boasts an extraordinary origin story: it was developed by a swarm of AI agents, resulting in 29,684 commits within its first three weeks. While currently requiring Docker on macOS or Windows, the tool aims to streamline local development workflows significantly. If future updates enable single-binary execution, this emulator will likely become a standard component for cross-platform test suites. For builders, this represents a major shift in how testing infrastructure is generated and managed, offering a viable alternative to remote service mocking while drastically reducing development friction and cloud testing costs."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-11-11T21:25:46.927Z"
-  },
-  {
-    "id": "art-1794424627039-vhsuw",
-    "source_id": "source-simonwillison",
-    "source_name": "Simon Willison's Weblog",
-    "url": "https://simonwillison.net/2026/Nov/11/llm/",
-    "published_at": "2026-11-11T17:19:52.000Z",
-    "og_image_url": null,
-    "title_ja": "CLIツール「llm」がv0.37.2へアップデート、OpenAI APIキー漏洩リスクを修正するセキュリティパッチを適用",
-    "summary_ja": "CLIツール「llm」がv0.37.2をリリースし、OpenAI互換API利用時の深刻なセキュリティ脆弱性を修正した。 設定値や特定の実行コマンドにより、本来のOpenAI APIキーがサードパーティのプロバイダーへ誤送信される恐れがあったが、今回の修正でキー管理メカニズムが安全に改善された。 個人開発でCLI経由のLLM環境を構築する際は、APIキーの誤送信防止が必須であり、脆弱性情報が公開されたら即座にパッチを適用すべきだ。",
-    "translations": {
-      "ja": {
-        "title": "CLIツール「llm」がv0.37.2へアップデート、OpenAI APIキー漏洩リスクを修正するセキュリティパッチを適用",
-        "summary": "CLIツール「llm」がv0.37.2をリリースし、OpenAI互換API利用時の深刻なセキュリティ脆弱性を修正した。 設定値や特定の実行コマンドにより、本来のOpenAI APIキーがサードパーティのプロバイダーへ誤送信される恐れがあったが、今回の修正でキー管理メカニズムが安全に改善された。 個人開発でCLI経由のLLM環境を構築する際は、APIキーの誤送信防止が必須であり、脆弱性情報が公開されたら即座にパッチを適用すべきだ。"
-      },
-      "en": {
-        "title": "CLI tool LLM releases v0.37.2 with critical patches to prevent accidental OpenAI API key exposure",
-        "summary": "The CLI utility LLM has released version 0.37.2 to address critical security vulnerabilities involving potential OpenAI API key leakage. The flaw allowed a user's API key to be inadvertently sent to third-party providers when interacting with OpenAI-compatible endpoints, specifically triggering when certain model configurations were executed without a stored key or using specific command-line flags. For developers building on CLI-based AI workflows, this incident highlights the significant risks involved in dynamically configuring API endpoints across multiple providers. Updating to this version is essential for anyone using custom providers within the LLM ecosystem to prevent credential exposure. This release underscores the necessity of strict validation logic when handling sensitive environment variables in open-source developer tools."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "セキュリティ",
-      "開発"
-    ],
-    "created_at": "2026-11-11T19:17:07.039Z"
   },
   {
     "id": "art-1794422815431-vfu0n",
