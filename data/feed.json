@@ -1,5 +1,115 @@
 [
   {
+    "id": "art-1796757502648-1lvhk",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/kikuvi/articles/d513835daa9849",
+    "published_at": "2026-12-08T09:31:52.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--YOSnAZZ4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Subako%2520Functions%2520%25E3%2581%25A7%25E3%2583%2589%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E5%258A%25B9%25E7%258E%2587%25E7%259A%2584%25E3%2581%25AB%25E8%25AA%25AD%25E3%2582%2580%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:takuoko%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgyMzgzM2UyOTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Kikuvi%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTEZQeU1ybVJvbjdBREU2bmt5Nmc3X21ZNW9TVzM0cC14bG9URmxJSml6WjNQTHpRPXMyNTAtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Subako Functions活用でドキュメント読み取りを効率化—エージェントのコンテキスト消費を抑える最適化アプローチ",
+    "summary_ja": "SubakoのFunctionsを活用し、巨大なドキュメントを直接プロンプトに全投入するのではなく、必要な箇所のみを適宜参照させる効率的な読み取り手法を解説する。 長大なコンテキスト窓を持つLLMであっても、全内容の読み込みはコストと推論精度の観点で無駄が生じやすい。 ファイル単位でドキュメントを配置し、エージェントが自律的に必要なセグメントを抽出するFunctionを構築することで、トークン消費を抑制しつつ回答精度を維持する実践的な最適化手法を提案する。",
+    "translations": {
+      "ja": {
+        "title": "Subako Functions活用でドキュメント読み取りを効率化—エージェントのコンテキスト消費を抑える最適化アプローチ",
+        "summary": "SubakoのFunctionsを活用し、巨大なドキュメントを直接プロンプトに全投入するのではなく、必要な箇所のみを適宜参照させる効率的な読み取り手法を解説する。 長大なコンテキスト窓を持つLLMであっても、全内容の読み込みはコストと推論精度の観点で無駄が生じやすい。 ファイル単位でドキュメントを配置し、エージェントが自律的に必要なセグメントを抽出するFunctionを構築することで、トークン消費を抑制しつつ回答精度を維持する実践的な最適化手法を提案する。"
+      },
+      "en": {
+        "title": "Optimizing Agent Document Processing with Subako Functions: Moving Beyond Naive Full-Context Injection",
+        "summary": "This piece outlines an architectural approach using Subako Functions to solve the inefficiency of stuffing entire lengthy documents into an agent's prompt context. While modern LLMs offer massive context windows, indiscriminately injecting hundreds of pages remains suboptimal for cost and inference precision. By storing documents as discrete file objects and implementing Functions that allow agents to autonomously query and extract only the relevant segments, developers can significantly reduce token consumption while maintaining high response quality. The experiment demonstrates that strategic document retrieval beats brute-force context stuffing. For builders managing complex agentic workflows, this pattern provides a scalable way to handle large knowledge bases without hitting token limits or diluting the model’s attention with irrelevant text during the reasoning process."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-08T19:18:22.648Z"
+  },
+  {
+    "id": "art-1796757496102-bv9rp",
+    "source_id": "source-vercel",
+    "source_name": "Vercel / v0 Blog",
+    "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+    "published_at": "2026-12-08T00:00:00.000Z",
+    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7A6sXjeRC0lrfnxInP7996/e908500d803496bcb3b0dc8e37de3259/image__65_.png",
+    "title_ja": "Metaの新モデル「Muse Ember 1.1」がVercel AI Gatewayで無料公開、AIエージェントのコード反復タスクやマルチモーダル処理を高速化",
+    "summary_ja": "Metaが開発した小型モデル「Muse Ember 1.1」がVercel AI Gatewayに登場し、12月15日まで無料で利用可能になった。 本モデルはAIエージェントによるCIトリアージやファイル編集、テスト実行といった繰り返し発生するコード関連のサブタスクに特化しており、テキスト・画像・音声・動画を入力として扱えるのが強みだ。",
+    "translations": {
+      "ja": {
+        "title": "Metaの新モデル「Muse Ember 1.1」がVercel AI Gatewayで無料公開、AIエージェントのコード反復タスクやマルチモーダル処理を高速化",
+        "summary": "Metaが開発した小型モデル「Muse Ember 1.1」がVercel AI Gatewayに登場し、12月15日まで無料で利用可能になった。 本モデルはAIエージェントによるCIトリアージやファイル編集、テスト実行といった繰り返し発生するコード関連のサブタスクに特化しており、テキスト・画像・音声・動画を入力として扱えるのが強みだ。"
+      },
+      "en": {
+        "title": "Meta releases Muse Ember 1.1 on Vercel AI Gateway, optimized for repetitive coding subtasks and multimodal agent workflows",
+        "summary": "Meta has launched Muse Ember 1.1 on the Vercel AI Gateway, making this specialized execution model free to use until December 15. Designed specifically for high-volume coding agents, the model excels at automating repetitive subtasks like CI triage, file editing, test execution, and complex sequential tool calling. Unlike general-purpose models, Muse Ember 1.1 handles mixed-media inputs including text, images, audio, and video, allowing agents to process diverse data streams within single workflows. For builders constructing agentic systems, this release offers a high-performance alternative for the granular, multi-step operations that often bottleneck typical LLMs. It is a critical addition for developers needing reliable, low-latency execution for persistent, tool-heavy automation environments that require consistent information extraction across long sessions."
+      }
+    },
+    "tool_tags": [
+      "Vercel"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-08T19:18:16.102Z"
+  },
+  {
+    "id": "art-1796757480296-q2vs5",
+    "source_id": "source-producthunt-ai",
+    "source_name": "Product Hunt (AI Category)",
+    "url": "https://www.producthunt.com/products/happywan-4",
+    "published_at": "2026-12-07T18:36:03.000Z",
+    "og_image_url": null,
+    "title_ja": "アリババが次世代動画生成モデル「HappyWan」を発表、動画生成AIの競争をさらに加速させる新アーキテクチャの全容を解説",
+    "summary_ja": "アリババは、動画生成AI市場における競争力を高める次世代モデル「HappyWan」を新たに公開した。 このモデルは従来の生成手法を改良し、より長時間の動画において整合性を保つアーキテクチャを採用している点が特徴である。 開発者は、動画生成の精度とリアルタイム性が飛躍的に向上する背景にある技術基盤を理解し、今後の動画制作フローへの組み込みを検討すべき段階にある。",
+    "translations": {
+      "ja": {
+        "title": "アリババが次世代動画生成モデル「HappyWan」を発表、動画生成AIの競争をさらに加速させる新アーキテクチャの全容を解説",
+        "summary": "アリババは、動画生成AI市場における競争力を高める次世代モデル「HappyWan」を新たに公開した。 このモデルは従来の生成手法を改良し、より長時間の動画において整合性を保つアーキテクチャを採用している点が特徴である。 開発者は、動画生成の精度とリアルタイム性が飛躍的に向上する背景にある技術基盤を理解し、今後の動画制作フローへの組み込みを検討すべき段階にある。"
+      },
+      "en": {
+        "title": "Alibaba Unveils HappyWan: A Next-Generation Video Generation Model Designed to Push the Boundaries of Consistency and Realism",
+        "summary": "Alibaba has officially introduced HappyWan, a next-generation video generation model that aims to aggressively compete in the rapidly evolving generative video space. The core innovation lies in a refined architectural approach that maintains superior temporal consistency and semantic fidelity, even in longer and more complex video sequences. For builders and creative engineers, this release signals a critical shift in how video-generation pipelines can be optimized for both length and coherence. Understanding the underlying mechanisms of this new model is essential for anyone looking to integrate state-of-the-art video synthesis into their production workflows, as it suggests new capabilities for automating high-quality visual content creation at scale."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "動画",
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-08T19:18:00.296Z"
+  },
+  {
+    "id": "art-1796757460575-cmm4t",
+    "source_id": "source-cloudflare-ai",
+    "source_name": "Cloudflare Workers AI / Blog",
+    "url": "https://blog.cloudflare.com/ai-discovery/",
+    "published_at": "2026-12-08T19:06:08.000Z",
+    "og_image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BARXT24AZGVZW6VESJR629.png",
+    "title_ja": "Cloudflare、全利用サイト向けのインデックス機能を提供開始。パイロット版ではネットワークの1%で数億ページの発見に成功",
+    "summary_ja": "Cloudflareは、ネットワークを利用するすべてのサイトを検索エンジンがより容易に発見できるよう、クロール効率を最適化した新たなインデックス基盤を全ユーザーへ提供する。 先行実施されたパイロットプログラムでは、ネットワークのわずか1%のリソースを使用するだけで数億件もの新規ページを特定し、検索エンジンへのインデックスを加速させた。 今後、SEOの専門知識や複雑な設定なしに、サイトの可視性と検索パフォーマンスをグローバル規模で向上させることが可能となる。",
+    "translations": {
+      "ja": {
+        "title": "Cloudflare、全利用サイト向けのインデックス機能を提供開始。パイロット版ではネットワークの1%で数億ページの発見に成功",
+        "summary": "Cloudflareは、ネットワークを利用するすべてのサイトを検索エンジンがより容易に発見できるよう、クロール効率を最適化した新たなインデックス基盤を全ユーザーへ提供する。 先行実施されたパイロットプログラムでは、ネットワークのわずか1%のリソースを使用するだけで数億件もの新規ページを特定し、検索エンジンへのインデックスを加速させた。 今後、SEOの専門知識や複雑な設定なしに、サイトの可視性と検索パフォーマンスをグローバル規模で向上させることが可能となる。"
+      },
+      "en": {
+        "title": "Cloudflare launches automatic site indexing for all users after pilot discovers hundreds of millions of new pages",
+        "summary": "Cloudflare has officially rolled out its site indexing infrastructure to every domain on its network, aiming to make web content significantly easier for search engines to discover. During an initial pilot phase, the company successfully indexed hundreds of millions of new pages by utilizing just 1% of its total network bandwidth, demonstrating high efficiency. By automatically optimizing how search crawlers interact with content, Cloudflare removes the need for site owners to manually manage complex sitemaps or technical SEO configurations to ensure visibility. For builders and site owners, this shift means that improved search engine presence is now a native feature of the platform rather than an add-on, allowing for better discoverability without additional engineering overhead."
+      }
+    },
+    "tool_tags": [
+      "Cloudflare"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "マーケ・集客・ASO",
+      "開発"
+    ],
+    "created_at": "2026-12-08T19:17:40.575Z"
+  },
+  {
     "id": "art-1796756870026-8zk2e",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -14631,33 +14741,6 @@
     "created_at": "2026-12-06T10:02:27.628Z"
   },
   {
-    "id": "art-1796550474561-z90lm",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/ainellc/articles/8403a4d74cdc65",
-    "published_at": "2026-12-06T07:41:54.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--7M0lrIxy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Python%2520%25E3%2582%2582%2520ComfyUI%2520%25E3%2582%2582%25E4%25B8%258D%25E8%25A6%2581%25E3%2580%2582C%252B%252B20%2520%252B%2520CUDA%2520%25E5%258D%2598%25E4%25B8%2580%25E3%2583%2590%25E3%2582%25A4%25E3%2583%258A%25E3%2583%25AA%25E3%2580%258Ctela%25E3%2580%258D%25E3%2581%25A7%2520MiniMax-H...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Aine%2520LLC.%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2JkOTJiOWM2MzIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Python・ComfyUI不要。C++20とCUDAでMiniMax-H3動画生成を高速化する単一バイナリ実行エンジン「tela」が公開",
-    "summary_ja": "オープンソースの動画生成モデルMiniMax-H3専用のネイティブ推論エンジン「tela」が登場した。 C++20とCUDAで構築されており、Python環境やPyTorch、ComfyUIの複雑な依存関係なしに単一バイナリで高速な推論が可能になる。 開発者が大規模モデルを動かす際、環境構築のオーバーヘッドを排除しCLIコマンド一つで推論を完結させる手法は、本番環境への導入やローカル推論の軽量化において強力な選択肢となる。",
-    "translations": {
-      "ja": {
-        "title": "Python・ComfyUI不要。C++20とCUDAでMiniMax-H3動画生成を高速化する単一バイナリ実行エンジン「tela」が公開",
-        "summary": "オープンソースの動画生成モデルMiniMax-H3専用のネイティブ推論エンジン「tela」が登場した。 C++20とCUDAで構築されており、Python環境やPyTorch、ComfyUIの複雑な依存関係なしに単一バイナリで高速な推論が可能になる。 開発者が大規模モデルを動かす際、環境構築のオーバーヘッドを排除しCLIコマンド一つで推論を完結させる手法は、本番環境への導入やローカル推論の軽量化において強力な選択肢となる。"
-      },
-      "en": {
-        "title": "Native C++20 and CUDA engine 'tela' bypasses Python and ComfyUI for MiniMax-H3 video inference via single binary",
-        "summary": "The newly released 'tela' inference engine offers a specialized, high-performance runtime for the MiniMax-H3 video generation model, written entirely in C++20 and CUDA. By eliminating the typical dependency hell associated with Python environments, PyTorch versioning, and ComfyUI workflow management, this tool enables rapid video generation through a single executable binary. For engineers looking to ship AI video features or optimize local inference workflows, tela demonstrates how native compilation significantly reduces the overhead required to deploy massive generative models. Moving away from standard Python interpreters to hardened C++ binaries is an increasingly vital strategy for developers aiming to streamline GPU resource allocation and simplify the delivery pipeline for production-grade AI video applications."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "動画",
-      "アップデート"
-    ],
-    "created_at": "2026-12-06T09:47:54.561Z"
-  },
-  {
     "id": "art-1796549581808-eo6w8",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -23877,33 +23960,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-02T09:02:05.722Z"
-  },
-  {
-    "id": "art-1796201240864-07we8",
-    "source_id": "source-producthunt-ai",
-    "source_name": "Product Hunt (AI Category)",
-    "url": "https://www.producthunt.com/products/rea-cloud",
-    "published_at": "2026-12-01T22:32:14.000Z",
-    "og_image_url": null,
-    "title_ja": "ブラウザベースのリバースエンジニアリングツール「REA Cloud」が登場、解析プロセスを自動化しコード構造の理解を加速",
-    "summary_ja": "REA Cloudは、ブラウザ上で動作するリバースエンジニアリングプラットフォームであり、実行ファイルや難読化されたコードの解析プロセスを自動化する。 AIを活用した強力な静的・動的解析エンジンにより、複雑なソフトウェアの内部構造を可視化し、リバースエンジニアリングの所要時間を劇的に短縮する。 セキュリティ研究者や開発者が、レガシーコードの解析や競合調査をブラウザから直接シームレスに行うための強力なソリューションとなる。",
-    "translations": {
-      "ja": {
-        "title": "ブラウザベースのリバースエンジニアリングツール「REA Cloud」が登場、解析プロセスを自動化しコード構造の理解を加速",
-        "summary": "REA Cloudは、ブラウザ上で動作するリバースエンジニアリングプラットフォームであり、実行ファイルや難読化されたコードの解析プロセスを自動化する。 AIを活用した強力な静的・動的解析エンジンにより、複雑なソフトウェアの内部構造を可視化し、リバースエンジニアリングの所要時間を劇的に短縮する。 セキュリティ研究者や開発者が、レガシーコードの解析や競合調査をブラウザから直接シームレスに行うための強力なソリューションとなる。"
-      },
-      "en": {
-        "title": "REA Cloud Launches Browser-Based Reverse Engineering Platform to Automate Code Decompilation and Structural Analysis for Developers",
-        "summary": "REA Cloud has launched a browser-based reverse engineering platform designed to automate the heavy lifting of decompiling executables and analyzing obfuscated codebases. By leveraging an AI-powered static and dynamic analysis engine, the tool visualizes complex software architectures, significantly slashing the time required to manually trace binary logic. It provides security researchers and developers with a seamless way to conduct deep code audits and legacy system exploration directly within their browser environment without needing local infrastructure. For builders needing to understand proprietary logic or third-party dependencies, this platform turns a historically slow, specialized task into a modern, web-accessible workflow that prioritizes speed and structural clarity for modern security engineering teams."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ",
-      "アップデート"
-    ],
-    "created_at": "2026-12-02T08:47:20.864Z"
   },
   {
     "id": "art-1796201225743-vy8u1",
@@ -41253,34 +41309,6 @@
     "created_at": "2026-11-18T18:17:16.606Z"
   },
   {
-    "id": "art-1795024932225-njuva",
-    "source_id": "source-vercel",
-    "source_name": "Vercel / v0 Blog",
-    "url": "https://vercel.com/blog/vercel-x",
-    "published_at": "2026-11-18T00:00:00.000Z",
-    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/UKaWSgRwxuJuSGNcvuROv/9b9296898f98cefae12d2db2b69e2e91/OG_-_blog.png",
-    "title_ja": "VercelがAIスタートアップ向け加速プログラム「Vercel X」を開始—シード前40社対象、総額900万ドルのクレジット提供で11月29日まで募集",
-    "summary_ja": "Vercelは、AIスタートアップを支援する6週間のアクセラレータープログラム「Vercel X」の募集を開始した。 サンフランシスコ本社で実施される本プログラムでは、選出された40チームに対し、VercelやAWS、OpenAIなど主要パートナーから総額900万ドル相当のクレジットが無償提供される。 株式の希薄化なしでプロダクト開発に専念できる環境は、シード期前の創業チームにとって極めて強力な成長のブーストとなるはずだ。",
-    "translations": {
-      "ja": {
-        "title": "VercelがAIスタートアップ向け加速プログラム「Vercel X」を開始—シード前40社対象、総額900万ドルのクレジット提供で11月29日まで募集",
-        "summary": "Vercelは、AIスタートアップを支援する6週間のアクセラレータープログラム「Vercel X」の募集を開始した。 サンフランシスコ本社で実施される本プログラムでは、選出された40チームに対し、VercelやAWS、OpenAIなど主要パートナーから総額900万ドル相当のクレジットが無償提供される。 株式の希薄化なしでプロダクト開発に専念できる環境は、シード期前の創業チームにとって極めて強力な成長のブーストとなるはずだ。"
-      },
-      "en": {
-        "title": "Vercel Launches Vercel X Accelerator for AI Founders, Offering $9M in Partner Credits and No Equity Stakes for 40 Selected Teams",
-        "summary": "Vercel has officially launched Vercel X, a dedicated six-week accelerator program designed for AI founders at the idea and pre-seed stages. The cohort will host 40 teams at Vercel’s San Francisco headquarters, providing direct access to product leaders and engineers alongside a massive pool of over $9 million in cloud and AI credits from partners like AWS, Anthropic, and OpenAI. Crucially, the program takes no equity, offering early-stage builders a zero-dilution opportunity to rapidly scale their infrastructure and model integrations. For founders navigating the initial prototype phase, securing this kind of operational support and capital runway without sacrificing ownership is an exceptional strategic advantage that can significantly accelerate the path to a viable product-market fit."
-      }
-    },
-    "tool_tags": [
-      "Vercel"
-    ],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-18T18:02:12.225Z"
-  },
-  {
     "id": "art-1795024913091-ij5ea",
     "source_id": "source-meta-ai",
     "source_name": "Meta Engineering",
@@ -42187,34 +42215,6 @@
       "アップデート"
     ],
     "created_at": "2026-11-18T08:47:02.440Z"
-  },
-  {
-    "id": "art-1794987138961-dtgx9",
-    "source_id": "source-vercel",
-    "source_name": "Vercel / v0 Blog",
-    "url": "https://vercel.com/changelog/speed-insights-now-measures-soft-navigations",
-    "published_at": "2026-11-17T12:40:00.000Z",
-    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4ANwF2XpvZUfpeQ2FEcXZf/4c334e0db84abfbf4363b33e592ab9f5/speed_insights_soft_nav.png",
-    "title_ja": "Vercel「Speed Insights」がソフトナビゲーション計測に対応、SPAの画面遷移ごとのLCPやINP性能を自動トラッキング可能に",
-    "summary_ja": "Vercelのパフォーマンス監視ツール「Speed Insights」が、ページ全体をリロードしないSPAのソフトナビゲーション計測に対応した。 これにより、ユーザーがアプリ内を遷移する際のLCP、FCP、INP、CLSなどの主要指標が自動で捕捉され、Real Experience Scoreに反映される。 Next.jsやSvelteKit、Nuxtなどのモダンフレームワークを利用するプロジェクトであれば、設定不要で即座に各ナビゲーションタイプの性能分析が可能だ。",
-    "translations": {
-      "ja": {
-        "title": "Vercel「Speed Insights」がソフトナビゲーション計測に対応、SPAの画面遷移ごとのLCPやINP性能を自動トラッキング可能に",
-        "summary": "Vercelのパフォーマンス監視ツール「Speed Insights」が、ページ全体をリロードしないSPAのソフトナビゲーション計測に対応した。 これにより、ユーザーがアプリ内を遷移する際のLCP、FCP、INP、CLSなどの主要指標が自動で捕捉され、Real Experience Scoreに反映される。 Next.jsやSvelteKit、Nuxtなどのモダンフレームワークを利用するプロジェクトであれば、設定不要で即座に各ナビゲーションタイプの性能分析が可能だ。"
-      },
-      "en": {
-        "title": "Vercel Speed Insights now automatically tracks soft navigation performance metrics including LCP and INP for SPA routes",
-        "summary": "Vercel’s Speed Insights now provides native support for tracking soft navigations, capturing performance metrics during client-side route changes that don't trigger full page reloads. The service automatically measures core vitals like LCP, FCP, INP, and CLS for these transitions, integrating them directly into your project's Real Experience Score. Compatible with modern frameworks including Next.js, SvelteKit, and Nuxt, this update requires zero configuration and works seamlessly in Chromium-based browsers. By using the new Navigation Type filter in the dashboard, developers can finally isolate performance bottlenecks occurring during SPA transitions rather than just initial loads. It provides critical visibility into how fluidly users experience modern web applications, making it essential for optimizing reactive frontend architectures."
-      }
-    },
-    "tool_tags": [
-      "Vercel"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-18T07:32:18.961Z"
   },
   {
     "id": "art-1794986213329-dryl1",
