@@ -1,5 +1,112 @@
 [
   {
+    "id": "art-1796731390722-l5odk",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/maliangwriter/articles/28d5efa6920a19",
+    "published_at": "2026-12-08T10:14:04.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Rv1CBMP2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:100%25E7%25AB%25A0%25E8%25B6%2585%25E3%2581%25AE%25E9%2595%25B7%25E7%25B7%25A8%25E5%25B0%258F%25E8%25AA%25AC%25E3%2581%25A7LLM%25E3%2581%25AE%25E6%2596%2587%25E8%2584%2588%25E5%25B4%25A9%25E5%25A3%258A%25E3%2582%2592%25E9%2598%25B2%25E3%2581%2590%25E8%25A8%25AD%25E8%25A8%2588%25EF%25BC%259A%25E7%258A%25B6%25E6%2585%258B%25E5%258F%25B0%25E5%25B8%25B3%25E3%2583%25BB%25E3%2583%259E%25E3%2583%25AB%25E3%2583%2581%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2583%25BB%25E6%25AE%25B5%25E8%2590%25BDDiff%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Maliang%2520Writer%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1NLakR1SDJTcWxFWG5FbUJDZzdaSHZWTDFzMVF2aTF3Tk5iaVdzdXdEanlSXzV3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "100章超の長編小説執筆でLLMの文脈崩壊を防ぐ技術：状態台帳・マルチエージェント・段落Diffを活用した長期的状態管理の実装",
+    "summary_ja": "LLMのコンテキストウィンドウが拡大しても、100章規模の長編執筆では中盤以降に設定破綻が起きる。 AI執筆ツール「Maliang Writer」の開発経験から、解決策は文章生成ではなく、ソフトウェア工学的な「ロングホライズンな状態管理」にあることが判明した。 単一スレッドに頼らず、状態台帳の保持・マルチエージェント連携・段落単位の差分管理を組み合わせることで、長期的な一貫性を担保するアーキテクチャが構築できる。",
+    "translations": {
+      "ja": {
+        "title": "100章超の長編小説執筆でLLMの文脈崩壊を防ぐ技術：状態台帳・マルチエージェント・段落Diffを活用した長期的状態管理の実装",
+        "summary": "LLMのコンテキストウィンドウが拡大しても、100章規模の長編執筆では中盤以降に設定破綻が起きる。 AI執筆ツール「Maliang Writer」の開発経験から、解決策は文章生成ではなく、ソフトウェア工学的な「ロングホライズンな状態管理」にあることが判明した。 単一スレッドに頼らず、状態台帳の保持・マルチエージェント連携・段落単位の差分管理を組み合わせることで、長期的な一貫性を担保するアーキテクチャが構築できる。"
+      },
+      "en": {
+        "title": "Preventing LLM Context Decay in 100-Chapter Novels: Implementing Long-Horizon State Management with Ledgers, Multi-Agent Coordination, and Paragraph-Level Diff Tracking",
+        "summary": "Despite massive context windows, LLM-based creative writing often suffers from narrative drift or consistency collapse within 30 chapters. In developing Maliang Writer, the team discovered that the solution isn't better prompt engineering, but robust software architecture focused on long-horizon state management. Instead of relying on a single, linear conversation thread, they implemented a system featuring a persistent state ledger, multi-agent coordination for sub-tasks, and granular paragraph-level diff tracking. By decoupling state management from the LLM’s active context, they maintain structural integrity across hundreds of thousands of tokens. For builders creating complex agentic workflows, this highlights the necessity of treating context as a managed database rather than just a growing buffer of chat history to ensure reliability."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-08T12:03:10.722Z"
+  },
+  {
+    "id": "art-1796731381142-0bn5u",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.rand.org/pubs/commentary/2026/12/when-ai-does-the-homework-students-lose-the-skills.html",
+    "published_at": "2026-12-08T11:38:39.000Z",
+    "og_image_url": null,
+    "title_ja": "生成AIが宿題を代行することで生徒の学習能力が低下—RAND研究所がAI利用の年齢制限導入とカリキュラム再設計の必要性を提言",
+    "summary_ja": "RAND研究所の報告書によると、学生が生成AIに宿題を任せきりにすることで、批判的思考や基礎スキルの習得が阻害されているという。 AIの利便性を享受しつつも、生徒が知識を内面化するための年齢制限導入や、AIを前提とした新しい評価手法への転換が急務である。 開発者は、教育現場でのAI活用において、単なる答えの提示ではなく「学習プロセス」を補佐するUX設計が求められる。",
+    "translations": {
+      "ja": {
+        "title": "生成AIが宿題を代行することで生徒の学習能力が低下—RAND研究所がAI利用の年齢制限導入とカリキュラム再設計の必要性を提言",
+        "summary": "RAND研究所の報告書によると、学生が生成AIに宿題を任せきりにすることで、批判的思考や基礎スキルの習得が阻害されているという。 AIの利便性を享受しつつも、生徒が知識を内面化するための年齢制限導入や、AIを前提とした新しい評価手法への転換が急務である。 開発者は、教育現場でのAI活用において、単なる答えの提示ではなく「学習プロセス」を補佐するUX設計が求められる。"
+      },
+      "en": {
+        "title": "RAND researchers warn AI homework reliance stifles student skill growth and argue for age restrictions and curriculum overhaul",
+        "summary": "A new commentary from the RAND Corporation highlights the growing risk that widespread student reliance on generative AI for homework actively undermines the development of critical thinking and foundational cognitive skills. The authors argue that merely banning tools is ineffective, suggesting instead that we implement age restrictions and fundamentally redesign curricula to prioritize active mental effort over output generation. For developers building ed-tech tools, the challenge is clear: prioritize features that support the learning process rather than those that simply act as shortcuts for answers. Builders must shift their focus toward designing UX that fosters student engagement and deepens comprehension, effectively serving as an academic coach rather than a substitute for the student's own intellectual labor."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-08T12:03:01.142Z"
+  },
+  {
+    "id": "art-1796731375248-m6m74",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/followcloud/items/c5cea17d4a432220a9b0",
+    "published_at": "2026-12-08T12:01:21.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS3RIR0Nvdl91SlhadkRqOWFIRzVjY1R0eEV2MFAyODBkUGdOQk5JMHJZT1FYM1hjMGYlM0RzOTYtYz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ODkwMDYxYzI2ZGZmZmM5N2VlNDI2NjEyNWVhNmNlMmE%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D511382645f554c640f2bb182df13f147?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9RGVldmlkJTIwQUklRTMlODElQTclRTQlQkQlOTUlRTMlODElOEMlRTQlQkQlOUMlRTMlODIlOEMlRTMlODIlOEIlRUYlQkMlOUYlMjAlRTMlODIlQUIlRTMlODMlOTUlRTMlODIlQTclRTMlODElQUUlRTMlODMlQTElRTMlODMlOEIlRTMlODMlQTUlRTMlODMlQkMlRTMlODIlOTIlRTQlQkUlOEIlRTMlODElQUIlRTMlODMlODQlRTMlODMlQkMlRTMlODMlQUIlRTMlODElQTglRTMlODMlQTIlRTMlODMlODclRTMlODMlQUIlRTMlODIlOTIlRTklODElQjglRTMlODElQjYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1mYTFhMzM3Nzg2ZGZjYjgxOGM2ZGVjNTBlNDc4MGQ1ZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmb2xsb3djbG91ZCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTI1ZTg1OGVlYjQ4YTJkZjBkYjY2Mjc4MTVhYjg4ZjIy&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=0853685efd8d6271b9e19db13712ce2f",
+    "title_ja": "Deevid AI活用術：カフェメニューのプロモーション動画を効率化する画像生成AIとMiniMax H3 Maxの実践的選び方",
+    "summary_ja": "Deevid AIは、ブラウザから手軽に動画生成AIを扱えるプラットフォームだ。 カフェのメニュー写真を例に、実物の写真をベースに生成するか、テキスト指示のみから動画を生成するかを選択するワークフローを解説する。 背後ではMiniMax H3 MaxやGPT Image 2などの最新モデルが動作しており、目的に合わせてモデルを選定することで、制作コストを抑えつつクオリティを最大化できる。 個人開発者がSNSマーケティング用動画を迅速に量産するための有効な選択肢となる。",
+    "translations": {
+      "ja": {
+        "title": "Deevid AI活用術：カフェメニューのプロモーション動画を効率化する画像生成AIとMiniMax H3 Maxの実践的選び方",
+        "summary": "Deevid AIは、ブラウザから手軽に動画生成AIを扱えるプラットフォームだ。 カフェのメニュー写真を例に、実物の写真をベースに生成するか、テキスト指示のみから動画を生成するかを選択するワークフローを解説する。 背後ではMiniMax H3 MaxやGPT Image 2などの最新モデルが動作しており、目的に合わせてモデルを選定することで、制作コストを抑えつつクオリティを最大化できる。 個人開発者がSNSマーケティング用動画を迅速に量産するための有効な選択肢となる。"
+      },
+      "en": {
+        "title": "Exploring Deevid AI: A Practical Guide to Selecting Models and Generating Cafe Promotion Videos from Text or Images",
+        "summary": "Deevid AI functions as a browser-based orchestration platform that simplifies complex generative video workflows, making it ideal for solopreneurs building digital content. Using a cafe menu scenario, this guide demonstrates how to choose between uploading base product photos or relying purely on text prompts to generate high-quality assets. The service integrates specialized models like MiniMax H3 Max for video motion and GPT Image 2 for image synthesis, allowing users to balance creative control with automated output. For builders looking to scale social media marketing assets, Deevid AI provides an accessible interface to leverage these expensive foundation models without deep technical overhead, ultimately reducing the barrier to producing professional-grade commercial video content."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "動画",
+      "マーケ・集客・ASO",
+      "開発"
+    ],
+    "created_at": "2026-12-08T12:02:55.248Z"
+  },
+  {
+    "id": "art-1796731364575-pmfp2",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/voiceclonerorg/articles/e84ffcbe4ee7c8",
+    "published_at": "2026-12-08T09:24:42.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ZAvy2Ytw--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E4%25BD%25BF%25E3%2581%2588%25E3%2582%258B%25E7%2584%25A1%25E6%2596%2599AI%25E9%259F%25B3%25E5%25A3%25B0%25E5%2590%2588%25E6%2588%2590%25E3%2583%25BB%25E6%2596%2587%25E5%25AD%2597%25E8%25B5%25B7%25E3%2581%2593%25E3%2581%2597%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2580%258CVoice%2520Cloner%25E3%2580%258D%25E3%2581%25AE%25E6%25B4%25BB%25E7%2594%25A8%25E3%2583%25A1%25E3%2583%25A2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Voice%2520Cloner%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTHo4ZldFUWROOGtJLXFnVVg1QW5KSm5QYmtfaFpXRHpJNGY4bkNlSGZKbXBrZkttVT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "ブラウザ完結型AI音声ツール「Voice Cloner」の全容：アカウント不要で高品質な音声合成・文字起こしを実現する実用ワークフロー",
+    "summary_ja": "「Voice Cloner」は、アカウント登録なしでブラウザから即利用可能な無料のAI音声合成および文字起こしツールです。 サンプル音声を用いた高精度なボイスクローニング機能に加え、多言語対応のテキスト読み上げ（TTS）により、開発デモ動画やプレゼン資料のナレーション制作を効率化します。 会議録音のテキスト化から海外向けプロダクト紹介動画の多言語展開まで、開発者の日常業務における音声・ドキュメント関連の工数を劇的に削減します。",
+    "translations": {
+      "ja": {
+        "title": "ブラウザ完結型AI音声ツール「Voice Cloner」の全容：アカウント不要で高品質な音声合成・文字起こしを実現する実用ワークフロー",
+        "summary": "「Voice Cloner」は、アカウント登録なしでブラウザから即利用可能な無料のAI音声合成および文字起こしツールです。 サンプル音声を用いた高精度なボイスクローニング機能に加え、多言語対応のテキスト読み上げ（TTS）により、開発デモ動画やプレゼン資料のナレーション制作を効率化します。 会議録音のテキスト化から海外向けプロダクト紹介動画の多言語展開まで、開発者の日常業務における音声・ドキュメント関連の工数を劇的に削減します。"
+      },
+      "en": {
+        "title": "Voice Cloner Review: A Free, Browser-Based AI Audio Toolkit for Instant Voice Synthesis and Transcription Without Signups",
+        "summary": "Voice Cloner is a powerful, free browser-based AI tool that handles both speech synthesis and transcription without requiring any account signups. It features high-fidelity voice cloning using short audio samples, alongside multilingual text-to-speech (TTS) capabilities ideal for generating natural-sounding narration for technical demos and product walkthroughs. For developers, this tool streamlines workflows ranging from transcribing meeting audio to producing localized audio assets for international product marketing. By removing the friction of complex setups or paid subscriptions, Voice Cloner offers a lightweight utility for anyone needing to generate professional-grade voiceovers or convert recordings into text quickly within a development or documentation-focused workflow."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "動画",
+      "音声",
+      "開発"
+    ],
+    "created_at": "2026-12-08T12:02:44.575Z"
+  },
+  {
     "id": "art-1796730471458-z8lir",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -12085,32 +12192,6 @@
     "created_at": "2026-12-06T17:47:42.125Z"
   },
   {
-    "id": "art-1796579255251-4t61h",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/sodhuumendsanaa/items/571d46152d3539cac843",
-    "published_at": "2026-12-06T17:34:09.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjI1NzA2NzkzMyUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1kMzJlYmM2YThiYjViMWIxMTdhODM4MGNjNWFkOWE3OA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dfe6ac4b9e8f21ac99afcd94212987ea3?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwJUU1JThGJTk3JUU5JUE4JTkzJUU2JTk2JTk5MCVFNSU4NiU4NiVFMyU4MCU5MSVFOSVBQiU5OCVFOSVBMSU4RCVFMyU4MSVBQSVFOCVCMyU4NyVFNiVBMCVCQyVFOCVBOSVBNiVFOSVBOCU5MyVFMyU4MSVBRiVFNCVCOCU4RCVFOCVBNiU4MSVFRiVCQyU5Rk1pY3Jvc29mdCVFNSU4NSVBQyVFNSVCQyU4RiVFOCVBQSU4RCVFNSVBRSU5QUFwcGxpZWQlMjBTa2lsbHMlRTMlODIlOTIlRTUlQUUlOEMlRTUlODUlQTglRTclODQlQTElRTYlOTYlOTklRTMlODElQTclRTUlOEYlOTYlRTUlQkUlOTclRTMlODElOTklRTMlODIlOEIlRTYlOTYlQjklRTYlQjMlOTUmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0zOWNlOTAwZGE3MWU4ZjJlYTM0ZDJiNGVhMDI4MDAxYw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzb2RodXVtZW5kc2FuYWEmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1mMmI3NTZiNzA0ZDA5NTY3OWU0OWVkZGFkOGJmZjk4OQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ed6c40ed9f9c83b33dfc0383c68feb9e",
-    "title_ja": "Microsoft公式認定「Applied Skills」を完全無料で取得する方法──高額な受験料を回避してスキル証明を手に入れる",
-    "summary_ja": "多くのITベンダー資格は1回1.5万円から2.5万円と高額だが、Microsoftの「Applied Skills」は完全無料で受講から認定まで完結する。 これは特定の技術シナリオに対する実践的な解決能力を証明する資格で、GitHubやAzureでの実務経験を補完する強力なポートフォリオとして機能する。 資格維持コストに悩むエンジニアや学生にとって、実力証明の新たなスタンダードとなり得る選択肢だ。",
-    "translations": {
-      "ja": {
-        "title": "Microsoft公式認定「Applied Skills」を完全無料で取得する方法──高額な受験料を回避してスキル証明を手に入れる",
-        "summary": "多くのITベンダー資格は1回1.5万円から2.5万円と高額だが、Microsoftの「Applied Skills」は完全無料で受講から認定まで完結する。 これは特定の技術シナリオに対する実践的な解決能力を証明する資格で、GitHubやAzureでの実務経験を補完する強力なポートフォリオとして機能する。 資格維持コストに悩むエンジニアや学生にとって、実力証明の新たなスタンダードとなり得る選択肢だ。"
-      },
-      "en": {
-        "title": "How to earn free Microsoft Applied Skills credentials to bypass expensive certification fees and prove your technical expertise",
-        "summary": "While traditional vendor certifications often cost between $99 and $165 per attempt, Microsoft’s Applied Skills credentials provide a fully free, high-value alternative for verifying technical competency. These certifications focus on specific, hands-on scenarios rather than theoretical knowledge, allowing builders to demonstrate practical problem-solving capabilities across Azure and AI services without upfront investment. For developers or students looking to bolster their resumes or LinkedIn profiles, this path offers a tangible way to showcase verifiable technical proficiency. By leveraging these free, scenario-based assessments, engineers can build a professional portfolio that demonstrates real-world project capability while avoiding the recurring financial burden typically associated with industry-standard certification exams."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-06T17:47:35.251Z"
-  },
-  {
     "id": "art-1796578357211-ipp72",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -12344,32 +12425,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-06T16:33:06.367Z"
-  },
-  {
-    "id": "art-1796574779050-mar8j",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da",
-    "published_at": "2026-12-06T16:15:53.000Z",
-    "og_image_url": null,
-    "title_ja": "経済学者たちが「AIが雇用に与える影響」を研究した結果、皮肉にも自分たちの職業がAIによる代替リスクに直面していると判明",
-    "summary_ja": "金融経済紙フィナンシャル・タイムズの分析によると、AIによる労働市場への影響を長年研究してきた経済学者たちが、皮肉にも生成AI技術によって自身の専門業務を代替されるリスクに直面している。 データ処理や計量経済モデルの構築は、LLMが最も得意とする領域の一つであり、知識集約型のホワイトカラー職種ですらも、AIの自動化の波はもはや避けられないことが示唆されている。",
-    "translations": {
-      "ja": {
-        "title": "経済学者たちが「AIが雇用に与える影響」を研究した結果、皮肉にも自分たちの職業がAIによる代替リスクに直面していると判明",
-        "summary": "金融経済紙フィナンシャル・タイムズの分析によると、AIによる労働市場への影響を長年研究してきた経済学者たちが、皮肉にも生成AI技術によって自身の専門業務を代替されるリスクに直面している。 データ処理や計量経済モデルの構築は、LLMが最も得意とする領域の一つであり、知識集約型のホワイトカラー職種ですらも、AIの自動化の波はもはや避けられないことが示唆されている。"
-      },
-      "en": {
-        "title": "Economists researching AI’s impact on labor markets now find their own highly specialized jobs under threat of automation",
-        "summary": "According to a recent Financial Times analysis, economists—who have long studied the displacement of others by artificial intelligence—are now confronting the reality that their own highly specialized cognitive tasks are vulnerable to automation. The core pillars of economic research, including complex data cleaning, statistical programming, and the synthesis of abstract models, are precisely the domains where large language models currently excel. This irony highlights that no white-collar profession is insulated from the current wave of technological disruption. For high-skill knowledge workers, the reality is no longer about whether AI will impact their industry, but rather how quickly they must adapt to using these systems as force multipliers before those same systems render traditional workflows redundant."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-06T16:32:59.050Z"
   },
   {
     "id": "art-1796573856384-uwggj",
@@ -14029,32 +14084,6 @@
     "created_at": "2026-12-06T06:02:09.802Z"
   },
   {
-    "id": "art-1796536057668-nky2z",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/appleworld/articles/7e33f5961a637d",
-    "published_at": "2026-12-05T15:27:26.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--SKWhUQj8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Eng%2520Thrive%25E3%2581%25A7AI%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E7%2594%259F%25E7%2594%25A3%25E6%2580%25A7%25E3%2582%2592%25E8%2580%2583%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:takamario%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQwZGMyYTQ1NTIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2583%25AB%25E3%2583%25AF%25E3%2583%25BC%25E3%2583%25AB%25E3%2583%2589%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FjMjM3OWQ5YWMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AI時代の開発生産性は「量」ではなく「質」が鍵—アップルワールドが導入したフレームワーク「EngThrive」による評価の実践",
-    "summary_ja": "アップルワールドは、AIコーディングツールの普及でコード量やPR数が増加する一方、レビュー負荷や疲弊も増大する「AI時代特有の生産性の歪み」を可視化するため、生産性評価フレームワーク「EngThrive」を導入した。 単なるアウトプットの増加を追うのではなく、AI活用による疲弊や手戻りを含めて計測することで、真の開発生産性を定義しようと試みている。",
-    "translations": {
-      "ja": {
-        "title": "AI時代の開発生産性は「量」ではなく「質」が鍵—アップルワールドが導入したフレームワーク「EngThrive」による評価の実践",
-        "summary": "アップルワールドは、AIコーディングツールの普及でコード量やPR数が増加する一方、レビュー負荷や疲弊も増大する「AI時代特有の生産性の歪み」を可視化するため、生産性評価フレームワーク「EngThrive」を導入した。 単なるアウトプットの増加を追うのではなく、AI活用による疲弊や手戻りを含めて計測することで、真の開発生産性を定義しようと試みている。"
-      },
-      "en": {
-        "title": "Beyond Code Velocity: Apple World adopts EngThrive to measure genuine engineering productivity amidst the rise of AI coding assistants",
-        "summary": "Apple World has implemented the EngThrive framework to combat the productivity distortions caused by AI coding tools, where developers produce more code and pull requests yet face increased burnout from mounting review loads and rework. Rather than simply tracking raw output—a metric rendered obsolete by AI—they are visualizing the friction and technical debt that AI-driven development often creates behind the scenes. This approach aims to distinguish between mere code velocity and actual business value delivery. For engineering leaders, the practical lesson is that in an era of AI-generated code, metrics must evolve to prioritize holistic developer sustainability and quality of output, ensuring that automation supports the team rather than overwhelming the review pipeline."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-06T05:47:37.668Z"
-  },
-  {
     "id": "art-1796533385489-1rxx7",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -14106,32 +14135,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-06T05:02:57.327Z"
-  },
-  {
-    "id": "art-1796533360956-oc7uq",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/stagea_tech/articles/20261206-pj8-devlog",
-    "published_at": "2026-12-05T23:59:30.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--xE1gQ_Fb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E6%2597%25A5%25E6%259C%25AC%25E6%25A0%25AA%25E5%2588%2586%25E6%259E%2590%25E3%2583%2597%25E3%2583%25A9%25E3%2583%2583%25E3%2583%2588%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E3%2580%2591%25E6%25AD%25A2%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%25E3%2582%2592%25E4%25BA%25BA%25E3%2581%25AB%25E7%259F%25A5%25E3%2582%2589%25E3%2581%259B%25E3%2582%258B%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592%25E8%25B6%25B3%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%253A%2520%25E9%2580%259A%25E7%259F%25A5%25E3%2581%25AF1%25E5%259B%259E%25E3%2580%2581%25E8%25A6%258B%25E9%2580%2581%25E3%2582%258A%25E3%2581%25AF%25E5%259B%259E%25E6%2595%25B0%25E3%2581%25A7%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%2599%25E3%2582%258B%25282...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:StageA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "日本株分析プラットフォームの監視運用術：プロセス停止時の通知ロジックと見送り回数による多重アラート制御の実装",
-    "summary_ja": "EDINETデータに基づき日本株の財務指標を算出する個人開発サービスにおいて、バックエンド処理の停止を検知する通知機能を実装した。 単一の通知ではなく「停止時は1回のみ送信」しつつ「見送り回数をカウントして記録する」仕組みを採用することで、ノイズを抑えつつ異常の発生頻度を把握可能にしている。 個人開発のバッチ処理において、システム監視の重要性と、アラート過多を回避する現実的な運用設計の知見を共有する。",
-    "translations": {
-      "ja": {
-        "title": "日本株分析プラットフォームの監視運用術：プロセス停止時の通知ロジックと見送り回数による多重アラート制御の実装",
-        "summary": "EDINETデータに基づき日本株の財務指標を算出する個人開発サービスにおいて、バックエンド処理の停止を検知する通知機能を実装した。 単一の通知ではなく「停止時は1回のみ送信」しつつ「見送り回数をカウントして記録する」仕組みを採用することで、ノイズを抑えつつ異常の発生頻度を把握可能にしている。 個人開発のバッチ処理において、システム監視の重要性と、アラート過多を回避する現実的な運用設計の知見を共有する。"
-      },
-      "en": {
-        "title": "Building a Monitoring System for a Japanese Stock Analysis Platform: Implementing Robust Error Notification and Alert Throttling Logic",
-        "summary": "The developer of a Japanese stock analysis platform using EDINET disclosure data implemented a robust monitoring notification system to handle backend processing halts. Instead of flooding the system with alerts, the implementation uses a dual approach: sending a single, immediate notification upon failure while simultaneously logging the number of consecutive missed process runs. This design pattern effectively balances the need for critical awareness with alert fatigue reduction, preventing redundant noise in communication channels. For solo builders managing batch processes, this article offers a pragmatic template for error reporting that ensures you remain informed of actual service outages without constantly resetting alerts for manageable transient delays, ultimately preserving long-term operational health and system reliability."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-06T05:02:40.956Z"
   },
   {
     "id": "art-1796530659538-p930w",
