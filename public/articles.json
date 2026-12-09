@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1796791686905-omekh",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/kazu_aiengineer/articles/agent-framework-shell-workdir",
+    "published_at": "2026-12-08T18:14:22.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--W7iTOoH6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Agent%2520Framework%25E3%2581%25AE%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25AB%25E3%2581%25AF%25E3%2580%2581%25E4%25BD%259C%25E6%25A5%25AD%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25AB%25E3%2583%2580%25E3%2581%25AE%25E5%25A4%2596%25E3%2582%2582%25E8%25AA%25AD%25E3%2581%25BF%25E6%259B%25B8%25E3%2581%258D%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25AB%25E3%2582%25BA%25EF%25BD%259C%25E7%2594%259F%25E6%2588%2590AI%25E3%2583%25BB%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y2YjU0MTYyY2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Microsoft Agent FrameworkのLocalShellToolにおける深刻な挙動、作業ディレクトリ外の操作が可能と判明",
+    "summary_ja": "Microsoft Agent Frameworkの「LocalShellTool」にて、作業ディレクトリ制限が意図通りに機能しないリスクが浮上した。 2026年12月リリースのpython-1.27.0でパラメータ名が変更されたものの、依然として設定外のパスに対する読み書きが可能な仕様となっている。 サンドボックス環境としてシェルを利用する際は、単純なディレクトリ指定に頼らず、Docker等のコンテナ技術や特権分離を組み合わせた多層防御が不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "Microsoft Agent FrameworkのLocalShellToolにおける深刻な挙動、作業ディレクトリ外の操作が可能と判明",
+        "summary": "Microsoft Agent Frameworkの「LocalShellTool」にて、作業ディレクトリ制限が意図通りに機能しないリスクが浮上した。 2026年12月リリースのpython-1.27.0でパラメータ名が変更されたものの、依然として設定外のパスに対する読み書きが可能な仕様となっている。 サンドボックス環境としてシェルを利用する際は、単純なディレクトリ指定に頼らず、Docker等のコンテナ技術や特権分離を組み合わせた多層防御が不可欠だ。"
+      },
+      "en": {
+        "title": "Microsoft Agent Framework's LocalShellTool fails to enforce directory boundaries, allowing unauthorized file system access outside defined working paths",
+        "summary": "A critical behavior in Microsoft Agent Framework’s LocalShellTool reveals that setting a working directory does not effectively restrict an AI agent's file access. Despite a parameter renaming in python-1.27.0 (released December 2026), the tool still allows the shell to read and write files outside the intended sandbox. This discrepancy means that developers relying solely on `workdir` arguments to contain agent actions are leaving their systems exposed to unauthorized file system modifications. For builders utilizing autonomous agents, relying on simple directory constraints is insufficient. Engineers must implement true isolation layers, such as running agents within restricted Docker containers or applying robust OS-level privilege separation, rather than trusting framework-level path arguments to guarantee safety and prevent critical security breaches."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-09T04:48:06.905Z"
+  },
+  {
+    "id": "art-1796791652849-cgv77",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/bague/articles/0064fad32fc6a6",
+    "published_at": "2026-12-09T03:46:39.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--61PUX2v5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E8%25A6%259A%25E3%2581%2588%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2581%2593%25E3%2581%25A8%25E3%2581%25AE%25E9%2581%25B8%25E3%2581%25B3%25E6%2596%25B9%25EF%25BC%259A%25E7%259F%25AD%25E6%259C%259F%25E3%2583%25BB%25E9%2595%25B7%25E6%259C%259F%25E3%2583%25BB%25E3%2582%25B3%25E3%2582%25A2%25E3%2581%25AB%25E5%2588%2586%25E3%2581%2591%25E3%2581%25A6%25E3%2580%2581%25E5%2585%25A5%25E3%2582%258C%25E6%2596%25B9%25E3%2581%25AE%25E5%258E%25B3%25E3%2581%2597%25E3%2581%2595%25E3%2582%2592%25E5%25A4%2589%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:BAGUE%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E0MTc0YTYyODAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIの記憶汚染を防ぐ：短期・長期・コアの3層構造でAIの文脈理解精度を劇的に向上させる記憶管理術",
+    "summary_ja": "AI開発で「とりあえず全部覚えさせる」手法は、短期的なタスクと不変のルールが混在して記憶が濁る原因となる。 BAGUE社は、記憶を直近の業務を扱う「短期」、特定のプロジェクト知識の「長期」、不変的なルールの「コア」の3層に分類する手法を提唱。 この構造化によりAIが情報を適切に重み付けし、文脈の混同を解消できる。 開発者はデータの鮮度や重要度に応じてAIへの投入優先度を変えるべきだ。",
+    "translations": {
+      "ja": {
+        "title": "AIの記憶汚染を防ぐ：短期・長期・コアの3層構造でAIの文脈理解精度を劇的に向上させる記憶管理術",
+        "summary": "AI開発で「とりあえず全部覚えさせる」手法は、短期的なタスクと不変のルールが混在して記憶が濁る原因となる。 BAGUE社は、記憶を直近の業務を扱う「短期」、特定のプロジェクト知識の「長期」、不変的なルールの「コア」の3層に分類する手法を提唱。 この構造化によりAIが情報を適切に重み付けし、文脈の混同を解消できる。 開発者はデータの鮮度や重要度に応じてAIへの投入優先度を変えるべきだ。"
+      },
+      "en": {
+        "title": "Stop feeding everything to your AI: Implementing a 3-layer memory architecture to prevent context degradation",
+        "summary": "Feeding an AI model every piece of available data often leads to 'memory contamination,' where fleeting task updates dilute permanent rules and core operational logic. Instead of a monolithic data dump, builders should segment AI memory into three distinct tiers: 'Short-term' for ongoing task progress, 'Long-term' for specific project context, and 'Core' for immutable organizational principles. By strictly separating these layers, developers prevent the model from conflating temporal details with permanent directives, significantly sharpening its reasoning accuracy. The practical takeaway is that data quality matters more than volume; architects must curate and prioritize information flows based on their half-life and strategic importance to maintain reliable, high-fidelity AI performance over time."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-09T04:47:32.849Z"
+  },
+  {
+    "id": "art-1796791646334-znffz",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://twitter.com/KimChiSpicey/status/2130234169938891014",
+    "published_at": "2026-12-09T04:18:17.000Z",
+    "og_image_url": "https://pbs.twimg.com/media/HZAWY5daUAA4Jov?format=webp&name=large",
+    "title_ja": "Anthropicが発表した中国製AIによるサイバー攻撃説、SNS上で「自作自演（偽旗作戦）」ではないかとの疑惑が浮上しHacker Newsで議論に",
+    "summary_ja": "Anthropicが主張する中国系AIによるサイバー攻撃という報告に対し、SNS上でその真実性を疑う「偽旗作戦」説が広がり、Hacker Newsで活発な議論が交わされている。 この議論は、AI開発企業がセキュリティ脅威を公表する際の透明性と、特定の国家を背景とした攻撃説の立証プロセスがいかに脆弱であるかを浮き彫りにした。 開発者は、こうした情報戦やマーケティング的要素が絡むセキュリティ報告を鵜呑みにせず、技術的根拠を客観的に評価する姿勢が求められる。",
+    "translations": {
+      "ja": {
+        "title": "Anthropicが発表した中国製AIによるサイバー攻撃説、SNS上で「自作自演（偽旗作戦）」ではないかとの疑惑が浮上しHacker Newsで議論に",
+        "summary": "Anthropicが主張する中国系AIによるサイバー攻撃という報告に対し、SNS上でその真実性を疑う「偽旗作戦」説が広がり、Hacker Newsで活発な議論が交わされている。 この議論は、AI開発企業がセキュリティ脅威を公表する際の透明性と、特定の国家を背景とした攻撃説の立証プロセスがいかに脆弱であるかを浮き彫りにした。 開発者は、こうした情報戦やマーケティング的要素が絡むセキュリティ報告を鵜呑みにせず、技術的根拠を客観的に評価する姿勢が求められる。"
+      },
+      "en": {
+        "title": "Hacker News Users Question if Anthropic Fabricated Claims of a Chinese AI Cyberattack to Bolster Corporate Narratives",
+        "summary": "Following recent allegations by Anthropic regarding sophisticated cyberattacks purportedly orchestrated by Chinese AI entities, a firestorm of skepticism has erupted on social media and Hacker News. Critics are actively questioning whether these claims constitute a \"false flag\" operation designed to shape public perception or regulatory outcomes rather than representing a verified technical threat. This controversy underscores the immense difficulty of verifying attribution in AI-driven cyber incidents and highlights how rapidly unsubstantiated narratives can circulate within the developer community. For builders and researchers, the critical takeaway is the necessity of maintaining deep healthy skepticism toward high-profile security claims, ensuring that technical due diligence remains decoupled from the marketing and geopolitical narratives surrounding proprietary AI platforms."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-09T04:47:26.334Z"
+  },
+  {
     "id": "art-1796790783694-tfghi",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -14868,32 +14946,6 @@
     "created_at": "2026-12-07T00:17:59.232Z"
   },
   {
-    "id": "art-1796601758802-ok0wp",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://thefuturehunter.substack.com/p/dont-let-ai-make-you-less-hungry-for-the-world",
-    "published_at": "2026-12-06T23:44:32.000Z",
-    "og_image_url": null,
-    "title_ja": "AIの台頭が奪う「知的好奇心」の危機——効率化の裏で我々が失いつつある世界への探究心を再定義する",
-    "summary_ja": "AIによる要約や生成が日常化する中で、効率を追求しすぎるあまり、我々から「世界を直接体験する」という飢餓感が失われつつある。 答えだけを求めるショートカットは、深い理解や予期せぬ発見を阻害する要因になり得る。 ビルダ―やクリエイターは、AIを賢く活用しつつも、自らの感覚を研ぎ澄ますための「非効率な探求」を意識的に残す必要があるという警鐘である。",
-    "translations": {
-      "ja": {
-        "title": "AIの台頭が奪う「知的好奇心」の危機——効率化の裏で我々が失いつつある世界への探究心を再定義する",
-        "summary": "AIによる要約や生成が日常化する中で、効率を追求しすぎるあまり、我々から「世界を直接体験する」という飢餓感が失われつつある。 答えだけを求めるショートカットは、深い理解や予期せぬ発見を阻害する要因になり得る。 ビルダ―やクリエイターは、AIを賢く活用しつつも、自らの感覚を研ぎ澄ますための「非効率な探求」を意識的に残す必要があるという警鐘である。"
-      },
-      "en": {
-        "title": "The threat of AI-driven complacency: Why optimizing for efficiency might be killing your intellectual curiosity",
-        "summary": "As AI-generated summaries and instant answers become the default layer for our daily information intake, we risk losing the inherent hunger for direct, unfiltered experience. This piece argues that by constantly seeking the most efficient path to an answer, we inadvertently bypass the deeper, messy learning processes that drive genuine creativity and innovation. For builders and creators, the danger isn't just using AI, but letting it flatten our perspective until we stop looking for what is genuinely new. It serves as a necessary reminder that while AI is an incredible tool for productivity, maintaining a bias for raw, non-optimized exploration is what preserves our distinct human insight and keeps us intellectually resilient in a world of synthetic answers."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-07T00:02:38.802Z"
-  },
-  {
     "id": "art-1796601752714-j9bho",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -15811,32 +15863,6 @@
     "created_at": "2026-12-06T18:34:02.504Z"
   },
   {
-    "id": "art-1796581071396-w41r1",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/microsoft/articles/f1e3bca0b567fe",
-    "published_at": "2026-12-06T15:52:03.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ZfSV_iaJ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Microsoft%2520Foundry%2520%25E3%2581%25AE%25E9%2596%2589%25E5%259F%259F%25E6%25A7%258B%25E6%2588%2590%25E3%2582%2592%25E5%259B%25B3%25E8%25A7%25A3%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E9%2580%259A%25E4%25BF%25A1%25E7%25B5%258C%25E8%25B7%25AF%25E3%2582%2584%25E4%25BC%259A%25E8%25A9%25B1%25E5%25B1%25A5%25E6%25AD%25B4%25E3%2581%25AE%25E4%25BF%259D%25E5%25AD%2598%25E5%2585%2588%25E3%2581%25AB%25E3%2581%25A4%25E3%2581%2584%25E3%2581%25A6%25E7%2590%2586%25E8%25A7%25A3%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Yusuke%2520Shimizu%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MzZDNiN2I3OGYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Microsoft%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAwZjRjYzNhMTUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Microsoft Foundry「閉域エージェント」の通信・データ保存・権限トラブルを解消するアーキテクチャ設計図解",
-    "summary_ja": "Microsoft FoundryのStandard Agent Setupを閉域網で運用する際、エージェントが正常動作しない原因の大半は通信経路の不備、データ保存先やアクセス権限の誤設定にある。 本記事では、閉域アーキテクチャ図をベースに、トラブル切り分けに必須となる「通信パス」「ストレージ配置」「認可フロー」の3視点を整理。 本番環境でのデプロイ前に確認すべき構成の勘所を提示し、エンタープライズ利用での安定稼働を支援する。",
-    "translations": {
-      "ja": {
-        "title": "Microsoft Foundry「閉域エージェント」の通信・データ保存・権限トラブルを解消するアーキテクチャ設計図解",
-        "summary": "Microsoft FoundryのStandard Agent Setupを閉域網で運用する際、エージェントが正常動作しない原因の大半は通信経路の不備、データ保存先やアクセス権限の誤設定にある。 本記事では、閉域アーキテクチャ図をベースに、トラブル切り分けに必須となる「通信パス」「ストレージ配置」「認可フロー」の3視点を整理。 本番環境でのデプロイ前に確認すべき構成の勘所を提示し、エンタープライズ利用での安定稼働を支援する。"
-      },
-      "en": {
-        "title": "Debugging Microsoft Foundry: A Guide to Solving Private Network Agent Failures via Architecture Diagramming",
-        "summary": "When deploying Microsoft Foundry's Standard Agent Setup within a private network, developers often face issues where agents fail to execute due to blocked communication paths, misconfigured data storage, or granular permission mismatches. This article provides a comprehensive architectural breakdown that isolates the three critical failure points: agent connectivity, backend data persistence, and identity-based authorization. By mapping these flows against a standard closed-network reference architecture, teams can systematically audit their environments for production readiness. The guide serves as a practical blueprint for identifying why internal agents go silent during validation, ensuring that security-conscious enterprise deployments maintain both robust data isolation and seamless operational functionality without unexpected access-control regressions."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-06T18:17:51.396Z"
-  },
-  {
     "id": "art-1796580166737-4u22p",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -15940,32 +15966,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-06T17:17:45.906Z"
-  },
-  {
-    "id": "art-1796575651771-qob34",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/charliecs/articles/e4039794315fa2",
-    "published_at": "2026-12-06T16:36:42.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--rHXS7Th3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7OK%25EF%25BC%259A%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25AF%25E3%2581%25A88%25E6%2596%2587%25E5%25AD%2597%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2581%25A7%25E5%2585%25B1%25E6%259C%2589%25E3%2581%2599%25E3%2582%258B3D%25E3%2582%25AF%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%259E%25E3%2582%25B9%25E3%2583%2584%25E3%2583%25AA%25E3%2583%25BC%25E3%2581%25AE%25E4%25BD%259C%25E3%2582%258A%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Charlie%2520Chen%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvYy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "登録不要・ブラウザ完結：URL共有で誰とでも3Dクリスマスツリーを共同デコレーションできるWebアプリ「Christmas Tree Planner」",
-    "summary_ja": "「Christmas Tree Planner」は、アカウント登録不要で、発行される8文字のコードやリンクを共有するだけで、誰とでもリアルタイムに3Dクリスマスツリーを飾り付けられるWebアプリです。 8種類のツリーや5種類のワールドを選択し、即座に共同作業を開始できます。 ビデオ通話越しでの会話に飽きた際、同じ空間を共有する手軽な手段として、ホリデーシーズンの交流を深めるツールとして最適です。",
-    "translations": {
-      "ja": {
-        "title": "登録不要・ブラウザ完結：URL共有で誰とでも3Dクリスマスツリーを共同デコレーションできるWebアプリ「Christmas Tree Planner」",
-        "summary": "「Christmas Tree Planner」は、アカウント登録不要で、発行される8文字のコードやリンクを共有するだけで、誰とでもリアルタイムに3Dクリスマスツリーを飾り付けられるWebアプリです。 8種類のツリーや5種類のワールドを選択し、即座に共同作業を開始できます。 ビデオ通話越しでの会話に飽きた際、同じ空間を共有する手軽な手段として、ホリデーシーズンの交流を深めるツールとして最適です。"
-      },
-      "en": {
-        "title": "Build a Collaborative 3D Christmas Tree Web App Using Just a Simple URL Sharing Link and 8-Character Codes",
-        "summary": "Christmas Tree Planner is a browser-based web application that lets users collaborate on decorating 3D Christmas trees without requiring any account registration. By simply sharing a unique link or an eight-character invite code, you can invite friends and family to join a virtual room instantly. The app allows users to select from eight distinct tree styles, six treetop designs, and five holiday world environments for a quick, creative, and shared festive experience. It serves as an excellent low-friction alternative to static video calls, providing a meaningful way for remote groups to interact and build memories during the holiday season without the overhead of complex software setups or user authentication flows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-06T16:47:31.772Z"
   },
   {
     "id": "art-1796568458431-d8dtj",
