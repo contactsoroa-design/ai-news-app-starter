@@ -1,5 +1,120 @@
 [
   {
+    "id": "art-1796848424446-bc852",
+    "source_id": "source-heygen-ugc",
+    "source_name": "HeyGen API Changelog",
+    "url": "https://developers.heygen.com/docs/changelog#text-to-speech-model-updates",
+    "published_at": "2026-12-09T20:02:12.000Z",
+    "og_image_url": "https://heygen-1fa696a7.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=Changelog&description=Track+every+HeyGen+API+change%2C+new+endpoint%2C+deprecation%2C+and+version+bump+in+the+API+changelog.+Subscribe+via+RSS+or+webhook+to+get+notified+on+the+next.&theme=806bfcae4fd50c26d3779ac8&signature=23dfe21e43cae89bcca8dc530d8a9e74ea69f4096f0921ac7351dc1e06634c1a",
+    "title_ja": "HeyGen、TTSモデル「heygen-voice-1-turbo-free」のAPI仕様を更新。無料枠超過時のエラー挙動と課金モデルへの切り替え手順を明確化",
+    "summary_ja": "HeyGenはテキスト読み上げ（TTS）APIのドキュメントを更新し、無料枠制限のある「heygen-voice-1-turbo-free」モデルの挙動を明確にした。 無料枠の上限に達したリクエストはHTTP 402エラーを返すと定義され、開発者は課金対象である「heygen-voice-1」への切り替え、あるいはモデルパラメータの省略が必須となる。",
+    "translations": {
+      "ja": {
+        "title": "HeyGen、TTSモデル「heygen-voice-1-turbo-free」のAPI仕様を更新。無料枠超過時のエラー挙動と課金モデルへの切り替え手順を明確化",
+        "summary": "HeyGenはテキスト読み上げ（TTS）APIのドキュメントを更新し、無料枠制限のある「heygen-voice-1-turbo-free」モデルの挙動を明確にした。 無料枠の上限に達したリクエストはHTTP 402エラーを返すと定義され、開発者は課金対象である「heygen-voice-1」への切り替え、あるいはモデルパラメータの省略が必須となる。"
+      },
+      "en": {
+        "title": "HeyGen updates Text-to-Speech API documentation for Turbo Free model limits, error handling, and transition paths to paid tiers",
+        "summary": "HeyGen has clarified its API documentation for the 'heygen-voice-1-turbo-free' model to detail specific behavior when users hit their free quota. The update mandates that requests exceeding the free allowance will now return an HTTP 402 error, requiring developers to switch to the paid 'heygen-voice-1' model or simply omit the model parameter to ensure continuous service. This explicit definition of failure states is critical for backend stability. Builders integrating these voice capabilities should implement robust logic to catch 402 status codes and trigger an immediate fallback to paid models, preventing production service outages when the free trial limits are suddenly exhausted by end-user traffic."
+      }
+    },
+    "tool_tags": [
+      "HeyGen"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-09T20:33:44.446Z"
+  },
+  {
+    "id": "art-1796848418304-vogur",
+    "source_id": "source-n8n",
+    "source_name": "n8n Blog (AI Automation)",
+    "url": "https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/",
+    "published_at": "2026-12-09T20:22:34.000Z",
+    "og_image_url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/size/w1200/2026/12/blog-header-key-in-the-screenshot.png",
+    "title_ja": "n8nが推奨するクレデンシャル管理の最適解：ハードコーディングを回避し、外部シークレットストレージでAPIキーを安全に運用する方法",
+    "summary_ja": "n8nのワークフローにAPIキーを直接貼り付けると、誤ってスクリーンショット等で流出するリスクがある。 本記事では、クレデンシャルをn8n内ではなく外部のシークレット管理ツールに隔離する手法を解説。 Vaultや環境変数を利用し、接続情報を一元管理することで、開発ミスによる鍵漏洩を物理的に防ぐ設計思想を説いている。",
+    "translations": {
+      "ja": {
+        "title": "n8nが推奨するクレデンシャル管理の最適解：ハードコーディングを回避し、外部シークレットストレージでAPIキーを安全に運用する方法",
+        "summary": "n8nのワークフローにAPIキーを直接貼り付けると、誤ってスクリーンショット等で流出するリスクがある。 本記事では、クレデンシャルをn8n内ではなく外部のシークレット管理ツールに隔離する手法を解説。 Vaultや環境変数を利用し、接続情報を一元管理することで、開発ミスによる鍵漏洩を物理的に防ぐ設計思想を説いている。"
+      },
+      "en": {
+        "title": "n8n security guide: How to secure your API keys by moving credentials into external storage vaults",
+        "summary": "Hardcoding API credentials directly inside n8n workflows is a critical security vulnerability, often leading to accidental leaks when developers share screenshots or debug logs. This guide advocates for removing all plain-text secrets from the platform by integrating external credential vaults or environment-based secret managers. By offloading sensitive keys to dedicated storage, n8n workflows only fetch the necessary credentials at runtime, drastically reducing the blast radius if an individual workflow or configuration is ever exposed. For builders handling automated processes, the core takeaway is that secrets management should never be an afterthought; implementing vault-based injection is the only way to ensure that sensitive service keys remain isolated, audited, and protected from human error during daily development cycles."
+      }
+    },
+    "tool_tags": [
+      "n8n"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-09T20:33:38.304Z"
+  },
+  {
+    "id": "art-1796848407339-0x6dy",
+    "source_id": "source-windsurf",
+    "source_name": "Windsurf Changelog",
+    "url": "https://windsurf.com/changelog#v3-17-16-december-9-2026-new-start-devin-local-sessions-in-a-git",
+    "published_at": "2026-12-09T00:00:00.000Z",
+    "og_image_url": null,
+    "title_ja": "Windsurf v3.17.16公開：リモートSSHやWSL環境での「Compose」Gitワークツリー操作をサポートし開発フローを効率化",
+    "summary_ja": "Windsurf v3.17.16では、リモートSSHやWSLホスト上での「Compose」Gitワークツリーセッションがネイティブサポートされ、ローカル環境との差異を気にせずセッションを開始できるようになった。 これにより、巨大なモノレポ開発やコンテキストスイッチが頻発するプロジェクトにおいて、メインのGit作業を妨げることなく、特定の機能や修正に対する隔離された環境を瞬時に構築できる。",
+    "translations": {
+      "ja": {
+        "title": "Windsurf v3.17.16公開：リモートSSHやWSL環境での「Compose」Gitワークツリー操作をサポートし開発フローを効率化",
+        "summary": "Windsurf v3.17.16では、リモートSSHやWSLホスト上での「Compose」Gitワークツリーセッションがネイティブサポートされ、ローカル環境との差異を気にせずセッションを開始できるようになった。 これにより、巨大なモノレポ開発やコンテキストスイッチが頻発するプロジェクトにおいて、メインのGit作業を妨げることなく、特定の機能や修正に対する隔離された環境を瞬時に構築できる。"
+      },
+      "en": {
+        "title": "Windsurf v3.17.16 adds support for starting Compose Git worktree sessions on remote SSH and WSL hosts",
+        "summary": "Windsurf v3.17.16 introduces native support for starting Compose Git worktree sessions directly on remote SSH and WSL environments, enabling developers to isolate specific features or fixes without disrupting their main working branch. By allowing these sessions to run within Git worktrees, the update eliminates the friction of configuring local-to-remote synchronization for complex mono-repos or context-heavy projects. This advancement significantly reduces environment setup overhead, allowing engineers to spin up clean workspaces on remote machines instantly. For builders working across disparate infrastructure, this provides a more fluid workflow that mimics local development speed even when deep inside heavy server-side or containerized Linux environments, ultimately streamlining the path from code idea to execution."
+      }
+    },
+    "tool_tags": [
+      "Windsurf"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-09T20:33:27.339Z"
+  },
+  {
+    "id": "art-1796848400729-lehuv",
+    "source_id": "source-cloudflare-ai",
+    "source_name": "Cloudflare Workers AI / Blog",
+    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "published_at": "2026-12-09T20:27:24.000Z",
+    "og_image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GFQXRZM7QRQGZKB03H1B.png",
+    "title_ja": "Cloudflare、LLMを活用した脆弱性診断スキルをオープンソース化―既存ツールで見落とされがちなセキュリティバグを高度に検知",
+    "summary_ja": "Cloudflareは、大規模なセキュリティ診断で得られた知見を基に開発した「脆弱性診断用セキュリティスキル」の最新版をオープンソースとして公開した。 このツールは、一般的な静的解析ツールでは検出が困難な複雑なバグや隠れた脆弱性を最新のフロンティアモデルで効率的に特定できる。 セキュリティエンジニアは、独自のワークフローにこのモデルを組み込むことで、従来の手法よりも網羅的な監査を自動化し、開発サイクルの早い段階で潜在的リスクを排除可能だ。",
+    "translations": {
+      "ja": {
+        "title": "Cloudflare、LLMを活用した脆弱性診断スキルをオープンソース化―既存ツールで見落とされがちなセキュリティバグを高度に検知",
+        "summary": "Cloudflareは、大規模なセキュリティ診断で得られた知見を基に開発した「脆弱性診断用セキュリティスキル」の最新版をオープンソースとして公開した。 このツールは、一般的な静的解析ツールでは検出が困難な複雑なバグや隠れた脆弱性を最新のフロンティアモデルで効率的に特定できる。 セキュリティエンジニアは、独自のワークフローにこのモデルを組み込むことで、従来の手法よりも網羅的な監査を自動化し、開発サイクルの早い段階で潜在的リスクを排除可能だ。"
+      },
+      "en": {
+        "title": "Cloudflare open-sources new security-audit skill to detect bugs that traditional tools frequently miss",
+        "summary": "Cloudflare has open-sourced an updated version of its security-audit skill, a model designed to uncover vulnerabilities that standard automated tools frequently overlook. Built on insights from auditing its own massive infrastructure, this skill functions across modern frontier models to detect complex bugs that static analysis often misses entirely. For developers and security teams, this offers a sophisticated way to integrate LLM-powered auditing into existing pipelines, allowing for deeper, automated code analysis without the limitations of legacy scanners. By codifying lessons learned from real-world, large-scale security failures, this project helps teams shift security left and catch critical issues earlier in the deployment lifecycle, providing a practical, high-precision alternative to conventional security tooling."
+      }
+    },
+    "tool_tags": [
+      "Cloudflare"
+    ],
+    "genre_tags": [
+      "開発",
+      "セキュリティ",
+      "アップデート"
+    ],
+    "created_at": "2026-12-09T20:33:20.729Z"
+  },
+  {
     "id": "art-1796847471908-61fqn",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -15538,33 +15653,6 @@
     "created_at": "2026-12-07T21:02:38.992Z"
   },
   {
-    "id": "art-1796677350072-9ts9x",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://news.ycombinator.com/item?id=50800530",
-    "published_at": "2026-12-07T20:53:52.000Z",
-    "og_image_url": null,
-    "title_ja": "企業の月間AI利用予算はいくら？セキュリティ業界の月750ドルから他社の40ドルまで、驚きの予算格差がエンジニア間で話題に",
-    "summary_ja": "Hacker Newsにて、企業ごとのAIトークン利用予算の格差が議論を呼んでいる。 セキュリティ企業では月額750ドルが支給され消費が推奨される一方、大手エンタメ企業出身のエンジニアからはわずか40ドルという極端に低いケースも報告された。 AIを開発の主力ツールとして活用する今、企業側は「コストの制限」か「生産性の最大化」か、明確な投資方針の策定を迫られている。",
-    "translations": {
-      "ja": {
-        "title": "企業の月間AI利用予算はいくら？セキュリティ業界の月750ドルから他社の40ドルまで、驚きの予算格差がエンジニア間で話題に",
-        "summary": "Hacker Newsにて、企業ごとのAIトークン利用予算の格差が議論を呼んでいる。 セキュリティ企業では月額750ドルが支給され消費が推奨される一方、大手エンタメ企業出身のエンジニアからはわずか40ドルという極端に低いケースも報告された。 AIを開発の主力ツールとして活用する今、企業側は「コストの制限」か「生産性の最大化」か、明確な投資方針の策定を迫られている。"
-      },
-      "en": {
-        "title": "Ask HN: What is the standard corporate AI token budget? From $750 monthly in security to $40 elsewhere",
-        "summary": "A discussion on Hacker News has highlighted massive disparities in corporate monthly AI token budgets, sparking curiosity about industry benchmarks. One user working in cybersecurity reported a monthly budget of $750, noting that management actually pushes employees to spend even more on AI tools. Conversely, another developer from a large entertainment firm shared a surprisingly low monthly limit of just $40, raising questions about whether companies are actively blocking productivity or simply failing to understand modern development workflows. As LLMs become essential for writing code and debugging, companies are being forced to decide if they want to throttle usage to save on API costs or incentivize high-efficiency AI-assisted output. Builders should benchmark their usage to advocate for appropriate allocation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-07T21:02:30.072Z"
-  },
-  {
     "id": "art-1796677343031-6j314",
     "source_id": "source-aws-ml",
     "source_name": "AWS Machine Learning Blog",
@@ -17524,31 +17612,6 @@
     "created_at": "2026-12-07T07:48:18.123Z"
   },
   {
-    "id": "art-1796628774543-lbi9v",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/kumataro_sasaki/articles/31c23e611f4696",
-    "published_at": "2026-12-06T22:25:10.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Iz4qP68U--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Docker%2520Desktop%25E3%2582%2592%25E4%25BD%25BF%25E3%2582%258F%25E3%2581%259A%25E3%2581%25AB%25E3%2580%2581Windows%25E3%2581%25A7%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2586%25E3%2583%258A%25E7%25AE%25A1%25E7%2590%2586%25E3%2582%2592%25E5%25A7%258B%25E3%2582%2581%25E3%2582%258B%25E8%25A9%25B1%2520%25E2%2580%2594%2520Podman%25EF%25BC%258B%25E7%25B0%25A1%25E5%258D%2598%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2586%25E3%2583%258A%25E7%25AE%25A1%25E7%2590%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25BD%2590%25E3%2580%2585%25E6%259C%25A8%25E3%2580%2580%25E7%2586%258A%25E5%25A4%25AA%25E9%2583%258E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyNDBiN2RjMjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "WindowsでDocker Desktopを使わない選択肢：Podmanならデーモンレスで軽量なコンテナ管理環境を構築可能",
-    "summary_ja": "コンテナ環境を導入する際、WindowsユーザーにはDocker Desktopが定番だが、常駐アプリの負荷や手軽さを考慮し「Podman」への移行が進んでいる。 Podmanはデーモンレスで動作し、Dockerと互換性のあるコマンド体系を持つため、CLI操作中心の個人開発者にとって軽量な代替手段として最適だ。",
-    "translations": {
-      "ja": {
-        "title": "WindowsでDocker Desktopを使わない選択肢：Podmanならデーモンレスで軽量なコンテナ管理環境を構築可能",
-        "summary": "コンテナ環境を導入する際、WindowsユーザーにはDocker Desktopが定番だが、常駐アプリの負荷や手軽さを考慮し「Podman」への移行が進んでいる。 Podmanはデーモンレスで動作し、Dockerと互換性のあるコマンド体系を持つため、CLI操作中心の個人開発者にとって軽量な代替手段として最適だ。"
-      },
-      "en": {
-        "title": "Beyond Docker Desktop: How to build a lightweight, daemonless container management environment on Windows using Podman",
-        "summary": "While Docker Desktop is the standard for Windows containerization, its resource-heavy footprint often feels excessive for developers needing lightweight management. Podman has emerged as the superior alternative, offering a daemonless architecture that maintains high compatibility with standard Docker commands. By leveraging podman machine, users can initialize and manage background Linux environments directly from the terminal with minimal overhead. The setup process is remarkably simple, requiring just a few commands to get fully operational. For developers prioritizing system performance and streamlined workflows, switching to Podman eliminates unnecessary background processes while retaining full container compatibility. It represents a pragmatic shift for those who prefer CLI-driven efficiency over the bloat of traditional heavy-weight desktop GUI applications."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-07T07:32:54.543Z"
-  },
-  {
     "id": "art-1796627885257-pm4ma",
     "source_id": "source-arxiv",
     "source_name": "arXiv (cs.AI / cs.CL)",
@@ -18095,32 +18158,6 @@
       "研究"
     ],
     "created_at": "2026-12-07T03:32:54.403Z"
-  },
-  {
-    "id": "art-1796613456000-o9bq1",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/meshu/articles/1fcb85d8d0b332",
-    "published_at": "2026-12-06T21:42:20.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--MyUKNVFR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25AC%25A7%25E7%25B1%25B35%25E5%25A4%25A7AI%25E3%2581%258C27%25E6%25A1%2588%25E3%2582%2592%25E5%2587%25BA%25E3%2581%2597%25E5%25B0%25BD%25E3%2581%258F%25E3%2581%2597%25E3%2581%259F%25E5%25BE%258C%25E3%2580%2581%25E4%25B8%25AD%25E5%259B%25BD2%25E5%25A4%25A7AI%25EF%25BC%2588Z.ai%25E3%2583%25BBQwen%25EF%25BC%2589%25E3%2581%25AB%25E3%2580%258C%25E6%2597%25A2%25E5%2587%25BA%25E3%2581%25A8%25E8%25A2%25AB%25E3%2582%258B%25E3%2581%25AA%25E3%2580%258D%25E3%2581%25A7%25E3%2583%25AA%25E3%2583%25AC%25E3%2583%25BC%25E7%25B6%259A%25E8%25A1%258C%25E3%2581%2597%25E3%2581%259F%25E7%25B5%2590%25E6%259E%259C%25E3%2581%258C%25E8%2584%2585...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:MESHu%2520Office%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RmNjJiMjhmMzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "欧米5大AIで27案出し尽くした受発注プラットフォームに、中国2大AI（Z.ai・Qwen）が挑んだ結果が衝撃的だった",
-    "summary_ja": "B2B受発注プラットフォーム「MESHu」の活用案を5つの欧米AIでリレーし27個のアイデアを出し切った後、残された「超ハードモード」な状況下で、中国のZ.aiとQwenにアイデア出しを継続させた実験結果が公開された。 既に多くの案が網羅された極めて厳しい条件にもかかわらず、中国モデル特有の視点による革新的な提案が続出した。 既存の米国モデルの限界を補完する形で、AIの多国籍な組み合わせがいかにプロダクトの可能性を広げるかを実証している。",
-    "translations": {
-      "ja": {
-        "title": "欧米5大AIで27案出し尽くした受発注プラットフォームに、中国2大AI（Z.ai・Qwen）が挑んだ結果が衝撃的だった",
-        "summary": "B2B受発注プラットフォーム「MESHu」の活用案を5つの欧米AIでリレーし27個のアイデアを出し切った後、残された「超ハードモード」な状況下で、中国のZ.aiとQwenにアイデア出しを継続させた実験結果が公開された。 既に多くの案が網羅された極めて厳しい条件にもかかわらず、中国モデル特有の視点による革新的な提案が続出した。 既存の米国モデルの限界を補完する形で、AIの多国籍な組み合わせがいかにプロダクトの可能性を広げるかを実証している。"
-      },
-      "en": {
-        "title": "Beyond the 27 Ideas: How Z.ai and Qwen Outperformed Western AI on a Depleted Use-Case Ideation Challenge",
-        "summary": "After exhausting 27 distinct use-case ideas for the B2B procurement platform 'MESHu' using five major Western AI models, an experiment pushed into 'ultra-hard mode' by challenging Chinese models Z.ai and Qwen to find novel applications without repeating existing suggestions. Despite the nearly depleted brainstorming landscape, these Chinese models successfully generated innovative proposals by leveraging distinct logic structures and alternative perspectives. This experiment demonstrates that relying solely on a single regional AI ecosystem leaves value on the table; by diversifying model sources, builders can uncover fresh product use cases that Western models might overlook due to their training bias or consensus-driven output tendencies. It is a striking proof-of-concept for multi-model architectural workflows in product development."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-07T03:17:36.000Z"
   },
   {
     "id": "art-1796611645993-nnl3n",
@@ -54399,33 +54436,5 @@
       "開発"
     ],
     "created_at": "2026-11-09T21:01:50.604Z"
-  },
-  {
-    "id": "art-1794256323286-ow1yr",
-    "source_id": "source-claude-release",
-    "source_name": "Claude Code Changelog",
-    "url": "https://code.claude.com/docs/en/changelog#2-1-321",
-    "published_at": "2026-11-09T20:24:45.000Z",
-    "og_image_url": "https://claude-code.mintlify.site/docs/_mintlify/api/og/v2?division=Getting+started&title=Claude+Code+changelog&description=Release+notes+for+Claude+Code%2C+including+new+features%2C+improvements%2C+and+bug+fixes+by+version.&theme=e2d30309a4005a9870b526a1&signature=f4f982e64f6cbeec570dca13e469be85748fb9324faf861e56deacd017048a37",
-    "title_ja": "Claude Codeがv2.1.321にアップデート、新モデル「Claude Fable 5.2」を採用し、設定ファイルによるセッション制御機能を追加",
-    "summary_ja": "Claude Codeが最新版2.1.321へアップデートされ、デフォルトのFableモデルとして「Claude Fable 5.2」が導入された。 同モデルは100万トークンのコンテキストウィンドウを備え、キャッシュ読み取りは100万トークンあたり0.20ドルという価格設定になっている。 また、`claude remote-control`コマンドに設定ファイルを適用するオプションが追加され、VS Code利用時の認証トラブル防止に向けた警告表示も強化された。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeがv2.1.321にアップデート、新モデル「Claude Fable 5.2」を採用し、設定ファイルによるセッション制御機能を追加",
-        "summary": "Claude Codeが最新版2.1.321へアップデートされ、デフォルトのFableモデルとして「Claude Fable 5.2」が導入された。 同モデルは100万トークンのコンテキストウィンドウを備え、キャッシュ読み取りは100万トークンあたり0.20ドルという価格設定になっている。 また、`claude remote-control`コマンドに設定ファイルを適用するオプションが追加され、VS Code利用時の認証トラブル防止に向けた警告表示も強化された。"
-      },
-      "en": {
-        "title": "Claude Code v2.1.321 ships with Claude Fable 5.2, introduces file-based remote control settings, and refines session feedback",
-        "summary": "Claude Code v2.1.321 has arrived, headlined by the rollout of Claude Fable 5.2 as the default Fable model. This release supports a massive 1M context window and introduces cost-effective cache reads at $0.20 per million tokens, alongside standard pricing of $8/$40 per million tokens. Builders now gain granular control over execution environments via the new `--settings` flag in `claude remote-control`, allowing configuration files to persist across sessions. Additionally, the VS Code extension now includes proactive warnings when both auth tokens and API keys are active, preventing common misconfigurations. For engineering teams using Claude Code, this update effectively bridges the gap between CLI flexibility and stable, configuration-driven development workflows for large-scale AI tasks."
-      }
-    },
-    "tool_tags": [
-      "Claude"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-09T20:32:03.286Z"
   }
 ]
