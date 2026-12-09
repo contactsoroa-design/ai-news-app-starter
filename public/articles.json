@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796803384019-tnrzj",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2612.11933",
+    "published_at": "2026-12-09T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "ニューラルネットワークの能力をOS管理する「NeuralOS」が登場。重みプログラムの正確な追加・削除と依存関係の解消を実現",
+    "summary_ja": "ニューラルネットワークの重みをプログラムとして実行する「Weight-space programming」において、特定の能力を正確に削除・更新できる実行環境「NeuralOS」が提案された。 従来の手法では重みの更新履歴が複雑化し削除時に陳腐化したデータが生じていたが、NeuralOSは更新ログを管理し決定論的なリプレイを行うことでこの問題を解決した。 モデルの機能をOSのプロセスのように安全に管理できるため、AIの柔軟な機能拡張やモジュール化に道を開く技術となる。",
+    "translations": {
+      "ja": {
+        "title": "ニューラルネットワークの能力をOS管理する「NeuralOS」が登場。重みプログラムの正確な追加・削除と依存関係の解消を実現",
+        "summary": "ニューラルネットワークの重みをプログラムとして実行する「Weight-space programming」において、特定の能力を正確に削除・更新できる実行環境「NeuralOS」が提案された。 従来の手法では重みの更新履歴が複雑化し削除時に陳腐化したデータが生じていたが、NeuralOSは更新ログを管理し決定論的なリプレイを行うことでこの問題を解決した。 モデルの機能をOSのプロセスのように安全に管理できるため、AIの柔軟な機能拡張やモジュール化に道を開く技術となる。"
+      },
+      "en": {
+        "title": "NeuralOS Proposes a Runtime for Precise Weight-Space Programming, Allowing Developers to Add and Remove Model Capabilities Without Stale Updates",
+        "summary": "Researchers have introduced NeuralOS, a specialized runtime that treats neural networks like an operating system for weight-space programming. Current techniques struggle with uninstallation because model weights are cumulative; subtracting an early update creates stale state in downstream parameters. NeuralOS solves this by maintaining a precise installation log of all raw weight updates, materializing parameters dynamically, and allowing for deterministic replay. By decoupling capability installation from the final network state, this architecture enables safe, granular removal of model features without breaking subsequent updates. For developers managing evolving AI agents, this framework offers a robust way to version and prune model capabilities, transforming rigid monolithic models into modular, manageable systems."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-09T08:03:04.019Z"
+  },
+  {
+    "id": "art-1796803375562-jop8z",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/GetRektScrub69/X_MATCH",
+    "published_at": "2026-12-09T07:02:18.000Z",
+    "og_image_url": null,
+    "title_ja": "LLMの推論効率を劇的に改善、Tritonで実装したKVキャッシュ剪定手法「X_match」がT4 GPUで8.6倍の高速化を実現",
+    "summary_ja": "大規模言語モデルの推論において、メモリ消費のボトルネックとなるKVキャッシュを効率的に削減する手法「X_match」が登場した。 これはTritonカーネルを用いてSRAMレベルで動的にKVキャッシュの剪定を行う技術で、NVIDIA T4 GPU上で8.6倍もの高速化を達成している。 推論エンジンの最適化に取り組む開発者にとって、VRAM帯域幅の制限を回避し、推論のレイテンシを物理的に短縮するための重要なアプローチと言える。",
+    "translations": {
+      "ja": {
+        "title": "LLMの推論効率を劇的に改善、Tritonで実装したKVキャッシュ剪定手法「X_match」がT4 GPUで8.6倍の高速化を実現",
+        "summary": "大規模言語モデルの推論において、メモリ消費のボトルネックとなるKVキャッシュを効率的に削減する手法「X_match」が登場した。 これはTritonカーネルを用いてSRAMレベルで動的にKVキャッシュの剪定を行う技術で、NVIDIA T4 GPU上で8.6倍もの高速化を達成している。 推論エンジンの最適化に取り組む開発者にとって、VRAM帯域幅の制限を回避し、推論のレイテンシを物理的に短縮するための重要なアプローチと言える。"
+      },
+      "en": {
+        "title": "X_match delivers 8.6× speedup on T4 GPUs by introducing fused Triton SRAM-level KV-cache pruning for LLMs",
+        "summary": "The newly released X_match project introduces a novel approach to LLM inference optimization by implementing fused Triton kernels that perform dynamic KV-cache pruning directly at the SRAM level. By strategically discarding redundant key-value pairs before they occupy significant VRAM bandwidth, this technique achieves an impressive 8.6× speedup on NVIDIA T4 hardware. For builders optimizing inference pipelines or running quantized models on constrained edge devices, X_match demonstrates that moving pruning logic into the GPU kernel itself is far more effective than high-level heuristics. This represents a critical shift in how we manage the growing memory overhead of large context windows, proving that kernel-level memory management is essential for maintaining acceptable latency in real-time LLM production environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-09T08:02:55.562Z"
+  },
+  {
+    "id": "art-1796803368141-m051t",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/clearyokocho/n/n11fb9c90999b",
+    "published_at": "2026-12-09T08:00:39.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/347052097/rectangle_large_type_2_e48f2179577944bb31c9b3c8c6512952.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "喫茶店のテーブル筐体で遊んだ懐かしのポーカーをスマホに再現――個人開発者が挑んだ「あの頃のドキドキ」を現代のモバイルUXへ落とし込む試み",
+    "summary_ja": "喫茶店やゲームセンターのテーブル筐体で親しまれたポーカーゲームを、現代のスマホ向けに再構築する個人開発の事例。 当時のアナログな手触りや独特の緊張感をアプリで再現しつつ、スマホ特有の操作性に適応させるためのUI設計や技術的な工夫が詳述されている。 単なるレトロゲームの移植にとどまらず、いかにして「あの頃の体験」を現代のユーザーに違和感なく届けるかという開発思想は、趣味プロジェクトからヒットを目指す個人開発者にとって大きな示唆を与える。",
+    "translations": {
+      "ja": {
+        "title": "喫茶店のテーブル筐体で遊んだ懐かしのポーカーをスマホに再現――個人開発者が挑んだ「あの頃のドキドキ」を現代のモバイルUXへ落とし込む試み",
+        "summary": "喫茶店やゲームセンターのテーブル筐体で親しまれたポーカーゲームを、現代のスマホ向けに再構築する個人開発の事例。 当時のアナログな手触りや独特の緊張感をアプリで再現しつつ、スマホ特有の操作性に適応させるためのUI設計や技術的な工夫が詳述されている。 単なるレトロゲームの移植にとどまらず、いかにして「あの頃の体験」を現代のユーザーに違和感なく届けるかという開発思想は、趣味プロジェクトからヒットを目指す個人開発者にとって大きな示唆を与える。"
+      },
+      "en": {
+        "title": "Building a mobile revival of classic coffee shop table poker: How one developer captured vintage gaming nostalgia for smartphones",
+        "summary": "This breakdown chronicles an indie developer’s journey in rebuilding the iconic coffee shop table poker games of the past for modern smartphones. The project focuses on translating that specific, analog-style excitement and retro tension into a fluid mobile user experience. The write-up examines the intentional UI design choices and technical trade-offs required to adapt nostalgic gameplay mechanics to touchscreen devices without losing the original charm. Beyond just a simple port, the developer shares insights into bridging the gap between retro memories and contemporary mobile expectations. For solo builders, this story highlights the value of focusing on emotional resonance and UX refinement when modernizing classic mechanics for today’s competitive app market."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-09T08:02:48.141Z"
+  },
+  {
+    "id": "art-1796803359821-bqu3v",
+    "source_id": "source-benchlm",
+    "source_name": "BenchLM（モデル動向）",
+    "url": "https://af.net/news/who-africa-emergency-preparedness-aifod-nairobi-summit/",
+    "published_at": "2026-12-09T08:00:00.000Z",
+    "og_image_url": "https://af.net/wp-content/uploads/AIFOD_Nairobi-2027_WHO-Africa-cover.jpg",
+    "title_ja": "WHOアフリカ地域事務局の専門家が2027年2月の「AIFODナイロビサミット」に登壇へ、アフリカにおけるAI活用を議論",
+    "summary_ja": "世界保健機関（WHO）アフリカ地域事務局の緊急時準備チームに所属するポール・オニヤンゴ・オウマ氏が、2027年2月17日から19日にナイロビの国連施設で開催される「AI Time for Africa（AIFODナイロビサミット）」へ参加する。 発展途上国におけるAI技術の社会実装や公衆衛生分野での活用が主要議題となる見込みだ。",
+    "translations": {
+      "ja": {
+        "title": "WHOアフリカ地域事務局の専門家が2027年2月の「AIFODナイロビサミット」に登壇へ、アフリカにおけるAI活用を議論",
+        "summary": "世界保健機関（WHO）アフリカ地域事務局の緊急時準備チームに所属するポール・オニヤンゴ・オウマ氏が、2027年2月17日から19日にナイロビの国連施設で開催される「AI Time for Africa（AIFODナイロビサミット）」へ参加する。 発展途上国におけるAI技術の社会実装や公衆衛生分野での活用が主要議題となる見込みだ。"
+      },
+      "en": {
+        "title": "WHO Africa regional expert joins AIFOD Nairobi Summit to discuss AI integration in developing economies",
+        "summary": "Paul Onyango Ouma, representing the emergency preparedness team at the WHO Regional Office for Africa, is set to join the AIFOD Nairobi Summit, themed “AI Time for Africa,” held at the UN Office in Nairobi from February 17–19, 2027. The summit will prioritize discussions on deploying AI technologies within developing nations and addressing unique public health challenges through digital innovation. For developers and builders, this summit marks a critical touchpoint for understanding the regulatory frameworks and infrastructure requirements specific to the African market. Tracking these regional policy shifts is essential for any builder aiming to scale AI-driven solutions across developing economies, as local context dictates the success of cross-border deployment strategies."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-09T08:02:39.821Z"
+  },
+  {
     "id": "art-1796802641570-whjdr",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -14757,33 +14862,6 @@
     "created_at": "2026-12-07T04:47:38.284Z"
   },
   {
-    "id": "art-1796618012346-0kgh1",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
-    "published_at": "2026-12-07T04:16:12.000Z",
-    "og_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-webp.max-1440x810.png",
-    "title_ja": "YouTube、音楽AI分野におけるアーティスト保護と収益化モデルを発表—AI生成コンテンツへの著作権侵害対策と公平な報酬分配を強化",
-    "summary_ja": "YouTubeはAIが音楽制作を急速に変革する中で、アーティストの権利と創造性を保護するための新たな取り組みを発表した。 具体的には、AIによる楽曲の無断利用を防ぐための強力な著作権侵害対策ツールの強化に加え、AI生成コンテンツを通じた収益を音楽業界と公正に分配する新しい収益化フレームワークを導入する。 今後、クリエイターがAI技術を最大限活用しつつ、既存の音楽コミュニティとも共生できるような透明性の高いエコシステムの構築を目指している。",
-    "translations": {
-      "ja": {
-        "title": "YouTube、音楽AI分野におけるアーティスト保護と収益化モデルを発表—AI生成コンテンツへの著作権侵害対策と公平な報酬分配を強化",
-        "summary": "YouTubeはAIが音楽制作を急速に変革する中で、アーティストの権利と創造性を保護するための新たな取り組みを発表した。 具体的には、AIによる楽曲の無断利用を防ぐための強力な著作権侵害対策ツールの強化に加え、AI生成コンテンツを通じた収益を音楽業界と公正に分配する新しい収益化フレームワークを導入する。 今後、クリエイターがAI技術を最大限活用しつつ、既存の音楽コミュニティとも共生できるような透明性の高いエコシステムの構築を目指している。"
-      },
-      "en": {
-        "title": "YouTube Unveils New AI Music Framework to Protect Artists While Establishing Equitable Monetization and Copyright Safeguards",
-        "summary": "As generative AI rapidly transforms music production, YouTube has launched a comprehensive framework designed to protect artists' rights and ensure their creative contributions are fairly valued. The initiative introduces robust copyright enforcement tools to combat unauthorized AI utilization of musical works, alongside a transparent revenue-sharing model that ensures music partners are compensated when their content powers AI-driven output. By balancing technological innovation with rigorous intellectual property protections, YouTube aims to cultivate a sustainable ecosystem where songwriters and performers can thrive alongside new creative tools. For digital builders and media developers, this signals a major shift toward mandatory transparency and explicit attribution requirements, emphasizing that future AI-integrated media products must prioritize consent and ethical compensation over raw technological output."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究",
-      "アップデート"
-    ],
-    "created_at": "2026-12-07T04:33:32.346Z"
-  },
-  {
     "id": "art-1796617964509-rxbyx",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -15339,33 +15417,6 @@
     "created_at": "2026-12-07T02:47:25.993Z"
   },
   {
-    "id": "art-1796610779125-10t8z",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/taku_x_workout/n/n6c7bfa94161e",
-    "published_at": "2026-12-07T02:18:47.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/345960188/rectangle_large_type_2_d52eae7d254f144167633c358db60326.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "AIエージェントにアプリ2本を丸投げ開発させて判明した「収益0円」の残酷な現実と、再起のための検証チェックリスト",
-    "summary_ja": "AIエージェントを活用し2本のアプリを完遂させたものの、結果として収益は0円に終わった失敗談を公開。 開発の過程で直面した収益化の壁と、検証不足を反省点として、プロダクト開発前に確認すべき必須のチェックリストを提示する。 単にAIで実装できることと、ユーザーが熱狂し対価を払うことは別次元であり、開発スピードを上げる以上に「市場適合性」を検証するプロセスが個人開発には不可欠である。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントにアプリ2本を丸投げ開発させて判明した「収益0円」の残酷な現実と、再起のための検証チェックリスト",
-        "summary": "AIエージェントを活用し2本のアプリを完遂させたものの、結果として収益は0円に終わった失敗談を公開。 開発の過程で直面した収益化の壁と、検証不足を反省点として、プロダクト開発前に確認すべき必須のチェックリストを提示する。 単にAIで実装できることと、ユーザーが熱狂し対価を払うことは別次元であり、開発スピードを上げる以上に「市場適合性」を検証するプロセスが個人開発には不可欠である。"
-      },
-      "en": {
-        "title": "I tasked AI agents with building two functional apps: The brutal zero-revenue reality and my post-mortem verification checklist",
-        "summary": "I recently experimented by offloading the entire development process of two apps to AI agents, successfully launching both projects, yet yielding exactly zero revenue. This post-mortem details exactly where the strategy failed, moving beyond the hype of coding speed to highlight the fatal lack of market verification. The core lesson is that AI's ability to ship code efficiently does not equate to product-market fit; users do not pay for existence, they pay for solutions. I have compiled a comprehensive verification checklist for solo builders to use before writing a single line of AI-generated code. For anyone leveraging agents to scale their side project output, focusing on pre-development market validation is now more critical than the development speed itself."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-07T02:32:59.125Z"
-  },
-  {
     "id": "art-1796610772757-csla8",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -15390,32 +15441,6 @@
       "開発"
     ],
     "created_at": "2026-12-07T02:32:52.757Z"
-  },
-  {
-    "id": "art-1796609854356-h11a3",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/rapidsrc/n/ned5d28c78017",
-    "published_at": "2026-12-07T02:15:29.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/8ce7ed86bb94664b2db67989c4e7d2e8342fed5e.png",
-    "title_ja": "元フロントエンド開発者のMasaaki Sano氏が語る、AIを相棒に自分専用の業務効率化ツールを自作する個人開発の現在地",
-    "summary_ja": "元フロントエンドコーダーのMasaaki Sano氏が、AIをパートナーとして活用し、自身の業務を効率化するツールを自作するスタイルを公開。 単なる既存サービスの利用にとどまらず、AIとの協働で「自分に必要な機能」だけをピンポイントで実装する開発プロセスに焦点を当てる。 AIによる生産性向上を実感する開発者にとって、個人の課題解決こそがソフトウェア活用の最適解であることを示唆している。",
-    "translations": {
-      "ja": {
-        "title": "元フロントエンド開発者のMasaaki Sano氏が語る、AIを相棒に自分専用の業務効率化ツールを自作する個人開発の現在地",
-        "summary": "元フロントエンドコーダーのMasaaki Sano氏が、AIをパートナーとして活用し、自身の業務を効率化するツールを自作するスタイルを公開。 単なる既存サービスの利用にとどまらず、AIとの協働で「自分に必要な機能」だけをピンポイントで実装する開発プロセスに焦点を当てる。 AIによる生産性向上を実感する開発者にとって、個人の課題解決こそがソフトウェア活用の最適解であることを示唆している。"
-      },
-      "en": {
-        "title": "Ex-frontend dev Masaaki Sano details his journey building custom productivity tooling with AI as his primary pair programmer",
-        "summary": "Masaaki Sano, a former frontend specialist, shares his methodology for creating bespoke productivity tools by leveraging AI as an active coding partner. Rather than relying on rigid, pre-packaged software, Sano focuses on a collaborative workflow where AI accelerates the development of niche features tailored exclusively to his own operational requirements. This approach highlights a significant shift in developer habits: using LLMs to bridge the gap between idea and deployment for personal utility. For engineers looking to optimize their daily stacks, his experience underscores that the most effective software often comes from building small, specific solutions that solve personal friction points. Sano’s path serves as a practical blueprint for developers maximizing their output through AI-assisted coding."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-07T02:17:34.356Z"
   },
   {
     "id": "art-1796609846889-a0okb",
@@ -28185,32 +28210,6 @@
       "開発"
     ],
     "created_at": "2026-12-01T10:17:06.891Z"
-  },
-  {
-    "id": "art-1796119339585-tjcwa",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2611.38105",
-    "published_at": "2026-12-01T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "LLMの選好学習における「ランキング」の数学的本質：Plackett-Luceモデルのフィッシャー情報量を分析し、学習効率を最大化する設計指針を提示",
-    "summary_ja": "大規模言語モデル（LLM）の事後学習では、ペア比較に代わり複数の回答をランク付けする手法が普及している。 研究の結果、Plackett-Luceモデルに基づくランキングのフィッシャー情報量には、「ペア間の判別能力」と「リスト全体での露出度」という二つの幾何学的成分が含まれることが判明した。 単なるランキング作成だけでなく、これらの成分を考慮した損失関数設計を行うことが、モデルの選好学習の精度向上を左右する鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "LLMの選好学習における「ランキング」の数学的本質：Plackett-Luceモデルのフィッシャー情報量を分析し、学習効率を最大化する設計指針を提示",
-        "summary": "大規模言語モデル（LLM）の事後学習では、ペア比較に代わり複数の回答をランク付けする手法が普及している。 研究の結果、Plackett-Luceモデルに基づくランキングのフィッシャー情報量には、「ペア間の判別能力」と「リスト全体での露出度」という二つの幾何学的成分が含まれることが判明した。 単なるランキング作成だけでなく、これらの成分を考慮した損失関数設計を行うことが、モデルの選好学習の精度向上を左右する鍵となる。"
-      },
-      "en": {
-        "title": "Beyond Pairwise: Spectral Geometry of Plackett-Luce Models Unlocks More Efficient LLM Ranking and Preference Fine-Tuning",
-        "summary": "Modern LLM post-training is shifting away from simple pairwise comparisons toward ranked candidate lists, but the mathematical nuance of this transition is often overlooked. New research analyzing the Plackett-Luce model demonstrates that the Fisher information in full rankings decomposes into two critical geometric factors: pairwise discriminability and listwise exposure. The findings reveal that rankings are not just a collection of independent choices; candidates provide signal based on their relative scores and their sequential position in the list. For engineers building RLHF or preference fine-tuning pipelines, this suggests that naive ranking loss functions may be suboptimal. Optimizing model performance requires balancing these spectral components to ensure that the training data actually captures meaningful preference signals effectively."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-01T10:02:19.585Z"
   },
   {
     "id": "art-1796116631396-m4kdw",
