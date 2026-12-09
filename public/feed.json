@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1796825100661-u3eap",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/fuetas/articles/5a530679558576",
+    "published_at": "2026-12-09T13:57:41.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--2G7jMn_y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:OCI%25E4%25B8%2580%25E6%2599%2582IP%25E3%2581%25AF%25E5%2581%259C%25E6%25AD%25A2%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E6%25AE%258B%25E3%2582%258B%2520%25E2%2580%2595%2520AI%25E3%2581%25AE%25E3%2580%258C%25E5%25BD%25B1%25E9%259F%25BF%25E3%2581%25AF%25E5%25B0%258F%25E3%2581%2595%25E3%2581%2584%25E3%2580%258D%25E3%2581%25AB%25E6%258A%259C%25E3%2581%2591%25E3%2581%258C%25E3%2581%2582%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2588%25E3%2582%258A%2520%25E3%2581%25A8%2520%25E3%2581%259D%25E3%2582%2589%25EF%25BC%2588Muse%25EF%25BC%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M0NDNhMjU4ODMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Oracle Cloudの「一時IP」罠：AIが看過したサーバーダウンリスクとインフラ構成の盲点",
+    "summary_ja": "Oracle CloudのAlways Free枠でブログを運用中、一時IP（Ephemeral IP）を使用していたために再起動で接続不能になるリスクを指摘された。 AIアシスタントに確認した際は「影響は小さい」との回答だったが、実際にはIP変更によるWebhookの遮断やSSL証明書の更新停止など、実運用上の致命的な障害を招くことが判明。",
+    "translations": {
+      "ja": {
+        "title": "Oracle Cloudの「一時IP」罠：AIが看過したサーバーダウンリスクとインフラ構成の盲点",
+        "summary": "Oracle CloudのAlways Free枠でブログを運用中、一時IP（Ephemeral IP）を使用していたために再起動で接続不能になるリスクを指摘された。 AIアシスタントに確認した際は「影響は小さい」との回答だったが、実際にはIP変更によるWebhookの遮断やSSL証明書の更新停止など、実運用上の致命的な障害を招くことが判明。"
+      },
+      "en": {
+        "title": "The Oracle Cloud Ephemeral IP trap: How AI missed a critical server downtime risk",
+        "summary": "Running a WordPress blog on Oracle Cloud’s Always Free tier, a developer realized their reliance on ephemeral public IPs posed a major risk: server reboots would change the IP, breaking external integrations like LINE Webhooks and causing SSL renewal failures. Despite consulting an AI assistant that initially dismissed the risk as minimal, the reality was a critical point of failure that required immediate architectural remediation. This experience serves as a stark reminder that AI models often overlook infrastructure-specific lifecycle nuances, such as the operational necessity of switching to reserved public IPs to maintain persistent connectivity. For builders, the key takeaway is to treat cloud resource persistence—not just model suggestions—as the baseline for production-ready architecture, regardless of how helpful the AI seems."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-09T14:05:00.661Z"
+  },
+  {
+    "id": "art-1796825082022-sjh66",
+    "source_id": "source-github-trending",
+    "source_name": "GitHub Trending (AI / TypeScript / Python)",
+    "url": "https://github.com/mksglu/context-mode",
+    "published_at": "2026-12-09T14:04:42.022Z",
+    "og_image_url": null,
+    "title_ja": "GitHubで急浮上した「Context Mode」、コーディングAIのコンテキスト消費を99%削減するローカルプラグインが開発効率を劇的に向上",
+    "summary_ja": "「Context Mode」は、Claude CodeやGemini CLIなどの主要なコーディングエージェントにおいて、ツール実行結果をコンテキストウィンドウから分離・最適化するオープンソースのローカルプラグインだ。 SQLite FTS5検索を活用して不要なトークン消費を99%削減し、AIの長文対応能力を実質的に拡張する。 APIコストの抑制やモデルの精度維持を重視するエンジニアにとって、コンテキストウィンドウ管理の新たな標準となり得るツールだ。",
+    "translations": {
+      "ja": {
+        "title": "GitHubで急浮上した「Context Mode」、コーディングAIのコンテキスト消費を99%削減するローカルプラグインが開発効率を劇的に向上",
+        "summary": "「Context Mode」は、Claude CodeやGemini CLIなどの主要なコーディングエージェントにおいて、ツール実行結果をコンテキストウィンドウから分離・最適化するオープンソースのローカルプラグインだ。 SQLite FTS5検索を活用して不要なトークン消費を99%削減し、AIの長文対応能力を実質的に拡張する。 APIコストの抑制やモデルの精度維持を重視するエンジニアにとって、コンテキストウィンドウ管理の新たな標準となり得るツールだ。"
+      },
+      "en": {
+        "title": "Context Mode gains massive traction as a local plugin that slashes coding agent context usage by 99% via SQLite",
+        "summary": "Context Mode has emerged as a high-velocity open-source utility that fundamentally changes how coding agents like Claude Code and Gemini CLI manage token consumption. By offloading verbose tool outputs into a local SQLite FTS5 search index rather than cramming raw data into the LLM context window, the plugin achieves a 99% reduction in prompt overhead. This allows developers to maintain significantly longer, more complex coding sessions without hitting token limits or incurring unnecessary API costs. For builders relying heavily on AI coding assistants, this approach acts as an essential optimization layer, preserving the context window for actual logic while keeping granular operational logs accessible only when required. It represents a critical shift toward efficient local-first AI development workflows."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-09T14:04:42.022Z"
+  },
+  {
+    "id": "art-1796825071697-frx22",
+    "source_id": "source-publickey",
+    "source_name": "Publickey",
+    "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+    "published_at": "2026-12-09T15:50:49.000Z",
+    "og_image_url": "https://www.publickey1.jp/2026/gartner-ai-2026beyond01.png",
+    "title_ja": "ガートナーが予測する2026年以降のソフト開発：AIがソフトウェアエンジニアリングのライフサイクルを根本から再構築する",
+    "summary_ja": "米ガートナーは、2026年以降のソフトウェアエンジニアリングにおいて、AIによる開発ライフサイクルの再構築が不可欠になると予測した。 従来のコード作成補助を超え、AIエージェントが設計からデプロイ、品質保証までを自律的にこなすようになるため、エンジニアには従来のコーディングスキルに加え、AIモデルの最適化とAIとの協働スキルの習得が求められる。 単なる効率化ではなく、AIを前提とした開発体制への移行が、次世代の競争力を左右する鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "ガートナーが予測する2026年以降のソフト開発：AIがソフトウェアエンジニアリングのライフサイクルを根本から再構築する",
+        "summary": "米ガートナーは、2026年以降のソフトウェアエンジニアリングにおいて、AIによる開発ライフサイクルの再構築が不可欠になると予測した。 従来のコード作成補助を超え、AIエージェントが設計からデプロイ、品質保証までを自律的にこなすようになるため、エンジニアには従来のコーディングスキルに加え、AIモデルの最適化とAIとの協働スキルの習得が求められる。 単なる効率化ではなく、AIを前提とした開発体制への移行が、次世代の競争力を左右する鍵となる。"
+      },
+      "en": {
+        "title": "Gartner Forecasts 2026 Trends: AI Reshaping the Software Development Lifecycle and Engineering Mandates",
+        "summary": "Gartner has forecasted that by 2026, the software development lifecycle will undergo a fundamental reconstruction driven by generative AI. Moving beyond simple code-completion tools, autonomous AI agents are projected to handle entire workflows from architectural design and testing to deployment. This shift demands that engineers evolve beyond traditional coding, focusing instead on AI model optimization, system architecture, and human-in-the-loop oversight. Organizations that treat AI as a core component of the lifecycle rather than an efficiency plug-in will define the next standard of engineering speed. For builders, the immediate takeaway is to begin transitioning developer roles toward AI-native orchestration and collaborative workflows, as the technical debt of legacy manual processes will become increasingly difficult to sustain against agent-powered competitors."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス",
+      "研究"
+    ],
+    "created_at": "2026-12-09T14:04:31.697Z"
+  },
+  {
+    "id": "art-1796824979473-tzv72",
+    "source_id": "source-ai-unraveled",
+    "source_name": "AI Unraveled",
+    "url": "https://rss.com/podcasts/djamgatech/3397748",
+    "published_at": "2026-12-09T14:00:00.000Z",
+    "og_image_url": "https://img.rss.com/djamgatech/900/ep_cover_20261209_000552_0f20b7c9023cbd2ddad19d78710fda28.jpg",
+    "title_ja": "MicrosoftのAIエージェント認定試験「AB-620」が12月18日に改訂：Copilot Studioのスキル、メモリ、ワークフロー重視へ",
+    "summary_ja": "Microsoftは12月18日、AIエージェント構築の認定試験「AB-620」を改訂する。 従来の「トピック」や「エージェントフロー」といった概念が廃止され、新たに「スキル」「メモリ」「ワークフロー」が試験範囲の核となる。 これはCopilot Studioを用いた開発手法が、より自律的かつ動的なエージェント構築へとシフトしていることを示している。",
+    "translations": {
+      "ja": {
+        "title": "MicrosoftのAIエージェント認定試験「AB-620」が12月18日に改訂：Copilot Studioのスキル、メモリ、ワークフロー重視へ",
+        "summary": "Microsoftは12月18日、AIエージェント構築の認定試験「AB-620」を改訂する。 従来の「トピック」や「エージェントフロー」といった概念が廃止され、新たに「スキル」「メモリ」「ワークフロー」が試験範囲の核となる。 これはCopilot Studioを用いた開発手法が、より自律的かつ動的なエージェント構築へとシフトしていることを示している。"
+      },
+      "en": {
+        "title": "Microsoft updates AI Agent Builder AB-620 exam on Dec 18: Shifting focus toward skills, memory, and advanced workflows",
+        "summary": "Microsoft is overhauling the AI Agent Builder AB-620 certification exam on December 18, 2026, marking a significant strategic shift for developers using Copilot Studio. The updated curriculum abandons older concepts like rigid agent flows in favor of skills, memory, and complex workflows. Exam candidates must now master the integration of MCP servers, multi-agent collaboration, and the distinct nuances between Foundry IQ and Fabric IQ architectures. With the new syllabus split into three critical weighted domains, passing requires deep competence in building autonomous systems rather than simple chat logic. For builders targeting this credential, the update signals that Microsoft now prioritizes dynamic memory management and extensible plugin architectures as the core competencies for modern AI agent engineering."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-09T14:02:59.473Z"
+  },
+  {
     "id": "art-1796824143539-sthu1",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -15477,32 +15582,6 @@
     "created_at": "2026-12-07T08:03:39.817Z"
   },
   {
-    "id": "art-1796629705644-dfeqq",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/toono_machi/n/n51f4c41597f6",
-    "published_at": "2026-12-07T07:40:11.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/346086685/rectangle_large_type_2_8988fcca4b4e511e51d19490c345792a.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "配信画面も自分らしく！イラストと自作スクリプトで実現するOBS連携型のオリジナル配信環境構築術",
-    "summary_ja": "OBS Studioを基盤に、自作スクリプトとオリジナルイラストを組み合わせて配信画面を高度にパーソナライズする手法が注目されている。 視聴者の反応やシステム状態をリアルタイムで反映する動的レイアウトは、単なるデザイン以上の差別化要素となる。 開発者視点では、APIを活用した画面制御を実装することで、配信をインタラクティブなプロダクトへと進化させることが可能だ。",
-    "translations": {
-      "ja": {
-        "title": "配信画面も自分らしく！イラストと自作スクリプトで実現するOBS連携型のオリジナル配信環境構築術",
-        "summary": "OBS Studioを基盤に、自作スクリプトとオリジナルイラストを組み合わせて配信画面を高度にパーソナライズする手法が注目されている。 視聴者の反応やシステム状態をリアルタイムで反映する動的レイアウトは、単なるデザイン以上の差別化要素となる。 開発者視点では、APIを活用した画面制御を実装することで、配信をインタラクティブなプロダクトへと進化させることが可能だ。"
-      },
-      "en": {
-        "title": "Beyond standard overlays: Crafting a highly interactive, personalized streaming environment using custom script automation and original assets",
-        "summary": "Creators are moving beyond static overlays by building highly personalized streaming environments that utilize custom scripts and original illustrations via OBS Studio integration. By treating the stream layout as a dynamic product rather than a flat graphic, creators can reflect real-time audience engagement or system metrics directly on screen. For developers, this approach creates a unique technical differentiator, transforming passive broadcasts into fully interactive experiences. The process involves leveraging OBS APIs or remote control protocols to automate scene switching and element updates based on external data triggers. This guide serves as a blueprint for builders looking to apply software engineering principles to audience engagement, proving that custom automation is the next frontier for professional, branded content production."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-07T07:48:25.644Z"
-  },
-  {
     "id": "art-1796629698123-j5cee",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -16471,32 +16550,6 @@
     "created_at": "2026-12-07T02:47:25.993Z"
   },
   {
-    "id": "art-1796610772757-csla8",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/yukidev25/articles/2f523f58d4d03b",
-    "published_at": "2026-12-07T02:20:21.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--086TJdoY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2582%25E3%2581%25AE%25E3%2581%25AE%25E5%2591%258A%25E7%259F%25A5%25E3%2582%2592%25E3%2580%2581README%25E3%2581%258B%25E3%2582%2589%25E4%25B8%258B%25E6%259B%25B8%25E3%2581%258D%25E3%2581%2597%25E3%2581%25A6X%25E5%2585%25AC%25E5%25BC%258FAPI%25E3%2581%25A7%25E4%25BA%2588%25E7%25B4%2584%25E6%258A%2595%25E7%25A8%25BF%25E3%2581%2599%25E3%2582%258BCLI%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%2588%25E8%2587%25AA%25E5%258B%2595%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25AD%25E3%2583%25BC%25E3%2581%25AF%25E3%2581%2597%25E3%2581%25AA%25E3%2581%2584%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yuki_Dev%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UwOWQ2MWVhYjguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発者の告知業務を効率化するCLI「kokuchi」公開：READMEからX予約投稿までを自動化し「書き直し」や「投稿時間」の課題を解決",
-    "summary_ja": "READMEに記載された機能説明や数値を抽出し、Xの文字数制限（URLは23文字換算）に合わせて投稿案を作成・予約するCLIツール「kokuchi」が公開された。 Node.js製で依存関係を持たず、手作業での告知文作成や投稿時間の管理から解放される。 個人開発において、プロダクトの価値を正確に伝える告知業務を自動化することは、開発サイクルを維持し、継続的なリリースを行うための重要な生存戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発者の告知業務を効率化するCLI「kokuchi」公開：READMEからX予約投稿までを自動化し「書き直し」や「投稿時間」の課題を解決",
-        "summary": "READMEに記載された機能説明や数値を抽出し、Xの文字数制限（URLは23文字換算）に合わせて投稿案を作成・予約するCLIツール「kokuchi」が公開された。 Node.js製で依存関係を持たず、手作業での告知文作成や投稿時間の管理から解放される。 個人開発において、プロダクトの価値を正確に伝える告知業務を自動化することは、開発サイクルを維持し、継続的なリリースを行うための重要な生存戦略となる。"
-      },
-      "en": {
-        "title": "New CLI 'kokuchi' automates X post scheduling directly from your README to streamline developer product launches",
-        "summary": "The newly released CLI tool 'kokuchi' automates the repetitive work of drafting and scheduling X posts for developers. By parsing README content—specifically feature lists, metrics, and URLs—it generates drafts that strictly adhere to X's character count requirements, handling the complex URL-weighting logic automatically. This Node.js-based, zero-dependency utility solves the frustration of manual rewrites and mismatched post timing, ensuring consistent messaging without the overhead of context switching. For individual builders shipping multiple projects, this workflow automation isn't just a time-saver; it is a critical strategy to keep product awareness high while maintaining focus on core development. Integrating your documentation directly into your marketing pipeline effectively reduces launch friction for solo maintainers juggling multiple product updates."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-07T02:32:52.757Z"
-  },
-  {
     "id": "art-1796609846889-a0okb",
     "source_id": "source-elevenlabs",
     "source_name": "ElevenLabs Blog",
@@ -16794,33 +16847,6 @@
       "開発"
     ],
     "created_at": "2026-12-07T00:02:32.714Z"
-  },
-  {
-    "id": "art-1796601746171-pg3zn",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/itaraiguma/articles/wp-rest-pagination-400-boundary",
-    "published_at": "2026-12-06T23:48:35.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ZjjATTZR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:100%25E4%25BB%25B6%25E3%2581%25A1%25E3%2582%2587%25E3%2581%2586%25E3%2581%25A9%25E3%2581%25AE%25E6%2597%25A5%25E3%2581%25AB%25E3%2581%25A0%25E3%2581%2591%25E8%2590%25BD%25E3%2581%25A1%25E3%2582%258B%25E5%258F%2596%25E5%25BE%2597%25E5%2587%25A6%25E7%2590%2586%25E3%2582%25926%25E7%25AE%2587%25E6%2589%2580%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%25812%25E7%25AE%2587%25E6%2589%2580%25E3%2581%25AF%25E3%2582%2582%25E3%2581%25A8%25E3%2582%2582%25E3%2581%25A8%25E8%2590%25BD%25E3%2581%25A1%25E3%2581%25AA%25E3%2581%2584%25E5%25A0%25B4%25E6%2589%2580%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:IT%25E3%2582%25A2%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25B0%25E3%2583%259E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFlZmMxMmY2MTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "WordPress REST API活用時、総記事数が100の倍数の場合にループ処理が落ちるバグとその修正の顛末",
-    "summary_ja": "WordPressのREST APIをPythonで運用する際、ページネーション終了条件を「取得件数が100未満」のみに依存させると、総件数が100の倍数の時に不具合が生じることが判明した。 当該ループ処理の6箇所を修正し、APIレスポンスの数と期待値を厳密に比較するロジックへ刷新した。 APIの仕様に対する甘い前提条件は、境界値テストで容易に露呈する。 ページング実装時は、常に全件取得完了の論理を堅牢に設計することが重要だ。",
-    "translations": {
-      "ja": {
-        "title": "WordPress REST API活用時、総記事数が100の倍数の場合にループ処理が落ちるバグとその修正の顛末",
-        "summary": "WordPressのREST APIをPythonで運用する際、ページネーション終了条件を「取得件数が100未満」のみに依存させると、総件数が100の倍数の時に不具合が生じることが判明した。 当該ループ処理の6箇所を修正し、APIレスポンスの数と期待値を厳密に比較するロジックへ刷新した。 APIの仕様に対する甘い前提条件は、境界値テストで容易に露呈する。 ページング実装時は、常に全件取得完了の論理を堅牢に設計することが重要だ。"
-      },
-      "en": {
-        "title": "Fixing a Pagination Bug in WordPress REST API Scripts Where Exactly 100 Items Caused Silent Failures",
-        "summary": "I recently discovered that my Python automation scripts for WordPress were crashing or looping infinitely whenever the total article count was an exact multiple of 100. The root cause was a flawed pagination logic that terminated only when the API returned fewer than 100 items per request, failing to account for cases where the API returned a full page of 100 on the final iteration. I audited and fixed six instances of this logic, replacing the loose checks with strict response validation. For builders using paginated APIs, relying on loose assumptions about item counts is a recipe for edge-case failures. Always ensure your pagination logic explicitly verifies both the item count and the end-of-stream signal."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-07T00:02:26.171Z"
   },
   {
     "id": "art-1796600863581-e365u",
@@ -42798,32 +42824,6 @@
       "開発"
     ],
     "created_at": "2026-11-18T09:46:51.747Z"
-  },
-  {
-    "id": "art-1794994320463-gwuj8",
-    "source_id": "source-aismiley",
-    "source_name": "AISmiley（AIニュース）",
-    "url": "https://aismiley.co.jp/ai_news/bcg-agentic-commerce-survey/",
-    "published_at": "2026-11-18T08:49:41.000Z",
-    "og_image_url": "https://aismiley.co.jp/wp-content/uploads/2026/11/bcg-agentic-commerce-survey-main.png",
-    "title_ja": "日本におけるエージェンティック・コマース市場、2026年に12.5兆円規模へ拡大予測 — 若年層が支出の41％を牽引",
-    "summary_ja": "BCGが国内消費者3,606名を対象に行った調査によると、AIが購買プロセスを支援する「エージェンティック・コマース」の国内市場規模は2026年に12.5兆円に達する見込みだ。 特に若年層の消費意欲が強く、支出の41％を占めている。 AIエージェントが単なる検索ツールから代行者へと進化する中、開発者は決済や購買フローへのAI統合を加速させ、パーソナライズされた購買体験をいかに構築するかが収益化の鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "日本におけるエージェンティック・コマース市場、2026年に12.5兆円規模へ拡大予測 — 若年層が支出の41％を牽引",
-        "summary": "BCGが国内消費者3,606名を対象に行った調査によると、AIが購買プロセスを支援する「エージェンティック・コマース」の国内市場規模は2026年に12.5兆円に達する見込みだ。 特に若年層の消費意欲が強く、支出の41％を占めている。 AIエージェントが単なる検索ツールから代行者へと進化する中、開発者は決済や購買フローへのAI統合を加速させ、パーソナライズされた購買体験をいかに構築するかが収益化の鍵となる。"
-      },
-      "en": {
-        "title": "Japan's 'Agentic Commerce' Market Projected to Hit ¥12.5 Trillion by 2026, Driven by Younger Demographic Spending",
-        "summary": "A new BCG report surveying 3,606 Japanese consumers reveals that the market for 'Agentic Commerce'—where AI systems actively assist or execute purchasing decisions—is forecast to reach ¥12.5 trillion by 2026. Data highlights that younger demographics are fueling this shift, currently accounting for 41% of related spending. As AI agents evolve from passive search assistants into autonomous shopping concierges, developers must pivot their focus toward integrating secure payment flows and deeply personalized purchasing logic directly into these agents. The takeaway for builders is clear: establishing trust and seamless transactional capabilities within agentic workflows is the new competitive frontier, creating massive potential for those who can successfully embed intelligent purchasing support into daily consumer habits."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-11-18T09:32:00.463Z"
   },
   {
     "id": "art-1794994311578-vq5t2",
