@@ -1,5 +1,112 @@
 [
   {
+    "id": "art-1796959985609-s65ak",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/eiri_ai/items/fadfef89644b57e17c2f",
+    "published_at": "2026-12-11T03:23:51.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDQ0ODIxJTJGMDNmMjMzNjgyOTNjYmFhOGVhMTczOTdhMmU4ZDg3MTA4Y2E5ZmM3NCUyRnhfbGFyZ2UucG5nJTNGMTc4MDg4NTk1Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NzU5NWM2OWJhNzZjZTM0ZGZhYmI4NGNjZWIyOWYxMWM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D4f9e2f6bfc7ce90ffcefefd8d26bd3b0?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VVJMU2VhcmNoUGFyYW1zJUUzJTgxJUE3JUU4JUE4JTg4JUU2JUI4JUFDVVJMJUUzJTgxJUFFJUUzJTgwJThDJTJCJUUzJTgwJThEJUUzJTgyJTkyJUU3JUE5JUJBJUU3JTk5JUJEJUUzJTgxJUFCJUUzJTgxJTk3JUUzJTgxJUFBJUUzJTgxJTg0JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YTg5MDAwNDBkMzUwZGQ4OGFkMzk3ZjNjOWQxNWE4OTI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBlaXJpX2FpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MTEzOWIzZTE5MjJhOWZmMjM0OTk2MjkxMjdjZTg1MWE&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=c4588f0b166b1d89c2c085dfbd2d8b4f",
+    "title_ja": "Node.jsのURLSearchParamsで計測URLの「+」が空白に変換される仕様とその回避策：utmパラメータ欠損を防ぐ",
+    "summary_ja": "Node.js 20.20.2環境において、URLSearchParamsを用いたURL解析時に「+」記号が半角空白に変換される挙動が報告されている。 utm_content等の計測パラメータに「A+B」のような文字列を含めると、サーバー側で意図せず「A B」として処理され、集計ミスを引き起こす可能性がある。 開発者は、URIエンコード時に明示的に「%2B」へ置換するか、URLSearchParamsではなく代替ライブラリの利用を検討すべきだ。",
+    "translations": {
+      "ja": {
+        "title": "Node.jsのURLSearchParamsで計測URLの「+」が空白に変換される仕様とその回避策：utmパラメータ欠損を防ぐ",
+        "summary": "Node.js 20.20.2環境において、URLSearchParamsを用いたURL解析時に「+」記号が半角空白に変換される挙動が報告されている。 utm_content等の計測パラメータに「A+B」のような文字列を含めると、サーバー側で意図せず「A B」として処理され、集計ミスを引き起こす可能性がある。 開発者は、URIエンコード時に明示的に「%2B」へ置換するか、URLSearchParamsではなく代替ライブラリの利用を検討すべきだ。"
+      },
+      "en": {
+        "title": "Node.js URLSearchParams Gotcha: Plus symbols incorrectly decoding as spaces in UTM tracking parameters",
+        "summary": "A common pitfall has surfaced in Node.js 20.20.2 where the standard URLSearchParams API automatically converts plus symbols (+) into spaces during parsing. This behavior breaks tracking URLs, such as UTM parameters containing strings like 'A+B', causing the server to incorrectly interpret them as 'A B'. This leads to data degradation in analytics dashboards where exact string matching is required for attribution. To mitigate this issue in your production pipelines, developers should manually replace plus signs with '%2B' before processing strings, or evaluate dedicated URL manipulation libraries that offer stricter RFC compliance. Treating URL parameters as blindly trusted input without accounting for these specific parsing behaviors can lead to persistent tracking errors in your marketing data."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-11T03:33:05.609Z"
+  },
+  {
+    "id": "art-1796959977608-49cdv",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+    "published_at": "2026-12-11T03:00:00.000Z",
+    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003900/10014264/2048",
+    "title_ja": "生成AIで浮いた時間はどこへ？デンマーク2.5万人調査：85％が「休息」ではなく「新たな業務」に充て労働時間は減少せず",
+    "summary_ja": "シカゴ大学とコペンハーゲン大学が2025年5月に発表した研究によると、生成AIの導入で業務効率が向上しても、浮いた時間の85％が別のタスクに再配分され、労働者の自由時間増加には繋がっていないことが判明した。 2.5万人を対象とした調査から、AIによる自動化が「労働時間の短縮」ではなく「業務負荷の増大」や「さらなるタスクの積み上げ」という皮肉な結果を招いている現状が浮き彫りになった。",
+    "translations": {
+      "ja": {
+        "title": "生成AIで浮いた時間はどこへ？デンマーク2.5万人調査：85％が「休息」ではなく「新たな業務」に充て労働時間は減少せず",
+        "summary": "シカゴ大学とコペンハーゲン大学が2025年5月に発表した研究によると、生成AIの導入で業務効率が向上しても、浮いた時間の85％が別のタスクに再配分され、労働者の自由時間増加には繋がっていないことが判明した。 2.5万人を対象とした調査から、AIによる自動化が「労働時間の短縮」ではなく「業務負荷の増大」や「さらなるタスクの積み上げ」という皮肉な結果を招いている現状が浮き彫りになった。"
+      },
+      "en": {
+        "title": "New study of 25,000 workers finds 85% of time saved by AI is redirected into more work, not leisure",
+        "summary": "A May 2025 study from the University of Chicago and the University of Copenhagen examined the impact of generative AI on 25,000 workers, finding that 85% of time reclaimed via automation is immediately consumed by additional tasks rather than leisure or shorter hours. This research highlights a paradoxical reality: AI efficiency does not necessarily lead to reduced workloads or increased downtime for the average worker, but often results in higher output expectations and task proliferation. For builders and engineering managers deploying AI tools to boost productivity, these findings serve as a critical reminder that improved technical throughput often leads to higher operational demands, necessitating intentional management of capacity rather than expecting automatic workforce relief."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "ビジネス",
+      "開発"
+    ],
+    "created_at": "2026-12-11T03:32:57.608Z"
+  },
+  {
+    "id": "art-1796959970882-2mj19",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/ai_hakoniwa/n/n56092fb2c38c",
+    "published_at": "2026-12-11T03:24:31.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/347745843/rectangle_large_type_2_9d01a7543a0ac7bbc60269840e12cc5a.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "個人開発者のnote戦略：5日間で23本の記事を投稿するも有料購入0件という現実とそこから導き出した改善のヒント",
+    "summary_ja": "個人開発者がnoteで5日間に23本の記事を投稿し、そのうち9本を有料化したものの、購入は0件、閲覧数53という結果に終わった。 この挑戦は、コンテンツの量産が必ずしも認知や収益に直結しないことを示している。 ただ闇雲に記事を増やす戦略から、ターゲット層の明確化や、本当に読者が対価を支払う価値のある課題解決へのシフトが、個人がコンテンツ販売で収益化するための不可欠なステップとなる。",
+    "translations": {
+      "ja": {
+        "title": "個人開発者のnote戦略：5日間で23本の記事を投稿するも有料購入0件という現実とそこから導き出した改善のヒント",
+        "summary": "個人開発者がnoteで5日間に23本の記事を投稿し、そのうち9本を有料化したものの、購入は0件、閲覧数53という結果に終わった。 この挑戦は、コンテンツの量産が必ずしも認知や収益に直結しないことを示している。 ただ闇雲に記事を増やす戦略から、ターゲット層の明確化や、本当に読者が対価を支払う価値のある課題解決へのシフトが、個人がコンテンツ販売で収益化するための不可欠なステップとなる。"
+      },
+      "en": {
+        "title": "One creator’s hard lesson: Publishing 23 articles on Note in 5 days led to zero paid sales",
+        "summary": "A solo developer recently attempted a volume-based content strategy on Note, publishing 23 articles in five days—nine of which were paywalled—only to end up with zero paid sales and a total of just 53 views. This experiment highlights a critical reality for digital creators: massive output does not inherently drive reach or monetization. Instead of relying purely on quantity, builders must focus on identifying their specific audience and delivering concrete value that justifies a purchase. The takeaway is that shifting toward solving specific, high-intent problems is far more effective for monetization than simply flooding platforms with content, as audience resonance requires more than just raw frequency to convert passive readers into paying subscribers."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "マーケ・集客・ASO",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-11T03:32:50.883Z"
+  },
+  {
+    "id": "art-1796959964399-n010q",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+    "published_at": "2026-12-11T03:26:08.000Z",
+    "og_image_url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2021/11/category-press_50-scaled.jpeg",
+    "title_ja": "米議員らが超党派法案を提出へ：サイバー犯罪者によるオープンソースAIハッキングツール悪用を阻止する新たな規制措置",
+    "summary_ja": "米国のゴットハイマー下院議員らは、サイバー犯罪者がオープンソースのAIツールを悪用して攻撃を行うことを防ぐための超党派法案を提出した。 この法案は、AIの利便性を維持しつつ、悪意あるコード生成や自動化された脆弱性攻撃といったリスクを特定・規制することを目的としている。 オープンソース開発者にとって、今後AIツール公開時にセキュリティ対策や乱用防止策を講じることが、コンプライアンスの観点から不可欠な要件となる可能性がある。",
+    "translations": {
+      "ja": {
+        "title": "米議員らが超党派法案を提出へ：サイバー犯罪者によるオープンソースAIハッキングツール悪用を阻止する新たな規制措置",
+        "summary": "米国のゴットハイマー下院議員らは、サイバー犯罪者がオープンソースのAIツールを悪用して攻撃を行うことを防ぐための超党派法案を提出した。 この法案は、AIの利便性を維持しつつ、悪意あるコード生成や自動化された脆弱性攻撃といったリスクを特定・規制することを目的としている。 オープンソース開発者にとって、今後AIツール公開時にセキュリティ対策や乱用防止策を講じることが、コンプライアンスの観点から不可欠な要件となる可能性がある。"
+      },
+      "en": {
+        "title": "US House members introduce bipartisan legislation targeting cybercriminals using open-source AI tools for malicious hacking activities",
+        "summary": "US Representatives Gottheimer and Moolenaar have introduced bipartisan legislation aimed at preventing cybercriminals from weaponizing open-source AI tools for hacking operations. The proposed bill seeks to identify and mitigate critical risks, such as automated vulnerability scanning and malicious code generation, without stifling the broader AI innovation ecosystem. For software developers and AI researchers, this signals a major regulatory shift where open-source distribution may soon require built-in guardrails and misuse protections to maintain compliance. Builders in the AI security space should prepare for a landscape where developers are held increasingly accountable for the downstream exploitation of their models, making security and abuse-prevention design a critical upstream priority rather than an optional feature for future public repositories."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ",
+      "研究"
+    ],
+    "created_at": "2026-12-11T03:32:44.399Z"
+  },
+  {
     "id": "art-1796959081078-o8x1q",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -15918,32 +16025,6 @@
     "created_at": "2026-12-09T01:17:41.432Z"
   },
   {
-    "id": "art-1796779051478-1hdya",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/lowgain/items/48bb667707025413a8ea",
-    "published_at": "2026-12-09T01:12:12.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY1MDE4NjAlMkY5YTY0NTA4OTJjZWY4YzY5NWRlNmVkMWFhZjAxNGRlYjE5YTVmODM4JTJGbGFyZ2UucG5nJTNGMTU5MjEyNzEzNT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YzBhYjNlYjk4NWMyM2UxOGIyNjAwNTU4M2E2Y2YyMTI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd2c4eb6fbf805ff1412bb0bdb2dd363a?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JTk5JUFFJUU5JTgwJTlBJUUzJTgxJUFFJUUzJTgzJTk3JUUzJTgzJUFEJUUzJTgyJUIwJUUzJTgzJUE5JUUzJTgzJUEwJUUzJTgxJUE4JUU2JUE5JTlGJUU2JUEyJUIwJUU1JUFEJUE2JUU3JUJGJTkyJUUzJTgxJUFGJUU0JUJEJTk1JUUzJTgxJThDJUU5JTgxJTk1JUUzJTgxJTg2JUUzJTgxJUFFJUUzJTgxJThCJUVGJUJDJTlGJTIwJUVGJUJEJTlFJTIwTExNJUUzJTgxJUFFJUU2JUFEJUEzJUU0JUJEJTkzJUUzJTgyJTkyJUU3JTlGJUE1JUUzJTgyJThCMjUlRTYlOTclQTUlRTklOTYlOTMlRTMlODMlQkIyJUU2JTk3JUE1JUU3JTlCJUFFJTIwJUVGJUJEJTlFJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YWJiNTVmMGMzNmNhYTc4ODI0YmUyMjA2MjViMTU5ZmY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBsb3dnYWluJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9OTY5ZjJlZGY0MjQ0N2U3MGFkYTg4NDNjMDhjNGQ3NTY&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=51a5d49ed4b0572935003934f8465f4b",
-    "title_ja": "「普通のプログラム」と「機械学習」の決定的な違いとは？ LLMの内部構造を理解するための根本概念を徹底解説",
-    "summary_ja": "従来のプログラミングが「ルールを記述して出力を得る」形式であるのに対し、機械学習は「データからルールを生成する」プロセスである。 この根本的な差異を理解することは、なぜLLMが確率的であり、従来のif-elseロジックとは異なる挙動を示すのかを知る上で不可欠だ。 開発者はこのアプローチの転換を掴むことで、決定論的なシステム設計と確率論的なAIモデルを適材適所で使い分ける技術的な視座を獲得できる。",
-    "translations": {
-      "ja": {
-        "title": "「普通のプログラム」と「機械学習」の決定的な違いとは？ LLMの内部構造を理解するための根本概念を徹底解説",
-        "summary": "従来のプログラミングが「ルールを記述して出力を得る」形式であるのに対し、機械学習は「データからルールを生成する」プロセスである。 この根本的な差異を理解することは、なぜLLMが確率的であり、従来のif-elseロジックとは異なる挙動を示すのかを知る上で不可欠だ。 開発者はこのアプローチの転換を掴むことで、決定論的なシステム設計と確率論的なAIモデルを適材適所で使い分ける技術的な視座を獲得できる。"
-      },
-      "en": {
-        "title": "Regular programs vs. machine learning: How shifting from rule-based logic to data-driven patterns defines modern AI development",
-        "summary": "The fundamental divide between conventional programming and machine learning lies in how the logic is created: traditional code explicitly defines rules to produce outputs, whereas machine learning induces those rules from vast datasets. Grasping this distinction is crucial for developers to understand why Large Language Models function probabilistically rather than following fixed, deterministic if-else chains. By moving beyond hard-coded logic to pattern-based generation, engineers gain the necessary mental model to distinguish where traditional software excels versus where neural networks offer superior adaptability. Understanding this paradigm shift allows builders to architect hybrid systems that effectively leverage deterministic reliability for core operations while offloading complex, ambiguous reasoning tasks to probabilistic AI models without mismanaging technical expectations."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-09T01:17:31.478Z"
-  },
-  {
     "id": "art-1796779043379-f6lrd",
     "source_id": "source-simonwillison",
     "source_name": "Simon Willison's Weblog",
@@ -15994,33 +16075,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-09T01:17:13.342Z"
-  },
-  {
-    "id": "art-1796778158702-sg0sw",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
-    "published_at": "2026-12-09T00:45:55.000Z",
-    "og_image_url": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/PIN4WQCBJZ2CXFLE6NYWCEV7IE_size-normalized.jpg&w=1440",
-    "title_ja": "米CIA、AIモデルの安全性と国際競争力を強化するためトップAI企業へ機密経済インテリジェンスを提供開始",
-    "summary_ja": "米中央情報局（CIA）は、国家安全保障とAI技術の国際競争力を強化する目的で、大手AI開発企業に対して機密性の高い経済インテリジェンスの共有を開始した。 これまで軍事・地政学向けが主だったインテリジェンスの活用範囲を経済領域へ拡大することで、外国勢力による技術盗用やサプライチェーンリスクへの防衛能力向上を狙う。 AI構築において国家との連携が深まるなか、エンジニアはAIガバナンスとセキュリティ要件が今後は国家戦略とより密接に結びつくことを考慮すべきである。",
-    "translations": {
-      "ja": {
-        "title": "米CIA、AIモデルの安全性と国際競争力を強化するためトップAI企業へ機密経済インテリジェンスを提供開始",
-        "summary": "米中央情報局（CIA）は、国家安全保障とAI技術の国際競争力を強化する目的で、大手AI開発企業に対して機密性の高い経済インテリジェンスの共有を開始した。 これまで軍事・地政学向けが主だったインテリジェンスの活用範囲を経済領域へ拡大することで、外国勢力による技術盗用やサプライチェーンリスクへの防衛能力向上を狙う。 AI構築において国家との連携が深まるなか、エンジニアはAIガバナンスとセキュリティ要件が今後は国家戦略とより密接に結びつくことを考慮すべきである。"
-      },
-      "en": {
-        "title": "CIA begins sharing sensitive economic intelligence with top AI companies to bolster security and national competitiveness",
-        "summary": "The CIA has officially begun sharing highly sensitive economic intelligence with leading AI development firms, a move designed to fortify national security and maintain a strategic edge in the global AI race. By extending intelligence operations beyond traditional military and geopolitical scopes into economic data, the agency aims to help tech firms better anticipate foreign technology theft and complex supply chain vulnerabilities. As the boundary between private AI infrastructure and national intelligence interests blurs, developers must prepare for a future where security compliance, model robustness, and data provenance are increasingly dictated by national strategic objectives. For builders in the AI space, understanding these shifting regulatory and security paradigms is no longer optional but critical for long-term project viability."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-09T01:02:38.702Z"
   },
   {
     "id": "art-1796778141506-8jvqf",
@@ -18162,33 +18216,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-08T18:32:46.330Z"
-  },
-  {
-    "id": "art-1796754005054-sfcfy",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/kanta0930/n/n5b660458cb44",
-    "published_at": "2026-12-08T18:10:01.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/346797843/rectangle_large_type_2_b654127b6c7992221c4f9e385850f9ea.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "Xで保存数がいいねを上回る技術発信の「3つの型」と、数値を汚染させない計測・分析の防御原則",
-    "summary_ja": "Xでの技術発信において、バズよりも「保存数」を重視した投稿設計が90日間で50万回の表示回数獲得に直結する。 単なるインプレッション狙いではなく、後から見返されるコンテンツを作るための「3つの構成型」と、虚偽のデータを弾いて分析精度を保つための計測ルールを解説する。 開発者にとって、一過性の流行に左右されず、ストックとして機能する投稿を積み上げることが、長期的かつ安定的なフォロワー獲得の鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "Xで保存数がいいねを上回る技術発信の「3つの型」と、数値を汚染させない計測・分析の防御原則",
-        "summary": "Xでの技術発信において、バズよりも「保存数」を重視した投稿設計が90日間で50万回の表示回数獲得に直結する。 単なるインプレッション狙いではなく、後から見返されるコンテンツを作るための「3つの構成型」と、虚偽のデータを弾いて分析精度を保つための計測ルールを解説する。 開発者にとって、一過性の流行に左右されず、ストックとして機能する投稿を積み上げることが、長期的かつ安定的なフォロワー獲得の鍵となる。"
-      },
-      "en": {
-        "title": "Strategies for X Tech Content: Using 3 Proven Content Frameworks and Strict Measurement Principles to Drive Saves over Likes",
-        "summary": "On X, shifting focus from ephemeral engagement to 'save' metrics is the most effective way to hit milestones like 500k impressions over 90 days. I break down three specific content structures designed to turn technical insights into bookmarked, high-value assets rather than just fleeting likes. Crucially, this approach requires strict measurement discipline to prevent data pollution; by filtering out noise and focusing on user intent, you create content that serves as a durable library rather than a temporary spike. For builders aiming for long-term growth, the lesson is clear: prioritize content formats that people revisit, and maintain rigorous analytics hygiene to ensure your feedback loop reflects actual impact rather than vanity metrics."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "マーケ・集客・ASO",
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-08T18:20:05.054Z"
   },
   {
     "id": "art-1796753988349-y0kk4",
@@ -26369,33 +26396,6 @@
       "開発"
     ],
     "created_at": "2026-12-04T07:47:11.677Z"
-  },
-  {
-    "id": "art-1796369510326-m9rrj",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
-    "published_at": "2026-12-04T01:41:06.000Z",
-    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003713/10013762/2048",
-    "title_ja": "AWSが「AWS AI Factories」を拡張、ClaudeやChatGPTの自社データセンター運用を実現へ",
-    "summary_ja": "AWSは顧客のオンプレミス環境で最新のAIインフラを構築する「AWS AI Factories」を強化し、OpenAIのGPTシリーズおよびAnthropicのClaudeモデルのサポートを追加した。 これにより、機密性の高いデータを外部に出さず、企業のデータセンター内でセキュアにLLMを運用可能になる。 クラウドの柔軟性とデータ主権を両立させたいエンタープライズにとって、ハイブリッドAI環境構築の強力な選択肢となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "AWSが「AWS AI Factories」を拡張、ClaudeやChatGPTの自社データセンター運用を実現へ",
-        "summary": "AWSは顧客のオンプレミス環境で最新のAIインフラを構築する「AWS AI Factories」を強化し、OpenAIのGPTシリーズおよびAnthropicのClaudeモデルのサポートを追加した。 これにより、機密性の高いデータを外部に出さず、企業のデータセンター内でセキュアにLLMを運用可能になる。 クラウドの柔軟性とデータ主権を両立させたいエンタープライズにとって、ハイブリッドAI環境構築の強力な選択肢となるだろう。"
-      },
-      "en": {
-        "title": "AWS expands AWS AI Factories to enable on-premises deployment of Claude and ChatGPT models",
-        "summary": "Amazon Web Services has expanded its AWS AI Factories initiative, integrating support for OpenAI's GPT models and Anthropic's Claude directly into customer-managed data centers. This update allows enterprises to deploy advanced large language models on-premises, effectively bypassing the data privacy risks associated with public cloud inference. By bringing the scalable AI infrastructure into private facilities, organizations can now maintain strict data sovereignty while leveraging cutting-edge LLMs for sensitive workloads. For builders and architects operating in highly regulated sectors, this shift signals a move toward hybrid AI deployments where heavy computing power meets local data control, providing a viable blueprint for securing intellectual property without sacrificing the functional capabilities of state-of-the-art foundation models."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-04T07:31:50.326Z"
   },
   {
     "id": "art-1796368599972-vzhcn",
