@@ -1,5 +1,112 @@
 [
   {
+    "id": "art-1797051777211-3scgd",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/umunet/articles/22bbd44d23be89",
+    "published_at": "2026-12-11T23:00:07.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--qVuyBZAH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Web%2520Share%2520Target%2520%25E3%2581%25AE%2520POST%2520%25E3%2582%2592%25E3%2580%2581%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2581%25AB%25E9%2580%259A%25E3%2581%2595%25E3%2581%259A%25E3%2581%25AB%2520Service%2520Worker%2520%25E3%2581%25A7%25E5%258F%2597%25E3%2581%2591%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kentaro%2520Onishi%2520%257C%2520%25E5%25A4%25A7...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkxnWkUxMENIU0gweEVjZEJYMklMYm9KUWVsRDhJWUppRThJLUphRVl1NVUyby13PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "PWAのWeb Share Targetで受信したPOSTをサーバー経由せずService Workerで完結させる実装手法",
+    "summary_ja": "Androidの共有シートから画像等のデータを受け取るWeb Share Target APIの実装において、本来サーバーへ送信されるPOSTリクエストをService Workerで横取りしてブラウザ内で完結させるテクニックを解説。 バックエンド構築なしでオフライン動作やプライバシー保護を実現でき、個人開発のコスト削減やパフォーマンス向上に直結する。 サーバーレスでPWAの可能性を最大限に引き出す実用的な手法。",
+    "translations": {
+      "ja": {
+        "title": "PWAのWeb Share Targetで受信したPOSTをサーバー経由せずService Workerで完結させる実装手法",
+        "summary": "Androidの共有シートから画像等のデータを受け取るWeb Share Target APIの実装において、本来サーバーへ送信されるPOSTリクエストをService Workerで横取りしてブラウザ内で完結させるテクニックを解説。 バックエンド構築なしでオフライン動作やプライバシー保護を実現でき、個人開発のコスト削減やパフォーマンス向上に直結する。 サーバーレスでPWAの可能性を最大限に引き出す実用的な手法。"
+      },
+      "en": {
+        "title": "Intercepting Web Share Target POST Requests via Service Worker to Eliminate Backend Dependencies in PWA",
+        "summary": "This guide details an advanced implementation for PWA developers using the Web Share Target API, specifically on Android, to capture multipart/form-data POST requests directly within a Service Worker. By intercepting these requests instead of forwarding them to a standard web server, you can process shared images and data entirely client-side. This approach effectively enables robust offline capabilities and improves user privacy without requiring server-side infrastructure maintenance or API hosting costs. It is a highly practical optimization for solo developers aiming to build performant, fully local-first applications. The technique demonstrates that by leveraging standard browser lifecycle events, you can transform simple sharing features into powerful, serverless data ingestion pipelines that significantly reduce both complexity and operational overhead."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化",
+      "アップデート"
+    ],
+    "created_at": "2026-12-12T05:02:57.211Z"
+  },
+  {
+    "id": "art-1797051770887-46u3l",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/counterworks/articles/d19cfdaa2cc60b",
+    "published_at": "2026-12-12T02:00:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--85p55osu--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E7%25B5%258C%25E9%25A8%2593%25E8%2580%2585%25E3%2581%25AE%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AA%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E5%25AE%259F%25E8%25A1%258C%25E3%2582%2592%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2586%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E3%2580%2581%25E8%25A9%25A6%25E8%25A1%258C%25E9%258C%25AF%25E8%25AA%25A4%25E3%2581%2597%25E3%2581%259F%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%2597%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:yuasa3%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E3YTAwMGU1MjUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:COUNTERWORKS%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1pOWW5HT3Nuc0w4MlJTWmN2X1B4LW8xbFFlT3pSelFjb3Voa0RhVUlnbG9KOURnVT1zMjUwLWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIによるテスト自動実行の精度向上術：経験者の思考を模倣させるためのコンテキスト設計と評価基準の構築",
+    "summary_ja": "QAエンジニアがAIにテスト実行を任せる際、単に「テストして」と指示するだけでは品質は担保できない。 本記事では、AIに経験豊富なエンジニアと同等のテストを行わせるための試行錯誤を詳述する。 AIが参照するドキュメントの日本語構造を整理し、検証の根拠となる基準を明確に言語化することで、AIの判断精度を向上させた事例を紹介。 AI活用におけるQA業務の効率化と、人が注力すべき領域を定義するヒントとなる。",
+    "translations": {
+      "ja": {
+        "title": "AIによるテスト自動実行の精度向上術：経験者の思考を模倣させるためのコンテキスト設計と評価基準の構築",
+        "summary": "QAエンジニアがAIにテスト実行を任せる際、単に「テストして」と指示するだけでは品質は担保できない。 本記事では、AIに経験豊富なエンジニアと同等のテストを行わせるための試行錯誤を詳述する。 AIが参照するドキュメントの日本語構造を整理し、検証の根拠となる基準を明確に言語化することで、AIの判断精度を向上させた事例を紹介。 AI活用におけるQA業務の効率化と、人が注力すべき領域を定義するヒントとなる。"
+      },
+      "en": {
+        "title": "How a QA Engineer Optimized AI to Perform Software Testing Like an Experienced Human Tester",
+        "summary": "To bridge the gap between simple AI prompts and the intuitive testing capability of seasoned QA engineers, a dedicated QA team experimented with refining how AI handles execution. The key insight was that simply asking an AI to perform a test fails to replicate the nuanced judgment of a veteran tester. By meticulously restructuring the documentation AI references and explicitly codifying the validation logic and criteria into clear, structured natural language, the team succeeded in elevating AI's analytical accuracy. This experience demonstrates that treating AI as a junior tester requires significant front-loaded investment in context-setting and evaluation rubrics. For engineering teams, the takeaway is that automated testing quality depends less on the model itself and more on the quality of context provided."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-12T05:02:50.887Z"
+  },
+  {
+    "id": "art-1797051764676-emyvo",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+    "published_at": "2026-12-12T04:48:32.000Z",
+    "og_image_url": null,
+    "title_ja": "米政府のAI「ソフト国有化」構想が暗礁に、機密情報取扱資格の障壁により開発・導入が停滞",
+    "summary_ja": "AI開発の「ソフト国有化」を目指す米政府の構想が、機密情報取扱資格（セキュリティクリアランス）の運用上の不備により失速している。 多くのAIエンジニアや企業がこのプロセスを通れず、政府のAI導入プロジェクトが頓挫するケースが急増。 国家レベルの技術競争において、単なる規制強化よりも、人材の適格性評価プロセスの効率化こそが、AI社会実装の真のボトルネックであることを示唆している。",
+    "translations": {
+      "ja": {
+        "title": "米政府のAI「ソフト国有化」構想が暗礁に、機密情報取扱資格の障壁により開発・導入が停滞",
+        "summary": "AI開発の「ソフト国有化」を目指す米政府の構想が、機密情報取扱資格（セキュリティクリアランス）の運用上の不備により失速している。 多くのAIエンジニアや企業がこのプロセスを通れず、政府のAI導入プロジェクトが頓挫するケースが急増。 国家レベルの技術競争において、単なる規制強化よりも、人材の適格性評価プロセスの効率化こそが、AI社会実装の真のボトルネックであることを示唆している。"
+      },
+      "en": {
+        "title": "US Government’s 'Soft Nationalization' of AI stalls as security clearance hurdles block development",
+        "summary": "The United States government’s ambitious push for the 'soft nationalization' of artificial intelligence is hitting significant friction, primarily due to persistent bottlenecks in obtaining security clearances. Crucial AI development projects and government contracts are stalling because engineers and private firms struggle to navigate the Byzantine process required to access classified data. This ongoing operational failure highlights that the primary hurdle for national AI strategy isn't just the technology itself, but the antiquated, slow-moving bureaucratic gatekeeping that prevents talent from working on sensitive initiatives. For builders and companies eyeing public sector contracts, this signals a need to factor in extensive clearance delays as a foundational risk, as federal capacity remains severely constrained by personnel vetting infrastructure."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "ビジネス",
+      "研究",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-12T05:02:44.676Z"
+  },
+  {
+    "id": "art-1797051753675-zy34g",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/tak_business_vi/n/n94fb56ec9236",
+    "published_at": "2026-12-12T05:00:31.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/347954991/rectangle_large_type_2_78273200b47605ec9f88b0adaf87e536.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "月商2000万円を誇るAI語学アプリ「Verbi」の弱点を突く：発音のズレを日本語でフィードバックする会話アプリのプロトタイプ実装戦略",
+    "summary_ja": "月商2,000万円を稼ぎ出す人気AI会話アプリ「Verbi」の競合として、先行サービスの弱点である「微妙な発音のズレに対する日本語での詳細な矯正」に特化した学習アプリのプロトタイプ実装キットが公開された。 ユーザーは単にAIと会話するだけでなく、なぜ発音が違ったのかを言語的背景とともに理解できるため、学習効果を重視するユーザー層の獲得が見込める。",
+    "translations": {
+      "ja": {
+        "title": "月商2000万円を誇るAI語学アプリ「Verbi」の弱点を突く：発音のズレを日本語でフィードバックする会話アプリのプロトタイプ実装戦略",
+        "summary": "月商2,000万円を稼ぎ出す人気AI会話アプリ「Verbi」の競合として、先行サービスの弱点である「微妙な発音のズレに対する日本語での詳細な矯正」に特化した学習アプリのプロトタイプ実装キットが公開された。 ユーザーは単にAIと会話するだけでなく、なぜ発音が違ったのかを言語的背景とともに理解できるため、学習効果を重視するユーザー層の獲得が見込める。"
+      },
+      "en": {
+        "title": "Exploiting the blind spots of the $200k/mo AI app 'Verbi' with a Korean conversation tool that teaches via Japanese feedback",
+        "summary": "This implementation kit breaks down the structural weaknesses of Verbi, a $200,000 monthly recurring revenue AI language app, and provides a blueprint for a challenger product. The core strategy hinges on solving the specific pain point that Verbi ignores: providing granular, real-time feedback on pronunciation errors explained explicitly in Japanese. By shifting from simple conversational flow to deep, pedagogical correction, this approach captures users who demand high-fidelity learning rather than casual chat. For builders, the key lesson is that AI market saturation isn't a death sentence; instead of building generic wrappers, identifying nuanced gaps in incumbent user feedback loops allows developers to carve out profitable niches by delivering specialized educational value that broad-market giants fail to address."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-12T05:02:33.675Z"
+  },
+  {
     "id": "art-1797050884894-pdvlj",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9099,32 +9206,6 @@
     "created_at": "2026-12-11T04:17:27.525Z"
   },
   {
-    "id": "art-1796962640776-1x43t",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/papa_ai_labo/n/n217694af7434",
-    "published_at": "2026-12-11T03:38:32.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/347922104/rectangle_large_type_2_758d0d5351b5899e25dbb551e1036eff.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "ドラマ『VIVANT』公式コラボ全52件を網羅するファンまとめサイトの構築秘話：情報収集からカテゴリ整理・実装まで",
-    "summary_ja": "TBS日曜劇場『VIVANT』の全52件に及ぶ公式コラボレーション情報を網羅した、非公式ファンまとめサイトを個人開発で構築した。 単に情報をリスト化するだけでなく、ユーザーが目的のコラボを見つけやすいようカテゴリ別に整理する仕組みを実装し、情報の検索性と閲覧体験を最大化した。 コンテンツの収集からWebサイトの設計まで一貫して手掛けるプロセスは、特定のニッチな需要に対して質の高いデータベース体験を提供する個人開発の好例といえる。",
-    "translations": {
-      "ja": {
-        "title": "ドラマ『VIVANT』公式コラボ全52件を網羅するファンまとめサイトの構築秘話：情報収集からカテゴリ整理・実装まで",
-        "summary": "TBS日曜劇場『VIVANT』の全52件に及ぶ公式コラボレーション情報を網羅した、非公式ファンまとめサイトを個人開発で構築した。 単に情報をリスト化するだけでなく、ユーザーが目的のコラボを見つけやすいようカテゴリ別に整理する仕組みを実装し、情報の検索性と閲覧体験を最大化した。 コンテンツの収集からWebサイトの設計まで一貫して手掛けるプロセスは、特定のニッチな需要に対して質の高いデータベース体験を提供する個人開発の好例といえる。"
-      },
-      "en": {
-        "title": "Building a comprehensive archive for 52 official VIVANT drama collaborations: From manual content scraping to structured frontend delivery",
-        "summary": "A developer successfully launched an unofficial fan archive aggregating all 52 official collaborations for the hit Japanese drama 'VIVANT.' The project evolved beyond a simple list, implementing a categorized structural system that helps users navigate complex partnership data efficiently. By curating scattered marketing assets into a searchable, intuitive interface, the developer demonstrates how creating specialized, high-quality databases for niche fan communities can provide immense utility. The project underscores a key lesson for indie builders: the most valuable tools are often those that solve the 'information overload' problem for passionate fanbases by turning fragmented social media and PR updates into a clean, searchable, and sustainable digital repository for long-term discovery."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-11T04:17:20.776Z"
-  },
-  {
     "id": "art-1796961760795-5xrcd",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -14408,32 +14489,6 @@
     "created_at": "2026-12-10T04:02:27.129Z"
   },
   {
-    "id": "art-1796874513122-gmyce",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.entrepreneur.com/business-news/tech/is-ai-creating-or-killing-jobs-evidence-points-to-a-third-answer",
-    "published_at": "2026-12-10T03:19:35.000Z",
-    "og_image_url": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-redesigning-jobs-1226_g2249902862.jpg",
-    "title_ja": "AIは雇用を破壊するのか創造するのか？研究が示す「第三の回答」—タスクの補完による労働生産性への影響を分析",
-    "summary_ja": "AIが雇用を奪うか創出するかという二項対立に対し、最新の経済研究は「タスクの再編と補完」という第三の道を示唆している。 AIの導入は単純な代替ではなく、特定の業務プロセスを自動化しつつ、人間の役割をより高度な意思決定や創造的作業へシフトさせることで労働生産性を向上させている。 開発者や起業家にとって、AI活用は人員削減の道具ではなく、既存チームの能力を拡張し、市場価値の高い製品開発へリソースを再分配するためのレバレッジとして捉えるべきだ。",
-    "translations": {
-      "ja": {
-        "title": "AIは雇用を破壊するのか創造するのか？研究が示す「第三の回答」—タスクの補完による労働生産性への影響を分析",
-        "summary": "AIが雇用を奪うか創出するかという二項対立に対し、最新の経済研究は「タスクの再編と補完」という第三の道を示唆している。 AIの導入は単純な代替ではなく、特定の業務プロセスを自動化しつつ、人間の役割をより高度な意思決定や創造的作業へシフトさせることで労働生産性を向上させている。 開発者や起業家にとって、AI活用は人員削減の道具ではなく、既存チームの能力を拡張し、市場価値の高い製品開発へリソースを再分配するためのレバレッジとして捉えるべきだ。"
-      },
-      "en": {
-        "title": "Beyond the binary: New economic research suggests AI is neither creating nor killing jobs but redefining task composition",
-        "summary": "The recurring debate over whether AI destroys jobs or generates new ones misses the nuance revealed by recent economic analysis, which points to a 'third answer': task supplementation. Rather than simply replacing human labor, AI tools are restructuring workflows by automating routine sub-tasks, effectively shifting human focus toward high-leverage decision-making and creative problem-solving. This shift ultimately drives productivity gains by augmenting worker output rather than just trimming headcount. For founders and engineering leads, the takeaway is clear: view AI not as a mechanism for cost-cutting layoffs, but as a force multiplier that allows your existing team to allocate their bandwidth toward building higher-value features and navigating complex market challenges that were previously time-prohibitive for smaller agile crews."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-10T03:48:33.122Z"
-  },
-  {
     "id": "art-1796873569571-x1rn4",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -16608,33 +16663,6 @@
     "created_at": "2026-12-09T19:02:58.885Z"
   },
   {
-    "id": "art-1796842972562-gkkaw",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/videotoken/articles/a6db6077c4a695",
-    "published_at": "2026-12-09T11:08:20.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--9VIXg8Ua--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:HappyWan%2520%2528HappyHorse%2520%252F%2520Wan%25204.0%2529%2520vs%2520Seedance%25202.5%2520vs%2520Wan%25203....%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:VideoToken%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTFA5Yzd5WWFad0Nlb1FNVHYwbV9ISU9RZF9uWTJVMHIzZi12Vm15YnVBNndXaFJBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "動画生成AI「HappyWan」登場：Wan 3.0やSeedance 2.5と比較するAPIパイプライン選定基準と45秒生成のコスト効率",
-    "summary_ja": "動画生成AI市場にて、Alibabaの「HappyWan（HappyHorse/Wan 4.0）」が正式リリースされ、Seedance 2.5やWan 3.0との性能比較が注目を集めている。 2026年12月現在、プロダクション導入においては「45秒の長尺生成」「ネイティブ4K画質」「API単価」の3指標が選定の鍵となる。 単なる品質比較を超え、推論コストと生成時間を最適化するパイプライン設計が、長尺動画サービス構築において不可欠な戦略となっている。",
-    "translations": {
-      "ja": {
-        "title": "動画生成AI「HappyWan」登場：Wan 3.0やSeedance 2.5と比較するAPIパイプライン選定基準と45秒生成のコスト効率",
-        "summary": "動画生成AI市場にて、Alibabaの「HappyWan（HappyHorse/Wan 4.0）」が正式リリースされ、Seedance 2.5やWan 3.0との性能比較が注目を集めている。 2026年12月現在、プロダクション導入においては「45秒の長尺生成」「ネイティブ4K画質」「API単価」の3指標が選定の鍵となる。 単なる品質比較を超え、推論コストと生成時間を最適化するパイプライン設計が、長尺動画サービス構築において不可欠な戦略となっている。"
-      },
-      "en": {
-        "title": "New HappyWan Video AI Benchmark: Evaluating 45-Second Generation Efficiency Against Wan 3.0 and Seedance 2.5 APIs",
-        "summary": "The release of Alibaba’s new flagship HappyWan—also referenced as HappyHorse or Wan 4.0—has reset the landscape for production-grade video generation, prompting direct performance comparisons against competitors like Seedance 2.5 and the existing Wan 3.0 API. As of December 2026, development teams are rigorously evaluating these models across three critical pillars: 45-second long-form consistency, native 4K output resolution, and unit API cost efficiency. The shift highlights that choosing a model is no longer just about visual fidelity; engineers must prioritize pipeline throughput and inference economics to scale long-form video services. For builders integrating these models, the practical takeaway is to model API costs specifically against duration constraints, as optimizing for these new 45-second capabilities dramatically alters total operational expenditure."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "動画",
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-09T19:02:52.562Z"
-  },
-  {
     "id": "art-1796842065991-5cjjw",
     "source_id": "source-aws-ml",
     "source_name": "AWS Machine Learning Blog",
@@ -18090,32 +18118,6 @@
       "研究"
     ],
     "created_at": "2026-12-09T14:18:35.036Z"
-  },
-  {
-    "id": "art-1796825100661-u3eap",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/fuetas/articles/5a530679558576",
-    "published_at": "2026-12-09T13:57:41.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--2G7jMn_y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:OCI%25E4%25B8%2580%25E6%2599%2582IP%25E3%2581%25AF%25E5%2581%259C%25E6%25AD%25A2%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E6%25AE%258B%25E3%2582%258B%2520%25E2%2580%2595%2520AI%25E3%2581%25AE%25E3%2580%258C%25E5%25BD%25B1%25E9%259F%25BF%25E3%2581%25AF%25E5%25B0%258F%25E3%2581%2595%25E3%2581%2584%25E3%2580%258D%25E3%2581%25AB%25E6%258A%259C%25E3%2581%2591%25E3%2581%258C%25E3%2581%2582%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2588%25E3%2582%258A%2520%25E3%2581%25A8%2520%25E3%2581%259D%25E3%2582%2589%25EF%25BC%2588Muse%25EF%25BC%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M0NDNhMjU4ODMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Oracle Cloudの「一時IP」罠：AIが看過したサーバーダウンリスクとインフラ構成の盲点",
-    "summary_ja": "Oracle CloudのAlways Free枠でブログを運用中、一時IP（Ephemeral IP）を使用していたために再起動で接続不能になるリスクを指摘された。 AIアシスタントに確認した際は「影響は小さい」との回答だったが、実際にはIP変更によるWebhookの遮断やSSL証明書の更新停止など、実運用上の致命的な障害を招くことが判明。",
-    "translations": {
-      "ja": {
-        "title": "Oracle Cloudの「一時IP」罠：AIが看過したサーバーダウンリスクとインフラ構成の盲点",
-        "summary": "Oracle CloudのAlways Free枠でブログを運用中、一時IP（Ephemeral IP）を使用していたために再起動で接続不能になるリスクを指摘された。 AIアシスタントに確認した際は「影響は小さい」との回答だったが、実際にはIP変更によるWebhookの遮断やSSL証明書の更新停止など、実運用上の致命的な障害を招くことが判明。"
-      },
-      "en": {
-        "title": "The Oracle Cloud Ephemeral IP trap: How AI missed a critical server downtime risk",
-        "summary": "Running a WordPress blog on Oracle Cloud’s Always Free tier, a developer realized their reliance on ephemeral public IPs posed a major risk: server reboots would change the IP, breaking external integrations like LINE Webhooks and causing SSL renewal failures. Despite consulting an AI assistant that initially dismissed the risk as minimal, the reality was a critical point of failure that required immediate architectural remediation. This experience serves as a stark reminder that AI models often overlook infrastructure-specific lifecycle nuances, such as the operational necessity of switching to reserved public IPs to maintain persistent connectivity. For builders, the key takeaway is to treat cloud resource persistence—not just model suggestions—as the baseline for production-ready architecture, regardless of how helpful the AI seems."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-09T14:05:00.661Z"
   },
   {
     "id": "art-1796825082022-sjh66",
