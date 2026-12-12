@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1797087787563-cwr45",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/penguin_2026/articles/506019c8f743ec",
+    "published_at": "2026-12-12T11:25:47.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--KbEyYWY2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2595%2599%25E4%25BF%259D%25E3%2582%2592%25E5%259F%258B%25E3%2582%2581%25E3%2581%25AB%25E3%2581%2584%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E3%2581%25BE%25E3%2581%259F%25E5%2588%25A5%25E3%2581%25AE%25E5%25A3%2581%25E3%2581%258C%25E8%25A6%258B%25E3%2581%2588%25E3%2581%259F%25EF%25BC%259A%25E5%2587%25BA%25E5%2585%25B8%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%25AE%25E7%25B6%259A%25E7%25B7%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25AE%25E3%2583%25B3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M5YTViYjU5MDguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Cloudflare上の行政チャットボットで出典検証を実装：存在しない出典番号の排除と金額・期限の機械的照合による回答精度向上",
+    "summary_ja": "行政系チャットボットにおいて、モデルが捏造した出典番号を弾く検証ロジックと、回答内の金額・期限がソース本文と一致するかを照合する仕組みを実装した。 検証の結果、誤った出典の排除には成功したものの、比較用モデルが必要な点や、照合精度の限界という課題も浮き彫りになった。 RAGの信頼性を担保するためには、単なる検索だけでなく、後段での厳密なクロスチェックの実装が開発の重要課題となる。",
+    "translations": {
+      "ja": {
+        "title": "Cloudflare上の行政チャットボットで出典検証を実装：存在しない出典番号の排除と金額・期限の機械的照合による回答精度向上",
+        "summary": "行政系チャットボットにおいて、モデルが捏造した出典番号を弾く検証ロジックと、回答内の金額・期限がソース本文と一致するかを照合する仕組みを実装した。 検証の結果、誤った出典の排除には成功したものの、比較用モデルが必要な点や、照合精度の限界という課題も浮き彫りになった。 RAGの信頼性を担保するためには、単なる検索だけでなく、後段での厳密なクロスチェックの実装が開発の重要課題となる。"
+      },
+      "en": {
+        "title": "Validating RAG: Implementing Source Verification and Automated Fact-Checking for Cloudflare-Based Government Chatbots",
+        "summary": "To improve trust in a government-focused RAG chatbot running on Cloudflare Workers, the developer implemented two critical verification layers: filtering out non-existent citation IDs and performing mechanical cross-checks to verify monetary figures and deadlines against the original source documents. While the system successfully dropped non-existent citations, the experiment revealed significant hurdles, including the need for control groups using weaker models and limitations in the automated verification logic. Moving beyond simple semantic search, this implementation highlights that building reliable LLM applications requires rigorous post-generation validation layers. For builders, this underscores that accuracy in sensitive domains like government services hinges on creating deterministic checks that treat model output as untrusted until verified against raw source text."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-12T15:03:07.563Z"
+  },
+  {
+    "id": "art-1797087779986-cjh6h",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.modelbias.ai/pelican-on-a-bicycle-test",
+    "published_at": "2026-12-12T14:40:58.000Z",
+    "og_image_url": "https://www.modelbias.ai/images/modelbias-share-v3.png",
+    "title_ja": "AI画像生成におけるSVG描画の精度を検証する「ペリカンと自転車」テスト：LLMと画像モデルの空間推論能力を測定",
+    "summary_ja": "「The Great SVG Bird Race」は、AIモデルが複雑な指示に従ってSVG形式で図形を描画できるかを測定する新しいベンチマークテストです。 特に「自転車に乗るペリカン」といった空間的な配置やオブジェクトの構成が必要な指示に対して、各モデルがどの程度正確なパスやレイヤー構造を生成できるかを可視化します。 単に綺麗な絵を生成するだけでなく、プロンプトに忠実な構造的データ出力能力が求められるAI開発者にとって、モデル選定の重要な指標となります。",
+    "translations": {
+      "ja": {
+        "title": "AI画像生成におけるSVG描画の精度を検証する「ペリカンと自転車」テスト：LLMと画像モデルの空間推論能力を測定",
+        "summary": "「The Great SVG Bird Race」は、AIモデルが複雑な指示に従ってSVG形式で図形を描画できるかを測定する新しいベンチマークテストです。 特に「自転車に乗るペリカン」といった空間的な配置やオブジェクトの構成が必要な指示に対して、各モデルがどの程度正確なパスやレイヤー構造を生成できるかを可視化します。 単に綺麗な絵を生成するだけでなく、プロンプトに忠実な構造的データ出力能力が求められるAI開発者にとって、モデル選定の重要な指標となります。"
+      },
+      "en": {
+        "title": "The Great SVG Bird Race: Validating AI Model Capabilities in Precise Structural SVG Rendering and Spatial Reasoning",
+        "summary": "The Great SVG Bird Race introduces a fresh benchmark specifically designed to test whether AI models can follow complex instructions to output valid, structured SVG graphics. By tasking models with challenges like rendering a 'pelican on a bicycle,' the test evaluates spatial reasoning, accurate path generation, and the ability to maintain correct layering hierarchies. Unlike standard image generation metrics which focus purely on visual aesthetic, this benchmark quantifies how well models adhere to structural prompting, which is a critical capability for builders working on functional code-generation or UI-layout tasks. For developers integrating AI into design pipelines, this test provides a necessary signal on which models can reliably handle programmatic drawing instructions versus those that simply hallucinate visual artifacts."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究",
+      "画像生成"
+    ],
+    "created_at": "2026-12-12T15:02:59.986Z"
+  },
+  {
+    "id": "art-1797087771044-2keji",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/himorish/items/36dd54a38e006baea2fc",
+    "published_at": "2026-12-12T15:00:45.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTQwNDk2JTJGZWIwZWRhNjQxYzk2NGE5NmRhZjkzZmEzY2ZkMjc3NWE3Nzk2YmIxNCUyRnhfbGFyZ2UucG5nJTNGMTc5NzA3NTgwMT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZjdmZWViYjJiYjNkNjk1NjIzNDEwNTE0OWU5MWFkYjk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3465a691d641d20944c0b4bbde282f11?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJTk3JUUzJTgzJUFEJUUzJTgzJUIzJUUzJTgzJTk3JUUzJTgzJTg4JUUzJTgyJTkyJUU2JUFGJThFJUU1JTlCJTlFJUU2JTlCJUI4JUUzJTgxJThGJUUzJTgxJUFFJUUzJTgyJTkyJUUzJTgyJTg0JUUzJTgyJTgxJUUzJTgxJUE2JUUzJTgwJTgxQUklRTMlODElQUUlRTQlQkIlOTUlRTQlQkElOEIlRTMlODIlOTIlRTMlODAlOEMlRTglQTglQUQlRTglQTglODglRTMlODAlOEQlRTMlODElOTclRTMlODElQTYlRTMlODElQkYlRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz05N2VlYTE5ZmI5ODgzZGY1MTc4MTc2ZGExODBiMmFjOQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBoaW1vcmlzaCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTJhNjVjNjA0NmY2ZGExZDVlOWZmNjQyYmUxYjUwMzJk&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=4650c7b595ff0a3cfc90477d6ed75e00",
+    "title_ja": "プロンプトエンジニアリングの脱却：AIの「対話」を「設計」へと昇華させるためのタスク自動化とワークフロー構築術",
+    "summary_ja": "毎回手動でプロンプトを入力する作業から脱却し、AIの役割とフローを事前に定義する「AI設計」のアプローチを解説する。 複雑なタスクをモジュール化し、コンテキストの管理を自動化することで、作業の再現性と品質を安定させる手法を紹介。 プロンプト作成を繰り返す場当たり的な活用法を見直し、システム全体としてAIを統合する視点は、個人開発における生産性を飛躍的に高める鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "プロンプトエンジニアリングの脱却：AIの「対話」を「設計」へと昇華させるためのタスク自動化とワークフロー構築術",
+        "summary": "毎回手動でプロンプトを入力する作業から脱却し、AIの役割とフローを事前に定義する「AI設計」のアプローチを解説する。 複雑なタスクをモジュール化し、コンテキストの管理を自動化することで、作業の再現性と品質を安定させる手法を紹介。 プロンプト作成を繰り返す場当たり的な活用法を見直し、システム全体としてAIを統合する視点は、個人開発における生産性を飛躍的に高める鍵となる。"
+      },
+      "en": {
+        "title": "Stop writing prompts every time: Architecting AI workflows by transitioning from reactive chat to structured task design",
+        "summary": "The article proposes shifting away from manual, repetitive prompt engineering toward a structured 'AI design' methodology where workflows and roles are predefined. By modularizing complex tasks and automating context management, developers can achieve significantly higher output consistency and quality compared to ad-hoc prompting. The piece walks through how treating AI interactions as modular systems rather than conversational snippets allows for better scalability and reproducibility in daily development tasks. For builders, this transition is critical: moving from simply 'prompting' to architecting your AI integration as a repeatable pipeline is the most effective way to eliminate friction and elevate productivity in personal software projects, ultimately treating your AI agents as reliable components rather than unpredictable assistants."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-12T15:02:51.044Z"
+  },
+  {
+    "id": "art-1797087764729-y3800",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/ishizakahiroshi/n/nd24079d96ebd",
+    "published_at": "2026-12-12T14:59:21.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/348710079/rectangle_large_type_2_055b3978dc960428bb9ea0fdfdaa8f52.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "4人のAIに自宅Linuxサーバーへの直接アクセス権を付与した検証結果、実際に仕事が完遂できたのはわずか1人",
+    "summary_ja": "自宅のLinux環境へ直接アクセス権を与え、自律的な作業が可能かを主要なAI 4モデルで検証したところ、実際に完遂できたのは1モデルのみでした。 残りの3モデルは直接的な制御に課題があるものの、非同期の記録ログまたは即時応答のAPIエンドポイントを経由すればタスク実行は可能です。 セキュリティを担保しつつAIに環境操作を任せるため、今後はOSレベルで隔離された仮想マシン上に専用の実行環境を構築するアプローチが現実的でしょう。",
+    "translations": {
+      "ja": {
+        "title": "4人のAIに自宅Linuxサーバーへの直接アクセス権を付与した検証結果、実際に仕事が完遂できたのはわずか1人",
+        "summary": "自宅のLinux環境へ直接アクセス権を与え、自律的な作業が可能かを主要なAI 4モデルで検証したところ、実際に完遂できたのは1モデルのみでした。 残りの3モデルは直接的な制御に課題があるものの、非同期の記録ログまたは即時応答のAPIエンドポイントを経由すればタスク実行は可能です。 セキュリティを担保しつつAIに環境操作を任せるため、今後はOSレベルで隔離された仮想マシン上に専用の実行環境を構築するアプローチが現実的でしょう。"
+      },
+      "en": {
+        "title": "Testing 4 top AI models for direct access to home Linux servers reveals only one succeeds at autonomous execution",
+        "summary": "We tested four leading AI models to see if they could operate directly inside a home Linux environment, but only one model proved capable of seamless execution. For the other three models, while direct server access remains unstable, task execution is still viable by routing inputs through persistent asynchronous logs or immediate API-driven response channels. To bridge this gap while maintaining robust security, the optimal architecture involves isolating a virtual machine as a dedicated workspace for the bot, effectively sandboxing it from the host system. This experiment underscores that rather than granting direct root access, builders should architect constrained entry points for AI agents to interact with servers safely, ensuring controlled access while preventing unintended system-wide modifications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-12T15:02:44.729Z"
+  },
+  {
     "id": "art-1797086867482-rn67r",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -11120,33 +11225,6 @@
     "created_at": "2026-12-11T06:18:01.864Z"
   },
   {
-    "id": "art-1796969862634-wj0w8",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://news.ycombinator.com/item?id=50848919",
-    "published_at": "2026-12-11T05:18:36.000Z",
-    "og_image_url": null,
-    "title_ja": "開発者のAI利用料は誰が払うべきか？生産性向上を理由に会社が負担すべきか、個人の研鑽と見なすべきか議論が白熱",
-    "summary_ja": "Hacker Newsで「開発者のAI利用コストは誰が負担すべきか」という議論が活発だ。 生産性向上による会社への貢献と、スキル向上による個人の価値という二面性がある中、多くの意見は「業務ツールである以上、会社が経費として負担すべき」という結論に傾いている。 一方で、自費で投資して能力を磨く個人の主体性も指摘されており、コスト負担のあり方は組織のDX成熟度を示す指標になりそうだ。",
-    "translations": {
-      "ja": {
-        "title": "開発者のAI利用料は誰が払うべきか？生産性向上を理由に会社が負担すべきか、個人の研鑽と見なすべきか議論が白熱",
-        "summary": "Hacker Newsで「開発者のAI利用コストは誰が負担すべきか」という議論が活発だ。 生産性向上による会社への貢献と、スキル向上による個人の価値という二面性がある中、多くの意見は「業務ツールである以上、会社が経費として負担すべき」という結論に傾いている。 一方で、自費で投資して能力を磨く個人の主体性も指摘されており、コスト負担のあり方は組織のDX成熟度を示す指標になりそうだ。"
-      },
-      "en": {
-        "title": "Should Companies Pay for Developer AI Token Costs? Debating Corporate Responsibility Versus Individual Professional Investment",
-        "summary": "A spirited debate on Hacker News explores whether engineering teams should mandate corporate reimbursement for AI token usage or if developers should treat AI subscriptions as personal professional investments. While developers argue that AI tools drastically enhance personal throughput, the prevailing sentiment is that because this productivity directly drives business value, companies must absorb these costs just as they do for IDE licenses or cloud infrastructure. However, some contributors warn that relying solely on corporate accounts can stifle personal experimentation outside of strict work hours. Ultimately, the consensus highlights that treating AI tokens as standard business expenses is essential for organizations looking to integrate AI-driven development workflows effectively without creating perverse incentives for their staff."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-11T06:17:42.634Z"
-  },
-  {
     "id": "art-1796968960013-ut96p",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -15319,32 +15397,6 @@
       "開発"
     ],
     "created_at": "2026-12-10T07:17:49.368Z"
-  },
-  {
-    "id": "art-1796886319388-pwpm0",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/urakawa_jinsei/articles/0c2e6acc88a23e",
-    "published_at": "2026-12-09T23:00:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--r3LQA3SD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25B5%258C%25E9%25A8%2593%25E3%2581%25A8%25E3%2581%25AF%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2581%25A7%25E3%2581%2582%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Jinsei%2520Urakawa%2520%257C%2520%25E6%25B5%25A6%25E5%25B7%259D%25E4%25BB%2581%25E6%2588%2590%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NzMwZmQ0ZjkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "「経験とはキャッシュである」障害対応でAIに完敗した若手エンジニアが見たシニアエンジニアの技術的直感と仮説構築の決定的な差",
-    "summary_ja": "エンジニアにとって「経験」とは、膨大な過去の障害パターンやコードの挙動を即座に引き出せる「キャッシュ」そのものである。 AIを用いた広範囲の検索に頼る若手に対し、シニアエンジニアは過去の経験則から仮説を絞り込み、最小限のコード読解で原因を特定する。 技術スタックが変化しても、この「仮説の精度」というエンジニアの本質的な資産は、AI時代においてもなお差別化要因であり続ける。",
-    "translations": {
-      "ja": {
-        "title": "「経験とはキャッシュである」障害対応でAIに完敗した若手エンジニアが見たシニアエンジニアの技術的直感と仮説構築の決定的な差",
-        "summary": "エンジニアにとって「経験」とは、膨大な過去の障害パターンやコードの挙動を即座に引き出せる「キャッシュ」そのものである。 AIを用いた広範囲の検索に頼る若手に対し、シニアエンジニアは過去の経験則から仮説を絞り込み、最小限のコード読解で原因を特定する。 技術スタックが変化しても、この「仮説の精度」というエンジニアの本質的な資産は、AI時代においてもなお差別化要因であり続ける。"
-      },
-      "en": {
-        "title": "Why experience is effectively a cache: Lessons on hypothesis-driven debugging vs. AI-driven search from a junior engineer's humbling experience",
-        "summary": "To an engineer, experience acts as a high-performance cache, allowing them to instantly retrieve relevant patterns from past incidents instead of searching from scratch. While junior developers often rely on AI to brute-force a vast search space, senior engineers use their mental cache to formulate precise hypotheses, identifying root causes by inspecting only a handful of specific code blocks. This contrast highlights that even as AI tools dominate basic coding tasks, the engineer's ability to sharpen their internal model—effectively training their own cache through repeated debugging—remains an irreplaceable asset. In an era of LLM-assisted development, building deep, foundational knowledge is not obsolete; it is the critical differentiator that separates efficient problem solvers from those who merely query models."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-10T07:05:19.388Z"
   },
   {
     "id": "art-1796886295474-60l10",
@@ -54334,60 +54386,5 @@
       "課金・ペイウォール"
     ],
     "created_at": "2026-11-12T15:03:58.659Z"
-  },
-  {
-    "id": "art-1794495768819-jokib",
-    "source_id": "source-fireflies",
-    "source_name": "Fireflies.ai Blog",
-    "url": "https://fireflies.ai/blog/hipaa-compliant-ai-note-taker",
-    "published_at": "2026-11-12T12:00:00.000Z",
-    "og_image_url": null,
-    "title_ja": "医療現場向けAI議事録ツール導入の要点：2026年版HIPAA準拠チェックリストと事業者評価の指針",
-    "summary_ja": "医療機関がAI議事録ツールを選定する際、HIPAA規制下で保護されるべき個人健康情報（PHI）を安全に扱うためには、サービス提供者がBAA（事業提携契約）を締結可能であるかどうかが最大の焦点となる。 単なる暗号化だけでなく、データ保存の場所やアクセス制御、モデル学習への利用制限などを網羅した独自の評価基準を持つことが不可欠だ。 本ガイドは、セキュリティ要件の整理から具体的な選定フローまでを網羅し、医療DX推進に伴うリスク管理の決定版を提示する。",
-    "translations": {
-      "ja": {
-        "title": "医療現場向けAI議事録ツール導入の要点：2026年版HIPAA準拠チェックリストと事業者評価の指針",
-        "summary": "医療機関がAI議事録ツールを選定する際、HIPAA規制下で保護されるべき個人健康情報（PHI）を安全に扱うためには、サービス提供者がBAA（事業提携契約）を締結可能であるかどうかが最大の焦点となる。 単なる暗号化だけでなく、データ保存の場所やアクセス制御、モデル学習への利用制限などを網羅した独自の評価基準を持つことが不可欠だ。 本ガイドは、セキュリティ要件の整理から具体的な選定フローまでを網羅し、医療DX推進に伴うリスク管理の決定版を提示する。"
-      },
-      "en": {
-        "title": "HIPAA-Compliant AI Meeting Notes: A 2026 Buyer’s Guide for Evaluating BAA and Security Standards in Healthcare",
-        "summary": "Selecting an AI note-taker for healthcare organizations requires prioritizing HIPAA compliance, specifically confirming whether vendors offer a Business Associate Agreement (BAA) for protected health information (PHI). Beyond basic encryption, prospective buyers must evaluate data residency policies, access controls, and strict prohibitions against using call transcripts for model training. This comprehensive guide outlines a vetting framework for teams navigating the complex intersection of AI productivity and medical compliance. For builders and healthcare IT leaders, the takeaway is clear: do not settle for simple security marketing claims. Rigorous vendor diligence must center on legal binding contracts and transparent data architecture, ensuring that patient privacy remains structurally shielded while enabling the efficiencies of automated documentation in clinical settings."
-      }
-    },
-    "tool_tags": [
-      "Fireflies"
-    ],
-    "genre_tags": [
-      "開発",
-      "セキュリティ",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-12T15:02:48.819Z"
-  },
-  {
-    "id": "art-1794495755466-1u6rs",
-    "source_id": "source-benchlm",
-    "source_name": "BenchLM（モデル動向）",
-    "url": "https://af.net/news/after-jensen-huang-nvidia-leadership-change-developing-countries/",
-    "published_at": "2026-11-12T15:00:16.000Z",
-    "og_image_url": "https://af.net/wp-content/uploads/jensen-huang-josep-borrell-nvidia-2024.jpg",
-    "title_ja": "NVIDIAのジェンスン・フアンCEO退任が途上国に与える影響、33年の創業体制終了後のリーダーシップリスクとCUDAエコシステムの行方",
-    "summary_ja": "33年間にわたりNVIDIAを率いてきたジェンスン・フアン氏の退任は、単なるCEO交代以上の意味を持つ。 NVIDIAのチップに依存する開発途上国にとって、彼のカリスマ性に支えられていたCUDAエコシステムや戦略的供給網が、創業者の不在により不透明化するリスクがあるからだ。 AIインフラの地政学的優位性が揺らぐ中、途上国の開発者は今後の供給チェーンやソフトウェア互換性に備え、技術の依存度と調達戦略を再評価すべき局面に来ている。",
-    "translations": {
-      "ja": {
-        "title": "NVIDIAのジェンスン・フアンCEO退任が途上国に与える影響、33年の創業体制終了後のリーダーシップリスクとCUDAエコシステムの行方",
-        "summary": "33年間にわたりNVIDIAを率いてきたジェンスン・フアン氏の退任は、単なるCEO交代以上の意味を持つ。 NVIDIAのチップに依存する開発途上国にとって、彼のカリスマ性に支えられていたCUDAエコシステムや戦略的供給網が、創業者の不在により不透明化するリスクがあるからだ。 AIインフラの地政学的優位性が揺らぐ中、途上国の開発者は今後の供給チェーンやソフトウェア互換性に備え、技術の依存度と調達戦略を再評価すべき局面に来ている。"
-      },
-      "en": {
-        "title": "Nvidia’s post-Jensen Huang era: Why 33 years of founder leadership ending creates strategic risks for developing nations dependent on CUDA",
-        "summary": "Jensen Huang’s resignation after 33 years marks the end of an era for Nvidia, raising critical questions for developing countries that heavily rely on the company's hardware. With the founder’s vision no longer anchoring the ship, nations dependent on Nvidia chips now face significant uncertainty regarding the stability of the CUDA developer ecosystem and potential shifts in global supply chain prioritization. This leadership transition forces developing economies to reconsider their heavy reliance on a single vendor's architecture. For builders and strategists in these regions, the takeaway is clear: the era of guaranteed Nvidia dominance is entering a new, volatile phase, requiring immediate diversification of hardware and software dependencies to mitigate the risks associated with this impending corporate structural change."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-11-12T15:02:35.466Z"
   }
 ]
