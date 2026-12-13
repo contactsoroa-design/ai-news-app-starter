@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797163382227-8srgv",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/yutoa/articles/5253295f4b96a4",
+    "published_at": "2026-12-13T07:31:54.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--j17VhQvi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Supabase%2520Realtime%25E3%2581%25AEWebSocket%25E3%2581%258C%25E3%2583%2596%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%25E8%25A9%25B1%25EF%25BC%2588egress%25E5%2588%25B6%25E9%2599%2590%25E3%2581%258B%25E5%2588%2587%25E3%2582%258A%25E5%2588%2586%25E3%2581%2591%25E7%25B7%25A8%25E3%2583%25BB%25E8%25A7%25A3%25E6%25B1%25BA%25E5%2589%258D%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E7%25A0%2594%25E7%25A9%25B6%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBiOTA5ZTU4YjcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "SupabaseのWebSocketエラー「SUPABASE_EGRESS_REALTIME_BLOCKED」発生時の原因切り分けと調査手順の記録",
+    "summary_ja": "Supabase Realtimeを利用した開発環境にて「SUPABASE_EGRESS_REALTIME_BLOCKED」というWebSocket接続エラーが発生。 エラー名から egress制限を疑いたくなるが、真因は未特定である。 本稿では「直した話」ではなく、発生状況の整理と、今後どのように検証を進めるべきかという切り分けプロセスを詳述する。 同様のエラーに遭遇した個人開発者が、論理的に原因を特定するためのトラブルシューティングの指針として活用できる。",
+    "translations": {
+      "ja": {
+        "title": "SupabaseのWebSocketエラー「SUPABASE_EGRESS_REALTIME_BLOCKED」発生時の原因切り分けと調査手順の記録",
+        "summary": "Supabase Realtimeを利用した開発環境にて「SUPABASE_EGRESS_REALTIME_BLOCKED」というWebSocket接続エラーが発生。 エラー名から egress制限を疑いたくなるが、真因は未特定である。 本稿では「直した話」ではなく、発生状況の整理と、今後どのように検証を進めるべきかという切り分けプロセスを詳述する。 同様のエラーに遭遇した個人開発者が、論理的に原因を特定するためのトラブルシューティングの指針として活用できる。"
+      },
+      "en": {
+        "title": "Troubleshooting SUPABASE_EGRESS_REALTIME_BLOCKED errors: Diagnostic steps for WebSocket connectivity issues in personal production environments",
+        "summary": "Developers using Supabase Realtime may encounter the specific WebSocket error SUPABASE_EGRESS_REALTIME_BLOCKED, which suggests an egress traffic limitation but often lacks immediate clarity. This post documents the diagnostic journey of an AI research project facing this exact blocking issue. Rather than presenting a simple fix, it outlines a methodical troubleshooting framework to isolate whether the root cause lies in bandwidth limits, configuration errors, or unexpected client behavior. By breaking down the investigation process, the author provides a template for developers to audit their own real-time architectures, ensuring they can systematically verify and resolve connection drops. It is an essential read for anyone managing WebSocket-heavy applications who needs to move beyond guessing toward evidence-based debugging."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-13T12:03:02.227Z"
+  },
+  {
+    "id": "art-1797163371700-ibfag",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/jouhari_2005/n/n4f7be0e2b81b",
+    "published_at": "2026-12-13T11:44:13.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/349147111/rectangle_large_type_2_ad324307fbe946ae239d3ae4c045531c.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "400個のWebツールを開発しても収益化できなかった理由：量産戦略が抱える「検証不足」という致命的な落とし穴",
+    "summary_ja": "400個のWebツールを個人開発しても収益化に至らなかった筆者の実体験。 量をこなせばどこか当たるという「数撃ちゃ当たる」戦略に頼った結果、市場の需要を検証するプロセスが抜け落ち、ツールが誰にも発見されない状況を招いた。 開発者は「何を作るか」以上に「誰のどんな課題を解決するか」を定義し、市場との対話を行う検証フェーズを優先すべきだ。 量産は検証の代替にはならない。",
+    "translations": {
+      "ja": {
+        "title": "400個のWebツールを開発しても収益化できなかった理由：量産戦略が抱える「検証不足」という致命的な落とし穴",
+        "summary": "400個のWebツールを個人開発しても収益化に至らなかった筆者の実体験。 量をこなせばどこか当たるという「数撃ちゃ当たる」戦略に頼った結果、市場の需要を検証するプロセスが抜け落ち、ツールが誰にも発見されない状況を招いた。 開発者は「何を作るか」以上に「誰のどんな課題を解決するか」を定義し、市場との対話を行う検証フェーズを優先すべきだ。 量産は検証の代替にはならない。"
+      },
+      "en": {
+        "title": "Building 400 web tools failed to generate revenue: Why the volume-first strategy leads to a deadly lack of market validation",
+        "summary": "The author shares the hard lesson learned from building 400 web tools, none of which achieved meaningful revenue. By relying on a volume-heavy strategy, the creator failed to actually validate whether these tools solved real problems for existing users, ultimately leading to products that nobody could discover. The takeaway for builders is that churning out code is never a substitute for customer discovery; you must prioritize defining specific user pain points and engaging in rigorous market validation before shipping at scale. The assumption that quantity eventually leads to quality or hits falls apart if you skip the critical step of confirming whether your software actually provides sufficient value to a target audience."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-13T12:02:51.700Z"
+  },
+  {
+    "id": "art-1797163365444-yxvdz",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/locallab/items/9510eb83b92ee56bc39d",
+    "published_at": "2026-12-13T12:01:00.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS2ZuWlN6eUZwRTRLWEppdXNpakx5dm5aczlKMVgxdXlJX0ZCZGFxaXdDbC1yMXVjUSUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wNmU4ZDAzNjI5N2Q0NTRmOGMzMDk1MTQ3ZDQ4OTg1OQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D6b9dd9d4b2cb70a5b4abb956c8bd7df5?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UnVzdCUyMCUyQiUyMGF4dW0lMjAlRTMlODElQTclMjAzMDglMjAlRTMlODMlQUElRTMlODMlODAlRTMlODIlQTQlRTMlODMlQUMlRTMlODIlQUYlRTMlODMlODglRTMlODIlOTIlMjAzJTIwJUUzJTgzJTkxJUUzJTgyJUJGJUUzJTgzJUJDJUUzJTgzJUIzJUUzJTgzJUJCJUU3JUI0JTg0JTIwNTAlMjAlRTglQTElOEMlRTMlODElQTclRTUlQUUlOUYlRTglQTMlODUlRTMlODElOTklRTMlODIlOEIlMjAlMjh3d3clMjAlRTYlQUQlQTMlRTglQTYlOEYlRTUlOEMlOTYlRTMlODMlQkIlRTYlOUMlQUIlRTUlQjAlQkUlRTMlODIlQjklRTMlODMlQTklRTMlODMlODMlRTMlODIlQjclRTMlODMlQTUlRTMlODMlQkIlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yMGZlZjFhYmE2ZDk3ZTcyMjA5NTc1NDU0NzA3Y2YyYw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBsb2NhbGxhYiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWM1NGIxN2U0ZjAxZTM1M2Q5ZDAwZDk5OWQ3NTZmMzQ1&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a75a2964b51b89f5e809968c1a9887fe",
+    "title_ja": "RustとAxumでWebサイトの308リダイレクトを実装する：WWW正規化や末尾スラッシュ対応など3パターンを約50行で完結",
+    "summary_ja": "RustのWebフレームワーク「Axum」で、308 Permanent Redirectを用いたリダイレクトを実装する手法を解説。 wwwの有無の正規化、末尾スラッシュの統一、旧パスからの移行という3つの定番パターンを、わずか50行程度のコードで効率的に処理する方法を紹介する。 301と異なりメソッドやボディを維持できる308の特性を活かすことで、SEOやAPI互換性を損なわずにURL設計を柔軟に整理できるため、バックエンド開発のメンテナンス性向上に役立つ知見だ。",
+    "translations": {
+      "ja": {
+        "title": "RustとAxumでWebサイトの308リダイレクトを実装する：WWW正規化や末尾スラッシュ対応など3パターンを約50行で完結",
+        "summary": "RustのWebフレームワーク「Axum」で、308 Permanent Redirectを用いたリダイレクトを実装する手法を解説。 wwwの有無の正規化、末尾スラッシュの統一、旧パスからの移行という3つの定番パターンを、わずか50行程度のコードで効率的に処理する方法を紹介する。 301と異なりメソッドやボディを維持できる308の特性を活かすことで、SEOやAPI互換性を損なわずにURL設計を柔軟に整理できるため、バックエンド開発のメンテナンス性向上に役立つ知見だ。"
+      },
+      "en": {
+        "title": "Implementing 308 redirects with Rust and Axum: Handling WWW normalization and trailing slashes in under 50 lines",
+        "summary": "This guide demonstrates how to implement 308 Permanent Redirects using the Rust Axum framework to handle critical web traffic routing. The technical walkthrough covers three standard patterns—normalizing WWW subdomains, enforcing trailing slashes, and migrating legacy paths—all while keeping the implementation concise under 50 lines of code. Unlike the common 301 status, the 308 implementation preserves original HTTP methods and request bodies, ensuring consistency for both API consumers and search engines. For builders managing backend architecture, mastering these routing patterns is essential to maintaining clean URL structures without sacrificing client compatibility during site refactoring or domain migrations. It serves as a practical, lightweight template for optimizing server-side routing logic in Rust-based applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-13T12:02:45.444Z"
+  },
+  {
+    "id": "art-1797163358303-pzxcu",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/invintory-com",
+    "published_at": "2026-12-12T19:11:03+00:00",
+    "og_image_url": null,
+    "title_ja": "個人開発で高級ワイン管理SaaSを構築したInvintoryの事例：ニッチ特化型の高単価ビジネスモデルで収益化を実現する手法",
+    "summary_ja": "Invintoryは、高級ワインコレクションのデジタル管理という極めてニッチな需要に着目した個人開発SaaSである。 汎用的なツールではなく、ワイン愛好家という特定のペルソナに機能を絞り込むことで、高いユーザー維持率とサブスクリプション課金を両立させた。 個人開発者が収益化を狙う場合、競合の多い一般市場を避け、独自の専門知識が活かせる「富裕層の課題」を解決するニッチ市場へ深く入り込む戦略が有効であることを、この事例は証明している。",
+    "translations": {
+      "ja": {
+        "title": "個人開発で高級ワイン管理SaaSを構築したInvintoryの事例：ニッチ特化型の高単価ビジネスモデルで収益化を実現する手法",
+        "summary": "Invintoryは、高級ワインコレクションのデジタル管理という極めてニッチな需要に着目した個人開発SaaSである。 汎用的なツールではなく、ワイン愛好家という特定のペルソナに機能を絞り込むことで、高いユーザー維持率とサブスクリプション課金を両立させた。 個人開発者が収益化を狙う場合、競合の多い一般市場を避け、独自の専門知識が活かせる「富裕層の課題」を解決するニッチ市場へ深く入り込む戦略が有効であることを、この事例は証明している。"
+      },
+      "en": {
+        "title": "Building Invintory: How a Solo Founder Created a Profitable Niche SaaS for High-End Wine Collection Management",
+        "summary": "Invintory highlights the power of targeting ultra-specific markets by providing a dedicated digital inventory management platform for high-end wine collectors. Rather than building a generic tracking tool, the solo founder focused on a niche user base, enabling higher subscription pricing and stronger retention rates compared to broader applications. This journey demonstrates that individual developers can successfully monetize by avoiding saturated general-purpose markets and instead deeply addressing the unique pain points of affluent hobbyists. For indie builders, the practical takeaway is that deep domain expertise combined with a willingness to solve a high-value problem for a wealthy, passionate audience is a far more viable path to sustainable profitability than chasing mass-market scale with limited resources."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-13T12:02:38.303Z"
+  },
+  {
     "id": "art-1797162482036-3x5m8",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -9441,32 +9545,6 @@
     "created_at": "2026-12-12T11:03:14.594Z"
   },
   {
-    "id": "art-1797072490858-1t7w7",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/hokkoapp/n/n8ce0d2892790",
-    "published_at": "2026-12-12T10:41:49.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/348591100/rectangle_large_type_2_5e7b26632a2bea87e43cbd2e4a2ee4dc.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "散歩記録アプリ「Hokko」：歩いた場所が地図を塗りつぶし区単位の制覇率で日常の移動をゲーム化する体験設計",
-    "summary_ja": "「Hokko」は、歩いた場所を地図上に記録し、区単位での制覇率や駅スタンプ収集を楽しめる散歩支援アプリだ。 単なる移動履歴の可視化にとどまらず、未知のエリアを歩く体験そのものを「塗りつぶし」としてゲーム化することで、ユーザーのモチベーションを日常的な移動にまで拡張している。 移動データを資産に変え、ユーザーの日常行動にポジティブな達成感を与えるためのヒントがここにある。",
-    "translations": {
-      "ja": {
-        "title": "散歩記録アプリ「Hokko」：歩いた場所が地図を塗りつぶし区単位の制覇率で日常の移動をゲーム化する体験設計",
-        "summary": "「Hokko」は、歩いた場所を地図上に記録し、区単位での制覇率や駅スタンプ収集を楽しめる散歩支援アプリだ。 単なる移動履歴の可視化にとどまらず、未知のエリアを歩く体験そのものを「塗りつぶし」としてゲーム化することで、ユーザーのモチベーションを日常的な移動にまで拡張している。 移動データを資産に変え、ユーザーの日常行動にポジティブな達成感を与えるためのヒントがここにある。"
-      },
-      "en": {
-        "title": "Hokko: How this walk-tracking app gamifies daily movement by mapping territory conquests and station stamp collection",
-        "summary": "Hokko is a location-tracking app that gamifies walking by allowing users to paint their progress onto a map, offering granular district conquest rates and station stamps. Beyond simple path history, the app transforms the novelty of entering an unknown area into a visual achievement, turning mundane errands into a discovery-driven loop. For product builders, the takeaway is the power of turning spatial movement into a persistent record; it effectively creates a sense of ownership over one's city. By emphasizing the 'first-time' experience of a ward or district, Hokko successfully incentivizes physical exploration without complex mechanics, proving that simple gamification layers on top of standard GPS logs can drive high user engagement."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-12T10:48:10.858Z"
-  },
-  {
     "id": "art-1797072483271-8fncm",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -11012,32 +11090,6 @@
     "created_at": "2026-12-11T20:18:04.431Z"
   },
   {
-    "id": "art-1797019418581-0dctf",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/yomitabi/articles/daebd66bcccbbc",
-    "published_at": "2026-12-11T12:13:03.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--RdE4F5kO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25AA%25AD%25E6%259B%25B8%25E8%25A8%2598%25E9%258C%25B2%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%25E3%2580%258C%25E3%2583%25A8%25E3%2583%259F%25E3%2582%25BF%25E3%2583%2593%25E3%2580%258D%25E3%2582%2592%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%2597%25E3%2581%259F%2520%25E2%2580%2594%2520%25E8%25A1%25A8%25E7%25B4%2599%25E7%2594%25BB%25E5%2583%258F%25E3%2581%25AE%25E6%25A8%25A9%25E5%2588%25A9%25E3%2581%25A8%25E6%25A4%259C%25E7%25B4%25A2%25E7%25B2%25BE%25E5%25BA%25A6%25E3%2581%25AB%25E5%2590%2591%25E3%2581%258D%25E5%2590%2588%25E3%2581%25A3%25E3%2581%259F%25E8%25A8%2598%25E9%258C%25B2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%25A8%25E3%2583%259F%25E3%2582%25BF%25E3%2583%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTDZsLW54T051NjJYX0p1WnBQNzF3d2s0eGxOUzZKZUViQlhmbU5CYzZoekxKVU9nPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発の読書記録サービス「ヨミタビ」公開 — 書籍表紙の権利問題と検索精度を突破する設計の記録",
-    "summary_ja": "個人開発の読書記録サービス「ヨミタビ」がNext.jsとSupabaseを活用して公開された。 本棚のようなUIで次の読書体験を提案する本作では、書籍表紙画像の利用における権利面のクリアランス確保と、適切な書誌検索APIの選定による検索精度の最適化が最大の課題だった。 技術構成以上に「著作権と検索体験」という個人開発の壁をどう突破したかの意思決定プロセスは、類似のメディア・ツールを開発する builders にとって極めて実践的な知見となる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発の読書記録サービス「ヨミタビ」公開 — 書籍表紙の権利問題と検索精度を突破する設計の記録",
-        "summary": "個人開発の読書記録サービス「ヨミタビ」がNext.jsとSupabaseを活用して公開された。 本棚のようなUIで次の読書体験を提案する本作では、書籍表紙画像の利用における権利面のクリアランス確保と、適切な書誌検索APIの選定による検索精度の最適化が最大の課題だった。 技術構成以上に「著作権と検索体験」という個人開発の壁をどう突破したかの意思決定プロセスは、類似のメディア・ツールを開発する builders にとって極めて実践的な知見となる。"
-      },
-      "en": {
-        "title": "Building 'Yomitabi': Navigating Copyright and Search Accuracy in a Solo-Dev Reading Tracker Project",
-        "summary": "The solo-developed reading record service 'Yomitabi' has launched, built on a robust stack of Next.js and Supabase. The project's core challenge wasn't just technical implementation, but navigating the legal complexities of displaying book cover images and refining bibliographic search accuracy. The developer breaks down how they managed copyright compliance while tuning search results to ensure a smooth, Filmarks-like user experience for book discovery. For builders creating content-heavy apps, this post offers a practical masterclass in making tough architectural and business decisions around API dependency and intellectual property. It proves that creating a sustainable media product requires moving beyond just the code and deeply engaging with the legal and data infrastructure from day one."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-11T20:03:38.581Z"
-  },
-  {
     "id": "art-1797019380625-n3qsn",
     "source_id": "source-openai",
     "source_name": "OpenAI 公式",
@@ -11317,32 +11369,6 @@
       "開発"
     ],
     "created_at": "2026-12-11T18:33:14.283Z"
-  },
-  {
-    "id": "art-1797013987173-thglr",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/photopower/articles/photopower-no-upload-webgame",
-    "published_at": "2026-12-11T08:42:29.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Hm3PAHYO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2586%2599%25E7%259C%259F%25E3%2582%2592%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2581%25AB%25E9%2580%2581%25E3%2582%2589%25E3%2581%259A%25E3%2581%25AB%25E3%2580%258C%25E6%2588%25A6%25E9%2597%2598%25E5%258A%259B%25E3%2580%258D%25E3%2582%2592%25E5%2588%25A4%25E5%25AE%259A%25E3%2581%2599%25E3%2582%258BWeb%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:PHOTOPOWER%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VkYTE4NDIwNDMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "ブラウザ完結で写真の戦闘力を判定するWebゲーム「PHOTO POWER」開発秘話―画像をサーバーに送信せずにプライバシーと処理負荷を両立",
-    "summary_ja": "写真の「戦闘力」を判定するWebゲーム「PHOTO POWER」は、ブラウザ側で画像を解析することで、写真を一切サーバーへアップロードせずにステータス算出を完結させている。 画像処理のライブラリ選定や計算ロジックをクライアントサイドに集約する設計により、プライバシー保護とサーバー負荷の軽減を両立した。 個人開発において、機密データを扱わずユーザーの信頼を獲得しながら高いパフォーマンスを実現するための実装モデルとして参考になる。",
-    "translations": {
-      "ja": {
-        "title": "ブラウザ完結で写真の戦闘力を判定するWebゲーム「PHOTO POWER」開発秘話―画像をサーバーに送信せずにプライバシーと処理負荷を両立",
-        "summary": "写真の「戦闘力」を判定するWebゲーム「PHOTO POWER」は、ブラウザ側で画像を解析することで、写真を一切サーバーへアップロードせずにステータス算出を完結させている。 画像処理のライブラリ選定や計算ロジックをクライアントサイドに集約する設計により、プライバシー保護とサーバー負荷の軽減を両立した。 個人開発において、機密データを扱わずユーザーの信頼を獲得しながら高いパフォーマンスを実現するための実装モデルとして参考になる。"
-      },
-      "en": {
-        "title": "How I built PHOTO POWER, a browser-based game that calculates photo stats entirely client-side without server image uploads",
-        "summary": "I built PHOTO POWER, a web-based game that calculates the 'combat power' of any uploaded photo, with a critical design constraint: images never leave the user's browser. By utilizing client-side image processing libraries and executing the power level logic directly in the browser, I ensured user privacy while simultaneously offloading compute costs from my servers. This architecture solves the dilemma of handling sensitive user content by shifting all analysis to the frontend. For solo developers, this project demonstrates a robust, privacy-first pattern for interactive AI apps, proving you can deliver complex status calculations and humorous AI-generated feedback without ever needing to store or process user images on a remote backend."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-11T18:33:07.173Z"
   },
   {
     "id": "art-1797013967881-ql47v",
@@ -54312,33 +54338,5 @@
       "開発"
     ],
     "created_at": "2026-11-13T14:17:01.233Z"
-  },
-  {
-    "id": "art-1794571328217-qs6bn",
-    "source_id": "source-deepmind",
-    "source_name": "Google DeepMind / Gemini",
-    "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-    "published_at": "2026-11-10T11:13:04.000Z",
-    "og_image_url": null,
-    "title_ja": "Google DeepMind、AI気象予測の精度向上を目指し地球観測データを公開。降水予測と静止衛星データの基礎モデル構築を加速",
-    "summary_ja": "Google DeepMindは、AI気象予測モデルの精度向上を支援するため、詳細な降水予測データや静止衛星データを含む基盤データセットを公開した。 これらの高品質な空間・時間データは、従来の物理シミュレーションを補完し、より高解像度かつリアルタイムな環境モニタリングを可能にする。 気象テックや環境負荷予測の開発者にとって、既存の物理法則モデルと機械学習をハイブリッドに組み合わせるための、学習用データセットとしての価値は極めて高い。",
-    "translations": {
-      "ja": {
-        "title": "Google DeepMind、AI気象予測の精度向上を目指し地球観測データを公開。降水予測と静止衛星データの基礎モデル構築を加速",
-        "summary": "Google DeepMindは、AI気象予測モデルの精度向上を支援するため、詳細な降水予測データや静止衛星データを含む基盤データセットを公開した。 これらの高品質な空間・時間データは、従来の物理シミュレーションを補完し、より高解像度かつリアルタイムな環境モニタリングを可能にする。 気象テックや環境負荷予測の開発者にとって、既存の物理法則モデルと機械学習をハイブリッドに組み合わせるための、学習用データセットとしての価値は極めて高い。"
-      },
-      "en": {
-        "title": "Google DeepMind releases foundational datasets for AI weather prediction to improve precision in precipitation forecasting and global satellite observation",
-        "summary": "Google DeepMind has released a comprehensive suite of foundational datasets, including high-resolution precipitation forecasting and geostationary satellite telemetry, to accelerate the development of next-generation AI weather models. By providing granular spatial and temporal observations, these datasets allow builders to augment traditional physics-based simulations with high-fidelity machine learning inputs, enabling real-time environmental monitoring at scale. For developers building climate-tech applications or environmental impact predictive systems, these datasets serve as a critical bridge between legacy numerical weather prediction and modern neural modeling. The release underscores a shift toward hybrid model architectures, where high-quality open data is proving just as essential as compute resources for solving complex, high-stakes global environmental challenges."
-      }
-    },
-    "tool_tags": [
-      "Gemini"
-    ],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-11-13T12:02:08.217Z"
   }
 ]
