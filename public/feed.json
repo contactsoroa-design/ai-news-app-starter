@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1797159785233-bljg2",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/zennd/articles/d0b43ff24b50e6",
+    "published_at": "2026-12-13T07:40:15.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s---_O816oM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GitHub%2520Actions%25E3%2581%25AEcron%25E3%2582%25B9%25E3%2582%25B1%25E3%2582%25B8%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%258C%25E9%2581%2585%25E5%25BB%25B6%25E3%2581%2597%25E3%2581%25A6%25E3%2582%258B%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:zennd%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkVhQ2ZYLXB6UklUNHNsZUZmQkVRcU5CZ2VqWUFuQjVfTUtiVWRLd3lyRlFCSmxRPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "GitHub Actionsのcronが数時間遅延する理由と、確実な定期実行を実現する回避策（Cloudflare Workers活用術）",
+    "summary_ja": "GitHub Actionsのschedule機能は、リポジトリへのプッシュ量に応じたリソース調整により、設定時刻から大幅に遅延することが多々ある。 公式も遅延の可能性を認めており、クリティカルな定時処理には依存できない。 解決策として、GitHub Actions単体に頼らず、外部からAPIを叩くCloudflare WorkersのCronトリガーなどを使用してワークフローを呼び出す手法が推奨される。",
+    "translations": {
+      "ja": {
+        "title": "GitHub Actionsのcronが数時間遅延する理由と、確実な定期実行を実現する回避策（Cloudflare Workers活用術）",
+        "summary": "GitHub Actionsのschedule機能は、リポジトリへのプッシュ量に応じたリソース調整により、設定時刻から大幅に遅延することが多々ある。 公式も遅延の可能性を認めており、クリティカルな定時処理には依存できない。 解決策として、GitHub Actions単体に頼らず、外部からAPIを叩くCloudflare WorkersのCronトリガーなどを使用してワークフローを呼び出す手法が推奨される。"
+      },
+      "en": {
+        "title": "Why GitHub Actions cron jobs fail with hours of latency and how to guarantee execution using Cloudflare",
+        "summary": "GitHub Actions' schedule feature often experiences significant latency beyond the configured time, a consequence of how GitHub dynamically manages resource queues based on repository activity levels. Because the official documentation explicitly warns that scheduled workflows might be delayed or skipped entirely, developers cannot rely on it for time-critical operations. This guide explores the reality of these delays through real-world measurements and demonstrates a robust architectural workaround. Instead of depending on GitHub's built-in scheduler, developers should decouple the trigger from the execution by invoking GitHub workflow APIs externally, such as via a Cloudflare Workers Cron Trigger. Moving the scheduling responsibility away from the CI provider is the essential step for building stable, time-sensitive batch infrastructure."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-13T11:03:05.233Z"
+  },
+  {
+    "id": "art-1797159779049-csd8x",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "published_at": "2026-12-13T10:42:29.000Z",
+    "og_image_url": null,
+    "title_ja": "ローカルLLMを誰でも簡単に：PCやスマホで「検閲なし」のAI環境を構築するオープンソース「All-uncensored-ai」が登場",
+    "summary_ja": "PCやスマートフォン上で動作する、検閲・制限のないローカルLLM環境を即座に構築できるオープンソースプロジェクト「All-uncensored-ai」が公開された。 複雑な環境構築なしで、プライバシーを重視したAI推論環境を個人のデバイス内に隔離して実行可能にする。 機密情報を扱う開発者にとって、外部サーバーへのデータ送信を伴わない、完全自立型のAI実行基盤を構築する有力な選択肢となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "ローカルLLMを誰でも簡単に：PCやスマホで「検閲なし」のAI環境を構築するオープンソース「All-uncensored-ai」が登場",
+        "summary": "PCやスマートフォン上で動作する、検閲・制限のないローカルLLM環境を即座に構築できるオープンソースプロジェクト「All-uncensored-ai」が公開された。 複雑な環境構築なしで、プライバシーを重視したAI推論環境を個人のデバイス内に隔離して実行可能にする。 機密情報を扱う開発者にとって、外部サーバーへのデータ送信を伴わない、完全自立型のAI実行基盤を構築する有力な選択肢となるだろう。"
+      },
+      "en": {
+        "title": "All-uncensored-ai brings unrestricted LLM execution to personal devices, enabling private AI inference on standard hardware",
+        "summary": "The All-uncensored-ai project has emerged as a streamlined, open-source solution for running unrestricted large language models directly on local hardware, including standard consumer PCs and smartphones. By stripping away common safety filters and corporate constraints, it allows users to maintain complete autonomy over their AI interactions without reliance on cloud APIs or external data processing pipelines. For developers managing sensitive data, this architecture offers a compelling path toward building completely self-contained AI environments where data residency is guaranteed. It serves as a practical, lightweight alternative for those requiring localized inference capability, demonstrating that robust, private model execution is now accessible on commodity devices without the overhead of complex, enterprise-grade infrastructure or vendor-specific limitations."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-13T11:02:59.049Z"
+  },
+  {
+    "id": "art-1797159772046-p7m61",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/folkbench/items/7cb0df430f6c2a7b49f4",
+    "published_at": "2026-12-13T10:59:34.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY3M2M0YmQ2YjZiYzEzZjJhYmJkNWU4YzVlZDNjOWFmMz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YjVmZWZkM2E4NDZkYjI2MGVhNDViNzBjZWJiYWE3MjM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9492534e0004479a9811cf2cd15242fd?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R1BULTYuMyUyMCVFMyU4MSU4QiVFMyU4MiU4OSVFNiU4QyVBRiVFMyU4MiU4QSVFOCVCRiU5NCVFMyU4MiU4QiUyMEFzdHJhJTIwMyVFNCVCOCU5NiVFNCVCQiVBMyVFMyU4MSVBRSVFOSU4MCVCMiVFNSU4QyU5NiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTMxNWZhZjRkNzg5MmUwN2E4YmI0ODMyODg4MDViZjdl&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmb2xrYmVuY2gmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05NDJhZjM1M2E1ZDY0MzE0MThiMzY0ODU2YmM1ZjlkNQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a3081d42cd54efb61dabad8562dee178",
+    "title_ja": "OpenAI「GPT-6.3 Astra」の進化を振り返る—GPT-6.2から1ヶ月で実現した推論速度の劇的な改善とエージェント制御の精度向上",
+    "summary_ja": "OpenAIが発表した「GPT-6.3 Astra」は、11月リリースのGPT-6.2からわずか1ヶ月で、推論速度の劇的な改善と自律エージェントの制御精度向上を達成した。 Astraの3世代にわたる進化の核心は、モデル単体の性能向上以上に、複雑なタスクにおける推論の「一貫性」と「応答速度」のトレードオフを解消した点にある。 個人開発者にとって、この高速化は単なるベンチマーク向上ではなく、リアルタイム性が求められるAIエージェント構築の実用化を加速させる大きな転換点となる。",
+    "translations": {
+      "ja": {
+        "title": "OpenAI「GPT-6.3 Astra」の進化を振り返る—GPT-6.2から1ヶ月で実現した推論速度の劇的な改善とエージェント制御の精度向上",
+        "summary": "OpenAIが発表した「GPT-6.3 Astra」は、11月リリースのGPT-6.2からわずか1ヶ月で、推論速度の劇的な改善と自律エージェントの制御精度向上を達成した。 Astraの3世代にわたる進化の核心は、モデル単体の性能向上以上に、複雑なタスクにおける推論の「一貫性」と「応答速度」のトレードオフを解消した点にある。 個人開発者にとって、この高速化は単なるベンチマーク向上ではなく、リアルタイム性が求められるAIエージェント構築の実用化を加速させる大きな転換点となる。"
+      },
+      "en": {
+        "title": "OpenAI's GPT-6.3 Astra: Reflecting on the evolution from GPT-6.2 and the major leap in agent control accuracy",
+        "summary": "OpenAI’s release of GPT-6.3 Astra marks a significant shift, delivering dramatic improvements in inference speed and agent control accuracy just one month after the debut of GPT-6.2. The core of this three-generation evolution goes beyond raw parameter scaling, focusing instead on optimizing the critical trade-off between inference consistency and response latency during complex task execution. For individual builders, this acceleration represents more than just a synthetic benchmark win; it is a fundamental turning point that makes real-time, interactive AI agents commercially viable. By tightening control loops and reducing inference overhead, Astra provides a much more stable foundation for developers shipping autonomous workflows that require low-latency reasoning without sacrificing task reliability."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-13T11:02:52.046Z"
+  },
+  {
+    "id": "art-1797159765477-2ttbk",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/smith_lab/n/na7eec3dcf0b5",
+    "published_at": "2026-12-13T11:01:10.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/348949277/rectangle_large_type_2_2486ee23561725eacffe1ae280ed0afe.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "PostHogのIP匿名化設定における落とし穴：設定オンでも「都市・緯度経度」が記録される仕様とその対策",
+    "summary_ja": "アクセス解析ツール「PostHog」にて、IPアドレス匿名化設定を有効にしても、イベントデータに都市名、郵便番号、緯度経度などの位置情報が付与され続ける現象が判明した。 これはIPアドレスのハッシュ化と位置情報の付与が個別のプロセスとして扱われるためである。 開発者は、プライバシー要件に応じてプラグイン設定やgeoipの収集無効化といった追加措置を講じる必要がある。",
+    "translations": {
+      "ja": {
+        "title": "PostHogのIP匿名化設定における落とし穴：設定オンでも「都市・緯度経度」が記録される仕様とその対策",
+        "summary": "アクセス解析ツール「PostHog」にて、IPアドレス匿名化設定を有効にしても、イベントデータに都市名、郵便番号、緯度経度などの位置情報が付与され続ける現象が判明した。 これはIPアドレスのハッシュ化と位置情報の付与が個別のプロセスとして扱われるためである。 開発者は、プライバシー要件に応じてプラグイン設定やgeoipの収集無効化といった追加措置を講じる必要がある。"
+      },
+      "en": {
+        "title": "The Pitfall of PostHog IP Anonymization: Location Data Still Attaching Despite Configured Privacy Settings",
+        "summary": "Users of the analytics platform PostHog discovered that enabling IP anonymization settings does not prevent the platform from attaching granular location data—including city names, zip codes, and latitude/longitude coordinates—to incoming event logs. This happens because PostHog separates IP hashing processes from its native GeoIP enrichment service. For developers handling sensitive user data, simply toggling the anonymization switch is insufficient; you must actively disable GeoIP enrichment or configure specific ingestion filters to stop these location fields from populating. This serves as a vital reminder to audit data pipelines manually rather than relying on global privacy switches, especially when maintaining strict compliance for App Store submissions or GDPR requirements where geolocation tracking is prohibited."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ",
+      "アップデート"
+    ],
+    "created_at": "2026-12-13T11:02:45.477Z"
+  },
+  {
     "id": "art-1797158885163-stfkd",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -8966,32 +9072,6 @@
     "created_at": "2026-12-12T11:32:47.358Z"
   },
   {
-    "id": "art-1797075161424-2dji4",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/geocheck_teck/items/99a54f8d494342cbe5d2",
-    "published_at": "2026-12-12T11:28:45.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjc5NzgyNTU5JTNGdiUzRDQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWJlYTczYjI3NjE1NTIwODg5OWZmY2Y0OWEzOGQ2YTQ5%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D37795ca8080b647a9d9211d1c5af92d4?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R0VPJUU1JUFGJUJFJUU3JUFEJTk2JUVGJUJDJTg4QUklRTYlQTQlOUMlRTclQjQlQTIlRTUlQUYlQkUlRTclQUQlOTYlRUYlQkMlODklRTMlODElQTglRTMlODElQUYlRUYlQkMlOUZTRU8lRTMlODElQTglRTMlODElQUUlRTklODElOTUlRTMlODElODQlRTMlODIlOTIlRTglQTclQTMlRTglQUElQUMmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1kOGNkZTVkNmZkNzE0ZjA2ZjMyYzUyZjNmOTc2NjdhMg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBnZW9jaGVja190ZWNrJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZmY0NTZmZTMwYmYyZWFjOWFiNjE1NGYyMDA4MDE5MTY&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=92e39ef151d3195a0001295e057612a8",
-    "title_ja": "AI検索最適化（GEO）とは何か？SEOとの違いと、ChatGPTやGeminiにサイトを引用させるための戦略的アプローチ",
-    "summary_ja": "従来のSEOが検索エンジン経由の流入を目指すのに対し、GEO（Generative Engine Optimization）はAI検索エンジンからの「回答」に引用されることを目的とする。 AIは単なるリンク表示ではなく回答生成を行うため、情報の網羅性や信頼性、専門的な文脈構築が重要となる。 LLM時代の集客を最大化するには、従来のキーワード詰め込みから脱却し、AIが参照しやすい構造化された専門知識の提供へシフトする必要がある。",
-    "translations": {
-      "ja": {
-        "title": "AI検索最適化（GEO）とは何か？SEOとの違いと、ChatGPTやGeminiにサイトを引用させるための戦略的アプローチ",
-        "summary": "従来のSEOが検索エンジン経由の流入を目指すのに対し、GEO（Generative Engine Optimization）はAI検索エンジンからの「回答」に引用されることを目的とする。 AIは単なるリンク表示ではなく回答生成を行うため、情報の網羅性や信頼性、専門的な文脈構築が重要となる。 LLM時代の集客を最大化するには、従来のキーワード詰め込みから脱却し、AIが参照しやすい構造化された専門知識の提供へシフトする必要がある。"
-      },
-      "en": {
-        "title": "What is GEO (Generative Engine Optimization)? Navigating the shift from traditional SEO to AI-cited answers and source authority",
-        "summary": "While traditional SEO focuses on driving traffic via link clicks, Generative Engine Optimization (GEO) prioritizes earning citations within the responses generated by AI models like ChatGPT and Gemini. Because LLMs prioritize context, expertise, and structural clarity over keyword density, simply optimizing for search crawlers is no longer sufficient to guarantee visibility in AI-generated answers. Successful builders must now structure content to be more ‘machine-readable’ for large language models, emphasizing high-authority data, clear expertise, and logical information hierarchies. The shift demands moving away from manipulative keyword strategies toward establishing genuine topical authority, as this is the primary signal that determines whether an AI will reference your specific site or product in its summary response."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "マーケ・集客・ASO",
-      "開発"
-    ],
-    "created_at": "2026-12-12T11:32:41.424Z"
-  },
-  {
     "id": "art-1797075153417-67wbr",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -9489,33 +9569,6 @@
     "created_at": "2026-12-12T10:02:38.757Z"
   },
   {
-    "id": "art-1797068880656-fk4i2",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://gist.github.com/foss-provenance-audit/e203882e60c3ac3a138552c9e75caf1f",
-    "published_at": "2026-12-12T09:34:16.000Z",
-    "og_image_url": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
-    "title_ja": "ReactOSとWindows Research Kernelのソースコード類似性調査：AIトークンを消費して検証したOS開発の法的・技術的境界線",
-    "summary_ja": "ReactOSがWindows Research Kernel（WRK）のコードを流用しているという疑惑について、GitHub上で詳細な調査結果が公開された。 投稿者は余ったAIトークンを活用し、両OSのソースコードの類似性を徹底的に検証した結果、両者は独立して記述されたコードであることを示唆する複数の証拠を提示している。",
-    "translations": {
-      "ja": {
-        "title": "ReactOSとWindows Research Kernelのソースコード類似性調査：AIトークンを消費して検証したOS開発の法的・技術的境界線",
-        "summary": "ReactOSがWindows Research Kernel（WRK）のコードを流用しているという疑惑について、GitHub上で詳細な調査結果が公開された。 投稿者は余ったAIトークンを活用し、両OSのソースコードの類似性を徹底的に検証した結果、両者は独立して記述されたコードであることを示唆する複数の証拠を提示している。"
-      },
-      "en": {
-        "title": "Analyzing ReactOS and Windows Research Kernel source code similarity to verify copyright infringement claims",
-        "summary": "A deep-dive investigation into claims that ReactOS contains leaked Windows Research Kernel (WRK) code has been published, utilizing AI analysis to compare the repositories. The author used remaining token limits to audit specific function implementations, ultimately presenting evidence that suggests ReactOS code was written independently rather than copied from Microsoft’s proprietary kernel. This audit serves as a critical case study for open-source maintainers on how to rigorously document 'clean room' development processes to defend against legal scrutiny. For builders, the takeaway is the importance of maintaining clear attribution and independent development logs when working on reverse-engineering projects to ensure project longevity and protect contributors from potential intellectual property liabilities."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-12T09:48:00.656Z"
-  },
-  {
     "id": "art-1797068866626-f8q6m",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -9541,32 +9594,6 @@
       "マーケ・集客・ASO"
     ],
     "created_at": "2026-12-12T09:47:46.626Z"
-  },
-  {
-    "id": "art-1797067968608-84lvv",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/limber_godwit180/n/n457eb72e158d",
-    "published_at": "2026-12-12T09:31:55.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/348555981/rectangle_large_type_2_8aad82915d573d8f12d8130106972542.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "AIエージェントによる仮想トレード検証日誌：12月第2週の運用結果と「ニケ」による市場分析の振り返り",
-    "summary_ja": "AIアシスタント「ニケ」が実行した12月7日から11日までの仮想トレード運用実績と、その市場分析プロセスを振り返る。 特定の戦略に基づく機械的な売買判断と、AIが抽出した市場トレンドの相関性を検証し、トレードの自動化における意思決定の精度を評価した。 AIによる継続的な市場監視は、人間が感情を排してリスクを管理する際の有効な補助ツールとなりうる。 開発者にとって重要なのは、単なる予測精度ではなく、AIの判断根拠をいかにロジックとしてトレードモデルに落とし込めるかという点だ。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントによる仮想トレード検証日誌：12月第2週の運用結果と「ニケ」による市場分析の振り返り",
-        "summary": "AIアシスタント「ニケ」が実行した12月7日から11日までの仮想トレード運用実績と、その市場分析プロセスを振り返る。 特定の戦略に基づく機械的な売買判断と、AIが抽出した市場トレンドの相関性を検証し、トレードの自動化における意思決定の精度を評価した。 AIによる継続的な市場監視は、人間が感情を排してリスクを管理する際の有効な補助ツールとなりうる。 開発者にとって重要なのは、単なる予測精度ではなく、AIの判断根拠をいかにロジックとしてトレードモデルに落とし込めるかという点だ。"
-      },
-      "en": {
-        "title": "Analyzing AI agent 'Nike' virtual trading performance: A week of systematic market observation and decision-making results",
-        "summary": "This performance breakdown reviews the virtual trading activities of the AI assistant 'Nike' from December 7 to 11, documenting the specific market analysis logic applied throughout the week. By correlating the AI's systematic buy-sell execution with broader market trends, the review evaluates the reliability of automated decision-making in high-volatility scenarios. The experiment suggests that continuous AI-driven market monitoring provides a powerful, emotionless framework for risk management, which human traders often struggle to maintain consistently. For developers building trading agents, the core takeaway isn't just about achieving high prediction accuracy, but effectively encoding qualitative market data into quantitative logic. Establishing a transparent feedback loop between AI observation and actual trade execution remains the critical hurdle for any scalable financial automation project."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-12T09:32:48.608Z"
   },
   {
     "id": "art-1797067960424-tdrsx",
@@ -11745,32 +11772,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-11T16:19:44.957Z"
-  },
-  {
-    "id": "art-1797005080582-v83gs",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/jongime/articles/feec357792de69",
-    "published_at": "2026-12-11T15:21:55.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--xvpau39r--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25B4%25991%25E6%259E%259A%25E3%2581%25AE%25E4%25B8%258A%25E3%2582%2592%25E6%25AD%25A9%25E3%2581%2584%25E3%2581%25A6%25E5%25AF%2584%25E3%2581%259B%25E6%259B%25B8%25E3%2581%258D%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B3D%2520Web%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%2592%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25A7%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%2588%25E7%2599%25BB%25E9%258C%25B2%25E4%25B8%258D%25E8%25A6%2581%25E3%2583%25BB%25E5%2590%258D%25E5%2589%258D%25E3%2581%258CURL%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2583%25BBJongi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvai5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "登録不要の3D寄せ書きWebゲーム「Jongi」を個人開発、WebGL2独自実装で最大50人の同時接続と「踏むほど消える」インク表現を実現",
-    "summary_ja": "個人開発者の「Jongi」は、紙1枚の上を自由に歩き回り落書きができる3D Webゲームだ。 Three.jsからWebGL2の独自実装へ移行することで、ブラウザでのスムーズな描画と最大50人の同時接続を実現した。 インクは他者に踏まれると約30回で摩耗し薄くなるユニークな仕様で、登録不要かつニックネームがそのままURLになるUXを採用している。 説明文を排しアイコンのみで直感的に遊べる設計は、即時性が求められるWebゲーム開発におけるUXの好例と言える。",
-    "translations": {
-      "ja": {
-        "title": "登録不要の3D寄せ書きWebゲーム「Jongi」を個人開発、WebGL2独自実装で最大50人の同時接続と「踏むほど消える」インク表現を実現",
-        "summary": "個人開発者の「Jongi」は、紙1枚の上を自由に歩き回り落書きができる3D Webゲームだ。 Three.jsからWebGL2の独自実装へ移行することで、ブラウザでのスムーズな描画と最大50人の同時接続を実現した。 インクは他者に踏まれると約30回で摩耗し薄くなるユニークな仕様で、登録不要かつニックネームがそのままURLになるUXを採用している。 説明文を排しアイコンのみで直感的に遊べる設計は、即時性が求められるWebゲーム開発におけるUXの好例と言える。"
-      },
-      "en": {
-        "title": "Developer builds Jongi, a 3D collaborative web game using custom WebGL2 to support 50 simultaneous users with decaying ink mechanics",
-        "summary": "The indie-developed web game Jongi allows users to navigate a single sheet of virtual paper to leave collaborative graffiti without any registration or account creation. The developer replaced Three.js with a custom WebGL2 implementation to optimize performance, enabling up to 50 concurrent users in a shared space. A standout feature is the physical ink decay system, where drawings fade after being stepped on by other players roughly 30 times, creating a transient, living canvas. By stripping away text instructions in favor of pure icon-based navigation and turning nicknames into unique URLs, the project demonstrates how removing friction and adding physical-world constraints can drive organic engagement for browser-based interactive experiments without complex onboarding funnels."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-11T16:04:40.582Z"
   },
   {
     "id": "art-1797004129265-66b4c",
