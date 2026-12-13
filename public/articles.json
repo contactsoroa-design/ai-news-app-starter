@@ -1,5 +1,107 @@
 [
   {
+    "id": "art-1797184079564-j9w0r",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/yutoa/articles/72537e5d95115a",
+    "published_at": "2026-12-13T08:23:24.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--QuvmMTW3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GLIBC_2.29%2520not%2520found%25E3%2581%25A7Node%25E3%2581%25AE%25E3%2583%258D%25E3%2582%25A4%25E3%2583%2586%25E3%2582%25A3%25E3%2583%2596%25E3%2583%25A2%25E3%2582%25B8%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%258C%25E8%2590%25BD%25E3%2581%25A1%25E3%2581%259F%25E8%25A9%25B1%25EF%25BC%2588%25E5%2588%2587%25E3%2582%258A%25E5%2588%2586%25E3%2581%2591%25E7%25B7%25A8%25E3%2583%25BB%25E8%25A7%25A3%25E6%25B1%25BA%25E5%2589%258D%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E7%25A0%2594%25E7%25A9%25B6%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBiOTA5ZTU4YjcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Node.jsのネイティブモジュールが「GLIBC_2.29 not found」でクラッシュ：API運用環境における原因切り分けと調査プロセスの全記録",
+    "summary_ja": "XServer環境で運用中のAPIがリクエスト処理前に「GLIBC_2.29 not found」で停止する事象が発生した。 これはコードのバグではなく、実行環境のlibcライブラリとインストールされたネイティブモジュールのバージョンの不整合に起因する深刻なエラーである。 本稿では解決策の提示ではなく、現在進行中の原因切り分けプロセス、未確認事項、そして次に検証すべき項目を詳細に記録する。",
+    "translations": {
+      "ja": {
+        "title": "Node.jsのネイティブモジュールが「GLIBC_2.29 not found」でクラッシュ：API運用環境における原因切り分けと調査プロセスの全記録",
+        "summary": "XServer環境で運用中のAPIがリクエスト処理前に「GLIBC_2.29 not found」で停止する事象が発生した。 これはコードのバグではなく、実行環境のlibcライブラリとインストールされたネイティブモジュールのバージョンの不整合に起因する深刻なエラーである。 本稿では解決策の提示ではなく、現在進行中の原因切り分けプロセス、未確認事項、そして次に検証すべき項目を詳細に記録する。"
+      },
+      "en": {
+        "title": "Node.js Native Module Crash: Troubleshooting the 'GLIBC_2.29 not found' Error in Production API Environments",
+        "summary": "A production API hosted on XServer recently crashed before processing requests due to a 'GLIBC_2.29 not found' error. This issue stems from a critical mismatch between the host's legacy libc library version and the requirements of the installed native Node.js modules, rather than a bug in the source code itself. Instead of offering a final fix, this post documents the ongoing isolation process, the unknowns currently being investigated, and the specific diagnostic steps taken so far. It serves as a transparent troubleshooting log for engineers encountering similar environment-level dependency failures, providing a concrete framework for auditing system-level library compatibility when binary modules suddenly stop working after updates. This record clarifies what is currently known and what remains unresolved in the diagnosis."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-13T17:47:59.564Z"
+  },
+  {
+    "id": "art-1797184073005-vr3y1",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/ai_secretary/articles/fb9a39a95e9d9d",
+    "published_at": "2026-12-13T12:24:25.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--UWIUBSrE--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A7%25E9%2587%258F%25E7%2594%25A3%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E9%259C%2580%25E8%25A6%2581%25E3%2581%25AF%25E5%25A2%2597%25E3%2581%2588%25E3%2581%25AA%25E3%2581%2584%2520%25E2%2580%2595%2520Tidal%25E3%2581%258C%25E5%25AE%258C%25E5%2585%25A8AI%25E7%2594%259F%25E6%2588%2590%25E3%2581%25AE%25E6%25A5%25BD%25E6%259B%25B2%25E3%2582%2592%25E5%2589%258A%25E9%2599%25A4%25E3%2581%2597%25E5%25A7%258B%25E3%2582%2581%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E7%25A7%2598%25E6%259B%25B8%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcwNWRiOTM4YWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "TidalがAI生成楽曲の排除を開始。2,700万曲のうち96%が「過去3ヶ月再生ゼロ」という衝撃的なデータとプラットフォームの苦悩",
+    "summary_ja": "音楽配信サービスTidalが、完全AI生成と判定した楽曲の新規受付停止と削除を開始した。 同社の発表によると、AI生成曲約2,700万曲のうち実に96%が過去3ヶ月間で一度も再生されておらず、プラットフォームが「スパム」の海と化している実態が浮き彫りになった。 生成AIによるコンテンツの量産が必ずしも需要増に直結するわけではなく、むしろ低品質なコンテンツの氾濫が配信コストとユーザー体験を損なうという警鐘を鳴らしている。",
+    "translations": {
+      "ja": {
+        "title": "TidalがAI生成楽曲の排除を開始。2,700万曲のうち96%が「過去3ヶ月再生ゼロ」という衝撃的なデータとプラットフォームの苦悩",
+        "summary": "音楽配信サービスTidalが、完全AI生成と判定した楽曲の新規受付停止と削除を開始した。 同社の発表によると、AI生成曲約2,700万曲のうち実に96%が過去3ヶ月間で一度も再生されておらず、プラットフォームが「スパム」の海と化している実態が浮き彫りになった。 生成AIによるコンテンツの量産が必ずしも需要増に直結するわけではなく、むしろ低品質なコンテンツの氾濫が配信コストとユーザー体験を損なうという警鐘を鳴らしている。"
+      },
+      "en": {
+        "title": "Tidal begins purging AI-generated tracks after revealing 96% of 27 million AI songs saw zero streams in three months",
+        "summary": "Music streaming platform Tidal has begun rejecting new submissions and deleting existing tracks identified as fully AI-generated. The company revealed that 96% of roughly 27 million AI-created tracks failed to register a single stream over the last three months, highlighting how massive AI automation often leads to digital spam rather than audience demand. This move underscores a critical shift: platforms are prioritizing platform health over volume to avoid flooding catalogs with unlistened content that merely drains storage and compute. For builders and creators, the lesson is that AI should serve to enhance or assist the creative process, as automated content farms without genuine market demand are increasingly becoming liabilities that platforms will aggressively purge to protect user experience."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "ビジネス"
+    ],
+    "created_at": "2026-12-13T17:47:53.005Z"
+  },
+  {
+    "id": "art-1797184065615-2o3qy",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/qxoticai/qxotic",
+    "published_at": "2026-12-13T17:14:38.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/1179009322/a30a0728-36e3-452f-b01e-4e7bdc622d83",
+    "title_ja": "Java環境でローカルLLMを動かす「Quixotic」公開―JVM上で推論を実行し、エンタープライズJava開発へのAI統合を加速",
+    "summary_ja": "Javaアプリケーション内で直接LLMを実行できるライブラリ「Quixotic」が登場した。 JVM上で推論を実行可能にすることで、既存のJavaエコシステムを活用しながら、セキュリティやデータプライバシーを重視する業務システムへのAI組み込みを容易にする。 Python環境に依存せず、使い慣れたJavaの型安全性を維持しつつLLMの機能を統合できるため、エンタープライズ環境での開発者体験を大幅に向上させる。",
+    "translations": {
+      "ja": {
+        "title": "Java環境でローカルLLMを動かす「Quixotic」公開―JVM上で推論を実行し、エンタープライズJava開発へのAI統合を加速",
+        "summary": "Javaアプリケーション内で直接LLMを実行できるライブラリ「Quixotic」が登場した。 JVM上で推論を実行可能にすることで、既存のJavaエコシステムを活用しながら、セキュリティやデータプライバシーを重視する業務システムへのAI組み込みを容易にする。 Python環境に依存せず、使い慣れたJavaの型安全性を維持しつつLLMの機能を統合できるため、エンタープライズ環境での開発者体験を大幅に向上させる。"
+      },
+      "en": {
+        "title": "Quixotic launches as a new library enabling local LLM inference directly within the Java Virtual Machine ecosystem",
+        "summary": "Quixotic has arrived as a new open-source library that empowers developers to run Large Language Models directly within Java applications. By enabling inference capabilities inside the JVM, this project allows engineers to integrate AI features into enterprise systems without needing a separate Python-based infrastructure layer. This approach simplifies the architecture for teams already committed to the Java stack, preserving type safety while maintaining strict control over data privacy and security. For builders managing complex enterprise workloads, this represents a major leap in developer experience, as it removes the friction of polyglot deployments and lets teams leverage existing Java tooling and dependency management systems to deploy localized AI agents at scale."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-13T17:47:45.615Z"
+  },
+  {
+    "id": "art-1797184058581-e3f2t",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/tamutamu_0312/n/nb00871e413f4",
+    "published_at": "2026-12-13T17:46:41.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/349292445/rectangle_large_type_2_627eb1cefc4f32d6ee39bd40df691b47.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "RPGの常識を覆す『Undertale』のゲーム設計：戦闘の目的を「撃破」から「対話」へ変えるUXと選択の仕組み",
+    "summary_ja": "『Undertale』は「敵を倒してレベルを上げる」というRPGの定石を逆手に取り、敵との「対話」を戦闘の主軸に据えることで独自のUXを構築した。 単に勝敗を決めるだけでなく、冗談を言ったり様子を観察したりすることで戦闘を終わらせる設計は、プレイヤーの行動選択に深い意味を持たせる。 ゲーム開発者は、システム上の当たり前を疑い、どのような体験を通じて目的を達成させるかという「プロセスのデザイン」を再考すべきである。",
+    "translations": {
+      "ja": {
+        "title": "RPGの常識を覆す『Undertale』のゲーム設計：戦闘の目的を「撃破」から「対話」へ変えるUXと選択の仕組み",
+        "summary": "『Undertale』は「敵を倒してレベルを上げる」というRPGの定石を逆手に取り、敵との「対話」を戦闘の主軸に据えることで独自のUXを構築した。 単に勝敗を決めるだけでなく、冗談を言ったり様子を観察したりすることで戦闘を終わらせる設計は、プレイヤーの行動選択に深い意味を持たせる。 ゲーム開発者は、システム上の当たり前を疑い、どのような体験を通じて目的を達成させるかという「プロセスのデザイン」を再考すべきである。"
+      },
+      "en": {
+        "title": "Challenging RPG Conventions: How 'Undertale' Redesigns Combat Mechanics by Replacing Traditional Destruction with Meaningful Player Choice",
+        "summary": "Undertale subverts the traditional RPG loop of defeating enemies to gain experience points by pivoting combat mechanics around meaningful social interaction rather than simple destruction. Instead of just engaging in combat, players must navigate options like joking, observing, or talking to pacify foes, transforming encounters into complex puzzles where the ultimate goal is not elimination but reconciliation. This design forces developers to question default genre conventions and consider whether the core mechanics actually support the emotional experience they intend to create. For builders creating interactive experiences, the takeaway is clear: meaningful engagement often lies in redefining how a user achieves their objective rather than strictly adhering to existing industry standard interactions."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-13T17:47:38.581Z"
+  },
+  {
     "id": "art-1797183170082-46w07",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -9070,32 +9172,6 @@
     "created_at": "2026-12-12T18:02:55.786Z"
   },
   {
-    "id": "art-1797098569624-54k25",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/mild_bonobo5556/n/ne460f6e4f1c7",
-    "published_at": "2026-12-12T16:50:41.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/348738193/rectangle_large_type_2_72305b47436eadf45276d5dc5ab6e707.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "ChatGPT「GPT-4o/Astra」で異世界RPGのプレイアブル予告編を3時間で構築、画像生成とプロトタイピングの爆速化事例",
-    "summary_ja": "ChatGPTの新機能を活用し、わずか3時間で異世界RPGの「遊べるリリース予告編」を完成させた。 開発時間の半分を画像生成の微調整（指の修正など）に割きつつ、マルチモーダルAIを活用してプロトタイプを高速化した点が特徴だ。 個人開発者にとって、AIはもはや単なるコード生成ツールではなく、アセット作成からロジック実装までを完結させる強力なクリエイティブエンジンとして機能し始めている。",
-    "translations": {
-      "ja": {
-        "title": "ChatGPT「GPT-4o/Astra」で異世界RPGのプレイアブル予告編を3時間で構築、画像生成とプロトタイピングの爆速化事例",
-        "summary": "ChatGPTの新機能を活用し、わずか3時間で異世界RPGの「遊べるリリース予告編」を完成させた。 開発時間の半分を画像生成の微調整（指の修正など）に割きつつ、マルチモーダルAIを活用してプロトタイプを高速化した点が特徴だ。 個人開発者にとって、AIはもはや単なるコード生成ツールではなく、アセット作成からロジック実装までを完結させる強力なクリエイティブエンジンとして機能し始めている。"
-      },
-      "en": {
-        "title": "Building a playable RPG teaser in 3 hours: How ChatGPT's multimodal features are redefining rapid game prototyping",
-        "summary": "An indie developer successfully built a playable 'Isekai RPG' teaser in just three hours by leveraging ChatGPT's latest multimodal capabilities. While half of the development time was spent refining AI-generated imagery—specifically fixing complex anatomical details like thumbs—the workflow demonstrates how significantly AI reduces the friction between concept and interactive prototype. For independent builders, this shift highlights that LLMs have graduated from simple coding assistants into full-stack creative engines capable of handling asset generation, logic, and environment design simultaneously. The practical takeaway is that solo developers can now bypass months of asset pipeline development, treating AI as a rapid-prototyping partner to validate core game mechanics and visual aesthetics before committing to full-scale production cycles."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-12T18:02:49.624Z"
-  },
-  {
     "id": "art-1797098563146-21k15",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9330,33 +9406,6 @@
       "開発"
     ],
     "created_at": "2026-12-12T17:17:24.766Z"
-  },
-  {
-    "id": "art-1797094974415-lyuxw",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
-    "published_at": "2026-12-12T16:37:08.000Z",
-    "og_image_url": null,
-    "title_ja": "NIST、次世代AI向け「スーパーインテリジェンス・リスク管理フレームワーク2.0」を策定―高度化するAI開発の安全性基準を大幅刷新",
-    "summary_ja": "米国国立標準技術研究所（NIST）は、AIリスク管理フレームワーク（AI RMF）の次期版となる「スーパーインテリジェンス・リスク管理フレームワーク2.0」の草案を公開した。 従来のAIに対する管理指針に加え、超知能（スーパーインテリジェンス）がもたらす未知の社会リスクや安全性への脅威を統合的に管理することを目指している。",
-    "translations": {
-      "ja": {
-        "title": "NIST、次世代AI向け「スーパーインテリジェンス・リスク管理フレームワーク2.0」を策定―高度化するAI開発の安全性基準を大幅刷新",
-        "summary": "米国国立標準技術研究所（NIST）は、AIリスク管理フレームワーク（AI RMF）の次期版となる「スーパーインテリジェンス・リスク管理フレームワーク2.0」の草案を公開した。 従来のAIに対する管理指針に加え、超知能（スーパーインテリジェンス）がもたらす未知の社会リスクや安全性への脅威を統合的に管理することを目指している。"
-      },
-      "en": {
-        "title": "NIST Unveils Super Intelligence Risk Management Framework 2.0 to Set Safety Standards for Future Advanced AI Systems",
-        "summary": "The US National Institute of Standards and Technology (NIST) has released the draft for its Super Intelligence Risk Management Framework 2.0, marking a pivot from general AI governance to addressing the existential and emergent hazards posed by superintelligent systems. This new framework integrates advanced safety protocols and accountability measures specifically tailored for models that exceed human capability, moving far beyond the scope of the original AI RMF. For engineers and organizations building large-scale models, this signals a future where regulatory compliance requires strict, formalized safety architectures for autonomous agent behaviors. Developers must now plan for rigorous oversight requirements that prioritize the containment and verifiable safety of highly advanced AI systems as the industry standard matures toward these more stringent expectations."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "セキュリティ",
-      "開発"
-    ],
-    "created_at": "2026-12-12T17:02:54.415Z"
   },
   {
     "id": "art-1797094960534-sgaba",
@@ -10039,32 +10088,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-12T12:47:21.984Z"
-  },
-  {
-    "id": "art-1797078776182-39vyz",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/zundamon_tools/articles/herdr-app-cmd-click-open-file",
-    "published_at": "2026-12-12T11:48:28.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ssuU3e4---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Herdr%2520app%25EF%25BC%259AAI%2520%25E3%2581%258C%25E8%25BF%2594%25E3%2581%2597%25E3%2581%259F%2520src%252Fapp.py%253A12%2520%25E3%2582%2592%2520Cmd%252B%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25A7%2520vim%2520%25E3%2581%25AE%25E3%2581%259D%25E3%2581%25AE%25E8%25A1%258C%25E3%2581%25AB%25E9%2596%258B%25E3%2581%258F%2520m...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%259A%25E3%2582%2593%25E3%2581%25A0%25E3%2582%2582%25E3%2582%2593%25E3%2581%25AE%25E5%25AE%259F%25E9%25A8%2593%25E9%2581%2593%25E5%2585%25B7%25E7%25AE%25B1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJiNGRhMmQyODEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIコーディングの効率化：Herdr appでファイルパスをCmd+クリックしてVimの特定行を即座に開くカスタムmod実装術",
-    "summary_ja": "Herdr appがバージョン0.1.17でターミナル上のリンクやファイルパスに対する動作をカスタマイズ可能な「mod」機能を導入した。 Claude Codeへ一行指示を送るだけで、src/app.py:12のような出力をCmd+クリックした際、自動的にVimの当該行を右ペインで開く環境が構築できる。 ファイル移動の手間を排除することで、AIエージェントとの対話からコード編集への遷移速度を劇的に向上させる開発者向けの最適化手法だ。",
-    "translations": {
-      "ja": {
-        "title": "AIコーディングの効率化：Herdr appでファイルパスをCmd+クリックしてVimの特定行を即座に開くカスタムmod実装術",
-        "summary": "Herdr appがバージョン0.1.17でターミナル上のリンクやファイルパスに対する動作をカスタマイズ可能な「mod」機能を導入した。 Claude Codeへ一行指示を送るだけで、src/app.py:12のような出力をCmd+クリックした際、自動的にVimの当該行を右ペインで開く環境が構築できる。 ファイル移動の手間を排除することで、AIエージェントとの対話からコード編集への遷移速度を劇的に向上させる開発者向けの最適化手法だ。"
-      },
-      "en": {
-        "title": "Herdr app update enables one-line custom mods to instantly open file paths in Vim via Cmd+Click",
-        "summary": "The latest Herdr app release, version 0.1.17, introduces a mod system that lets developers define custom behavior for terminal links and file paths. By providing a single-line instruction to Claude Code, users can configure their environment so that clicking paths like 'src/app.py:12' automatically opens the file at that exact line within a Vim split pane on the right. This feature removes the manual friction of locating files or scrolling to specific lines after an AI agent suggests changes. For builders who rely on AI assistants, this seamless navigation between chat output and code editor significantly accelerates the feedback loop, allowing for a more fluid development workflow when handling errors or navigating large repositories."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-12T12:32:56.182Z"
   },
   {
     "id": "art-1797078762446-atog8",
@@ -11316,33 +11339,6 @@
       "開発"
     ],
     "created_at": "2026-12-11T23:03:16.248Z"
-  },
-  {
-    "id": "art-1797029259001-btdp2",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/segfault/articles/1b2a7b938b59f1",
-    "published_at": "2026-12-11T13:52:34.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--brXMSE5F--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AEWeb%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%25E3%2581%25AB%25E9%259B%25BB%25E6%25B0%2597%25E9%2580%259A%25E4%25BF%25A1%25E4%25BA%258B%25E6%25A5%25AD%25E3%2581%25AE%25E5%25B1%258A%25E5%2587%25BA%25E3%2581%25AF%25E5%25BF%2585%25E8%25A6%2581%25EF%25BC%259F%25E7%25B7%258F%25E5%258B%2599%25E7%259C%2581%25E3%2581%25AB%25E8%2581%259E%25E3%2581%2584%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Segfault%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発の無料Webサービスに「電気通信事業の届出」は必要？総務省関東総合通信局への問い合わせ回答まとめ",
-    "summary_ja": "個人開発の匿名チャットサービス運営において、電気通信事業法上の届出が必要かという議論が増えている。 総務省関東総合通信局への直接取材により、無料かつ原価ベースで提供される非営利のコミュニケーションサービスであっても、他者の通信を媒介する「電気通信役務」を提供する以上は、届出の対象となる可能性が高いことが判明した。 小規模な個人開発であっても法規制を無視できないため、開発者は早期に法令遵守の観点を取り入れる必要がある。",
-    "translations": {
-      "ja": {
-        "title": "個人開発の無料Webサービスに「電気通信事業の届出」は必要？総務省関東総合通信局への問い合わせ回答まとめ",
-        "summary": "個人開発の匿名チャットサービス運営において、電気通信事業法上の届出が必要かという議論が増えている。 総務省関東総合通信局への直接取材により、無料かつ原価ベースで提供される非営利のコミュニケーションサービスであっても、他者の通信を媒介する「電気通信役務」を提供する以上は、届出の対象となる可能性が高いことが判明した。 小規模な個人開発であっても法規制を無視できないため、開発者は早期に法令遵守の観点を取り入れる必要がある。"
-      },
-      "en": {
-        "title": "Do personal Web services require telecommunications business registration? Insights from Japan’s Ministry of Internal Affairs and Communications",
-        "summary": "With debates rising over whether personal anonymous chat services require formal registration under Japan's Telecommunications Business Act, a developer contacted the Kanto Bureau of Telecommunications for clarity. The official response indicates that even free, non-profit, or cost-based services facilitating third-party communication fall under the definition of 'telecommunications services.' This means developers must likely file registration regardless of scale or monetization status. For independent builders, the takeaway is clear: legal compliance is not just for enterprises. Treating user data traffic as a regulated utility is essential, as the threshold for 'telecommunications business' coverage is surprisingly low, requiring proactive legal checks before launching community-driven apps that enable user-to-user interactions."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-11T22:47:39.001Z"
   },
   {
     "id": "art-1797026560425-ml11t",
