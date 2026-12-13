@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797175065808-mf8py",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/cardmove/articles/3c02f2d71c2d39",
+    "published_at": "2026-12-13T14:35:25.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--YeYiWqSD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:API%25E3%2582%25AD%25E3%2583%25BC%25E4%25B8%258D%25E8%25A6%2581%25E3%2583%25BBRemote%2520MCP%25EF%25BC%2588nextmove.im%252Fmcp%25EF%25BC%2589%25E3%2581%25A8Python%2520SDK%25E3%2581%25A7%25E7%259C%259F%25E5%25A4%25AA%25E9%2599%25BD%25E6%2599%2582%25E3%2581%25AE%25E5%259B%259B%25E6%259F%25B1%25E6%258E%25A8%25E5%2591%25BD%25E3%2583%25BB...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:CardMove%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTHhKUlRvMDljX0xnMEhXTnE5MUJEUG0ybHlfeEdpY3NPaGVCNTc3c0I3Wl9Ddk44ND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "LLMの時刻推論限界を突破する「Remote MCP」活用術：真太陽時を用いた四柱推命・易経計算で正確性を担保するPython SDK実装",
+    "summary_ja": "LLMは東京とソウルのような同じタイムゾーンでも経度差による真太陽時のズレを考慮できず、四柱推命などの時柱計算で誤りを犯す。 Remote MCP（nextmove.im/mcp）とPython SDKを組み合わせることで、NOAA均時差や経度補正をAPIキー不要で外部計算させ、LLMの推論精度を劇的に向上させる手法が公開された。",
+    "translations": {
+      "ja": {
+        "title": "LLMの時刻推論限界を突破する「Remote MCP」活用術：真太陽時を用いた四柱推命・易経計算で正確性を担保するPython SDK実装",
+        "summary": "LLMは東京とソウルのような同じタイムゾーンでも経度差による真太陽時のズレを考慮できず、四柱推命などの時柱計算で誤りを犯す。 Remote MCP（nextmove.im/mcp）とPython SDKを組み合わせることで、NOAA均時差や経度補正をAPIキー不要で外部計算させ、LLMの推論精度を劇的に向上させる手法が公開された。"
+      },
+      "en": {
+        "title": "Overcoming LLM Temporal Limitations: Using Remote MCP and Python SDKs for Precision-Based True Solar Time Astrology and I Ching Calculations",
+        "summary": "Standard LLMs fail to calculate accurate astrology charts like the Four Pillars of Destiny for different cities in the same timezone, because they ignore True Solar Time variances caused by longitude differences. A new integration using the Remote MCP standard and a Python SDK solves this by offloading NOAA Equation of Time corrections to external tools without requiring API keys. By decoupling precision-dependent time math from the LLM’s inherent reasoning, developers can ensure that horoscopic data remains accurate regardless of geographic context. The practical takeaway for builders is that whenever your agent application requires high-fidelity time or location-based outputs, you must rely on external executable tools rather than prompting the model to reason through geographic and temporal offsets itself."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-13T15:17:45.808Z"
+  },
+  {
+    "id": "art-1797175059118-e1pz9",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/zach0028/oxil",
+    "published_at": "2026-12-13T14:45:54.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/1494263296/775d9191-dae8-4bc5-afcd-73cdfcdc06e5",
+    "title_ja": "Apple Silicon向けRust製LLM推論エンジン「OXIL」が登場。Metal API直叩きで最適化された実行環境を実現",
+    "summary_ja": "OXILは、Rustで記述され、Apple SiliconのMetal APIを直接制御することでLLM推論を最適化する新しい実行エンジンだ。 既存のフレームワークを介さず低レイヤーから実装することで、macOS環境におけるAIモデルの実行効率と応答速度の向上を目指している。 ローカルLLMの動作環境を構築する開発者にとって、汎用的なライブラリよりもハードウェアの特性を深く引き出せる、新たな選択肢となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "Apple Silicon向けRust製LLM推論エンジン「OXIL」が登場。Metal API直叩きで最適化された実行環境を実現",
+        "summary": "OXILは、Rustで記述され、Apple SiliconのMetal APIを直接制御することでLLM推論を最適化する新しい実行エンジンだ。 既存のフレームワークを介さず低レイヤーから実装することで、macOS環境におけるAIモデルの実行効率と応答速度の向上を目指している。 ローカルLLMの動作環境を構築する開発者にとって、汎用的なライブラリよりもハードウェアの特性を深く引き出せる、新たな選択肢となるだろう。"
+      },
+      "en": {
+        "title": "OXIL debuts as a low-level Rust-based LLM inference engine optimized for Apple Silicon via direct Metal API calls",
+        "summary": "OXIL emerges as a purpose-built LLM inference engine written in Rust, designed to optimize performance on Apple Silicon by interacting directly with the Metal API. By bypassing high-level abstraction layers found in common frameworks, the project aims to minimize overhead and maximize throughput for localized AI models running on macOS hardware. This architecture provides builders with a tighter, more efficient control loop over hardware execution compared to off-the-shelf solutions. For developers experimenting with local LLM deployment, OXIL offers a compelling, low-level alternative that prioritizes hardware utilization and raw execution speed over the compatibility trade-offs common in more general-purpose AI tooling stacks available in the current ecosystem."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-13T15:17:39.118Z"
+  },
+  {
+    "id": "art-1797175050595-4932w",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/kurosuke_claude/n/n05bab8d5508a",
+    "published_at": "2026-12-13T15:15:42.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/349257926/rectangle_large_type_2_9b0d31ce0d0057039d3c65a44cb82558.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "個人開発アプリ「サウナ地図」が投稿者数1000人を突破、日本地図を埋めるシンプルなゲーミフィケーションで熱狂的なファンコミュニティを構築",
+    "summary_ja": "個人開発アプリ「サウナ地図」の地図投稿者数が1000人に達した。 当初は単に日本地図を塗りつぶすというシンプルな機能から始まり、ユーザーが自発的に情報を追加する仕組みを構築したことで、熱量あるコミュニティへと成長した。 開発者にとっての教訓は、多機能な複雑さよりも「場所を埋める」という直感的なゲーミフィケーション設計が、ユーザーの当事者意識と継続的な貢献を引き出す最強のエンジンになり得るという点である。",
+    "translations": {
+      "ja": {
+        "title": "個人開発アプリ「サウナ地図」が投稿者数1000人を突破、日本地図を埋めるシンプルなゲーミフィケーションで熱狂的なファンコミュニティを構築",
+        "summary": "個人開発アプリ「サウナ地図」の地図投稿者数が1000人に達した。 当初は単に日本地図を塗りつぶすというシンプルな機能から始まり、ユーザーが自発的に情報を追加する仕組みを構築したことで、熱量あるコミュニティへと成長した。 開発者にとっての教訓は、多機能な複雑さよりも「場所を埋める」という直感的なゲーミフィケーション設計が、ユーザーの当事者意識と継続的な貢献を引き出す最強のエンジンになり得るという点である。"
+      },
+      "en": {
+        "title": "Individual developer's 'Sauna Map' hits 1,000 contributors by turning regional discovery into a simple, gamified digital collection habit",
+        "summary": "The indie-built 'Sauna Map' application has officially surpassed 1,000 active contributors, marking a significant milestone for the niche community-driven project. Starting from a simple premise of visually 'painting' a map of Japan, the tool evolved into a highly engaged platform where users eagerly populate data points. For indie developers, this highlights a critical lesson: complex feature sets are often less effective than simple, intuitive gamification mechanics that encourage ownership. By turning the act of documentation into a satisfying collection task, the project successfully unlocked intrinsic motivation, proving that building for user participation is the most effective way to scale content and maintain long-term engagement for community-centric applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-13T15:17:30.595Z"
+  },
+  {
+    "id": "art-1797175043031-axtqd",
+    "source_id": "source-github-trending",
+    "source_name": "GitHub Trending (AI / TypeScript / Python)",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "published_at": "2026-12-13T15:17:23.031Z",
+    "og_image_url": null,
+    "title_ja": "金融市場向け初のオープンソース基盤モデル「Kronos」：45の取引所データで学習したK線解析用AIの仕組みと活用法",
+    "summary_ja": "Kronosは、世界45箇所の金融取引所から収集された膨大なローソク足（K線）データで事前学習された、初のオープンソース金融特化型基盤モデルだ。 汎用的な時系列予測モデルとは異なり、デコーダーのみの構造を採用し、金融市場の複雑な言語パターンを解読する。 AAAI 2026にも採択されており、ファインチューニング用スクリプトも公開済みであるため、トレーディング戦略の自動化や独自の市場予測エンジンを構築したい開発者にとって、即戦力となる強力な基盤技術といえる。",
+    "translations": {
+      "ja": {
+        "title": "金融市場向け初のオープンソース基盤モデル「Kronos」：45の取引所データで学習したK線解析用AIの仕組みと活用法",
+        "summary": "Kronosは、世界45箇所の金融取引所から収集された膨大なローソク足（K線）データで事前学習された、初のオープンソース金融特化型基盤モデルだ。 汎用的な時系列予測モデルとは異なり、デコーダーのみの構造を採用し、金融市場の複雑な言語パターンを解読する。 AAAI 2026にも採択されており、ファインチューニング用スクリプトも公開済みであるため、トレーディング戦略の自動化や独自の市場予測エンジンを構築したい開発者にとって、即戦力となる強力な基盤技術といえる。"
+      },
+      "en": {
+        "title": "Kronos debuts as the first open-source foundation model for financial K-line analysis trained on 45 global exchanges",
+        "summary": "Kronos has launched as the inaugural open-source foundation model designed specifically to interpret the 'language' of financial markets through extensive K-line sequence analysis. By training on historical data from 45 global exchanges using a decoder-only architecture, the model distinguishes itself from generic time-series forecasters by focusing purely on market-specific pattern recognition. Recently accepted by AAAI 2026, the project now includes public fine-tuning scripts, allowing developers to adapt the model for custom predictive trading strategies or unique market analytics tasks. For engineers building automated financial infrastructure, Kronos provides a robust, pre-trained base that avoids the need to build a high-performance market language model from scratch, effectively lowering the barrier to entry for advanced algorithmic research."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-13T15:17:23.031Z"
+  },
+  {
     "id": "art-1797174187653-nf716",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -8883,33 +8987,6 @@
     "created_at": "2026-12-12T16:03:00.879Z"
   },
   {
-    "id": "art-1797091366816-piatw",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/yuyan_1129/n/n3775f240a299",
-    "published_at": "2026-12-12T15:59:34.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/9b2484a93703a076a0a545a6ea5816f5232b2529.png",
-    "title_ja": "【個人開発月次レポート】2026年11月：前回掲げた3つの改善施策を完遂した結果、収支はマイナス59円のほぼ損益分岐点に到達",
-    "summary_ja": "2026年11月の月次報告。 前回の振り返りで設定した3つの改善課題を実行に移した結果、売上と経費は拮抗し、最終損益はマイナス59円というほぼ損益分岐点の結果となった。 急激な収益増は達成できなかったものの、プロダクトの基盤となる数値改善を着実に積み上げたことで、長期的な収益化に向けた現実的な道筋が見えてきた。 個人開発において、闇雲な開発ではなく仮説検証を繰り返すプロセスこそが、安定運用を実現する最短距離である。",
-    "translations": {
-      "ja": {
-        "title": "【個人開発月次レポート】2026年11月：前回掲げた3つの改善施策を完遂した結果、収支はマイナス59円のほぼ損益分岐点に到達",
-        "summary": "2026年11月の月次報告。 前回の振り返りで設定した3つの改善課題を実行に移した結果、売上と経費は拮抗し、最終損益はマイナス59円というほぼ損益分岐点の結果となった。 急激な収益増は達成できなかったものの、プロダクトの基盤となる数値改善を着実に積み上げたことで、長期的な収益化に向けた現実的な道筋が見えてきた。 個人開発において、闇雲な開発ではなく仮説検証を繰り返すプロセスこそが、安定運用を実現する最短距離である。"
-      },
-      "en": {
-        "title": "November 2026 Solo Dev Report: Implementing three core growth experiments leads to a near break-even result of -59 JPY",
-        "summary": "This monthly report for November 2026 covers the execution of three specific improvement tasks defined during the previous period. By focusing on these structured changes, the product achieved a near break-even performance, closing the month with a minimal loss of just 59 JPY. While this experiment did not result in an immediate massive surge in revenue, the incremental improvements to core product metrics demonstrate a realistic path toward long-term sustainability. For solo builders, this case highlights that steady, hypothesis-driven iteration—rather than erratic feature shipping—is the most reliable strategy for achieving operational stability. The report proves that refining the basics is often more effective than chasing volatile growth hacks in early-stage development."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-12T16:02:46.816Z"
-  },
-  {
     "id": "art-1797090433328-o5a8b",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -9382,32 +9459,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-12T13:48:00.359Z"
-  },
-  {
-    "id": "art-1797083272995-n4sy0",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://github.com/SergiioB/xe-serve",
-    "published_at": "2026-12-12T13:40:32.000Z",
-    "og_image_url": null,
-    "title_ja": "Intel GPU向けLLM推論エンジン「xe-serve」公開、C++20とLevel Zeroで実装された高速サーバー",
-    "summary_ja": "Intel GPU専用のLLM推論エンジン「xe-serve」が公開された。 C++20とIntel Level Zeroを活用し、外部依存を最小限に抑えたスタンドアロン構成が特徴。 GPU上で直接実行することで、最適化された推論環境を構築可能だ。 特定のハードウェアプラットフォームでAIモデルをデプロイする際、フレームワークのオーバーヘッドを削減したい開発者にとって、軽量かつ直接的な実行基盤として有望な選択肢となる。",
-    "translations": {
-      "ja": {
-        "title": "Intel GPU向けLLM推論エンジン「xe-serve」公開、C++20とLevel Zeroで実装された高速サーバー",
-        "summary": "Intel GPU専用のLLM推論エンジン「xe-serve」が公開された。 C++20とIntel Level Zeroを活用し、外部依存を最小限に抑えたスタンドアロン構成が特徴。 GPU上で直接実行することで、最適化された推論環境を構築可能だ。 特定のハードウェアプラットフォームでAIモデルをデプロイする際、フレームワークのオーバーヘッドを削減したい開発者にとって、軽量かつ直接的な実行基盤として有望な選択肢となる。"
-      },
-      "en": {
-        "title": "Standalone LLM inference engine xe-serve released, leveraging C++20 and Intel Level Zero for GPU acceleration",
-        "summary": "The newly released xe-serve project offers a standalone LLM inference engine specifically engineered for Intel GPUs, built entirely on C++20 and the Intel Level Zero API. By eliminating heavy dependencies and executing directly on the hardware, it provides a streamlined path for serving models without the typical bloat of larger machine learning frameworks. This architecture allows developers to achieve efficient model execution on Intel silicon by interacting directly with the underlying compute layers. For engineers building deployment stacks constrained to Intel hardware, xe-serve acts as a low-overhead runtime that avoids the complexities of general-purpose middleware, proving that direct hardware access remains a potent strategy for optimizing AI inference performance in resource-constrained or specialized environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-12T13:47:52.995Z"
   },
   {
     "id": "art-1797082364672-9gfq0",
@@ -10090,58 +10141,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-12T09:32:40.424Z"
-  },
-  {
-    "id": "art-1797067079539-33i93",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/tatsumu/articles/5be31bfe1610df",
-    "published_at": "2026-12-12T08:56:57.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--hwCas8bu--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25AC%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592AI%25E3%2581%25AB%25E8%25A7%25A6%25E3%2582%2589%25E3%2581%259B%25E3%2582%258B%25E3%2581%25AA%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:H%2520T%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSW1QbVp5S3FXOXREeU00WG9RMHJRbGJTLXRoR1prWEJEcE55UWViUV9KclYxcFF3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeのガードレールがダミー電話番号を検知しコミットをブロック、例外処理でバイパスすべきではない理由",
-    "summary_ja": "Claude Codeを使用して開発中にテストコード内のダミー電話番号がガードレールに検知され、コミットがブロックされた。 ここで「今回だけ例外的に許可する」という判断は、将来的な情報漏洩のリスクを高める危険な行為だ。 開発者は安易なバイパス運用に逃げず、pre-commit等の仕組みで厳格にブロックし、ダミーデータの扱い方を標準化する設計をとるべきである。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeのガードレールがダミー電話番号を検知しコミットをブロック、例外処理でバイパスすべきではない理由",
-        "summary": "Claude Codeを使用して開発中にテストコード内のダミー電話番号がガードレールに検知され、コミットがブロックされた。 ここで「今回だけ例外的に許可する」という判断は、将来的な情報漏洩のリスクを高める危険な行為だ。 開発者は安易なバイパス運用に逃げず、pre-commit等の仕組みで厳格にブロックし、ダミーデータの扱い方を標準化する設計をとるべきである。"
-      },
-      "en": {
-        "title": "Why You Should Never Bypass Claude Code Guardrails When Sensitive Test Data Triggers a Security Block",
-        "summary": "While building with Claude Code, a developer encountered a persistent issue where dummy test phone numbers triggered sensitive data guardrails, blocking Git commits. When faced with the temptation to bypass these security checks as a one-time exception, the developer rightly rejected the shortcut to avoid establishing a dangerous precedent. Bypassing guardrails creates cracks in your security posture that inevitably lead to accidents. Instead, builders must standardize how dummy data is handled using tools like pre-commit hooks to enforce blocking at the repository level. Relying on ad-hoc exceptions for convenience is an anti-pattern; robust security requires strictly adhering to guardrails, even when they disrupt the immediate development flow of your test environment."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-12T09:17:59.539Z"
-  },
-  {
-    "id": "art-1797066143609-si0kw",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/jackey_watawata/articles/90027d488905e1",
-    "published_at": "2026-12-11T23:02:33.000Z",
-    "og_image_url": null,
-    "title_ja": "AIで「決して許してくれない上司」を実装——音声認識と感情変化ロジックで追い詰めるゲーム開発の挑戦",
-    "summary_ja": "エンジニアが開発中のゲーム「MOW SAY」では、プレイヤーの謝罪音声を受け付けつつも、決して許さないAI上司が実装されている。 音声認識で謝罪をトリガーに怒りゲージを蓄積させ、MAXに達すると怒鳴って去るという非対称なインタラクションが最大の特徴だ。 AIエージェントを活用し、単なるボイスチャットを超えた「逃げ場のない叱責」という新たな体験設計は、インタラクティブなナラティブ構築を目指す開発者にとって興味深い実装事例となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "AIで「決して許してくれない上司」を実装——音声認識と感情変化ロジックで追い詰めるゲーム開発の挑戦",
-        "summary": "エンジニアが開発中のゲーム「MOW SAY」では、プレイヤーの謝罪音声を受け付けつつも、決して許さないAI上司が実装されている。 音声認識で謝罪をトリガーに怒りゲージを蓄積させ、MAXに達すると怒鳴って去るという非対称なインタラクションが最大の特徴だ。 AIエージェントを活用し、単なるボイスチャットを超えた「逃げ場のない叱責」という新たな体験設計は、インタラクティブなナラティブ構築を目指す開発者にとって興味深い実装事例となるだろう。"
-      },
-      "en": {
-        "title": "Building an AI-driven 'Unforgiving Boss': Designing a game interaction where apologies only escalate the rage",
-        "summary": "In the indie game 'MOW SAY,' the developer implements a specialized AI boss that systematically rejects every apology a player offers. By linking microphone-based speech recognition to a dynamic anger meter, the system tracks player input to ramp up hostility rather than resolving conflict, culminating in a dramatic exit when the boss's patience snaps. The project utilizes AI agents to push beyond standard conversation flows, creating an intentionally oppressive feedback loop where the more you try to appease the NPC, the worse the outcome becomes. For developers exploring interactive narrative design, this project offers a compelling lesson in crafting specific emotional states in AI agents by intentionally subverting traditional success-based dialogue mechanics."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-12T09:02:23.609Z"
   },
   {
     "id": "art-1797066137323-303xa",
