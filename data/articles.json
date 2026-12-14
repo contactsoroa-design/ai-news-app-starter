@@ -1,5 +1,84 @@
 [
   {
+    "id": "art-1797216489117-2klnd",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/shacikku3/books/qwen4-vram16gb-strata-ollama",
+    "published_at": "2026-12-13T16:18:53.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--xM-A2OiW--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci80MzE1YTNjNzFjLnBuZw==%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE",
+    "title_ja": "VRAM 16GB環境でQwen4-35BをClineに統合する最適解：StrataとOllamaの実測比較による速度と品質のトレードオフ",
+    "summary_ja": "VRAM 16GBのRTX 4080環境で「Qwen4-35B-A3B」をClineの推論エンジンとして活用する際、OllamaとStrataの実運用比較を公開した。 生成速度はStrata（13.4GB版）が秒間354トークンとOllama（36GB版）の67トークンを圧倒する一方、軽量化版では日本語出力に中国語文字が混入する課題も浮上する。",
+    "translations": {
+      "ja": {
+        "title": "VRAM 16GB環境でQwen4-35BをClineに統合する最適解：StrataとOllamaの実測比較による速度と品質のトレードオフ",
+        "summary": "VRAM 16GBのRTX 4080環境で「Qwen4-35B-A3B」をClineの推論エンジンとして活用する際、OllamaとStrataの実運用比較を公開した。 生成速度はStrata（13.4GB版）が秒間354トークンとOllama（36GB版）の67トークンを圧倒する一方、軽量化版では日本語出力に中国語文字が混入する課題も浮上する。"
+      },
+      "en": {
+        "title": "Optimizing Qwen4-35B for Cline on 16GB VRAM: Strata vs. Ollama Performance Benchmarks for Local AI Coding",
+        "summary": "This guide evaluates using the Qwen4-35B-A3B model for Cline on a 16GB VRAM RTX 4080 setup, comparing performance between Ollama (36GB) and Strata (13.4GB). Benchmarks reveal a significant speed disparity: Strata delivers 354 tokens per second compared to Ollama’s 67 tokens per second. However, this massive performance boost comes with a distinct trade-off in output reliability, as the compressed Strata model exhibits a higher frequency of Chinese characters leaking into Japanese code comments and prose. For builders using local LLMs for coding agents, this case study underscores that choosing between quantization levels is no longer just about fitting the model into memory; it requires balancing raw throughput against the strict linguistic accuracy required for documentation and logic generation."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-14T02:48:09.117Z"
+  },
+  {
+    "id": "art-1797216482658-pnhv6",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/mr_ryonk/items/e56fc83f63945052b1d4",
+    "published_at": "2026-12-14T02:35:12.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSmNDSThveUl5bXRJMmdtbVVmaEdkc0kyc0cwXzVFT0otRGgzeEYtaDNWNGlvN0RianIlM0RzOTYtYz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9OTI2YzU1MThmNDIzMjBkNGU2MDUxNGQ1YTY0ZDVlODM%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZhMDk0MmJiMjdmMjQ2ODhhOGVlZjdmMmM0NjBhOTE3OGY4NDYzNDYxJTJGb3JpZ2luYWwuanBnJTNGMTc4ODc2NjU4OD9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz01YjE0MDZmZjU2ZTZkOGRkNmE1MDk0MzhmY2VhNTM4Yw%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Ddf76ff0fbf6812bcef66e6a77d70193a?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJUFGJUUzJTgzJUJDJUUzJTgyJUFGJUUzJTgzJTg0JUUzJTgzJUFBJUUzJTgzJUJDJUUzJTgxJUE3JUU0JUI4JUE2JUU1JTg4JTk3JUU5JTk2JThCJUU3JTk5JUJBJUUzJTgxJTk3JUUzJTgxJTlGJUUzJTgxJTg0JUUzJTgxJTkxJUUzJTgxJUE5JUUzJTgwJTgxVW5pdHklMjAlRTMlODIlQTglRTMlODMlODclRTMlODIlQTMlRTMlODIlQkYlRTMlODElQUYlRTQlQkQlOTUlRTUlODAlOEIlRTMlODIlODIlRTklOTYlOEIlRTMlODElOTElRTMlODElQUElRTMlODElODQlRTUlOTUlOEYlRTklQTElOEMlRTMlODIlOTIlRTMlODElQUElRTMlODIlOTMlRTMlODElQTglRTMlODElOEIlRTMlODElOTclRTMlODElOUYlRTMlODElODQmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yYTA5NWRmOTNjMGRlNTYzZjBlYTFiZTJmZGFhODZhNA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtcl9yeW9uayZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWExYTk1YTM4MWQ2MGUyNzI3MDE1ZTYyNTEyNDIwYjYx&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=RU5TQVBJQSBFbmdpbmVlcmluZ-agquW8j-S8muekvg&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=ce40e6e9e44b1058aaced4f8424a75e2",
+    "title_ja": "Unityでgit worktree並列開発を最適化：Claude Code等AIエージェントの複数起動とプロジェクト同時作業を両立させる回避策",
+    "summary_ja": "Claude CodeなどのAIエージェント活用で、git worktreeを用いた並列開発スタイルが普及している。 しかしUnityプロジェクトは通常1エディタしか起動できず、同時作業のボトルネックとなっていた。 本記事では、複数ワークツリーでAIによる同時並行開発を行うための具体的な設定と、Unityプロジェクト構成上の回避策を解説する。 並列開発による生産性向上を目指す個人開発者は必見のフローだ。",
+    "translations": {
+      "ja": {
+        "title": "Unityでgit worktree並列開発を最適化：Claude Code等AIエージェントの複数起動とプロジェクト同時作業を両立させる回避策",
+        "summary": "Claude CodeなどのAIエージェント活用で、git worktreeを用いた並列開発スタイルが普及している。 しかしUnityプロジェクトは通常1エディタしか起動できず、同時作業のボトルネックとなっていた。 本記事では、複数ワークツリーでAIによる同時並行開発を行うための具体的な設定と、Unityプロジェクト構成上の回避策を解説する。 並列開発による生産性向上を目指す個人開発者は必見のフローだ。"
+      },
+      "en": {
+        "title": "Optimizing Unity for Git Worktree Parallel Development: How to Run Multiple AI Agents on Independent Branches Simultaneously",
+        "summary": "The rise of AI agents like Claude Code has popularized a parallel development workflow using 'git worktree' to tackle multiple features or bugs concurrently. However, Unity projects typically restrict developers to a single active editor instance, creating a significant bottleneck for this modern development style. This technical breakdown provides practical workarounds and configuration strategies to run multiple AI agents against different worktrees without triggering Unity’s single-instance constraints. By restructuring project access and managing editor lifecycles, developers can finally harness the full speed of concurrent AI-driven coding. For individual developers, mastering this setup is essential for maintaining high velocity across distinct tasks without the overhead of constantly switching branches or restarting the entire project environment."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-14T02:48:02.658Z"
+  },
+  {
+    "id": "art-1797216475917-o99vx",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/koyama_blog/n/n59b292ec1aeb",
+    "published_at": "2026-12-14T02:43:56.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/349436549/rectangle_large_type_2_066b8d4379603fbe2a3ddc1aa2c99199.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "個人開発で「模倣困難な参入障壁」を築くための戦略的アプローチ：オフラインの泥臭い体験と独自ネットワークをデジタル価値へ転換する手法",
+    "summary_ja": "個人開発において、コードや機能のみで差別化を図ることは困難であり、持続可能な収益には参入障壁が必要だ。 本記事では、あえて「オフラインの面倒な作業」や「現地での対面コミュニケーション」といったデジタル化しにくい体験を開発フローに組み込む重要性を説く。 技術的な優位性に依存せず、物理的な制約や独自の人脈をプロダクトの価値に変換することで、大手が簡単に真似できない独自の市場ポジションを確立できる。",
+    "translations": {
+      "ja": {
+        "title": "個人開発で「模倣困難な参入障壁」を築くための戦略的アプローチ：オフラインの泥臭い体験と独自ネットワークをデジタル価値へ転換する手法",
+        "summary": "個人開発において、コードや機能のみで差別化を図ることは困難であり、持続可能な収益には参入障壁が必要だ。 本記事では、あえて「オフラインの面倒な作業」や「現地での対面コミュニケーション」といったデジタル化しにくい体験を開発フローに組み込む重要性を説く。 技術的な優位性に依存せず、物理的な制約や独自の人脈をプロダクトの価値に変換することで、大手が簡単に真似できない独自の市場ポジションを確立できる。"
+      },
+      "en": {
+        "title": "Building Defensible Moats in Indie Development: Transforming Offline Effort and Physical Access into Sustainable Competitive Advantages for Your Product",
+        "summary": "In indie development, competing solely on features or code is a losing game; long-term sustainability requires establishing meaningful moats. This piece explores the strategy of intentionally integrating 'offline friction'—such as visiting remote locations or facilitating face-to-face networking—directly into your product lifecycle. By incorporating these hard-to-replicate human experiences, you force a shift away from purely technical differentiation. The core takeaway for builders is that relying on code alone is precarious. Instead, you must bake physical constraints and proprietary human networks into your business logic. This transforms intangible, analog labor into a unique product value proposition that large-scale competitors cannot easily commoditize or automate away with a simple update, ultimately securing your market position."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "ビジネス",
+      "開発"
+    ],
+    "created_at": "2026-12-14T02:47:55.917Z"
+  },
+  {
     "id": "art-1797215575974-ws2v1",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -9424,32 +9503,6 @@
     "created_at": "2026-12-13T00:02:37.146Z"
   },
   {
-    "id": "art-1797120139838-90d4i",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/chooser/items/50ad9f054d528f2fc51f",
-    "published_at": "2026-12-12T23:52:03.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMTk2NjElMkZwcm9maWxlLWltYWdlcyUyRjE0NzM2ODI3ODI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTliNjU2NTM1YTAzNDhkMDc2MzEwOGM4YTIyNDRlNzY4%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY5MGVmZTA0Mzc3NDA2ZjM3ZjgzN2IxZjhkNGZiYWE5ZTRhNmFiMDMzJTJGb3JpZ2luYWwuanBnJTNGMTc4NTQxMTQyNT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz1iMzYzNDAwZTI3ZWMxYzI4YWNiM2ZhMDRkOGU3YWQ2Mw%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dbc9080d8ae944e8921a1e77d7773825f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUI5JUUzJTgyJUFEJUUzJTgzJUFCJUUzJTgxJUFFJUU3JTg0JUExJUU5JUE3JTg0JUUzJTgxJUFBJUU1JTkxJUJDJUUzJTgxJUIzJUU1JTg3JUJBJUUzJTgxJTk3JUUzJTgxJUE3JUU1JUEyJTk3JUUzJTgxJTg4JUUzJTgyJThCJUUzJTgyJUIzJUUzJTgyJUI5JUUzJTgzJTg4JUUzJTgyJTkyJUU2JThBJTkxJUUzJTgxJTg4JUUzJTgyJThCJTIwJUUyJTk0JTgwJUUyJTk0JTgwJTIwZGVzY3JpcHRpb24lMjAlRTMlODElQUIlRTQlQkQlQkYlRTMlODElODYlRTUlQTAlQjQlRTklOUQlQTIlRTMlODIlOTIlRTclQjUlOUUlRTMlODElQTMlRTMlODElQTYlRTYlOUIlQjglRTMlODElOEYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1lNmRjODllODgxZjlkZGNlNDM0MGQ2MzM3M2ZkOGNjZg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBjaG9vc2VyJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MWQzYzQ4NWUyYzczZjM0OWU0MzE2OWI0Mzg5NmRlNTc&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=RWFydGhMaW5rIE5ldHdvcmsgKOOCouODvOOCueODquODs-OCr-ODjeODg-ODiOODr-ODvOOCryk&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=74ec0e5842a4cda72735aa4f5a81a177",
-    "title_ja": "LLMの無駄な関数呼び出しを削減しコストを最適化する──ツール利用時のdescription最適化による実行精度向上とAPI料金削減の技術",
-    "summary_ja": "AIエージェント開発において、不要なスキル呼び出しを抑制するための「description最適化」手法が公開された。 関数呼び出しの判断基準となる説明文を厳密に定義し、コンテキストに沿わない呼び出しを防ぐことで、推論コストの削減とタスク実行精度の向上が実現できる。 24時間稼働の自動開発システムを運用する筆者が、実戦で培った運用ノウハウと設定のコツを解説する。",
-    "translations": {
-      "ja": {
-        "title": "LLMの無駄な関数呼び出しを削減しコストを最適化する──ツール利用時のdescription最適化による実行精度向上とAPI料金削減の技術",
-        "summary": "AIエージェント開発において、不要なスキル呼び出しを抑制するための「description最適化」手法が公開された。 関数呼び出しの判断基準となる説明文を厳密に定義し、コンテキストに沿わない呼び出しを防ぐことで、推論コストの削減とタスク実行精度の向上が実現できる。 24時間稼働の自動開発システムを運用する筆者が、実戦で培った運用ノウハウと設定のコツを解説する。"
-      },
-      "en": {
-        "title": "Optimizing LLM tool use: Reducing unnecessary function calls and costs through precise, constraint-driven description engineering",
-        "summary": "In the context of building AI agents, this guide demonstrates how to curb wasteful function calls by tightening the description field within tool definitions. By strictly scoping when a specific skill should be triggered, developers can prevent the model from hallucinations or false activations, which directly reduces API token consumption and improves task execution reliability. The author, who runs autonomous 24/7 development systems, provides actionable, battle-tested advice on how to structure these prompts to align with specific operational contexts. For developers shipping AI-driven workflows, the takeaway is clear: treating your function descriptions as a critical interface layer is essential to controlling runaway inference costs and ensuring your autonomous agents remain predictable, efficient, and cost-effective throughout the production lifecycle."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-13T00:02:19.838Z"
-  },
-  {
     "id": "art-1797119284296-xvdc7",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9842,32 +9895,6 @@
     "created_at": "2026-12-12T22:02:30.904Z"
   },
   {
-    "id": "art-1797112100111-zgo4q",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-tacit-knowledge",
-    "published_at": "2026-12-12T18:35:27.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--9Ia6IydY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E3%2582%25A2%25E3%2583%2589%25E3%2583%2599%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25AB%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25BC12%25E6%2597%25A5%25E7%259B%25AE%25E3%2580%2591AI%25E3%2581%25A8%25E3%2581%25AE%25E4%25BC%259A%25E8%25A9%25B1%25E3%2581%25AE%25E5%25B1%25A5%25E6%25AD%25B4%25E3%2581%258B%25E3%2582%2589%25E3%2580%2581%25E8%2587%25AA%25E5%2588%2586%25E3%2581%258CAI%25E3%2581%25AB%25E4%25BC%259D%25E3%2581%2588%25E3%2581%25A6%25E3%2581%258D%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%25E3%2582%2592%25E6%258A%259C%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25AF%25E3%2582%258B%25E3%2581%2598%25E3%2582%2587%25E3%2583%25BC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE2YWQwMTA3YmEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIとの対話履歴から自分自身の思考や判断基準を可視化する「tacit-knowledge」の活用術",
-    "summary_ja": "AIとの過去の会話履歴を分析し、自分自身がAIに対してどのようなプロンプトを投げ、どんな基準で判断を下しているかを可視化する試み。 筆者は「tacit-knowledge」を用いて、AIとの対話内容から自身の思考パターンや好みを抽出した。 AIとの付き合い方を客観的に見直すことで、自身の判断基準を再認識し、より効果的なAI活用や個人の知的生産性向上に繋げるための実践的なアプローチである。",
-    "translations": {
-      "ja": {
-        "title": "AIとの対話履歴から自分自身の思考や判断基準を可視化する「tacit-knowledge」の活用術",
-        "summary": "AIとの過去の会話履歴を分析し、自分自身がAIに対してどのようなプロンプトを投げ、どんな基準で判断を下しているかを可視化する試み。 筆者は「tacit-knowledge」を用いて、AIとの対話内容から自身の思考パターンや好みを抽出した。 AIとの付き合い方を客観的に見直すことで、自身の判断基準を再認識し、より効果的なAI活用や個人の知的生産性向上に繋げるための実践的なアプローチである。"
-      },
-      "en": {
-        "title": "Visualizing your own decision-making patterns by analyzing AI conversation history with the 'tacit-knowledge' tool",
-        "summary": "This article explores the practice of analyzing your historical AI conversation logs to reveal the implicit decision-making criteria and preferences you express when prompting models. By leveraging the 'tacit-knowledge' tool, the author extracts key themes from previous chat interactions to objectively map their own patterns of communication with AI. This process of reflection serves as a mirror, helping builders re-evaluate how they approach AI-assisted workflows and refine their personal knowledge management. Beyond mere history tracking, the author argues that documenting what you communicate to AI is critical for better aligning automated responses with your unique goals, ultimately boosting individual productivity and deepening the quality of human-AI collaboration in complex problem-solving tasks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-12T21:48:20.111Z"
-  },
-  {
     "id": "art-1797112093697-9airl",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -10163,32 +10190,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-12T20:02:58.417Z"
-  },
-  {
-    "id": "art-1797105770871-8t9cs",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/zirin/articles/dcc834ab1f4657",
-    "published_at": "2026-12-12T18:36:46.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--KLK4Hppe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25AB%258B%25E3%2581%25A1%25E7%25B5%25B5%25201%2520%25E6%259E%259A%25E3%2581%258B%25E3%2582%2589%25E5%258B%2595%25E3%2581%258F%25202D%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%25A9%25E3%2581%25B8%25EF%25BC%259AAI%2520%25E3%2581%258C%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E9%2583%25A8%25E5%2593%2581%25E3%2581%25AE%25E3%2580%258C%25E3%2581%258A%25E3%2581%258B%25E3%2581%2597%25E3%2581%2584%25E6%2589%2580%25E3%2580%258D%25E3%2582%2592%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25B0%25E3%2583%25A9%25E3%2583%25A0%25E3%2581%25AB%25E8%25A6%258B%25E3%2581%25A4%25E3%2581%2591%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Zirin%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1Y5YUM5RzUzdF9JZy0tNTAyR2EwYzZKYklZUXdTVXE0MXR0NUl0dlkxQXZxMDlOMlQ9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "立ち絵1枚から2Dアニメーションを自動生成：AI生成物の「パーツ不良」をプログラムで自動検出する高効率パイプライン",
-    "summary_ja": "1枚の立ち絵から顔の向きやまばたきまで動く2Dキャラクターを、自動生成パイプラインで構築する手法を解説。 Keshin2DとWebGL2を用い、8分でモデルを再構築するワークフローを実現している。 本作の肝は生成後の品質チェックだ。 AIが作成した部位の破綻や不整合をプログラムで自動検出し、手作業の修正コストを極限まで削減する。",
-    "translations": {
-      "ja": {
-        "title": "立ち絵1枚から2Dアニメーションを自動生成：AI生成物の「パーツ不良」をプログラムで自動検出する高効率パイプライン",
-        "summary": "1枚の立ち絵から顔の向きやまばたきまで動く2Dキャラクターを、自動生成パイプラインで構築する手法を解説。 Keshin2DとWebGL2を用い、8分でモデルを再構築するワークフローを実現している。 本作の肝は生成後の品質チェックだ。 AIが作成した部位の破綻や不整合をプログラムで自動検出し、手作業の修正コストを極限まで削減する。"
-      },
-      "en": {
-        "title": "Automating 2D Character Animation from Single Images: A Programmatic Pipeline for Detecting AI-Generated Part Artifacts",
-        "summary": "This article details a fully automated pipeline for converting single static illustrations into expressive 2D characters capable of head tracking, blinking, and lip-syncing. Leveraging Keshin2D and WebGL2 for browser-based mesh deformation, the system can rebuild a complete animated model in just eight minutes. The core challenge addressed is not generation, but post-generation verification: how to programmatically identify broken joints or mismatched assets that AI models often produce. By automating the quality control layer, the authors drastically reduce manual cleanup time. For builders creating game assets or Vtuber pipelines, this approach highlights why an automated error-detection script is the critical missing piece when scaling AI-generated assets, ensuring visual consistency without requiring tedious human intervention at every production step."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-12T20:02:50.871Z"
   },
   {
     "id": "art-1797104879100-i4yag",
