@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797235395503-xvi3p",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/haruto_miyai/articles/ai-money-app-deleted",
+    "published_at": "2026-12-14T04:35:20.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Srm2EmiV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AB%25E6%2595%25B0%25E5%25AD%2597%25E3%2581%25AE%25E5%2585%25A8%25E6%25A8%25A9%25E3%2582%2592%25E6%25B8%25A1%25E3%2581%2597%25E3%2581%259F%25E5%25AE%25B6%25E8%25A8%2588%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E3%2580%2581%25E6%25B6%2588%25E3%2581%2597%25E3%2581%259F%25E7%2590%2586%25E7%2594%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Haruto%2520Miyai%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcxMzAxOGRlZDIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "「数字の全権」をAIに委ねた家計簿アプリが失敗した理由。2ヶ月で開発中止に至った追跡不可能な「誤差」と監査性の欠如",
+    "summary_ja": "Claude Codeを活用して構築した家計簿アプリでは、入力の手間を省くため数字の管理権限をAIに一任したが、わずか2ヶ月で利用中止に至った。 原因は実際の残高とアプリ上の数字が乖離した際、AIによる解釈の誤りを特定・追跡する監査ログや差分表示機能が欠如していたことにある。 AIに業務を自動化させる際、ブラックボックス化した推論結果に対して、人間が検証・修正できる「監査可能な仕組み」を同時に設計しなければ、実務ツールとしては破綻することをこの失敗は示唆している。",
+    "translations": {
+      "ja": {
+        "title": "「数字の全権」をAIに委ねた家計簿アプリが失敗した理由。2ヶ月で開発中止に至った追跡不可能な「誤差」と監査性の欠如",
+        "summary": "Claude Codeを活用して構築した家計簿アプリでは、入力の手間を省くため数字の管理権限をAIに一任したが、わずか2ヶ月で利用中止に至った。 原因は実際の残高とアプリ上の数字が乖離した際、AIによる解釈の誤りを特定・追跡する監査ログや差分表示機能が欠如していたことにある。 AIに業務を自動化させる際、ブラックボックス化した推論結果に対して、人間が検証・修正できる「監査可能な仕組み」を同時に設計しなければ、実務ツールとしては破綻することをこの失敗は示唆している。"
+      },
+      "en": {
+        "title": "Why a Fully AI-Automated Budgeting App Failed: The Dangerous Lack of Audit Trails for Financial Data",
+        "summary": "A developer attempting to build an AI-powered expense tracker using Claude Code realized that offloading total numerical authority to an LLM is a recipe for failure. After two months of use, the app was deleted because discrepancies between actual bank balances and the AI's figures became impossible to trace, audit, or correct. The fundamental flaw was the lack of a verifiable diff or history mechanism to inspect how the AI interpreted inputs. This case study underscores a critical lesson for builders: when automating logic with AI, providing an interface for human verification and auditability is not an optional feature but a necessity for utility. Systems relying on 'black box' inference for state management will inevitably collapse without transparent guardrails for error correction."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-14T08:03:15.503Z"
+  },
+  {
+    "id": "art-1797235386246-nmnmi",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/arnolfjp/articles/8d50244c426846",
+    "published_at": "2026-12-14T02:51:22.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--m2a08ng2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AB%25E4%25BC%259A%25E8%25A9%25B1%25E3%2582%2592%25E5%258F%2596%25E3%2582%258A%25E3%2581%2593%25E3%2581%25BC%25E3%2581%2595%25E3%2581%259A%25E8%25A6%259A%25E3%2581%2588%25E3%2581%2595%25E3%2581%259B%25E3%2581%259F%25E3%2581%2584%25E3%2581%25AA%25E3%2582%2589%25E3%2580%2581MCP%2520%25E3%2581%25A7%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%258F%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%2520%25E2%2580%2595%2520%25E4%25BC%259A%25E8%25A9%25B1%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%25AA%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%258F%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A2%25E3%2583%25AB%25E3%2583%258E%25E3%2583%25AB%25E3%2583%2595%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTEhzTkdaU1dQd3E3TXZPZFJiU1hEWGlDZXVMSmV0UWxOZ3NWWWVtU3B1M2dwTnl3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIとの会話を確実なメモリとして残すならMCPより「フック」が正解、Claude Codeで見えた決定的な違い",
+    "summary_ja": "AIとの会話履歴を漏れなく記憶・参照させるには、モデルの判断に依存するMCPツールではなく、アプリが強制的に実行する「フック」の活用が不可欠だ。 MCPはモデルが「呼び出す」と決めた時のみ動作するが、フックは毎ターン確実に介入できる。 相談の文脈まで完全に記録したい場合は、Claude Codeのようなフックベースの環境を選ぶべきだ。 開発者は、単なる外部ツール連携と、システムレベルでのメモリ管理を切り分けて設計する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "AIとの会話を確実なメモリとして残すならMCPより「フック」が正解、Claude Codeで見えた決定的な違い",
+        "summary": "AIとの会話履歴を漏れなく記憶・参照させるには、モデルの判断に依存するMCPツールではなく、アプリが強制的に実行する「フック」の活用が不可欠だ。 MCPはモデルが「呼び出す」と決めた時のみ動作するが、フックは毎ターン確実に介入できる。 相談の文脈まで完全に記録したい場合は、Claude Codeのようなフックベースの環境を選ぶべきだ。 開発者は、単なる外部ツール連携と、システムレベルでのメモリ管理を切り分けて設計する必要がある。"
+      },
+      "en": {
+        "title": "Why 'Hooks' beat MCP for persistent AI memory: Lessons from building with Claude Code",
+        "summary": "To ensure AI conversations are remembered without data loss, relying on MCP tools—which only trigger when the model decides to 'call' them—is insufficient. Instead, developers should implement hooks, which force the application to execute logic on every turn regardless of model reasoning. This structural distinction means that for maintaining long-term conversational context, using environments like Claude Code is vastly superior to standard chat interfaces. While MCP excels at optional tool usage, hooks guarantee that memory is consistently captured and retrieved. The takeaway for builders is clear: if the application requires reliable state management of user interactions, you must design for mandatory hooks rather than leaving memory retrieval entirely up to the LLM's erratic decision-making process."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-14T08:03:06.246Z"
+  },
+  {
+    "id": "art-1797235378693-zkumn",
+    "source_id": "source-producthunt-ai",
+    "source_name": "Product Hunt (AI Category)",
+    "url": "https://www.producthunt.com/products/pixverse",
+    "published_at": "2026-12-13T13:59:23.000Z",
+    "og_image_url": null,
+    "title_ja": "PixVerse V7公開、動画生成AIの最新フラッグシップモデルで制作速度と精度を劇的に向上させ、意図した映像表現をより精密に実現",
+    "summary_ja": "PixVerse V7は、AI動画生成における速度と表現の精度を極限まで高めた次世代フラッグシップモデルです。 ユーザーは複雑なプロンプトや映像の動きをより正確に制御可能となり、短時間で高品質な映像制作が実現します。 従来のモデルと比較して細部への追従性が向上しており、映像制作のワークフローを大幅に短縮したいクリエイターやプロダクト担当者にとって、即戦力となる強力な動画生成エンジンと言えるでしょう。",
+    "translations": {
+      "ja": {
+        "title": "PixVerse V7公開、動画生成AIの最新フラッグシップモデルで制作速度と精度を劇的に向上させ、意図した映像表現をより精密に実現",
+        "summary": "PixVerse V7は、AI動画生成における速度と表現の精度を極限まで高めた次世代フラッグシップモデルです。 ユーザーは複雑なプロンプトや映像の動きをより正確に制御可能となり、短時間で高品質な映像制作が実現します。 従来のモデルと比較して細部への追従性が向上しており、映像制作のワークフローを大幅に短縮したいクリエイターやプロダクト担当者にとって、即戦力となる強力な動画生成エンジンと言えるでしょう。"
+      },
+      "en": {
+        "title": "PixVerse V7 Launches as a New Flagship AI Video Model Delivering Faster Production Speeds and Enhanced Visual Precision for Creators",
+        "summary": "PixVerse V7 has officially arrived, serving as the latest flagship video generation model designed to optimize both production speed and visual fidelity. This update enables users to exercise much tighter control over complex prompts and specific motion dynamics, allowing for significantly more accurate and professional results in a fraction of the time. Compared to previous iterations, the model demonstrates substantially improved responsiveness to detailed instructions, making it a viable tool for high-end video production workflows. For developers and creators looking to integrate AI-driven video capabilities into their products or marketing pipelines, V7 offers the necessary precision to move beyond generic outputs and achieve specific visual storytelling goals with reliability and speed."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "動画",
+      "開発"
+    ],
+    "created_at": "2026-12-14T08:02:58.693Z"
+  },
+  {
+    "id": "art-1797235372610-59qyb",
+    "source_id": "source-benchlm",
+    "source_name": "BenchLM（モデル動向）",
+    "url": "https://af.net/news/kenya-public-bodies-aifod-nairobi-summit/",
+    "published_at": "2026-12-14T08:00:00.000Z",
+    "og_image_url": "https://af.net/wp-content/uploads/AIFOD_Nairobi-2027_KENYA-cover.jpg",
+    "title_ja": "ケニアの政府機関4団体が2027年2月の「AIFODナイロビサミット」に参加へ、アフリカにおけるAI活用と政策課題を議論",
+    "summary_ja": "2027年2月17日から19日に国連ナイロビ事務所で開催される「AIFODナイロビサミット」に、ケニアの通信庁、民間航空局、医学研究所、人口開発評議会の4政府機関が参画する。 本サミットは「AI Time for Africa」をテーマに、開発途上国におけるAI技術の導入、政策策定、ガバナンス構築の方向性を協議する。",
+    "translations": {
+      "ja": {
+        "title": "ケニアの政府機関4団体が2027年2月の「AIFODナイロビサミット」に参加へ、アフリカにおけるAI活用と政策課題を議論",
+        "summary": "2027年2月17日から19日に国連ナイロビ事務所で開催される「AIFODナイロビサミット」に、ケニアの通信庁、民間航空局、医学研究所、人口開発評議会の4政府機関が参画する。 本サミットは「AI Time for Africa」をテーマに、開発途上国におけるAI技術の導入、政策策定、ガバナンス構築の方向性を協議する。"
+      },
+      "en": {
+        "title": "Four Kenyan government agencies to join the AIFOD Nairobi Summit in February 2027 to discuss AI policy for Africa",
+        "summary": "The AIFOD Nairobi Summit, themed “AI Time for Africa,” is scheduled for February 17–19, 2027, at the United Nations Office at Nairobi. Four major Kenyan public bodies—the Communications Authority, the Civil Aviation Authority, the Kenya Medical Research Institute, and the National Council for Population and Development—will participate to shape the regional discourse on AI integration. For builders and AI startups targeting the African market, observing the policy positions and governance frameworks championed by these organizations is essential. These dialogues represent the foundation for future local regulations and public-private collaboration opportunities, making this summit a critical venue for monitoring compliance trends and strategic market entry signals in the developing AI landscape across the continent."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-14T08:02:52.610Z"
+  },
+  {
     "id": "art-1797234444973-1yj0r",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -10237,32 +10341,6 @@
     "created_at": "2026-12-12T23:33:01.752Z"
   },
   {
-    "id": "art-1797118375253-68l04",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/iroha1203/articles/6e545459a4aeef",
-    "published_at": "2026-12-12T19:30:40.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--XCqlIjQj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ArchSig%253A%2520AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25A8%25E5%25BD%25A2%25E5%25BC%258F%25E6%2589%258B%25E6%25B3%2595%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Hiroyuki%2520Nakahata%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg5MGU4MTdmOGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "「ArchSig」が提唱するAI時代の構造計算：AI駆動開発における形式手法と計算核の重要性",
-    "summary_ja": "ArchSigプロジェクトは、AIによるコード生成が主流となる時代において、ソフトウェアにも「構造計算」が必要であると提唱する。 建築が物理的な荷重を数学で検証するように、AI生成コードの信頼性を担保するためには、人間依存のコードレビューを超えた「形式手法」と数学的な計算核の組み込みが不可欠となる。 AI駆動開発の普及に伴い、経験則に頼る従来の設計手法から、数学的な裏付けを持つ厳密なコード検証アプローチへの転換が開発現場に求められている。",
-    "translations": {
-      "ja": {
-        "title": "「ArchSig」が提唱するAI時代の構造計算：AI駆動開発における形式手法と計算核の重要性",
-        "summary": "ArchSigプロジェクトは、AIによるコード生成が主流となる時代において、ソフトウェアにも「構造計算」が必要であると提唱する。 建築が物理的な荷重を数学で検証するように、AI生成コードの信頼性を担保するためには、人間依存のコードレビューを超えた「形式手法」と数学的な計算核の組み込みが不可欠となる。 AI駆動開発の普及に伴い、経験則に頼る従来の設計手法から、数学的な裏付けを持つ厳密なコード検証アプローチへの転換が開発現場に求められている。"
-      },
-      "en": {
-        "title": "ArchSig proposes structural calculations for AI-driven development to replace manual code verification",
-        "summary": "The ArchSig project argues that as AI-driven coding becomes standard, software development must adopt formal methods and mathematical calculation kernels akin to structural engineering in architecture. Traditionally, software \"structural integrity\" relied on human intuition, readable naming, and senior reviews; however, this manual approach is insufficient for the sheer volume of AI-generated code. ArchSig emphasizes that to ensure reliability in the era of AI, we must shift from experiential design to rigorous, mathematically verifiable foundations. For developers, the lesson is clear: relying solely on AI to output code without integrating a verifiable formal logic layer introduces hidden risks, making the inclusion of strict computational kernels an essential architectural priority for modern, scalable software projects."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-12T23:32:55.253Z"
-  },
-  {
     "id": "art-1797118357205-glmrd",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -10314,32 +10392,6 @@
       "研究"
     ],
     "created_at": "2026-12-12T23:17:40.715Z"
-  },
-  {
-    "id": "art-1797117454385-1nqdp",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/wkznyt/articles/e30295ad331017",
-    "published_at": "2026-12-12T19:37:17.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Aeo1ZH-h--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:.NET%252011%25E3%2581%25AE%25E6%2596%25B0%25E3%2581%2597%25E3%2581%2584Blazor%2520AI%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%259D%25E3%2583%25BC%25E3%2583%258D%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A8Ollama%25E3%2581%25A7%25E3%2583%2581%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2588%25E7%2594%25BB%25E9%259D%25A2%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvdy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": ".NET 11プレビュー登場、BlazorでAI機能実装を容易にする「Microsoft.AspNetCore.Components.AI」を試す",
-    "summary_ja": ".NET 11プレビューにて、BlazorアプリへのAI実装を大幅に簡略化する実験的パッケージ「Microsoft.AspNetCore.Components.AI」が公開された。 このツールを活用し、ローカル環境でOllamaをバックエンドに動かすチャットUI構築の具体的な手順が提示されている。 現在は試験運用段階であり、APIの変更や仕様廃止のリスクがある点に注意が必要だが、Blazor開発者にとってAI機能の統合を標準化できる有力な選択肢となりそうだ。",
-    "translations": {
-      "ja": {
-        "title": ".NET 11プレビュー登場、BlazorでAI機能実装を容易にする「Microsoft.AspNetCore.Components.AI」を試す",
-        "summary": ".NET 11プレビューにて、BlazorアプリへのAI実装を大幅に簡略化する実験的パッケージ「Microsoft.AspNetCore.Components.AI」が公開された。 このツールを活用し、ローカル環境でOllamaをバックエンドに動かすチャットUI構築の具体的な手順が提示されている。 現在は試験運用段階であり、APIの変更や仕様廃止のリスクがある点に注意が必要だが、Blazor開発者にとってAI機能の統合を標準化できる有力な選択肢となりそうだ。"
-      },
-      "en": {
-        "title": "Experimenting with .NET 11’s New Blazor AI Components for Seamless Local LLM Integration Using Ollama",
-        "summary": "Microsoft has released an experimental .NET 11 preview package, Microsoft.AspNetCore.Components.AI, designed to simplify the integration of generative AI directly into Blazor applications. This package acts as a standardized wrapper, allowing developers to connect UI components to LLM backends with minimal boilerplate. The article provides a hands-on walkthrough for building a functional chat interface running against a local Ollama instance. While developers should note that this remains an experimental release—meaning APIs may change or the package could be pulled—it represents a significant step toward making AI-first web apps a first-class feature of the .NET ecosystem. For builders, this is a clear signal to start prototyping local-first AI experiences within the Blazor framework."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-12T23:17:34.385Z"
   },
   {
     "id": "art-1797116541451-1d0ja",
@@ -11562,32 +11614,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-12T10:48:03.271Z"
-  },
-  {
-    "id": "art-1797071583929-4lypy",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/batakox/articles/tsuifuda-passkey-vault-device-sharing",
-    "published_at": "2026-12-12T04:06:54.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ATwNs7rT--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2595%258F%25E3%2581%2584%25E5%2590%2588%25E3%2582%258F%25E3%2581%259B%25E3%2581%25AE%25E6%25B0%258F%25E5%2590%258D%25E3%2583%25BB%25E9%2580%25A3%25E7%25B5%25A1%25E5%2585%2588%25E3%2582%2592%25E6%259A%2597%25E5%258F%25B7%25E5%258C%2596%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E5%25BE%25A9%25E5%258F%25B7%25E3%2582%2592%25E7%25AB%25AF%25E6%259C%25AB%25E3%2581%25A8%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2581%25AB%25E5%2588%2586%25E3%2581%2591%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%2590%25E3%2582%25BF%25E3%2582%25B3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MyMTYwMzEwYzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "問い合わせデータの氏名・連絡先を安全に管理：DB漏洩リスクを低減する「サーバー・端末分離型」復号アーキテクチャの構築術",
-    "summary_ja": "問い合わせ管理システムにおいて、氏名や連絡先などの機微情報を保護するため、サーバーと端末で復号権限を分担するハイブリッドな暗号化設計が有効だ。 すべてのデータをサーバー側で復号可能にするとDB流出時のリスクが高まり、かといって端末のみに鍵を委ねると失効管理が難しくなる。 メタデータは非暗号化で一覧性を確保しつつ、個人情報のみを二段階で復号するこの設計は、サービス運営者にとって漏洩時の被害を最小化する現実的な実装パターンとなる。",
-    "translations": {
-      "ja": {
-        "title": "問い合わせデータの氏名・連絡先を安全に管理：DB漏洩リスクを低減する「サーバー・端末分離型」復号アーキテクチャの構築術",
-        "summary": "問い合わせ管理システムにおいて、氏名や連絡先などの機微情報を保護するため、サーバーと端末で復号権限を分担するハイブリッドな暗号化設計が有効だ。 すべてのデータをサーバー側で復号可能にするとDB流出時のリスクが高まり、かといって端末のみに鍵を委ねると失効管理が難しくなる。 メタデータは非暗号化で一覧性を確保しつつ、個人情報のみを二段階で復号するこの設計は、サービス運営者にとって漏洩時の被害を最小化する現実的な実装パターンとなる。"
-      },
-      "en": {
-        "title": "Securing Contact Form PII: A Hybrid Decryption Architecture That Splits Keys Between Server and Client to Mitigate Data Leaks",
-        "summary": "Managing sensitive contact form data requires balancing utility with security. Storing data in plain text invites major risks during database breaches, yet full server-side decryption means unauthorized access to the database exposes all user PII. Conversely, relying solely on client-side keys makes revoking access nearly impossible if a device is compromised. A robust solution splits the decryption process: metadata remains searchable on the server, while specific PII fields require both server-side validation and client-side keys to decrypt. For builders, this hybrid approach minimizes exposure by ensuring that a single database leak does not lead to a total privacy collapse, offering a practical trade-off between operational performance and enterprise-grade data protection."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-12T10:33:03.929Z"
   },
   {
     "id": "art-1797068866626-f8q6m",
@@ -54271,30 +54297,5 @@
       "コスト・API料金"
     ],
     "created_at": "2026-11-14T08:16:35.169Z"
-  },
-  {
-    "id": "art-1794643323985-urov1",
-    "source_id": "source-github-trending",
-    "source_name": "GitHub Trending (AI / TypeScript / Python)",
-    "url": "https://github.com/backnotprop/plannotator",
-    "published_at": "2026-11-14T08:02:03.985Z",
-    "og_image_url": null,
-    "title_ja": "マルチエージェント管理の決定版「Plannotator」、AIのコード生成や設計案を即座にレビューしてフィードバックを戻す新ワークスペース",
-    "summary_ja": "Plannotatorは、AIエージェントによる開発作業を可視化し、一元管理するための新たなAIワークスペースだ。 生成されたコードや設計図、Markdown、HTMLアーティファクトに対し、人間が直接アノテーションを付与し、即座にフィードバックをエージェントへ送り返すループを実現する。",
-    "translations": {
-      "ja": {
-        "title": "マルチエージェント管理の決定版「Plannotator」、AIのコード生成や設計案を即座にレビューしてフィードバックを戻す新ワークスペース",
-        "summary": "Plannotatorは、AIエージェントによる開発作業を可視化し、一元管理するための新たなAIワークスペースだ。 生成されたコードや設計図、Markdown、HTMLアーティファクトに対し、人間が直接アノテーションを付与し、即座にフィードバックをエージェントへ送り返すループを実現する。"
-      },
-      "en": {
-        "title": "Plannotator launches a specialized workspace to manage, review, and annotate code outputs from multiple autonomous AI agents",
-        "summary": "Plannotator arrives as a comprehensive workspace designed to bridge the gap between autonomous AI agents and human oversight. Instead of simply letting agents run unattended, the tool surfaces artifacts—ranging from code diffs and PRs to markdown specs and interactive HTML—allowing developers to annotate, review, and inject feedback back into the agentic loop with a single click. By introducing this missing review layer, Plannotator solves the transparency problem inherent in complex agent workflows. For builders struggling with multi-agent orchestration, this platform offers a concrete way to maintain quality control and steer agent behavior mid-process, effectively turning black-box generation into a collaborative development cycle that keeps human intent at the center of the deployment pipeline."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-11-14T08:02:03.985Z"
   }
 ]
