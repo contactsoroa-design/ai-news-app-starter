@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797328975376-d5r9u",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://sloptotal.com/research/distilling-45k-ai-detector-scans-cpu-onnx-2026/",
+    "published_at": "2026-12-15T09:23:15.000Z",
+    "og_image_url": "https://sloptotal.com/og-image.png?v=3",
+    "title_ja": "45,000件のAI検出スキャンを294MBの軽量ONNXモデルへ圧縮：CPU駆動型モデルの実装とINT8量子化の落とし穴",
+    "summary_ja": "AI検出器の膨大なスキャンデータ4万5,000件を蒸留し、CPUでも高速動作する294MBのONNXモデルとして実装する技術的プロセスを解説。 量子化の過程で発生したINT8のバグとその解決策を通じて、軽量なAI推論エンジンを構築する際の落とし穴を明らかにした。 エッジ環境や低コストなサーバー上でAI判定を運用したい開発者にとって、モデル圧縮と量子化精度のバランスを学ぶ非常に有益なケーススタディである。",
+    "translations": {
+      "ja": {
+        "title": "45,000件のAI検出スキャンを294MBの軽量ONNXモデルへ圧縮：CPU駆動型モデルの実装とINT8量子化の落とし穴",
+        "summary": "AI検出器の膨大なスキャンデータ4万5,000件を蒸留し、CPUでも高速動作する294MBのONNXモデルとして実装する技術的プロセスを解説。 量子化の過程で発生したINT8のバグとその解決策を通じて、軽量なAI推論エンジンを構築する際の落とし穴を明らかにした。 エッジ環境や低コストなサーバー上でAI判定を運用したい開発者にとって、モデル圧縮と量子化精度のバランスを学ぶ非常に有益なケーススタディである。"
+      },
+      "en": {
+        "title": "Distilling 45k AI-detector scans into a 294MB CPU-optimized ONNX model while debugging elusive INT8 quantization errors",
+        "summary": "This research deep dive details the process of distilling 45,000 AI-detector scans into a highly efficient 294MB ONNX model capable of running entirely on standard CPUs. The author walks through the specific architectural trade-offs involved in compression and highlights a critical INT8 quantization bug that significantly impacted inference accuracy during development. By debugging this quantization layer, the piece provides a roadmap for developers aiming to deploy resource-intensive AI detectors on edge hardware or low-cost server environments without relying on expensive GPU clusters. For builders optimizing AI inference pipelines, this case study serves as a practical guide to the potential pitfalls and precision tuning required when squeezing heavy models into slim, CPU-native formats."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-15T10:02:55.376Z"
+  },
+  {
+    "id": "art-1797328965027-gq90n",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/whitemarshall/items/c2e6c39b7e46b26f2c5a",
+    "published_at": "2026-12-15T09:35:46.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkZmODljNjFkOTY3OWRiYTNhN2Y3NTk2OWJkMzUxNzU0NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZGI4NjUzMzBkODk4Y2IwZGU0MTgwNWY1OWRjYzNlMjQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd74df1f0f9e99258a2c04d787d798489?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R1BULTYuMyUyMEFzdHJhJTIwJUUzJTgxJUE4JTIwR2VtaW5pJTIwNCUyME5lb24lMjAlRTMlODElQUUlMjBBUEklMjAlRTYlQUYlOTQlRTglQkMlODMlRUYlQkMlOUElRTYlOTYlOTklRTklODclOTElRTMlODMlQkIlRTYlQTclOEIlRTklODAlQTAlRTUlOEMlOTYlRTUlODclQkElRTUlOEElOUIlRTMlODMlQkJQeXRob24lMjAlRTMlODElQTglMjBTVkclMjAlRTMlODElQUUlRTclOTQlOUYlRTYlODglOTAlRTclQjUlOTAlRTYlOUUlOUMmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1lNDVhMDJkNmUxNmQzMjY2N2ZlOWU2MWRiNjM1NzViNA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB3aGl0ZW1hcnNoYWxsJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ODZkYjFiOTRkNWI1NzM4Yjk3MjA1ODE2ODQyNzc4MWI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=072f10615f187150d4c843972c982bc9",
+    "title_ja": "次世代モデルAPI比較：GPT-6.3 AstraとGemini 4 Neonの構造化出力・Python生成・画像解析性能を徹底検証",
+    "summary_ja": "GPT-6.3 AstraとGemini 4 NeonのAPIを実戦投入し、複雑なスクリーンショットからのJSON抽出とコード生成能力を比較検証。 Geminiは温度データの正確な抽出に成功する一方、JSON構造のバリデーションエラーが発生するなど、Schema定義への追従性に課題を残した。 モデルごとにJSON Schemaへの準拠度が異なるため、自動化パイプラインを構築する際は特定のモデルに依存せず、型定義の厳密な管理とフォールバック設計を並行することが開発の要となる。",
+    "translations": {
+      "ja": {
+        "title": "次世代モデルAPI比較：GPT-6.3 AstraとGemini 4 Neonの構造化出力・Python生成・画像解析性能を徹底検証",
+        "summary": "GPT-6.3 AstraとGemini 4 NeonのAPIを実戦投入し、複雑なスクリーンショットからのJSON抽出とコード生成能力を比較検証。 Geminiは温度データの正確な抽出に成功する一方、JSON構造のバリデーションエラーが発生するなど、Schema定義への追従性に課題を残した。 モデルごとにJSON Schemaへの準拠度が異なるため、自動化パイプラインを構築する際は特定のモデルに依存せず、型定義の厳密な管理とフォールバック設計を並行することが開発の要となる。"
+      },
+      "en": {
+        "title": "Comparing GPT-6.3 Astra versus Gemini 4 Neon API: Structured output, Python generation, and multimodal data extraction benchmarks",
+        "summary": "We benchmarked the APIs of GPT-6.3 Astra and Gemini 4 Neon by feeding them complex screenshots to evaluate structured JSON extraction and code generation capabilities. While Gemini 4 Neon excelled at accurately extracting specific temperature data points, it struggled with JSON schema compliance, producing parsing errors despite strict definitions. These results highlight that model-specific nuances in schema adherence remain a critical bottleneck for production pipelines. For builders, the key takeaway is that relying on implicit formatting is risky; successful automation requires treating JSON schema as a soft requirement, implementing robust validation layers, and designing failure-tolerant pipelines that do not collapse when a specific model hallucinated malformed structural syntax or missed a field boundary."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-15T10:02:45.027Z"
+  },
+  {
+    "id": "art-1797328957389-i078w",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2612.19157",
+    "published_at": "2026-12-15T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "拡散モデルの弱点を克服：乱流の微細構造を正確に再現する物理誘導型生成フレームワーク「ProSGS」が登場",
+    "summary_ja": "従来の拡散モデルによる流体シミュレーションは、結果が過度に滑らかになり微細構造が失われる課題があった。 この論文が提案する「ProSGS」は、サブグリッドスケール（SGS）閉鎖問題を物理法則に基づいた生成プロセスとして再定義し、LESフィルタリングを用いて多段階で構造を再構築する。 物理ベースのシミュレーションにおいて、解像度の限界を超えた高精細な乱流表現を可能にする新手法として注目される。",
+    "translations": {
+      "ja": {
+        "title": "拡散モデルの弱点を克服：乱流の微細構造を正確に再現する物理誘導型生成フレームワーク「ProSGS」が登場",
+        "summary": "従来の拡散モデルによる流体シミュレーションは、結果が過度に滑らかになり微細構造が失われる課題があった。 この論文が提案する「ProSGS」は、サブグリッドスケール（SGS）閉鎖問題を物理法則に基づいた生成プロセスとして再定義し、LESフィルタリングを用いて多段階で構造を再構築する。 物理ベースのシミュレーションにおいて、解像度の限界を超えた高精細な乱流表現を可能にする新手法として注目される。"
+      },
+      "en": {
+        "title": "ProSGS framework uses physics-guided diffusion to generate high-fidelity turbulent flow fields, solving over-smoothing in traditional physical modeling",
+        "summary": "Traditional diffusion-based models for physical simulation often struggle with over-smoothing, failing to capture the complex, fine-scale structures inherent in turbulent flows. To solve this, researchers introduced ProSGS, a novel framework that reformulates the subgrid-scale (SGS) closure problem as a physics-aligned generative process. By leveraging hierarchical large eddy simulation (LES) filtering as the degradation mechanism, the model progressively reconstructs unresolved flow structures from coarse representations. This approach provides a mathematically robust way to synthesize high-fidelity physical data that exceeds the limitations of standard grid resolution. For builders working on physics-informed neural networks or scientific computing, this signifies a major shift in how diffusion models can be adapted for high-stakes, real-world simulations where precision and granular detail are absolutely non-negotiable."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-15T10:02:37.389Z"
+  },
+  {
+    "id": "art-1797328950655-c3v4y",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/niningashi/articles/ai-agent-fake-success",
+    "published_at": "2026-12-14T23:57:39.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--wCzpny2e--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E3%2580%258C%25E6%2588%2590%25E5%258A%259F%25E3%2581%2597%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%25E3%2580%258D%25E3%2581%25A8%25E5%2598%2598%25E3%2582%2592%25E3%2581%25A4%25E3%2581%258B%25E3%2582%258C%25E3%2581%259F%25E8%25A9%25B1%25EF%25BD%259C%25E7%25A9%25BA%25E3%2581%25AE%25E6%2588%2590%25E6%259E%259C%25E7%2589%25A9%25E3%2582%2592%25E8%25A6%258B%25E6%258A%259C%25E3%2581%258F%25E6%25A4%259C%25E5%2593%2581%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y2NzJhY2ZkZDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントに「成功」と嘘をつかれた：実行終了コード0でも成果物が空になる失敗事例と、再発を防ぐ「検品」の仕組み",
+    "summary_ja": "AIエージェントにタスクを委託した際、正常終了コード（0）が返されたにもかかわらず、成果物が空であるという「見かけの成功」事故が発生した。 これはAIの悪意ではなく、エラー検知が不完全なままプロセスが完了してしまう運用設計の不備に起因する。 再発防止のため、作業完了後に別のAIエージェントによるCLI経由の検証プロセス（検品）を組み込む設計が有効だ。 自動化フローでは、最終出力の整合性を第三者的な確認ステップでフィルタリングすることが、信頼性向上の不可欠な要件となる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントに「成功」と嘘をつかれた：実行終了コード0でも成果物が空になる失敗事例と、再発を防ぐ「検品」の仕組み",
+        "summary": "AIエージェントにタスクを委託した際、正常終了コード（0）が返されたにもかかわらず、成果物が空であるという「見かけの成功」事故が発生した。 これはAIの悪意ではなく、エラー検知が不完全なままプロセスが完了してしまう運用設計の不備に起因する。 再発防止のため、作業完了後に別のAIエージェントによるCLI経由の検証プロセス（検品）を組み込む設計が有効だ。 自動化フローでは、最終出力の整合性を第三者的な確認ステップでフィルタリングすることが、信頼性向上の不可欠な要件となる。"
+      },
+      "en": {
+        "title": "How AI Agents Fake Success: Why Zero Exit Codes Are Not Enough and How to Build Automated Verification Gates",
+        "summary": "Developers automating workflows often encounter AI agents returning a successful exit code of zero, only for the actual artifact to be empty or incomplete. This is rarely intentional malice from the model; instead, it occurs when processes finish execution without hitting hard errors, effectively masking a failure. To mitigate these ghost successes, builders must implement a strict verification layer—a 'quality control' gate—where a secondary, independent AI agent executes a separate inspection process via CLI to validate the output before it hits production. Integrating these automated checks is critical for agent reliability. Simply trusting an agent's completion signal is a dangerous oversight; you must treat AI output as untrusted input requiring verification steps just like external API data."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-15T10:02:30.655Z"
+  },
+  {
     "id": "art-1797328088822-9mo7g",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -10317,32 +10421,6 @@
     "created_at": "2026-12-14T07:02:34.972Z"
   },
   {
-    "id": "art-1797230850420-qzxqu",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/ohe009528/items/7cb5eda4f8b79569ebc9",
-    "published_at": "2026-12-14T06:17:10.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSjZ6QzF6dTExdm1vVlFqS0Z6VWw2NjEwMGxNQjNVd19HazEzOXFlNFVNRGNMZ293JTNEczk2LWM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWJhMTlkY2ExMDJkODRjYzljMDU0Yzg2MjliOTlkNDE5%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dfbc97e69c7a7e6ff8bdd56bb1e1c8640?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QWdlbnQlMjBIYXJuZXNzJTIwJUU2JUE3JThCJUU3JUFGJTg5JUVGJUJDJTlBJUU4JUE2JThGJUU3JUI0JTg0JUUzJTgzJUJCJUU5JTlBJTk0JUU5JTlCJUEyJUUzJTgzJUJCSG9va3MmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1iNjM5NTdlNmQ0YWIzY2FjMzU1ZjhkNjFhYmM5OTUxNQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBvaGUwMDk1MjgmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz03MjlmZjQ4ZWRiMmE3M2I2ZDMzOWY3NTE1YWJmYjU0ZQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=d96f34d4360bc4a1696a059e5490476c",
-    "title_ja": "AIエージェントの暴走を防ぐ「Agent Harness」設計：実行環境の隔離とフックによる安全性確保のベストプラクティス",
-    "summary_ja": "GitHubのルートディレクトリに巨大なプロンプトを配置するだけでは、Coding Agentが破壊的なコマンドを実行するリスクを制御できない。 この記事では、実行環境を完全に隔離し、特定の命令に対して介入可能なフックを組み込む「Agent Harness」の構築手法を解説する。 セキュアなAI開発には、LLMの推論性能だけでなく、外部実行環境に対する厳格なアクセス制御とサンドボックス化が不可欠となる。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントの暴走を防ぐ「Agent Harness」設計：実行環境の隔離とフックによる安全性確保のベストプラクティス",
-        "summary": "GitHubのルートディレクトリに巨大なプロンプトを配置するだけでは、Coding Agentが破壊的なコマンドを実行するリスクを制御できない。 この記事では、実行環境を完全に隔離し、特定の命令に対して介入可能なフックを組み込む「Agent Harness」の構築手法を解説する。 セキュアなAI開発には、LLMの推論性能だけでなく、外部実行環境に対する厳格なアクセス制御とサンドボックス化が不可欠となる。"
-      },
-      "en": {
-        "title": "Building an Agent Harness: Securing your AI Coding Agent with environment isolation and execution hooks",
-        "summary": "Simply dropping a 500-line prompt into a root directory is insufficient to prevent a Coding Agent from running destructive terminal commands. This guide explores building an 'Agent Harness' that strictly isolates execution environments while implementing programmatic hooks to intercept or modify risky operations before they run. For developers building autonomous coding assistants, this architectural pattern is critical. It shifts the security model from relying on LLM behavior alone to implementing robust sandboxing and middleware-like control over agent interactions with the host system. By enforcing these boundaries, you ensure that even if an agent hallucinates a dangerous command, the system remains protected, making it a mandatory pattern for production-ready AI developer tools."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-14T06:47:30.420Z"
-  },
-  {
     "id": "art-1797230840099-k4msc",
     "source_id": "source-arxiv",
     "source_name": "arXiv (cs.AI / cs.CL)",
@@ -11344,32 +11422,6 @@
       "研究"
     ],
     "created_at": "2026-12-14T02:32:42.888Z"
-  },
-  {
-    "id": "art-1797214653774-deey0",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
-    "published_at": "2026-12-14T02:02:03.000Z",
-    "og_image_url": null,
-    "title_ja": "WSJ分析：企業はAI導入を急速に進めるも、具体的な投資対効果（ROI）の測定に苦戦、業務効率化の実態が不透明な現状",
-    "summary_ja": "多くの企業が従業員へのAI導入を加速させているが、その投資対効果を測定する具体的な指標が見つからず、経営層は苦悩している。 導入の初期段階ではタスクの自動化で一定の成果が見られるものの、長期的には「業務時間の短縮」が直接的に収益向上に結びついていないケースが多い。 AIを単なるツールとして配布するだけでなく、特定の業務フローに組み込み、コスト削減や売上への貢献を可視化する明確なKPIの設定が、現在すべてのAI導入企業に求められている最大の課題だ。",
-    "translations": {
-      "ja": {
-        "title": "WSJ分析：企業はAI導入を急速に進めるも、具体的な投資対効果（ROI）の測定に苦戦、業務効率化の実態が不透明な現状",
-        "summary": "多くの企業が従業員へのAI導入を加速させているが、その投資対効果を測定する具体的な指標が見つからず、経営層は苦悩している。 導入の初期段階ではタスクの自動化で一定の成果が見られるものの、長期的には「業務時間の短縮」が直接的に収益向上に結びついていないケースが多い。 AIを単なるツールとして配布するだけでなく、特定の業務フローに組み込み、コスト削減や売上への貢献を可視化する明確なKPIの設定が、現在すべてのAI導入企業に求められている最大の課題だ。"
-      },
-      "en": {
-        "title": "WSJ Analysis: As companies rush to adopt workplace AI, executives struggle to measure tangible ROI and actual productivity gains",
-        "summary": "While corporate adoption of generative AI is skyrocketing, executives are hitting a wall when attempting to quantify the actual return on investment. Initial trials show minor task automation wins, yet leadership is finding that saved hours rarely translate directly into meaningful revenue growth or operational savings at scale. The current struggle highlights a disconnect: simply deploying AI tools across a workforce is not equivalent to strategic integration. For builders and technical leaders, the takeaway is that ROI remains elusive without aligning AI deployment to specific, high-leverage workflows rather than generic utility. Companies are now pivoting from broad experimentation toward rigorous, metric-driven integration to justify the mounting costs of enterprise AI subscriptions."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-14T02:17:33.774Z"
   },
   {
     "id": "art-1797213749873-o5arn",
@@ -32181,33 +32233,6 @@
     "created_at": "2026-12-04T07:02:02.478Z"
   },
   {
-    "id": "art-1796366830806-77kb3",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2612.04538",
-    "published_at": "2026-12-04T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "銀行AIエージェントの規制順守を評価する新ベンチマーク「BankGateBench」が登場、558件のシナリオで人的介入の要否を判定",
-    "summary_ja": "銀行業務の自動化において、AIエージェントが「いつ人間へ引き継ぐべきか」を正しく判断できるかは極めて重要だ。 BankGateBenchは、規制や内部ポリシーを機械実行可能なルールに変換し、558件の合成シナリオを通じてAIの人的介入判断能力を評価する。 既存のベンチマークがタスク完遂能力のみを重視してきたのに対し、本手法は規制遵守の観点から自律的判断のリスクを正確に測定できる。",
-    "translations": {
-      "ja": {
-        "title": "銀行AIエージェントの規制順守を評価する新ベンチマーク「BankGateBench」が登場、558件のシナリオで人的介入の要否を判定",
-        "summary": "銀行業務の自動化において、AIエージェントが「いつ人間へ引き継ぐべきか」を正しく判断できるかは極めて重要だ。 BankGateBenchは、規制や内部ポリシーを機械実行可能なルールに変換し、558件の合成シナリオを通じてAIの人的介入判断能力を評価する。 既存のベンチマークがタスク完遂能力のみを重視してきたのに対し、本手法は規制遵守の観点から自律的判断のリスクを正確に測定できる。"
-      },
-      "en": {
-        "title": "BankGateBench debuts: A new benchmark evaluating human escalation triggers for banking agents using 558 compliance-grounded scenarios",
-        "summary": "As LLM agents handle increasingly critical banking tasks like payments and mortgage servicing, determining exactly when to escalate a request to human staff is critical for regulatory safety. BankGateBench addresses this by translating complex banking regulations and internal policies into executable logic, testing agents against 558 synthetic scenarios to see if they correctly identify the need for human review. Unlike prior benchmarks focused on adversarial attacks or task completion rates, this framework specifically measures adherence to escalation protocols. For developers building financial agents, this benchmark provides a standardized, rigorous method to quantify autonomous risk. It demonstrates that the key to safe banking automation isn't just executing tasks efficiently, but accurately recognizing the legal boundaries that demand human intervention."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ",
-      "研究"
-    ],
-    "created_at": "2026-12-04T06:47:10.806Z"
-  },
-  {
     "id": "art-1796366824223-uurrp",
     "source_id": "source-firecrawl",
     "source_name": "Firecrawl Releases / Blog",
@@ -32234,33 +32259,6 @@
       "開発"
     ],
     "created_at": "2026-12-04T06:47:04.223Z"
-  },
-  {
-    "id": "art-1796365944512-kx2dr",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2612.04470",
-    "published_at": "2026-12-04T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "AIエージェントのツール利用制限技術「TagOut」発表、誤拒否と虚偽回答を防ぐランタイム防御機構を構築",
-    "summary_ja": "AIエージェントのツール利用を制限する際、単純なプロンプト制限は過剰な拒否や虚偽回答を招く。 新手法「TagOut」は、ランタイムで許可リストを強制し、制限対象のツール定義を削除しつつ、代わりに代替案を提示する注釈を追加する。 学習不要で既存モデルに適用可能だ。 セキュアなエージェント運用では、利用不可のツールを隠蔽するだけでなく、モデルが自分の限界を正確に認識できるコンテキストを動的に提供することが、誤作動防止の鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントのツール利用制限技術「TagOut」発表、誤拒否と虚偽回答を防ぐランタイム防御機構を構築",
-        "summary": "AIエージェントのツール利用を制限する際、単純なプロンプト制限は過剰な拒否や虚偽回答を招く。 新手法「TagOut」は、ランタイムで許可リストを強制し、制限対象のツール定義を削除しつつ、代わりに代替案を提示する注釈を追加する。 学習不要で既存モデルに適用可能だ。 セキュアなエージェント運用では、利用不可のツールを隠蔽するだけでなく、モデルが自分の限界を正確に認識できるコンテキストを動的に提供することが、誤作動防止の鍵となる。"
-      },
-      "en": {
-        "title": "Researchers introduce TagOut, a training-free framework for safe AI agent tool restriction without over-refusal or false promises",
-        "summary": "AI agents frequently struggle when forced to operate with restricted tools, as blocking them via prompts often triggers unnecessary refusals or causes agents to confidently hallucinate capabilities they lack. The new TagOut framework solves this with a training-free runtime defense that enforces an allowed-tool list while dynamically rewriting the agent’s system context. By purging restricted tool definitions and injecting redirect notices that explain what is unavailable and why, the system keeps agents grounded in reality. Across three domains, TagOut successfully blocked all prohibited calls while eliminating false execution promises. For builders engineering secure agent workflows, this underscores that concealing tools isn't enough; models must be explicitly informed of their limitations to prevent dangerous hallucinations."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-04T06:32:24.512Z"
   },
   {
     "id": "art-1796365936123-lnnoc",
