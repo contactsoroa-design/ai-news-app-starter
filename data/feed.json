@@ -1,5 +1,116 @@
 [
   {
+    "id": "art-1797380271230-ky74h",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/kisaburo_y/articles/on-demand-ad-hoc-statistics",
+    "published_at": "2026-12-15T20:57:22.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--MO7BVQBE--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25B5%25B1%25E8%25A8%2588%25E3%2581%25AF%25E3%2580%2581AI%2520%25E3%2581%25AB%25E6%2595%25B0%25E3%2581%2588%25E3%2581%2595%25E3%2581%259B%25E3%2581%259A%25E3%2580%2581AI%2520%25E3%2581%25AB%25E8%25AA%25AD%25E3%2581%25BE%25E3%2581%259B%25E3%2582%258B%2520%25E2%2580%2595%25E2%2580%2595%2520%25E5%2590%258C%25E3%2581%2598%25E5%2595%258F%25E3%2581%2584%25E3%2581%25AB%25E3%2580%2581%25E7%25AD%2594%25E3%2581%2588%25E3%2581%258C%25203%2520%25E3%2581%25A4%25E5%2587%25BA%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25B1%25B1%25E7%2594%25B0%25E5%2596%259C%25E4%25B8%2589%25E9%2583%258E%2540%25E5%258D%258A%25E8%25A7%2592%25E6%2596%258E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0ZmZTYUNZMEZOMEUxMzZzYmMwVUQ2dnU4dWFBNVlUTm0yVmRkcGRTVXptPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "LLM分析で直面する「数え間違い」の罠――国立国会図書館APIの1127万件の国会発言データから「ルール作り」の変遷を読み解く検証記録",
+    "summary_ja": "国会会議録検索システムが公開する1947年以降、約1127万件の発言データをLLMで解析し、日本で「ルール作り」に関する議論が増加しているかを調査した検証記録。 LLMに統計的な集計を求めるとハルシネーションで「同じ問いに3つの異なる回答」が出るが、LLMを単なる計算機ではなく「文脈を理解する読者」として活用し、データセットと分析手法を厳密に構築することで、歴史的なトレンド把握が可能となる。",
+    "translations": {
+      "ja": {
+        "title": "LLM分析で直面する「数え間違い」の罠――国立国会図書館APIの1127万件の国会発言データから「ルール作り」の変遷を読み解く検証記録",
+        "summary": "国会会議録検索システムが公開する1947年以降、約1127万件の発言データをLLMで解析し、日本で「ルール作り」に関する議論が増加しているかを調査した検証記録。 LLMに統計的な集計を求めるとハルシネーションで「同じ問いに3つの異なる回答」が出るが、LLMを単なる計算機ではなく「文脈を理解する読者」として活用し、データセットと分析手法を厳密に構築することで、歴史的なトレンド把握が可能となる。"
+      },
+      "en": {
+        "title": "Lessons from analyzing 11.27 million parliamentary records: Why you should stop asking LLMs to count and start asking them to read",
+        "summary": "Analyzing over 11.27 million parliamentary records from 1947 using LLMs reveals a dangerous pitfall: asking models to perform statistical counts leads to contradictory results. By treating the AI not as a calculator, but as a specialized reader that synthesizes context from parliamentary transcripts, researchers can actually track the evolution of policy trends over eight decades. This experiment demonstrates that when building data-heavy LLM pipelines, relying on the model for raw quantification is a mistake; instead, engineers must engineer precise retrieval-augmented workflows that focus the LLM on qualitative extraction. For builders, the takeaway is clear: stop treating LLMs like database engines. You must build structured ingestion layers that allow the model to interpret data, rather than hallucinate counts, to maintain accuracy."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-16T00:17:51.230Z"
+  },
+  {
+    "id": "art-1797380257502-3304i",
+    "source_id": "source-vercel",
+    "source_name": "Vercel / v0 Blog",
+    "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+    "published_at": "2026-12-15T00:00:00.000Z",
+    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4S1QVqyIYKSkYniUD8hEXs/1c84ff47aa7dcc084acd105dc987be31/security-review-scheduled-deep-scans-og.png",
+    "title_ja": "Vercelの「Security Review」がスケジュール実行に対応、Deep ScanでGitHubリポジトリやプロジェクトを自動監査可能に",
+    "summary_ja": "Vercelのセキュリティ強化機能「Security Review」がアップデートされ、Deep Scanの定期スケジュール実行が可能になった。 GitHubリポジトリやVercelプロジェクト単位で日次・週次・月次の監査を設定でき、変更のないファイルを除外するインクリメンタルスキャンによりコストを抑制できる。 Pro以上のプランで最大20件までスケジュール登録が可能。 手動実行の手間を省きつつ継続的なコード監査を自動化することで、脆弱性の早期発見を確実にする体制が整う。",
+    "translations": {
+      "ja": {
+        "title": "Vercelの「Security Review」がスケジュール実行に対応、Deep ScanでGitHubリポジトリやプロジェクトを自動監査可能に",
+        "summary": "Vercelのセキュリティ強化機能「Security Review」がアップデートされ、Deep Scanの定期スケジュール実行が可能になった。 GitHubリポジトリやVercelプロジェクト単位で日次・週次・月次の監査を設定でき、変更のないファイルを除外するインクリメンタルスキャンによりコストを抑制できる。 Pro以上のプランで最大20件までスケジュール登録が可能。 手動実行の手間を省きつつ継続的なコード監査を自動化することで、脆弱性の早期発見を確実にする体制が整う。"
+      },
+      "en": {
+        "title": "Vercel Adds Scheduled Deep Scans to Security Review for Automated GitHub Repository and Project Auditing",
+        "summary": "Vercel has updated its Security Review feature to support automated Deep Scans on a fixed schedule. Pro and Enterprise teams can now set up to 20 daily, weekly, or monthly scan jobs targeting specific GitHub repositories or connected Vercel projects. Crucially, the system employs incremental scanning to ignore unchanged files, which effectively reduces runtime costs compared to repeated full audits. By integrating these automated checks directly into your development workflow, you eliminate the manual friction of triggering audits, ensuring that vulnerabilities are surfaced consistently rather than sporadically. This update shifts security monitoring from a reactive manual task to a set-and-forget process, making it significantly easier to maintain codebase hygiene at scale."
+      }
+    },
+    "tool_tags": [
+      "Vercel"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-16T00:17:37.502Z"
+  },
+  {
+    "id": "art-1797380248255-qb3al",
+    "source_id": "source-github-copilot",
+    "source_name": "GitHub Copilot Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+    "published_at": "2026-12-15T21:10:27.000Z",
+    "og_image_url": "https://blog.github.com/changelog-social/new-releases.jpg",
+    "title_ja": "GitHub Enterprise Cloud、インドとブラジルでのデータ保存に対応。特定地域でのコード管理を求める組織の規制要件をクリア",
+    "summary_ja": "GitHub Enterprise Cloudが、新たにインドとブラジルでのデータ保存に対応し、一般提供を開始した。 これにより、各国の厳格なデータ主権や規制要件によりコードやリポジトリの保管場所を制限する必要がある企業において、柔軟な構成が可能となる。 グローバル展開する開発チームや、特定の規制が厳しい環境下でGitHubを活用するプロジェクトにとって、データ配置のガバナンス強化を実現する重要なアップデートだ。",
+    "translations": {
+      "ja": {
+        "title": "GitHub Enterprise Cloud、インドとブラジルでのデータ保存に対応。特定地域でのコード管理を求める組織の規制要件をクリア",
+        "summary": "GitHub Enterprise Cloudが、新たにインドとブラジルでのデータ保存に対応し、一般提供を開始した。 これにより、各国の厳格なデータ主権や規制要件によりコードやリポジトリの保管場所を制限する必要がある企業において、柔軟な構成が可能となる。 グローバル展開する開発チームや、特定の規制が厳しい環境下でGitHubを活用するプロジェクトにとって、データ配置のガバナンス強化を実現する重要なアップデートだ。"
+      },
+      "en": {
+        "title": "GitHub Enterprise Cloud now supports data residency in India and Brazil for organizations requiring strict regional compliance",
+        "summary": "GitHub Enterprise Cloud has officially launched general availability for data residency in India and Brazil, allowing enterprise customers to choose these specific locations for storing their code and repository data. This expansion addresses critical data sovereignty concerns and compliance mandates that often prevent global teams from adopting managed cloud solutions in regions with strict regulatory environments. By enabling data storage within these borders, organizations can now maintain governance and meet legal requirements while still leveraging the full collaborative suite of GitHub Enterprise. For builders and infrastructure architects managing sensitive deployments, this update removes a major blocker for adopting centralized version control in markets that previously prohibited cross-border data transit."
+      }
+    },
+    "tool_tags": [
+      "GitHub Copilot"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "セキュリティ",
+      "開発"
+    ],
+    "created_at": "2026-12-16T00:17:28.255Z"
+  },
+  {
+    "id": "art-1797380241049-wuraz",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
+    "published_at": "2026-12-15T21:00:00.000Z",
+    "og_image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/16/2000004059/10000203/2048",
+    "title_ja": "OpenAI、米国家サイバー統括室と協力体制へ。AI悪用トレンドとゼロデイ脆弱性の情報共有を本格化",
+    "summary_ja": "OpenAIは、米国家サイバー統括室（ONCD）とサイバーセキュリティ分野での協力に関する覚書を締結した。 今回の提携により、AI技術の悪用動向や、AIインフラに潜在するゼロデイ脆弱性に関する情報を相互に共有・分析する体制を構築する。 国家レベルの脅威インテリジェンスとAI企業の技術力が連携することで、悪意あるAI利用の抑止と脆弱性対策を強化する狙いだ。",
+    "translations": {
+      "ja": {
+        "title": "OpenAI、米国家サイバー統括室と協力体制へ。AI悪用トレンドとゼロデイ脆弱性の情報共有を本格化",
+        "summary": "OpenAIは、米国家サイバー統括室（ONCD）とサイバーセキュリティ分野での協力に関する覚書を締結した。 今回の提携により、AI技術の悪用動向や、AIインフラに潜在するゼロデイ脆弱性に関する情報を相互に共有・分析する体制を構築する。 国家レベルの脅威インテリジェンスとAI企業の技術力が連携することで、悪意あるAI利用の抑止と脆弱性対策を強化する狙いだ。"
+      },
+      "en": {
+        "title": "OpenAI signs security pact with the US Office of the National Cyber Director to share AI threat intelligence",
+        "summary": "OpenAI has officially signed a memorandum of cooperation with the US Office of the National Cyber Director (ONCD) to strengthen national cybersecurity. This partnership establishes a framework for sharing critical intelligence regarding malicious AI misuse and zero-day vulnerabilities affecting AI infrastructure. By bridging federal threat monitoring with private sector technical expertise, both entities aim to accelerate the detection and mitigation of AI-based cyber risks. For builders and AI engineers, this collaboration highlights a growing trend where regulatory bodies and top AI labs align on defensive standards. Developers should expect that rigorous security documentation and vulnerability reporting pipelines will soon become standard operational requirements for any significant AI product operating within the US market."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-16T00:17:21.049Z"
+  },
+  {
     "id": "art-1797379368403-hstpz",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -15515,32 +15626,6 @@
     "created_at": "2026-12-13T21:17:58.215Z"
   },
   {
-    "id": "art-1797195733321-jjtj6",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/narasuzume/articles/e19de64c7e748c",
-    "published_at": "2026-12-13T13:19:41.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s---xxWCMx7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25AC%25AC%25E5%259B%259B%25E5%25BC%25BE%25E3%2580%2580Bee%2520Admin%2520%25E9%2596%258B%25E7%2599%25BA%25E8%25A8%2598%25E9%258C%25B2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25A5%2588%25E8%2589%25AF%25E3%2581%2599%25E3%2581%259A%25E3%2582%2581%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXFsRTBpazdvM3NPd2tjVlZScU9QS1Y1b2NnTVRWeTdIZmRtejBZUlZvOS1vRFl0TT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "WordPress運用の障壁を解消する「Bee Admin」、非エンジニアの現場メンバーが迷わず投稿できる管理画面への挑戦",
-    "summary_ja": "WordPressの運用でネックとなるログイン操作や複雑な記事投稿フローを解消するため、管理画面「Bee Admin」を開発中。 ターゲットはITスキルに依存せず、現場で有益な情報を持つ研究者や実務担当者です。 年に数回しか更新しないユーザーでも直感的に記事投稿や画像管理ができるUIを構築することで、Web発信のハードルを根本から下げ、組織全体の知識共有を加速させることを目指しています。",
-    "translations": {
-      "ja": {
-        "title": "WordPress運用の障壁を解消する「Bee Admin」、非エンジニアの現場メンバーが迷わず投稿できる管理画面への挑戦",
-        "summary": "WordPressの運用でネックとなるログイン操作や複雑な記事投稿フローを解消するため、管理画面「Bee Admin」を開発中。 ターゲットはITスキルに依存せず、現場で有益な情報を持つ研究者や実務担当者です。 年に数回しか更新しないユーザーでも直感的に記事投稿や画像管理ができるUIを構築することで、Web発信のハードルを根本から下げ、組織全体の知識共有を加速させることを目指しています。"
-      },
-      "en": {
-        "title": "Building 'Bee Admin' to solve WordPress friction: A streamlined interface for non-technical contributors to publish content effortlessly",
-        "summary": "Bee Admin is being developed to solve the persistent operational friction of WordPress, specifically targeting field researchers and subject matter experts who possess valuable content but struggle with complex login procedures or CMS dashboards. By decoupling content contribution from the technical burden of navigating the full WordPress backend, the project aims to empower users who post only occasionally to publish text and images without extensive training. The core philosophy centers on simplifying the interface to remove the barrier between having expert knowledge and sharing it online. For developers building B2B or organizational tools, this serves as a crucial reminder that administrative UI should be optimized for the user's domain expertise rather than assuming technical familiarity with standard CMS workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-13T21:02:13.321Z"
-  },
-  {
     "id": "art-1797195726272-dishk",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -15591,32 +15676,6 @@
       "開発"
     ],
     "created_at": "2026-12-13T20:48:12.278Z"
-  },
-  {
-    "id": "art-1797194876904-dhr6k",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/miki_mini/articles/c740fa7add73d7",
-    "published_at": "2026-12-13T08:00:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--IkazOUpq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%259E%25E3%2583%258D620%25E7%2582%25B9%25EF%25BC%2588%25E5%2590%2588%25E6%25A0%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%25B3600%25EF%25BC%2589%25E3%2581%258E%25E3%2582%258A%25E3%2581%258E%25E3%2582%258A%25E3%2581%2599%25E3%2581%258E%25E3%2581%25A6%25E3%2581%25B3%25E3%2581%25A3%25E3%2581%258F%25E3%2582%258A%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%25E3%2580%2590%25E6%259C%25AC1%25E5%2586%258A%25EF%25BC%258B%25E7%2584%25A1%25E6%2596%2599%25E9%2581%258E%25E5%258E%25BB%25E5%2595%258F%25EF%25BC%258BAI%25E3%2580%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:miki-mini%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FmNzU4ZmQ0ZjYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "情報セキュリティマネジメント試験、620点でギリギリ合格した記録—過去問頼りの学習が招いた「予想外」の落とし穴とは",
-    "summary_ja": "情報セキュリティマネジメント試験に独学で挑戦し、合格ライン600点に対し620点という僅差で突破した体験談。 過去問対策を万全にしたつもりが、本番では予想外の出題に対応できず苦戦する結果となった。 過去問の丸暗記や傾向の「ヤマを張る」学習ではなく、基礎概念を正しく理解し、幅広い範囲をカバーする学習計画がいかに重要かを説く。 資格取得を目指すエンジニアにとって、基礎固めを怠らないことの重要性を再認識させる記録。",
-    "translations": {
-      "ja": {
-        "title": "情報セキュリティマネジメント試験、620点でギリギリ合格した記録—過去問頼りの学習が招いた「予想外」の落とし穴とは",
-        "summary": "情報セキュリティマネジメント試験に独学で挑戦し、合格ライン600点に対し620点という僅差で突破した体験談。 過去問対策を万全にしたつもりが、本番では予想外の出題に対応できず苦戦する結果となった。 過去問の丸暗記や傾向の「ヤマを張る」学習ではなく、基礎概念を正しく理解し、幅広い範囲をカバーする学習計画がいかに重要かを説く。 資格取得を目指すエンジニアにとって、基礎固めを怠らないことの重要性を再認識させる記録。"
-      },
-      "en": {
-        "title": "Barely passing the Information Security Management exam: Why relying solely on past papers nearly caused a failure",
-        "summary": "A self-taught engineer shares a cautionary tale about narrowly passing the Information Security Management exam with a score of 620, just 20 points above the passing mark of 600. Despite feeling confident due to mastering previous exam questions, the reality of the test brought unexpected challenges that almost resulted in failure. The experience highlights a critical flaw: relying on memorizing past papers and gambling on specific topics rather than building a solid grasp of foundational security concepts. For builders preparing for certification, this serves as a reminder that shortcuts in study strategy can backfire. A rigorous, comprehensive review of core principles is essential to avoid the pitfalls of overconfidence and limited, topic-specific preparation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-13T20:47:56.904Z"
   },
   {
     "id": "art-1797193957054-pmzhu",
@@ -45230,34 +45289,6 @@
     "created_at": "2026-11-24T23:01:52.866Z"
   },
   {
-    "id": "art-1795559517155-06adv",
-    "source_id": "source-vercel",
-    "source_name": "Vercel / v0 Blog",
-    "url": "https://vercel.com/changelog/agents-can-now-manage-ai-gateway-through-vercel-mcp",
-    "published_at": "2026-11-24T05:00:00.000Z",
-    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7rHmsTTl3crybF0jN8W0BM/324ef97bd124f1e16b0816e3622f90f7/gateway_mcp_og.png",
-    "title_ja": "Vercel、AI GatewayをMCP経由で操作可能に。エージェントが仮想モデルID管理や予算設定、ルーティングルールを自動化",
-    "summary_ja": "VercelはAI GatewayをModel Context Protocol (MCP)に対応させ、AIエージェントによるインフラ操作を実現した。 開発者はMCP対応エージェントに指示を出すだけで、仮想モデルIDの生成、モデルのルーティング設定、チーム単位の予算管理などを自然言語で自動化できる。 これにより、基盤側の設定変更のたびにコードを書き換える手間が省け、エージェントベースの開発フローが大幅に加速する。",
-    "translations": {
-      "ja": {
-        "title": "Vercel、AI GatewayをMCP経由で操作可能に。エージェントが仮想モデルID管理や予算設定、ルーティングルールを自動化",
-        "summary": "VercelはAI GatewayをModel Context Protocol (MCP)に対応させ、AIエージェントによるインフラ操作を実現した。 開発者はMCP対応エージェントに指示を出すだけで、仮想モデルIDの生成、モデルのルーティング設定、チーム単位の予算管理などを自然言語で自動化できる。 これにより、基盤側の設定変更のたびにコードを書き換える手間が省け、エージェントベースの開発フローが大幅に加速する。"
-      },
-      "en": {
-        "title": "Vercel adds MCP support to AI Gateway, enabling agents to manage model routing and budget controls",
-        "summary": "Vercel has introduced Model Context Protocol (MCP) support for its AI Gateway, allowing developers to manage critical infrastructure via AI agents. By utilizing natural language prompts, agents can now create reusable virtual model IDs, define sophisticated request routing rules, and configure team-level spending budgets directly. This integration decouples infrastructure management from application code; you can swap underlying models or update routing logic without deploying new code to your production environment. For teams building autonomous agent workflows, this advancement simplifies infrastructure orchestration significantly. The takeaway is clear: move away from hardcoding infrastructure parameters and leverage standard protocols like MCP to let your development agents handle operational overhead alongside their code generation tasks."
-      }
-    },
-    "tool_tags": [
-      "Vercel"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-24T22:31:57.155Z"
-  },
-  {
     "id": "art-1795555910449-o2mvh",
     "source_id": "source-openai",
     "source_name": "OpenAI 公式",
@@ -52051,35 +52082,6 @@
       "開発"
     ],
     "created_at": "2026-11-17T20:32:03.037Z"
-  },
-  {
-    "id": "art-1794946625254-1ubp8",
-    "source_id": "source-github-copilot",
-    "source_name": "GitHub Copilot Changelog",
-    "url": "https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview",
-    "published_at": "2026-11-17T18:00:35.000Z",
-    "og_image_url": "https://github.blog/wp-content/uploads/2026/11/705834303-8039e2bc-6a06-49ce-86ba-fb3f5c2d9604.png",
-    "title_ja": "GitHub Copilot CLIがMicrosoft Entra認証に正式対応、企業アカウントのログイン連携をシームレス化（パブリックプレビュー）",
-    "summary_ja": "GitHub Copilot CLIがMicrosoft Entra認証をサポートし、パブリックプレビューとして公開された。 これにより、GitHub Enterprise Managed Userを利用する企業開発者は、既存のEntraアカウントを使用してCLI環境へシームレスかつセキュアにサインインが可能となる。 開発組織の認証基盤を統一しつつ、AIコーディング支援ツールの利便性とセキュリティポリシーの両立を実現するための重要なアップデートだ。",
-    "translations": {
-      "ja": {
-        "title": "GitHub Copilot CLIがMicrosoft Entra認証に正式対応、企業アカウントのログイン連携をシームレス化（パブリックプレビュー）",
-        "summary": "GitHub Copilot CLIがMicrosoft Entra認証をサポートし、パブリックプレビューとして公開された。 これにより、GitHub Enterprise Managed Userを利用する企業開発者は、既存のEntraアカウントを使用してCLI環境へシームレスかつセキュアにサインインが可能となる。 開発組織の認証基盤を統一しつつ、AIコーディング支援ツールの利便性とセキュリティポリシーの両立を実現するための重要なアップデートだ。"
-      },
-      "en": {
-        "title": "GitHub Copilot CLI adds Microsoft Entra authentication support, simplifying secure login flows for enterprise developers in public preview",
-        "summary": "GitHub Copilot CLI has introduced support for Microsoft Entra authentication, now available in public preview. This update allows developers using GitHub Enterprise Managed Users to authenticate seamlessly with their existing Microsoft Entra credentials directly within the CLI, rather than relying on disparate access methods. By aligning the developer environment with corporate identity standards, this integration simplifies the login flow while ensuring that access to AI coding assistants remains strictly compliant with organizational security policies. For engineering teams managing large-scale developer deployments, this shift bridges the gap between AI tooling efficiency and enterprise-grade identity management, removing friction for developers who previously had to handle separate authentication contexts when working across enterprise environments."
-      }
-    },
-    "tool_tags": [
-      "GitHub Copilot"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-17T20:17:05.254Z"
   },
   {
     "id": "art-1794941232534-2fgtp",
