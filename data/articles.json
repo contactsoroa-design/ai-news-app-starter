@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1797408195585-i49n1",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2612.23085",
+    "published_at": "2026-12-16T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "大規模言語モデルが「書かずに推論」する新手法：4Bの凍結モデルと記号制御による制約充足問題解決アプローチ",
+    "summary_ja": "arXivに公開された新手法は、LLMがテキストを生成するのではなく、選択肢に対する分布のみを返す「4Bの凍結推論モデル」と外部の「記号コントローラー」を組み合わせ、多段階の制約充足問題を解くアプローチである。 モデル自体はテキスト生成を行わず、コントローラーが状態管理とクエリのスケジューリングを担う。 確信度の高い回答から順に固定する適応型アンマスキング手法により、生成能力に頼らずとも高度な論理的推論が可能であることを実証した。",
+    "translations": {
+      "ja": {
+        "title": "大規模言語モデルが「書かずに推論」する新手法：4Bの凍結モデルと記号制御による制約充足問題解決アプローチ",
+        "summary": "arXivに公開された新手法は、LLMがテキストを生成するのではなく、選択肢に対する分布のみを返す「4Bの凍結推論モデル」と外部の「記号コントローラー」を組み合わせ、多段階の制約充足問題を解くアプローチである。 モデル自体はテキスト生成を行わず、コントローラーが状態管理とクエリのスケジューリングを担う。 確信度の高い回答から順に固定する適応型アンマスキング手法により、生成能力に頼らずとも高度な論理的推論が可能であることを実証した。"
+      },
+      "en": {
+        "title": "Reasoning without generation: How freezing a 4B model and using a symbolic controller solves complex constraints",
+        "summary": "Researchers have introduced a novel reasoning architecture that avoids text generation entirely by using a frozen 4B parameter decision model that outputs only calibrated probability distributions over supplied options. A symbolic controller manages state and query scheduling, while the model makes the judgments, using a confidence-ordered decoding technique to lock in certain answers first. This method effectively solves multi-step constraint problems without the model ever writing free-form text, proving that reasoning logic can be decoupled from the generation process. For developers, this research highlights a path toward highly efficient inference engines that prioritize structural accuracy over generative fluency, potentially slashing token costs while maximizing logical precision for agentic workflows. By treating the LLM strictly as a decision engine, systems can achieve higher reliability in constrained environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-16T08:03:15.585Z"
+  },
+  {
+    "id": "art-1797408187769-azckk",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/ts_atelier/items/38f706786f1419a58cc5",
+    "published_at": "2026-12-16T07:56:34.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkZjNTkzNmQwZTgzZDM0Y2E4ZjJmOGMyNGM3OWZkNjhhND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MmQ3YmYyNDExNjI4NmFkYjJlOTRmNDUzNDFjNmUyMTM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df1d5e7cd59977975dba021a18c330d67?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSVFMyU4MSVBRSVFMyU4MyU5NSVFMyU4MyU4MyVFMyU4MiVBRiVFMyU4MSVBNyVFMyU4MCU4QyVFNyVBNyU5OCVFNSVBRiU4NiVFNiU4MyU4NSVFNSVBMCVCMSVFMyU4MyU5NSVFMyU4MiVBMSVFMyU4MiVBNCVFMyU4MyVBQiVFMyU4MiU5MiVFOSU5NiU4QiVFMyU4MSU4RiVFNSU4OSU4RCVFMyU4MCU4RCVFMyU4MSVBQiVFNiVBRCVBMiVFMyU4MiU4MSVFMyU4MiU4QiUyMCVFMiU4MCU5NSUyMFByZVRvb2xVc2UlMjAzJUU1JUIxJUE0JUUzJTgyJUFDJUUzJTgzJUJDJUUzJTgzJTg5JUUzJTgxJUFFJUU0JUJEJTlDJUUzJTgyJThBJUU2JTk2JUI5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OWM2ZGE1YTVjYmRmOTBhZDgyYzA5YjhmMGY2Mjk2NjQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0c19hdGVsaWVyJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NGQ1YzQ1MGU3Njg0NGVhYTFiNzEwYjNhMDU0ZTZjMmI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=cefb2356d24e33512e12ce8977a004c6",
+    "title_ja": "Claude Codeのフックを活用し、秘密情報ファイルへのアクセスを物理的に遮断する「PreToolUse」3層ガードの実装手法を解説",
+    "summary_ja": "プロンプトで「秘密ファイルを開くな」と指示してもAIが100%守るとは限らない。 Claude Codeが提供するフック機能を使えば、ツール実行前に任意のスクリプトを自動実行できる。 本記事では、PreToolUseフックを介して対象ファイルのパスを動的に検証・遮断する3層ガードの構築法を紹介する。 LLMの動作に頼るプロンプトエンジニアリングを捨て、物理的なガードレールを仕組みとして組み込むことが、安全なAI開発において必須となる。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeのフックを活用し、秘密情報ファイルへのアクセスを物理的に遮断する「PreToolUse」3層ガードの実装手法を解説",
+        "summary": "プロンプトで「秘密ファイルを開くな」と指示してもAIが100%守るとは限らない。 Claude Codeが提供するフック機能を使えば、ツール実行前に任意のスクリプトを自動実行できる。 本記事では、PreToolUseフックを介して対象ファイルのパスを動的に検証・遮断する3層ガードの構築法を紹介する。 LLMの動作に頼るプロンプトエンジニアリングを捨て、物理的なガードレールを仕組みとして組み込むことが、安全なAI開発において必須となる。"
+      },
+      "en": {
+        "title": "How to Build a 3-Layer PreToolUse Guard in Claude Code to Deterministically Block Access to Sensitive Files",
+        "summary": "Prompting an AI to ignore sensitive files is a probabilistic measure that frequently fails, leaving your secrets vulnerable. Claude Code introduces a robust \"Hooks\" architecture, allowing developers to execute custom scripts immediately before tool invocation. This post details how to leverage the PreToolUse hook to intercept and validate file paths, effectively building a three-layer deterministic guardrail that blocks unauthorized access before the tool ever runs. By shifting security from unreliable prompt engineering to structural, code-level execution gates, builders can guarantee that sensitive data stays out of the model's reach. Adopting this defensive hook strategy is critical for any production-grade AI agent deployment where data integrity and file system security are non-negotiable."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-16T08:03:07.769Z"
+  },
+  {
+    "id": "art-1797408178286-8aau5",
+    "source_id": "source-producthunt-ai",
+    "source_name": "Product Hunt (AI Category)",
+    "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+    "published_at": "2026-12-15T06:21:12.000Z",
+    "og_image_url": null,
+    "title_ja": "Heard Labsの「Kea」登場、リアルタイム対話型AIエージェント構築を加速させるエンジニア向けプラットフォーム",
+    "summary_ja": "Heard Labsが公開した「Kea」は、低遅延なリアルタイム対話型AIエージェントを構築するための専用プラットフォーム。 複雑な推論パイプラインを簡素化し、ボイス・チャットボット開発でボトルネックとなりやすい応答待ち時間を最小化する設計が特徴だ。 AI製品の品質を左右する「自然な会話のテンポ」を確保するため、単なるLLMのAPI統合を超えたオーケストレーション層を必要とする開発者にとって、Keaはインフラ構築の手間を劇的に削減する強力な選択肢となる。",
+    "translations": {
+      "ja": {
+        "title": "Heard Labsの「Kea」登場、リアルタイム対話型AIエージェント構築を加速させるエンジニア向けプラットフォーム",
+        "summary": "Heard Labsが公開した「Kea」は、低遅延なリアルタイム対話型AIエージェントを構築するための専用プラットフォーム。 複雑な推論パイプラインを簡素化し、ボイス・チャットボット開発でボトルネックとなりやすい応答待ち時間を最小化する設計が特徴だ。 AI製品の品質を左右する「自然な会話のテンポ」を確保するため、単なるLLMのAPI統合を超えたオーケストレーション層を必要とする開発者にとって、Keaはインフラ構築の手間を劇的に削減する強力な選択肢となる。"
+      },
+      "en": {
+        "title": "Heard Labs launches Kea: A purpose-built infrastructure platform for engineering low-latency real-time conversational AI agents",
+        "summary": "Heard Labs has introduced Kea, a specialized infrastructure platform designed to accelerate the development of real-time conversational AI agents. The platform focuses on solving the latency bottlenecks that often plague complex inference pipelines in voice and chat-based AI applications, ensuring that response times remain snappy enough for natural, human-like interaction. By abstracting away the heavy lifting of orchestration and low-latency state management, Kea moves beyond simple LLM API wrappers to provide a robust backend for production-grade conversational experiences. For developers aiming to ship interactive AI agents, Kea offers a way to bypass the arduous process of building custom streaming and sync infrastructure, allowing teams to prioritize agent intelligence and personality over low-level plumbing."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-16T08:02:58.286Z"
+  },
+  {
+    "id": "art-1797408171551-2por4",
+    "source_id": "source-benchlm",
+    "source_name": "BenchLM（モデル動向）",
+    "url": "https://af.net/news/ministries-governments-aifod-nairobi-summit/",
+    "published_at": "2026-12-16T08:00:00.000Z",
+    "og_image_url": "https://af.net/wp-content/uploads/AIFOD_Nairobi-2027_GOV-cover.jpg",
+    "title_ja": "発展途上国向けAIフォーラム「AIFOD」ナイロビサミット開催へ：ブルンジやザンビアなど7省庁が参画し、アフリカにおけるAI活用を議論",
+    "summary_ja": "発展途上国のAI活用を推進するフォーラム「AIFOD」は、2027年2月17日から19日にかけて国連ナイロビ事務所にて「AI Time for Africa」サミットを開催する。 ブルンジ、マダガスカル、タジキスタン、ザンビアの各省庁に加え、ナイジェリアのオヨ州や南アフリカの西ケープ州政府など7つの政府機関が参加を表明した。",
+    "translations": {
+      "ja": {
+        "title": "発展途上国向けAIフォーラム「AIFOD」ナイロビサミット開催へ：ブルンジやザンビアなど7省庁が参画し、アフリカにおけるAI活用を議論",
+        "summary": "発展途上国のAI活用を推進するフォーラム「AIFOD」は、2027年2月17日から19日にかけて国連ナイロビ事務所にて「AI Time for Africa」サミットを開催する。 ブルンジ、マダガスカル、タジキスタン、ザンビアの各省庁に加え、ナイジェリアのオヨ州や南アフリカの西ケープ州政府など7つの政府機関が参加を表明した。"
+      },
+      "en": {
+        "title": "Seven government ministries to join AIFOD Nairobi Summit on February 17–19, 2027, focusing on AI adoption strategies for Africa",
+        "summary": "The AI for Developing Countries Forum (AIFOD) will host its upcoming \"AI Time for Africa\" summit at the United Nations Office in Nairobi from February 17 to 19, 2027. Seven key governmental bodies, including ministries from Burundi, Madagascar, Tajikistan, and Zambia, alongside representatives from Nigeria's Oyo State and South Africa's Western Cape, have officially confirmed their participation. The summit aims to bridge the digital divide by formulating policy frameworks specifically designed for emerging economies. For builders targeting the Global South, this gathering signals a pivotal shift toward sovereign AI infrastructure and localization, suggesting that developers should prepare for regulatory environments that prioritize regional development goals over Western-centric LLM defaults."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-16T08:02:51.551Z"
+  },
+  {
     "id": "art-1797407276582-a2t7f",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -24255,32 +24360,6 @@
     "created_at": "2026-12-10T08:03:55.046Z"
   },
   {
-    "id": "art-1796889813969-dda5m",
-    "source_id": "source-producthunt-ai",
-    "source_name": "Product Hunt (AI Category)",
-    "url": "https://www.producthunt.com/products/tavus",
-    "published_at": "2026-12-09T17:58:32.000Z",
-    "og_image_url": null,
-    "title_ja": "Tavusが「PAL Portal」を発表：店舗に設置可能な対話型AIキオスク、音声認識とリアルタイム応答で注文受付や接客を自動化",
-    "summary_ja": "Tavusが新たに発表した「PAL Portal」は、実店舗や公共空間に設置して顧客と直接対話できるAI搭載のキオスク端末である。 自然な音声対話技術を用いて、顧客の注文受付や接客、質問への回答を24時間自動化できる。 物理的な場所での顧客体験をデジタル水準まで引き上げたい店舗運営者にとって、人手不足を補いつつ一貫した高品質なサービスを提供するための強力なソリューションとなる。",
-    "translations": {
-      "ja": {
-        "title": "Tavusが「PAL Portal」を発表：店舗に設置可能な対話型AIキオスク、音声認識とリアルタイム応答で注文受付や接客を自動化",
-        "summary": "Tavusが新たに発表した「PAL Portal」は、実店舗や公共空間に設置して顧客と直接対話できるAI搭載のキオスク端末である。 自然な音声対話技術を用いて、顧客の注文受付や接客、質問への回答を24時間自動化できる。 物理的な場所での顧客体験をデジタル水準まで引き上げたい店舗運営者にとって、人手不足を補いつつ一貫した高品質なサービスを提供するための強力なソリューションとなる。"
-      },
-      "en": {
-        "title": "Tavus launches PAL Portal, an interactive AI kiosk designed to handle orders and customer service in physical spaces",
-        "summary": "Tavus has introduced PAL Portal, an interactive AI-powered kiosk designed for physical locations to autonomously handle customer orders, inquiries, and general service interactions. By leveraging advanced conversational AI technology, the system enables businesses to maintain a constant, high-quality front-of-house presence that operates around the clock without human staffing constraints. This hardware-software hybrid essentially brings the capabilities of a digital agent into the real world, allowing physical retailers and public spaces to provide instant, consistent, and personalized responses. For operators dealing with labor shortages or trying to bridge the gap between digital and physical customer experiences, this system offers a scalable path to automation that does not sacrifice the conversational nuance required for effective face-to-face service."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-10T08:03:33.969Z"
-  },
-  {
     "id": "art-1796887069368-0avwi",
     "source_id": "source-arxiv",
     "source_name": "arXiv (cs.AI / cs.CL)",
@@ -30293,32 +30372,6 @@
       "開発"
     ],
     "created_at": "2026-12-08T10:34:23.970Z"
-  },
-  {
-    "id": "art-1796725067930-gqrs3",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2612.08207",
-    "published_at": "2026-12-08T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "論理プログラミングの「funasp」登場：clingoを拡張し関数と集約を統合、性能低下なしに複雑な論理モデル構築を実現",
-    "summary_ja": "研究者らは、Answer Set Programming (ASP) にインテンショナル関数と集約を導入する新たなフレームワーク「funasp」を公開した。 これは既存のclingoを拡張したシステムであり、開発者が独自の関数を定義して論理モデルを記述することを可能にする。 ベンチマーク検証では、関数ベースの記述を導入しても計算速度にペナルティが発生しないことが示された。",
-    "translations": {
-      "ja": {
-        "title": "論理プログラミングの「funasp」登場：clingoを拡張し関数と集約を統合、性能低下なしに複雑な論理モデル構築を実現",
-        "summary": "研究者らは、Answer Set Programming (ASP) にインテンショナル関数と集約を導入する新たなフレームワーク「funasp」を公開した。 これは既存のclingoを拡張したシステムであり、開発者が独自の関数を定義して論理モデルを記述することを可能にする。 ベンチマーク検証では、関数ベースの記述を導入しても計算速度にペナルティが発生しないことが示された。"
-      },
-      "en": {
-        "title": "Researchers introduce funasp: An ASP framework extending clingo with intensional functions and aggregates without performance penalties",
-        "summary": "A new research paper introduces funasp, a novel framework for Answer Set Programming (ASP) that incorporates intensional functions and aggregates to generalize existing logic programming approaches. By extending the popular clingo solver, this system empowers developers to define custom functions within their logic models, significantly improving expressive convenience. Crucially, the authors demonstrate through rigorous benchmarking that adopting this function-based representation incurs zero performance penalties compared to standard ASP formulations. For builders working on complex AI reasoning engines, constraint satisfaction problems, or knowledge-based systems, funasp offers a more powerful, cleaner syntax for domain modeling without sacrificing computational efficiency. This advancement makes high-level declarative programming more accessible for complex logic tasks while maintaining production-grade solver speed."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-08T10:17:47.930Z"
   },
   {
     "id": "art-1796720557243-sz0mx",
@@ -54358,62 +54411,5 @@
       "アップデート"
     ],
     "created_at": "2026-11-16T08:16:48.314Z"
-  },
-  {
-    "id": "art-1794816117611-34uu1",
-    "source_id": "source-clay",
-    "source_name": "Clay Blog (GTM AI)",
-    "url": "https://www.clay.com/blog/how-we-built-auto-mode-claygent",
-    "published_at": "2026-11-16T07:57:57.000Z",
-    "og_image_url": "https://cdn.prod.website-files.com/61702af2e3966e09c4101538/6afa46d4aebdfc07f5dbee88_Auto%20mode%20eng%20cover.png",
-    "title_ja": "Clay、AIエージェント「Claygent」のAuto-modeを公開―タスクに応じたモデル自動振り分けでAPIコストを47%削減へ",
-    "summary_ja": "Clayが発表した「Claygent Auto-mode」は、実行タスクに応じて最適なAIモデルを動的に振り分けるルーティング機能を導入した。 これにより、高コストな最新モデルを常に使うのではなく、精度を維持しつつAPIコストを47%削減することに成功した。 AIエージェント開発において、すべてのタスクに最強モデルを当てるのではなく、複雑さに応じてモデルを切り替えるルーティング層の構築こそが、スケーラビリティとコスト効率を両立させる現実的な解といえる。",
-    "translations": {
-      "ja": {
-        "title": "Clay、AIエージェント「Claygent」のAuto-modeを公開―タスクに応じたモデル自動振り分けでAPIコストを47%削減へ",
-        "summary": "Clayが発表した「Claygent Auto-mode」は、実行タスクに応じて最適なAIモデルを動的に振り分けるルーティング機能を導入した。 これにより、高コストな最新モデルを常に使うのではなく、精度を維持しつつAPIコストを47%削減することに成功した。 AIエージェント開発において、すべてのタスクに最強モデルを当てるのではなく、複雑さに応じてモデルを切り替えるルーティング層の構築こそが、スケーラビリティとコスト効率を両立させる現実的な解といえる。"
-      },
-      "en": {
-        "title": "Clay Unveils “Claygent Auto-mode” That Dynamically Routes AI Tasks to Slash API Costs by 47% Without Sacrificing Output Quality",
-        "summary": "Clay has introduced “Auto-mode” for its Claygent AI agents, a sophisticated routing layer that dynamically directs specific tasks to the most cost-effective model capable of handling the request. By avoiding the overuse of frontier models for simpler prompts, the system achieves a 47% reduction in total API expenses while maintaining comparable output quality. For developers building agentic workflows, the lesson here is that brute-forcing every prompt with a top-tier LLM is inefficient and often unnecessary. Instead, implementing an intelligent router that evaluates task complexity before dispatching to an endpoint is a critical architectural pattern for ensuring profitability as your agent’s usage grows. This strategic model selection is vital for sustainable AI-native operations."
-      }
-    },
-    "tool_tags": [
-      "Clay"
-    ],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-11-16T08:01:57.611Z"
-  },
-  {
-    "id": "art-1794816107930-hsnj1",
-    "source_id": "source-synthesia",
-    "source_name": "Synthesia Updates / Blog",
-    "url": "https://www.synthesia.io/post/synthesia-releases-ai-in-learning-development-report-2027",
-    "published_at": "2026-11-16T00:00:00.000Z",
-    "og_image_url": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d70e/6af75eb478af17d856b05368_AI%20in%20Learning%20%26%20Development.webp",
-    "title_ja": "Synthesia、2027年版「L&DにおけるAI活用実態調査」を公開：AI導入企業の90%が教育成果の向上を報告",
-    "summary_ja": "Synthesiaが公開した「L&DにおけるAI活用レポート2027」によると、AIを導入した研修・人材開発部門の約90%が学習効率とエンゲージメントの大幅な向上を報告した。 特にパーソナライズされたビデオコンテンツの生成が、従来型の手法と比較して圧倒的に短い工数で高い定着率を実現している。 生成AIによる研修の民主化は、単なるコスト削減を超え、個々の習熟度に合わせた最適化を可能にするため、AI時代の教育設計においてパーソナライゼーションは必須の戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "Synthesia、2027年版「L&DにおけるAI活用実態調査」を公開：AI導入企業の90%が教育成果の向上を報告",
-        "summary": "Synthesiaが公開した「L&DにおけるAI活用レポート2027」によると、AIを導入した研修・人材開発部門の約90%が学習効率とエンゲージメントの大幅な向上を報告した。 特にパーソナライズされたビデオコンテンツの生成が、従来型の手法と比較して圧倒的に短い工数で高い定着率を実現している。 生成AIによる研修の民主化は、単なるコスト削減を超え、個々の習熟度に合わせた最適化を可能にするため、AI時代の教育設計においてパーソナライゼーションは必須の戦略となる。"
-      },
-      "en": {
-        "title": "Synthesia releases 2027 AI in Learning & Development report: 90% of firms report higher training efficacy",
-        "summary": "Synthesia’s 2027 'AI in L&D' report reveals that 90% of organizations integrating AI into their training departments report significant gains in both learning efficiency and employee engagement metrics. The data highlights that generating personalized video content allows teams to create tailored curriculum at a fraction of the time required by legacy production methods, resulting in substantially higher knowledge retention. By democratizing access to high-quality instruction, generative AI is shifting the industry standard from one-size-fits-all modules to highly adaptive, individual-centric models. For builders and L&D leaders, the takeaway is clear: investing in AI-driven personalization is no longer optional, as it is becoming the primary driver for measurable performance improvements across corporate training programs worldwide."
-      }
-    },
-    "tool_tags": [
-      "Synthesia"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-11-16T08:01:47.930Z"
   }
 ]
