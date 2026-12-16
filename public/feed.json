@@ -1,5 +1,113 @@
 [
   {
+    "id": "art-1797463989335-3donm",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/claudegptai/n/n01b06662be95",
+    "published_at": "2026-12-16T23:30:45.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/350901183/rectangle_large_type_2_44d3f843c04273a77919c74616b10fb8.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "競艇予測AIの「backfill-odds」がデータ欠損を引き起こす原因と、行数ではなく艇数でオッズ不足を検知・検証する確実な手法",
+    "summary_ja": "競艇予測システムにおいて、バックフィル処理が完了したはずのオッズデータが0件になるという障害が発生。 原因は`backfill-odds`処理における特定の判定ロジックの不具合にあった。 単なるデータベースの行数カウントでは欠損を見逃すため、レースごとの「出走艇数」に基づいた整合性チェックを実装することが、データパイプラインの品質を担保する上で重要となる。",
+    "translations": {
+      "ja": {
+        "title": "競艇予測AIの「backfill-odds」がデータ欠損を引き起こす原因と、行数ではなく艇数でオッズ不足を検知・検証する確実な手法",
+        "summary": "競艇予測システムにおいて、バックフィル処理が完了したはずのオッズデータが0件になるという障害が発生。 原因は`backfill-odds`処理における特定の判定ロジックの不具合にあった。 単なるデータベースの行数カウントでは欠損を見逃すため、レースごとの「出走艇数」に基づいた整合性チェックを実装することが、データパイプラインの品質を担保する上で重要となる。"
+      },
+      "en": {
+        "title": "Debugging backfill-odds failures in boat race prediction systems: detecting data gaps by boat count rather than row counts",
+        "summary": "A critical data gap occurred in a boat race prediction engine where `backfill-odds` processes silently returned zero results despite successful execution. The investigation revealed specific logical traps within the backfill script that failed to account for complex race states, leading to persistent data voids. Relying on simple row-count metrics proved insufficient for validation; instead, the author implemented a robust verification method based on per-race boat counts to detect inconsistencies. For builders managing data pipelines, the lesson is that counting entries is an unreliable metric for data integrity. Instead, you must bake domain-specific constraints—such as verifying the number of registered participants per event—into your testing and monitoring suite to ensure your prediction models do not ingest incomplete datasets."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-16T23:33:09.335Z"
+  },
+  {
+    "id": "art-1797463981770-xi20n",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/tet0h/articles/xreal-aura-jarvis",
+    "published_at": "2026-12-16T14:35:47.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--KkTwQjGD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%259A%25BF%25E6%25B4%2597%25E3%2581%2584%25E4%25B8%25AD%25E3%2581%25AB%25E5%25A3%25B0%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E6%2596%2587%25E7%25AB%25A0%25E3%2582%2592%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%25E3%2581%2584%25E2%2580%2594XREAL%2520AURA%25E7%2594%25A8%25E9%259F%25B3%25E5%25A3%25B0%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%25E3%2580%258CJARVIS%25E3%2580%258D%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:tet0h%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvdC5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "XREAL AURA用音声キーボード「JARVIS」開発録：皿洗い中もハンズフリーで文章入力を実現",
+    "summary_ja": "Android XR搭載の空間コンピューティンググラス「XREAL AURA」において、最大の課題であった文字入力を解決するため、音声認識で文章編集を行う独自キーボード「JARVIS」を開発した。 皿洗いや家事など手が離せない状況下でも、音声コマンドのみでテキストの修正や入力が可能になる。 空間コンピューティングにおける新しいUI/UXとして、手入力の代替手段をどう確保するかという視点は、今後のXRアプリ開発において重要なヒントとなる。",
+    "translations": {
+      "ja": {
+        "title": "XREAL AURA用音声キーボード「JARVIS」開発録：皿洗い中もハンズフリーで文章入力を実現",
+        "summary": "Android XR搭載の空間コンピューティンググラス「XREAL AURA」において、最大の課題であった文字入力を解決するため、音声認識で文章編集を行う独自キーボード「JARVIS」を開発した。 皿洗いや家事など手が離せない状況下でも、音声コマンドのみでテキストの修正や入力が可能になる。 空間コンピューティングにおける新しいUI/UXとして、手入力の代替手段をどう確保するかという視点は、今後のXRアプリ開発において重要なヒントとなる。"
+      },
+      "en": {
+        "title": "Building 'JARVIS': A Voice-Controlled Keyboard for XREAL AURA to Solve Hands-Free Text Input",
+        "summary": "The developer created 'JARVIS,' a specialized voice-controlled keyboard for the XREAL AURA spatial computing glasses, designed specifically to address the platform's cumbersome text entry limitations. By enabling users to edit and input text via voice commands alone, JARVIS facilitates productivity during mundane tasks like dishwashing where physical input is impossible. This project highlights a critical UX gap in modern Android XR hardware, offering a practical template for how developers can bypass standard virtual keyboards to create more fluid, hands-free interactions. For builders entering the XR ecosystem, prioritizing non-traditional input methods is essential, as standard typing mechanics often fail to scale effectively in immersive, augmented reality environments where physical hardware access is limited."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-16T23:33:01.770Z"
+  },
+  {
+    "id": "art-1797463975133-8rfux",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
+    "published_at": "2026-12-16T23:00:00.000Z",
+    "og_image_url": "https://image.itmedia.co.jp/mn/articles/2612/17/cover_news039.jpg",
+    "title_ja": "AIによる製造業のソフトウェア解析リスクが急増、Thalesが提唱する「Sentinel Envelope Plus」を用いた保護と収益化",
+    "summary_ja": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間でリバースエンジニアリングされるリスクが急増している。 仏タレスの専門家によると、従来のブラックボックス化だけでは不十分であり、Sentinel Envelope Plusのような高度な保護技術を導入し、セキュリティとソフトウェア収益化を両立させる必要がある。 ハードウェア中心のビジネスであっても、組み込みソフトを単なる「おまけ」と見なさず、知的財産を守る堅牢な防壁を構築することが製造業の新たな生存戦略となる。",
+    "translations": {
+      "ja": {
+        "title": "AIによる製造業のソフトウェア解析リスクが急増、Thalesが提唱する「Sentinel Envelope Plus」を用いた保護と収益化",
+        "summary": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間でリバースエンジニアリングされるリスクが急増している。 仏タレスの専門家によると、従来のブラックボックス化だけでは不十分であり、Sentinel Envelope Plusのような高度な保護技術を導入し、セキュリティとソフトウェア収益化を両立させる必要がある。 ハードウェア中心のビジネスであっても、組み込みソフトを単なる「おまけ」と見なさず、知的財産を守る堅牢な防壁を構築することが製造業の新たな生存戦略となる。"
+      },
+      "en": {
+        "title": "AI-powered reverse engineering threatens manufacturing software; Thales details Sentinel Envelope Plus for IP protection and monetization",
+        "summary": "Rapid AI advancements have dramatically shortened the time required for threat actors to reverse-engineer software embedded within industrial products, turning hardware-centric businesses into high-value targets. Thales executives emphasize that traditional obscurity measures are no longer sufficient, advocating for advanced solutions like Sentinel Envelope Plus to provide robust code protection and reliable license enforcement. For manufacturers, the shift requires moving beyond viewing embedded software as merely a secondary feature; companies must now treat firmware as critical IP that requires proactive security layers to prevent unauthorized tampering. Adopting this rigorous approach to software protection is essential for balancing security posture with sustainable digital monetization, ensuring that legacy manufacturers remain competitive and resilient against modern, automated cyber threats."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-16T23:32:55.133Z"
+  },
+  {
+    "id": "art-1797463967784-a0cpf",
+    "source_id": "source-copyai",
+    "source_name": "Copy.ai Blog",
+    "url": "https://www.copy.ai/blog/ai-keyword-generator-with-intent-mapping",
+    "published_at": "2026-12-16T22:41:23.882Z",
+    "og_image_url": null,
+    "title_ja": "Copy.aiが「インテントマッピング機能付きAIキーワードジェネレーター」を公開、SEO戦略を自動化し検索意図に応じたコンテンツ量産を実現",
+    "summary_ja": "Copy.aiは、検索キーワードを収集するだけでなく、検索意図（インテント）に基づいたマッピングまで自動化する新たなキーワード生成ツールを公開した。 単なる語句の羅列ではなく、ユーザーの検索目的を構造的に分析し、各段階に適合する記事構成やトピックを即座に生成する。 SEO担当者やコンテンツ制作者は、検索順位の向上に必要なトピッククラスターを短時間で構築できるようになり、キーワード選定からコンテンツ戦略立案までの時間を大幅に短縮可能だ。",
+    "translations": {
+      "ja": {
+        "title": "Copy.aiが「インテントマッピング機能付きAIキーワードジェネレーター」を公開、SEO戦略を自動化し検索意図に応じたコンテンツ量産を実現",
+        "summary": "Copy.aiは、検索キーワードを収集するだけでなく、検索意図（インテント）に基づいたマッピングまで自動化する新たなキーワード生成ツールを公開した。 単なる語句の羅列ではなく、ユーザーの検索目的を構造的に分析し、各段階に適合する記事構成やトピックを即座に生成する。 SEO担当者やコンテンツ制作者は、検索順位の向上に必要なトピッククラスターを短時間で構築できるようになり、キーワード選定からコンテンツ戦略立案までの時間を大幅に短縮可能だ。"
+      },
+      "en": {
+        "title": "Copy.ai launches AI Keyword Generator with Intent Mapping to automate SEO content strategy and target user search intent precisely",
+        "summary": "Copy.ai has released a new keyword generation tool that moves beyond simple term extraction by integrating advanced intent mapping directly into the workflow. Instead of just listing high-volume phrases, the system analyzes search intent, systematically categorizing keywords into specific stages of the user journey to suggest relevant content topics and structures. This allows SEO teams and content builders to instantly construct effective topic clusters that align with search engine rankings. By automating the bridge between raw search data and content planning, the tool significantly reduces the manual effort required to build a coherent SEO strategy, enabling creators to scale production while ensuring that every piece of content directly addresses what their target audience is actually looking for."
+      }
+    },
+    "tool_tags": [
+      "Copy.ai"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "マーケ・集客・ASO",
+      "開発"
+    ],
+    "created_at": "2026-12-16T23:32:47.784Z"
+  },
+  {
     "id": "art-1797463076821-3q6yv",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -13548,33 +13656,6 @@
     "created_at": "2026-12-15T12:48:00.862Z"
   },
   {
-    "id": "art-1797338872847-1wxzx",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/mijinko_0823/n/n2856b43bbffb",
-    "published_at": "2026-12-15T12:30:34.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/349190362/rectangle_large_type_2_3191fd42658ea84171526cba7aadc7e6.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "2つのWebサービスを低コストで運営するために考えたインフラ構成と運用設計の最適化手法（個人開発での利益最大化戦略）",
-    "summary_ja": "Webサービスを複数運営する際、最大の課題となるのがサーバー維持費の膨張だ。 個人開発者である筆者は、2つのWebサービスを運用するにあたり、無料枠の活用やデータベースの共通化、Vercel等のサーバーレス環境への完全移行による運用コストの極小化を実践した。 コストを抑えつつ保守性を高めるアーキテクチャの設計思想は、個人開発の持続可能性を支える重要な戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "2つのWebサービスを低コストで運営するために考えたインフラ構成と運用設計の最適化手法（個人開発での利益最大化戦略）",
-        "summary": "Webサービスを複数運営する際、最大の課題となるのがサーバー維持費の膨張だ。 個人開発者である筆者は、2つのWebサービスを運用するにあたり、無料枠の活用やデータベースの共通化、Vercel等のサーバーレス環境への完全移行による運用コストの極小化を実践した。 コストを抑えつつ保守性を高めるアーキテクチャの設計思想は、個人開発の持続可能性を支える重要な戦略となる。"
-      },
-      "en": {
-        "title": "Optimizing Infrastructure for Multiple Web Services to Minimize Operating Costs While Maintaining High Performance for Solo Projects",
-        "summary": "Running multiple web services creates a significant challenge regarding ballooning server maintenance costs. As a solo developer, the author details a practical roadmap for managing two distinct projects by maximizing free-tier allowances, centralizing database resources, and migrating entirely to serverless environments like Vercel. These architectural choices successfully slashed overhead while keeping system maintainability high. The write-up argues that rigorous cost optimization is not just a budget exercise but a fundamental strategy for the long-term sustainability of solo-built applications. By offloading infrastructure management to managed platforms, builders can focus their limited time on feature development rather than DevOps firefighting, ensuring profitability stays intact as service complexity grows over time."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "コスト・API料金",
-      "開発"
-    ],
-    "created_at": "2026-12-15T12:47:52.847Z"
-  },
-  {
     "id": "art-1797337999992-9oe3a",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -13599,33 +13680,6 @@
       "研究"
     ],
     "created_at": "2026-12-15T12:33:19.992Z"
-  },
-  {
-    "id": "art-1797337990733-zm4fv",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/natty_zebra4841/n/nc4733d4be438",
-    "published_at": "2026-12-15T12:31:21.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/350220545/rectangle_large_type_2_470ad5557eb092a4e130599d1b5fb005.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "AIの提案は本当に適正価格か？「月500円」の落とし穴と個人開発者が守るべき現実的なコスト意識の設計指針",
-    "summary_ja": "AIアシスタントはコード提案だけでなく、設計やインフラ選定も行うが、そのコスト感覚はしばしば「企業システム」向けに偏っている。 例えば「月額500円」という低額なSaaS提案の積み重ねが、個人開発の収益を圧迫し、気づけば高額な固定費になるケースは珍しくない。 AIに依存せず、本当に必要な機能とAPIコストを冷静に見極める「自分自身の収益計算」こそが、長期的な個人開発を継続させる唯一の防衛策である。",
-    "translations": {
-      "ja": {
-        "title": "AIの提案は本当に適正価格か？「月500円」の落とし穴と個人開発者が守るべき現実的なコスト意識の設計指針",
-        "summary": "AIアシスタントはコード提案だけでなく、設計やインフラ選定も行うが、そのコスト感覚はしばしば「企業システム」向けに偏っている。 例えば「月額500円」という低額なSaaS提案の積み重ねが、個人開発の収益を圧迫し、気づけば高額な固定費になるケースは珍しくない。 AIに依存せず、本当に必要な機能とAPIコストを冷静に見極める「自分自身の収益計算」こそが、長期的な個人開発を継続させる唯一の防衛策である。"
-      },
-      "en": {
-        "title": "Beware the hidden costs of AI-driven architecture: Why solo builders must critically evaluate AI suggestions for enterprise-grade SaaS expenses",
-        "summary": "AI coding assistants are powerful, but they often lack the financial pragmatism required for solo development, frequently defaulting to enterprise-grade infrastructure or SaaS stacks that prioritize convenience over strict budget control. It is easy for a builder to fall into the trap of accepting \"low-cost\" monthly subscriptions that compound rapidly, eventually eroding project margins and making small ventures financially unsustainable. As a solo creator, you must remain the final gatekeeper of your infrastructure, ruthlessly auditing API costs and recurring fees against your actual revenue potential. Relying solely on AI for architectural and purchasing decisions creates a blind spot; building long-term sustainable projects requires independent cost modeling and a healthy skepticism toward \"convenient\" paid services."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-15T12:33:10.733Z"
   },
   {
     "id": "art-1797337980213-jitme",
@@ -17509,33 +17563,6 @@
       "開発"
     ],
     "created_at": "2026-12-14T18:17:51.158Z"
-  },
-  {
-    "id": "art-1797271385821-qrdij",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/ciguang_app/articles/554ef00d9b41cb",
-    "published_at": "2026-12-14T12:53:03.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--kd0JscsR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:IELTS%25207%252C298%25E8%25AA%259E%25E3%2583%25BB%25E4%25BE%258B%25E6%2596%258714%252C596%25E4%25BB%25B6%25E3%2581%25AE%2520CC%2520BY%25204.0%2520%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2581%25A8%25E3%2580%2581%25E3%2582%25A4%25E3%2583%25A9%25E3%2582%25B9%25E3%2583%2588%25E6%259A%2597%25E8%25A8%2598%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2580%258C%25E8%25A9%259E%25E5%2585%2589%25E3%2580%258Dv1.2....%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ciguang%25EF%25BC%2588%25E8%25A9%259E%25E5%2585%2589%25EF%25BC%2589%25E9%2596%258B%25E7%2599%25BA%25E8%2580%2585%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1Jyb2UtZnI5bTNWcW82ODh1RDV0Wk1IU3dGVGpNOFB0Nm1VV0doOThXUGF6VUpRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "GitHub 5,800超StarのIELTS学習OSS「Word Atlas」と、イラスト×FSRS採用のiOSアプリ「詞光」v1.2.5が多言語対応",
-    "summary_ja": "GitHubで5,800以上のスターを獲得したIELTS学習プロジェクト「Word Atlas」の語彙データセット（約7,300語・1.4万例文）がCC BY 4.0で公開された。 これを用いたiOSアプリ「詞光」の最新版v1.2.5では、日本語・韓国語・繁体字中国語のUIに対応。 単調になりがちな暗記学習に対し、1語1イラストの視覚刺激とFSRS-6アルゴリズムによる最適化を組み合わせることで、従来の挫折しやすい単語学習からの脱却を目指している。",
-    "translations": {
-      "ja": {
-        "title": "GitHub 5,800超StarのIELTS学習OSS「Word Atlas」と、イラスト×FSRS採用のiOSアプリ「詞光」v1.2.5が多言語対応",
-        "summary": "GitHubで5,800以上のスターを獲得したIELTS学習プロジェクト「Word Atlas」の語彙データセット（約7,300語・1.4万例文）がCC BY 4.0で公開された。 これを用いたiOSアプリ「詞光」の最新版v1.2.5では、日本語・韓国語・繁体字中国語のUIに対応。 単調になりがちな暗記学習に対し、1語1イラストの視覚刺激とFSRS-6アルゴリズムによる最適化を組み合わせることで、従来の挫折しやすい単語学習からの脱却を目指している。"
-      },
-      "en": {
-        "title": "GitHub-trending IELTS project 'Word Atlas' releases CC BY dataset and multi-language iOS app 'Ciguang' v1.2.5",
-        "summary": "The open-source IELTS project 'Word Atlas,' which has garnered over 5,800 stars on GitHub, has released its core dataset—containing 7,298 vocabulary terms and 14,596 example sentences—under a CC BY 4.0 license. Alongside this data release, the developer launched version 1.2.5 of the companion iOS app 'Ciguang,' adding full UI support for Japanese, Korean, and Traditional Chinese. The app addresses high churn rates in vocabulary study by combining one illustration per word with the sophisticated FSRS-6 spaced-repetition algorithm. By capping daily study at 30 words and leveraging visual memory encoding, the project demonstrates how individual developers can build robust, data-backed educational tools that outperform traditional, text-only rote memorization methods commonly found in standard language learning applications."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-14T18:03:05.821Z"
   },
   {
     "id": "art-1797271373636-gq2zg",
@@ -27831,33 +27858,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-09T23:18:12.150Z"
-  },
-  {
-    "id": "art-1796857372820-pk4jd",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
-    "published_at": "2026-12-09T22:38:59.000Z",
-    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/10/2000003888/10014218/2048",
-    "title_ja": "Google、企業向け「Geminiエージェント」を世界展開──特定業務を担うAI社員「minis」もプレビュー提供開始",
-    "summary_ja": "Googleは、企業向け「Geminiエージェント」の本格展開を発表した。 Workspaceアプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能だ。 さらに特定の反復タスクを継続的に処理するAI「minis」も導入し、中小企業向け割引や非Workspace企業向けプランも拡充する。 開発者や企業は、既存の業務フローを自動化し、組織の生産性を最大化するためのAI戦略を再考するフェーズにある。",
-    "translations": {
-      "ja": {
-        "title": "Google、企業向け「Geminiエージェント」を世界展開──特定業務を担うAI社員「minis」もプレビュー提供開始",
-        "summary": "Googleは、企業向け「Geminiエージェント」の本格展開を発表した。 Workspaceアプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能だ。 さらに特定の反復タスクを継続的に処理するAI「minis」も導入し、中小企業向け割引や非Workspace企業向けプランも拡充する。 開発者や企業は、既存の業務フローを自動化し、組織の生産性を最大化するためのAI戦略を再考するフェーズにある。"
-      },
-      "en": {
-        "title": "Google Launches Enterprise Gemini Agents Globally and Previews 'minis' for Automating Specific Specialized Business Tasks",
-        "summary": "Google has officially launched Gemini agents for enterprise, enabling businesses to integrate AI directly into Workspace apps and external services with the flexibility to toggle between Google's models, Anthropic's Claude, and OpenAI's GPT. The release also includes a preview of 'minis,' which are specialized AI agents designed to handle recurring, long-running business tasks autonomously. With new pricing tiers for smaller companies and options for organizations outside the Google Workspace ecosystem, the platform aims to standardize agentic workflows across sectors. For builders and technical leads, this signifies a major shift where AI is moving from simple conversational chatbots to autonomous functional coworkers, necessitating a strategic move toward building and deploying specialized agents that handle end-to-end business logic instead of just summarizing text."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-09T23:02:52.820Z"
   },
   {
     "id": "art-1796857350127-0vy35",
