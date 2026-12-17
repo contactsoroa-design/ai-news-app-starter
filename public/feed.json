@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1797490086619-oukv4",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/sktt_panda/articles/ai-cli-commands-doc-diff-maintenance",
+    "published_at": "2026-12-17T01:57:14.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ImlupsBI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2589%25E4%25B8%2580%25E8%25A6%25A7%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25A7%25E8%25BF%25BD%25E3%2581%2584%25E7%25B6%259A%25E3%2581%2591%25E3%2582%258B%25E2%2580%2594%25E2%2580%2594%25E6%25A9%259F%25E6%25A2%25B0%25E5%25B7%25AE%25E5%2588%2586%25E3%2581%25AE%25E8%25AA%25A4%25E6%25A4%259C%25E5%2587%25BA%25E3%2581%25A8%25E5%2590%258D%25E5%2589%258D%25E3%2581%25AB%25E5%2587%25BA%25E3%2581%25AA%25E3%2581%2584%25E4%25BB%2595%25E6%25A7%2598%25E5%25A4%2589%25E6%259B%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B5%25E3%2582%25AF%25E3%2583%2583%25E3%2581%25A8%25E3%2581%25B1%25E3%2582%2593%25E3%2581%25A0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MzZmQ3ZjA3ZjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeのコマンド変更を追跡する自作ツールの苦闘——機械的な差分検出の限界と名前には現れない仕様変更の罠",
+    "summary_ja": "Claude Code等のコマンド一覧を自動追跡するため、公式Markdownと自作データを突き合わせるスクリプトを開発した。 当初は単純な名前の比較で差分を検出していたが、表内の特殊な記述や別名の表記揺れにより誤検出が頻発した。 さらに、名前が変わらず挙動だけが変わるケース（/forkの仕様変更など）も見落としがちだ。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeのコマンド変更を追跡する自作ツールの苦闘——機械的な差分検出の限界と名前には現れない仕様変更の罠",
+        "summary": "Claude Code等のコマンド一覧を自動追跡するため、公式Markdownと自作データを突き合わせるスクリプトを開発した。 当初は単純な名前の比較で差分を検出していたが、表内の特殊な記述や別名の表記揺れにより誤検出が頻発した。 さらに、名前が変わらず挙動だけが変わるケース（/forkの仕様変更など）も見落としがちだ。"
+      },
+      "en": {
+        "title": "Struggling to track Claude Code command updates: Why simple diffing fails and how to handle hidden behavioral changes",
+        "summary": "Building a tool to track command updates for Claude Code and Codex CLI revealed the limitations of mechanical diffing. Initial attempts to compare official Markdown lists based solely on command names resulted in significant false positives, often triggered by inconsistent documentation styles, escaped characters, or aliases within the table structure. Furthermore, some critical updates, such as behavioral changes to /fork, simply don't manifest in name-based diffs. This experience highlights that relying on naive text comparison is insufficient for tracking complex CLI tools. Developers building similar automated scrapers must account for inconsistent documentation formats and non-obvious logic changes to ensure data accuracy. The lesson learned is that robust monitoring requires a deeper semantic understanding of command behavior beyond mere textual consistency."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-17T06:48:06.619Z"
+  },
+  {
+    "id": "art-1797490076247-z9sit",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/",
+    "published_at": "2026-12-17T06:26:26.000Z",
+    "og_image_url": null,
+    "title_ja": "米国の輸出規制網をかいくぐる中国企業のAI半導体調達の実態：ブローカー経由の入手と「いたちごっこ」の現状",
+    "summary_ja": "米国の厳格な輸出規制下にある中国企業が、AI半導体の調達をめぐり、フロント企業や未公表のブローカーを介した複雑な供給網を構築している。 最新の調査によると、米政府の追跡を逃れるために商流を細分化する「いたちごっこ」が深刻化しており、AIチップへのアクセス確保が地政学的リスクと直結している。 開発者や技術者は、AIハードウェア供給チェーンにおけるこうした不透明性が、グローバルなクラウドやAIインフラの提供・利用コストや安定性に影響を及ぼし続ける可能性を注視すべきである。",
+    "translations": {
+      "ja": {
+        "title": "米国の輸出規制網をかいくぐる中国企業のAI半導体調達の実態：ブローカー経由の入手と「いたちごっこ」の現状",
+        "summary": "米国の厳格な輸出規制下にある中国企業が、AI半導体の調達をめぐり、フロント企業や未公表のブローカーを介した複雑な供給網を構築している。 最新の調査によると、米政府の追跡を逃れるために商流を細分化する「いたちごっこ」が深刻化しており、AIチップへのアクセス確保が地政学的リスクと直結している。 開発者や技術者は、AIハードウェア供給チェーンにおけるこうした不透明性が、グローバルなクラウドやAIインフラの提供・利用コストや安定性に影響を及ぼし続ける可能性を注視すべきである。"
+      },
+      "en": {
+        "title": "Chinese firms navigate US export controls to secure AI chips through illicit broker networks and front companies",
+        "summary": "Chinese enterprises facing strict US export restrictions are bypassing federal oversight by leveraging opaque networks of front companies and illicit brokers to maintain access to advanced AI silicon. Recent reports expose an escalating cat-and-mouse game, where businesses fragment supply chains to obscure chip origins and evade regulatory scrutiny, highlighting how vital hardware access has become a critical geopolitical bottleneck. For builders and infrastructure architects, this ongoing volatility in the AI hardware supply chain suggests that dependencies on high-end GPUs will remain fraught with regulatory, cost, and stability risks. As these procurement workarounds proliferate, organizations relying on global AI infrastructure must account for potential supply chain disruptions and the shifting legal landscape that could impact future development and deployment strategies for high-compute applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-17T06:47:56.247Z"
+  },
+  {
+    "id": "art-1797490068594-7jnyv",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/runstance/n/nd44f8c1ddc88",
+    "published_at": "2026-12-17T06:41:41.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/351050872/rectangle_large_type_2_219069dd503719a5bf24ff1db84b5c19.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "LINE着せ替え制作をAIで爆速化：1日2件の申請ペースを確立した画像生成プロンプトと量産体制の構築ノウハウ",
+    "summary_ja": "LINEスタンプ制作に続き、現在はLINE着せ替えの量産に注力し、1日2件のペースで申請を継続している。 画像生成AIを活用することで、従来の制作期間を大幅に短縮し、ニッチな需要を捉えるための効率的なワークフローを構築した。 着せ替えはスタンプよりも審査や制作コストのバランスが良く、特定のジャンルやターゲットに特化することで収益機会を最大化できる。 個人開発者がLINEプラットフォームで安定した副収入を得るための、現実的かつ持続可能な戦略だ。",
+    "translations": {
+      "ja": {
+        "title": "LINE着せ替え制作をAIで爆速化：1日2件の申請ペースを確立した画像生成プロンプトと量産体制の構築ノウハウ",
+        "summary": "LINEスタンプ制作に続き、現在はLINE着せ替えの量産に注力し、1日2件のペースで申請を継続している。 画像生成AIを活用することで、従来の制作期間を大幅に短縮し、ニッチな需要を捉えるための効率的なワークフローを構築した。 着せ替えはスタンプよりも審査や制作コストのバランスが良く、特定のジャンルやターゲットに特化することで収益機会を最大化できる。 個人開発者がLINEプラットフォームで安定した副収入を得るための、現実的かつ持続可能な戦略だ。"
+      },
+      "en": {
+        "title": "Scaling LINE Themes with AI: How to Achieve a Daily Submission Pace of Two Designs Through Optimized Prompt Engineering",
+        "summary": "Building on experience with LINE stickers, this creator has pivoted to mass-producing LINE themes, hitting a consistent pace of two submissions per day by leveraging generative AI. By automating visual asset creation, the workflow dramatically slashes production time, allowing for rapid deployment of niche designs that target specific user interests. Compared to stickers, theme creation offers a compelling balance of lower production overhead and steady review cycles, making it a viable strategy for capturing platform revenue. This approach demonstrates how individual developers can optimize their creative output to monetize the LINE ecosystem effectively without burning out, proving that volume-based design combined with AI efficiency is a sustainable model for building consistent passive income."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "画像生成",
+      "開発"
+    ],
+    "created_at": "2026-12-17T06:47:48.594Z"
+  },
+  {
+    "id": "art-1797490059049-bjyz4",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2612.25217",
+    "published_at": "2026-12-17T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "伸縮エレクトロニクスの設計を自動化するAI「AIDE」が登場、性能を維持しつつ伸縮性を8倍に向上",
+    "summary_ja": "伸縮性のある電子デバイス設計には専門知識と長い試行錯誤が必要だが、マルチエージェント型AI「AIDE」は大規模言語モデルと有限要素法解析を統合することで、このプロセスを完全自動化した。 設計とシミュレーションをループさせる手法により、胸部装着型eタトゥーの伸縮性を従来の設計比で8倍となる121.6％まで引き上げることに成功している。",
+    "translations": {
+      "ja": {
+        "title": "伸縮エレクトロニクスの設計を自動化するAI「AIDE」が登場、性能を維持しつつ伸縮性を8倍に向上",
+        "summary": "伸縮性のある電子デバイス設計には専門知識と長い試行錯誤が必要だが、マルチエージェント型AI「AIDE」は大規模言語モデルと有限要素法解析を統合することで、このプロセスを完全自動化した。 設計とシミュレーションをループさせる手法により、胸部装着型eタトゥーの伸縮性を従来の設計比で8倍となる121.6％まで引き上げることに成功している。"
+      },
+      "en": {
+        "title": "AIDE multi-agent AI framework automates stretchable electronics design, boosting flexibility by 8×",
+        "summary": "Designing stretchable electronics traditionally requires significant domain expertise because improving physical elasticity often degrades electrical performance. AIDE, a new autonomous multi-agent framework, solves this by coupling large language models with finite-element analysis and active-learning optimization to execute an end-to-end reasoning-simulation loop. This agentic approach successfully redesigned a serpentine interconnect for chest-mounted e-tattoos, achieving 121.6% stretchability—eight times the performance of the initial human-provided baseline. This demonstrates that agentic workflows can navigate complex multi-objective engineering trade-offs far faster than manual iterative design. For builders in hardware and physical product development, AIDE represents a shift toward automated inverse design, where AI agents serve not just as assistants, but as autonomous engineers capable of optimizing intricate material structures from scratch."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-17T06:47:39.049Z"
+  },
+  {
     "id": "art-1797489167022-9bs4a",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -10040,32 +10146,6 @@
     "created_at": "2026-12-16T04:47:55.856Z"
   },
   {
-    "id": "art-1797396467055-heg8m",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/calm_lotus8268/n/ndee595edd581",
-    "published_at": "2026-12-16T04:25:36.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/20059b2e1bf5d183fc38e2e6801a987563f1557f.png",
-    "title_ja": "個人開発アプリ「ひと瓶の宇宙」― 化学反応をシミュレートし、結晶を育てる小さな実験室のプロトタイピングとUI設計",
-    "summary_ja": "個人開発の新作「ひと瓶の宇宙」は、化学式を組み合わせることで瓶の中に結晶を育てる実験シミュレーターだ。 実際の化学反応に基づいたギミックを実装し、光の強さを抑えることで物質の変化を際立たせるUIデザインを追求している。 完成品ではなく、「何が起きるか試したくなる」好奇心を刺激するプロセスを重視する開発アプローチは、実験的なインタラクションを構築する個人開発者にとって大きなヒントとなる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発アプリ「ひと瓶の宇宙」― 化学反応をシミュレートし、結晶を育てる小さな実験室のプロトタイピングとUI設計",
-        "summary": "個人開発の新作「ひと瓶の宇宙」は、化学式を組み合わせることで瓶の中に結晶を育てる実験シミュレーターだ。 実際の化学反応に基づいたギミックを実装し、光の強さを抑えることで物質の変化を際立たせるUIデザインを追求している。 完成品ではなく、「何が起きるか試したくなる」好奇心を刺激するプロセスを重視する開発アプローチは、実験的なインタラクションを構築する個人開発者にとって大きなヒントとなる。"
-      },
-      "en": {
-        "title": "Building 'Universe in a Bottle': A personal dev project prototype simulating chemical reactions and crystal growth through minimalist UI",
-        "summary": "The indie development project 'Universe in a Bottle' is a digital laboratory where users combine chemical formulas to grow crystals inside virtual containers. By grounding the core gameplay in actual chemical reactions and fine-tuning lighting levels to emphasize subtle particle changes, the developer is crafting a compelling feedback loop. The project prioritizes design choices that pique user curiosity—asking 'what happens if I mix this? '—rather than just delivering a finished product. This experimental approach provides a valuable blueprint for solo builders looking to create tactile, curiosity-driven interactions. It demonstrates how limiting visual noise and focusing on the satisfying payoff of scientific reactions can transform a simple mechanic into a highly engaging, repeatable digital experience for players."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-16T04:47:47.055Z"
-  },
-  {
     "id": "art-1797396460775-ne5hu",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -14667,33 +14747,6 @@
     "created_at": "2026-12-15T16:02:26.606Z"
   },
   {
-    "id": "art-1797349735043-s9ois",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
-    "published_at": "2026-12-15T15:45:34.000Z",
-    "og_image_url": null,
-    "title_ja": "AIによるサイバー攻撃の激化がソフトウェアエンジニアの市場価値を高める理由とは？守備側の優位性と技術的変革の展望",
-    "summary_ja": "AIがサイバー攻撃を高度化させることは脅威だが、長期的にはエンジニアにとってプラスに働く可能性がある。 攻撃の自動化は脆弱性発見を加速させ、結果として防御側が先手を打てる環境が整うからだ。 AIツールを活用して自動でペネトレーションテストやコード監査を行うことが日常化すれば、開発者は「作る」だけでなく「壊して直す」セキュリティ志向のスキルセットが不可欠となる。",
-    "translations": {
-      "ja": {
-        "title": "AIによるサイバー攻撃の激化がソフトウェアエンジニアの市場価値を高める理由とは？守備側の優位性と技術的変革の展望",
-        "summary": "AIがサイバー攻撃を高度化させることは脅威だが、長期的にはエンジニアにとってプラスに働く可能性がある。 攻撃の自動化は脆弱性発見を加速させ、結果として防御側が先手を打てる環境が整うからだ。 AIツールを活用して自動でペネトレーションテストやコード監査を行うことが日常化すれば、開発者は「作る」だけでなく「壊して直す」セキュリティ志向のスキルセットが不可欠となる。"
-      },
-      "en": {
-        "title": "Why the surge in AI-powered cyberattacks will ultimately increase professional demand and leverage for software engineers",
-        "summary": "While AI-driven cyberattacks pose a clear threat, they are poised to paradoxically elevate the value of skilled software engineers. By automating the exploit lifecycle, AI forces a shift toward proactive, constant security testing that favors the defense. As organizations adopt AI for continuous penetration testing and automated code auditing, the development workflow must prioritize resilience and self-healing architectures over simple feature shipping. This transition transforms security from a niche concern into a core engineering discipline, rewarding those who can design systems to withstand automated scrutiny. For builders, this means that deep security literacy is no longer optional; it is the critical differentiator that will define high-value engineering careers in an era of relentless algorithmic threats."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-15T15:48:55.043Z"
-  },
-  {
     "id": "art-1797349665882-icmqj",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -17017,32 +17070,6 @@
       "研究"
     ],
     "created_at": "2026-12-15T03:47:43.771Z"
-  },
-  {
-    "id": "art-1797305567109-h0cwy",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/mendoi_dev/articles/516c9228b8bc2f",
-    "published_at": "2026-12-15T00:34:13.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--tjjha8hl--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%259D%259E%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%258CClaude%2520Code%25E3%2581%25A7%25E3%2580%258C%25E6%2599%2582%25E9%2596%2593%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2589%25E5%258B%259D%25E6%2589%258B%25E3%2581%25AB%25E5%25A7%258B%25E3%2581%25BE%25E3%2582%258B%25E3%2580%258D%25E3%2583%259D%25E3%2583%25A2%25E3%2583%2589%25E3%2583%25BC%25E3%2583%25AD%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2581%25E3%2582%2593%25E3%2581%25A9%25E3%2581%258F%25E3%2581%2595%25E3%2581%258C%25E3%2582%258A%25E9%2596%258B%25E7%2599%25BA%25E5%25AE%25A4%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlhMTliYzI5OGYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "プログラミング未経験者が「Claude Code」で開発、作業を強制開始させる全自動ポモドーロアプリ制作の舞台裏",
-    "summary_ja": "プログラミング未経験者が、作業開始時の「YouTubeやSNSを見てしまう」という集中力の欠如を防ぐため、全自動で起動するポモドーロタイマーアプリを開発した。 コード生成は「Claude Code」を活用し、タイマーとBGM、メモ機能を一つに集約。 非エンジニアでも、AIエージェントをペアプログラマーとして駆使すれば、自身の生産性課題を解決するツールを自力で構築できる好例といえる。",
-    "translations": {
-      "ja": {
-        "title": "プログラミング未経験者が「Claude Code」で開発、作業を強制開始させる全自動ポモドーロアプリ制作の舞台裏",
-        "summary": "プログラミング未経験者が、作業開始時の「YouTubeやSNSを見てしまう」という集中力の欠如を防ぐため、全自動で起動するポモドーロタイマーアプリを開発した。 コード生成は「Claude Code」を活用し、タイマーとBGM、メモ機能を一つに集約。 非エンジニアでも、AIエージェントをペアプログラマーとして駆使すれば、自身の生産性課題を解決するツールを自力で構築できる好例といえる。"
-      },
-      "en": {
-        "title": "How a Non-Engineer Used Claude Code to Build an Automated Pomodoro App That Starts Itself to Kill Procrastination",
-        "summary": "A self-taught developer recently successfully built an automated Pomodoro timer designed to eliminate procrastination by triggering itself, removing the manual friction that usually leads to getting distracted by social media or YouTube. By leveraging Claude Code as an AI agent, the creator managed to bundle the timer, background audio, and note-taking features into a single, cohesive workflow without prior coding expertise. This project serves as a compelling case study on how LLM-powered development agents can effectively lower the technical barrier for non-engineers to ship custom tools that directly solve specific productivity bottlenecks. Ultimately, the biggest takeaway is that non-technical users can now build and deploy highly personalized solutions for their own workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-15T03:32:47.109Z"
   },
   {
     "id": "art-1797305558201-fkns4",
@@ -31597,32 +31624,6 @@
       "研究"
     ],
     "created_at": "2026-12-08T20:47:41.556Z"
-  },
-  {
-    "id": "art-1796761992733-dpir9",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2612.08258",
-    "published_at": "2026-12-08T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "大規模言語モデルのロールプレイ中の「真実」表現を解明：Qwen3やLlama-3.3における真実性の方向性と因果的影響を分析",
-    "summary_ja": "大規模言語モデルがロールプレイを行う際、キャラクターの信念と客観的な真実がどう分離されているか。 本研究はQwen3-32BやLlama-3.3-70B-Instructを用い、モデルが発話する際の真実性の方向性を解析した。 結果として、モデル内部の真実表現は2次元平面上に限定されることが判明した。 モデルが「何を出力するか」を決定する軸と、真実そのものを捉える軸が別々に存在することを示唆しており、将来的なモデルの解釈性向上や安全性向上に繋がる重要な知見といえる。",
-    "translations": {
-      "ja": {
-        "title": "大規模言語モデルのロールプレイ中の「真実」表現を解明：Qwen3やLlama-3.3における真実性の方向性と因果的影響を分析",
-        "summary": "大規模言語モデルがロールプレイを行う際、キャラクターの信念と客観的な真実がどう分離されているか。 本研究はQwen3-32BやLlama-3.3-70B-Instructを用い、モデルが発話する際の真実性の方向性を解析した。 結果として、モデル内部の真実表現は2次元平面上に限定されることが判明した。 モデルが「何を出力するか」を決定する軸と、真実そのものを捉える軸が別々に存在することを示唆しており、将来的なモデルの解釈性向上や安全性向上に繋がる重要な知見といえる。"
-      },
-      "en": {
-        "title": "Analyzing truth representation in LLMs during roleplay: How Qwen3 and Llama-3.3 handle factual vs. character-driven beliefs",
-        "summary": "Researchers investigating how language models manage factual truth versus character-driven beliefs during roleplay scenarios found distinct internal mechanisms. By testing Qwen3-32B and Llama-3.3-70B-Instruct, the study demonstrates that 'truth directions'—the internal vector representations tracking accuracy—are effectively confined to a two-dimensional plane. Crucially, the model architecture separates the axis for planning specific outputs from the axis representing objective truth. This separation implies that model-generated falsehoods during character play are not necessarily failures of knowledge, but rather a functional decoupling of the role's beliefs from the model's underlying world representation. For developers building steerable AI, this research highlights that controlling or auditing model output honesty requires targeting these specific causal dimensions rather than broad model fine-tuning."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-08T20:33:12.733Z"
   },
   {
     "id": "art-1796761071094-4ajxy",
