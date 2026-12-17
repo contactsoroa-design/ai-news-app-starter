@@ -1,5 +1,113 @@
 [
   {
+    "id": "art-1797544985982-llm8t",
+    "source_id": "source-simonwillison",
+    "source_name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+    "published_at": "2026-12-17T00:42:42.000Z",
+    "og_image_url": null,
+    "title_ja": "Google製「re2」をWebAssembly対応に拡張、Pyodide向けパッケージ「re2-pyodide v1.1.20261208」が公開",
+    "summary_ja": "Googleが提供する正規表現ライブラリ「re2」は、悪意のある正規表現によるDoS攻撃を防ぐ安全性が特徴だが、これまでWebAssembly（Pyodide）環境への対応が欠けていた。 この隙間を埋めるため、Simon Willison氏が公式の再配布を待つ間の暫定措置として「re2-pyodide」を公開した。",
+    "translations": {
+      "ja": {
+        "title": "Google製「re2」をWebAssembly対応に拡張、Pyodide向けパッケージ「re2-pyodide v1.1.20261208」が公開",
+        "summary": "Googleが提供する正規表現ライブラリ「re2」は、悪意のある正規表現によるDoS攻撃を防ぐ安全性が特徴だが、これまでWebAssembly（Pyodide）環境への対応が欠けていた。 この隙間を埋めるため、Simon Willison氏が公式の再配布を待つ間の暫定措置として「re2-pyodide」を公開した。"
+      },
+      "en": {
+        "title": "Simon Willison releases re2-pyodide, bringing Google’s secure regular expression engine to WebAssembly and Pyodide environments",
+        "summary": "Google’s re2 library is widely prized for its performance and its unique ability to handle potentially malicious regular expressions from untrusted sources without catastrophic performance degradation. However, it lacked native support for Emscripten, Pyodide, and WebAssembly, creating a gap for developers running Python in the browser. Simon Willison has bridged this by releasing re2-pyodide, a custom wheel available on PyPI that explicitly targets these WASM environments. This package allows Pyodide users to safely execute untrusted regex queries without re-inventing the wheel. While Willison hopes for an official upstream release, developers can integrate it immediately by conditionally adding 're2-pyodide' to their pyproject.toml dependencies specifically for the emscripten platform to ensure robust, secure string matching in client-side Python."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-17T22:03:05.982Z"
+  },
+  {
+    "id": "art-1797544980082-4mmg4",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/vast_godwit600/n/nb4cae2cc035a",
+    "published_at": "2026-12-17T22:01:56.000Z",
+    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/c3cdc7ce293b46a0490f6babebf5f6f009d3b3de.png",
+    "title_ja": "AI文章校正のUX改善：変更の一覧化で検証負荷を軽減し、人間が最終判断を下す「ハイブリッド型」修正ワークフローの重要性",
+    "summary_ja": "AIが文書を修正する場面では、AIの速度よりも「人間が修正箇所を確認する速度」が開発上のボトルネックになる。 修正が散らばっていると確認作業で疲弊するため、変更箇所を一覧化して提示するUIが不可欠だ。 最終的な修正を人間が1件ずつ選択・承認するワークフローこそが、AIと共同作業する際の精度と効率を両立させる鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "AI文章校正のUX改善：変更の一覧化で検証負荷を軽減し、人間が最終判断を下す「ハイブリッド型」修正ワークフローの重要性",
+        "summary": "AIが文書を修正する場面では、AIの速度よりも「人間が修正箇所を確認する速度」が開発上のボトルネックになる。 修正が散らばっていると確認作業で疲弊するため、変更箇所を一覧化して提示するUIが不可欠だ。 最終的な修正を人間が1件ずつ選択・承認するワークフローこそが、AIと共同作業する際の精度と効率を両立させる鍵となる。"
+      },
+      "en": {
+        "title": "Rethinking AI Editing UX: Why Aggregating Changes Is Crucial for Reducing Cognitive Overload in Human Verification Workflows",
+        "summary": "In AI-assisted document editing, the true performance bottleneck is not the speed of the AI generating suggestions, but the speed at which humans can verify those changes. When modifications are scattered throughout a document, cognitive fatigue accumulates rapidly, making the review process inefficient. The most effective UX design aggregates these scattered edits into a single, cohesive view, allowing human operators to selectively approve or reject changes efficiently. For developers building AI-driven editing tools, the key takeaway is that the human-in-the-loop workflow is not just about raw capability; it is about providing clear, structured interfaces that minimize the friction of verification, ensuring that the ultimate human-led decisions remain precise without sacrificing overall productivity."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-17T22:03:00.082Z"
+  },
+  {
+    "id": "art-1797544971710-ewpae",
+    "source_id": "source-github-copilot",
+    "source_name": "GitHub Copilot Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+    "published_at": "2026-12-17T21:38:38.000Z",
+    "og_image_url": "https://blog.github.com/changelog-social/improvements.jpg",
+    "title_ja": "GitHub MCPサーバーがアップデート、AIエージェントがコード品質チェック結果を直接取得して自動修復を支援可能に",
+    "summary_ja": "GitHubはMCP（Model Context Protocol）サーバーを更新し、新たに「list_code_quality_findings」ツールを追加した。 これにより、AIエージェントはリポジトリ内のコード品質チェックの結果を直接リスト化し、特定番号を介さずに対象を把握できるようになった。",
+    "translations": {
+      "ja": {
+        "title": "GitHub MCPサーバーがアップデート、AIエージェントがコード品質チェック結果を直接取得して自動修復を支援可能に",
+        "summary": "GitHubはMCP（Model Context Protocol）サーバーを更新し、新たに「list_code_quality_findings」ツールを追加した。 これにより、AIエージェントはリポジトリ内のコード品質チェックの結果を直接リスト化し、特定番号を介さずに対象を把握できるようになった。"
+      },
+      "en": {
+        "title": "GitHub MCP Server Update Adds Code Quality Tooling, Enabling AI Agents to Fetch and Triage Issues Automatically Without Manual Lookups",
+        "summary": "GitHub has updated its Model Context Protocol (MCP) server, introducing the new list_code_quality_findings tool to streamline AI agent integration. This update empowers AI agents to scan and triage repository code quality findings directly, eliminating the previous requirement for developers to manually look up specific finding identifiers first. For builders constructing autonomous coding pipelines, this enhancement significantly reduces friction in the remediation loop. By allowing agents to query findings programmatically, teams can now automate more complex code quality checks and repair workflows, effectively offloading mundane triage tasks to an AI assistant. This shift represents a critical improvement for anyone looking to build self-healing CI/CD systems that manage technical debt without constant manual intervention."
+      }
+    },
+    "tool_tags": [
+      "GitHub Copilot"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-17T22:02:51.710Z"
+  },
+  {
+    "id": "art-1797544963368-lsfbs",
+    "source_id": "source-firecrawl",
+    "source_name": "Firecrawl Releases / Blog",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.977",
+    "published_at": "2026-12-17T21:55:41.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+    "title_ja": "Firecrawlがv2.11.977へアップデート：API経由の画像出力機能を強化し、Webスクレイピングの精度と視覚的データの抽出効率が大幅に向上",
+    "summary_ja": "Firecrawlは最新アップデート「v2.11.977」を公開し、APIを通じた画像出力処理を強化しました。 本リリースにより、複雑なWebページからの視覚的データの抽出効率とスクレイピング精度が改善され、AIエージェントへのデータパイプライン構築がより安定します。 開発者は、最新のAPIエンドポイントを活用することで、画像コンテンツを含む構造化データの取得処理を最適化し、AIアプリケーションに必要なマルチモーダルデータの取り込みをより高速かつ低コストに実行可能です。",
+    "translations": {
+      "ja": {
+        "title": "Firecrawlがv2.11.977へアップデート：API経由の画像出力機能を強化し、Webスクレイピングの精度と視覚的データの抽出効率が大幅に向上",
+        "summary": "Firecrawlは最新アップデート「v2.11.977」を公開し、APIを通じた画像出力処理を強化しました。 本リリースにより、複雑なWebページからの視覚的データの抽出効率とスクレイピング精度が改善され、AIエージェントへのデータパイプライン構築がより安定します。 開発者は、最新のAPIエンドポイントを活用することで、画像コンテンツを含む構造化データの取得処理を最適化し、AIアプリケーションに必要なマルチモーダルデータの取り込みをより高速かつ低コストに実行可能です。"
+      },
+      "en": {
+        "title": "Firecrawl v2.11.977 update arrives with API image processing improvements, significantly boosting scraping precision and visual data extraction for AI agents",
+        "summary": "Firecrawl has officially shipped v2.11.977, focusing on critical enhancements to its API-based image output capabilities. This update streamlines how visual data is captured from complex web pages, providing developers with significantly higher scraping precision and more robust extraction pipelines for AI models. By leveraging these latest API improvements, builders can better optimize the ingestion of multi-modal content, ensuring that image-heavy structured data flows efficiently into downstream AI agents. This release serves as a reminder for engineers building autonomous web agents to continuously monitor and patch their data collection layers, as refined extraction logic directly translates into higher-quality model reasoning and more consistent application performance across varied web layouts."
+      }
+    },
+    "tool_tags": [
+      "Firecrawl"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-17T22:02:43.368Z"
+  },
+  {
     "id": "art-1797544079002-87s73",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9635,32 +9743,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-16T21:02:57.844Z"
-  },
-  {
-    "id": "art-1797454970217-kbk0k",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/sionnct/n/n8274b761d53e",
-    "published_at": "2026-12-16T21:00:22.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/348566680/rectangle_large_type_2_c2958bc7000c8d094e9f88dbe4f30cc9.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "Gemini APIのクォータ上限引き上げ後も停止した原因は10日前の設定にあり。見落としがちなAPI使用制限設定の落とし穴",
-    "summary_ja": "Gemini APIのクォータ上限を緩和したにもかかわらず4時間サービスが停止した事象について、原因は10日前に自身が設定していた別の「API使用制限」設定であった。 API利用において、プラットフォーム側のクォータだけでなく、自前で設定した細かいレート制限の存在を忘れることは開発現場の「あるある」だ。 複数階層の制限設定を可視化し、一元管理することが、突発的なシステム停止を防ぐ重要な教訓となる。",
-    "translations": {
-      "ja": {
-        "title": "Gemini APIのクォータ上限引き上げ後も停止した原因は10日前の設定にあり。見落としがちなAPI使用制限設定の落とし穴",
-        "summary": "Gemini APIのクォータ上限を緩和したにもかかわらず4時間サービスが停止した事象について、原因は10日前に自身が設定していた別の「API使用制限」設定であった。 API利用において、プラットフォーム側のクォータだけでなく、自前で設定した細かいレート制限の存在を忘れることは開発現場の「あるある」だ。 複数階層の制限設定を可視化し、一元管理することが、突発的なシステム停止を防ぐ重要な教訓となる。"
-      },
-      "en": {
-        "title": "Gemini API stayed down even after increasing quotas due to a 10-day-old forgotten secondary usage limit setting",
-        "summary": "The author experienced a four-hour service outage for their application despite having recently increased the Gemini API quotas, only to discover the culprit was an obscure 'usage limit' setting they had configured ten days prior. This incident serves as a critical reminder for developers that service interruptions often stem from layered restrictions—where adjusting platform-level quotas is insufficient if a legacy, localized rate limit remains active elsewhere in the dashboard. For builders operating agentic backends or API-heavy tools, the core takeaway is to document and centralize every tier of limit configuration. Assuming that the primary quota is the only bottleneck can lead to hours of unnecessary troubleshooting when your application suddenly stops responding to upstream requests."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-16T21:02:50.217Z"
   },
   {
     "id": "art-1797454960898-974wg",
@@ -45414,32 +45496,6 @@
     "created_at": "2026-11-28T23:46:56.529Z"
   },
   {
-    "id": "art-1795888975747-i6m4u",
-    "source_id": "source-simonwillison",
-    "source_name": "Simon Willison's Weblog",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "published_at": "2026-11-28T17:45:40.000Z",
-    "og_image_url": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
-    "title_ja": "Gemini 4 Neonが証明する「コード駆動型AIイラスト」の優位性：生成後の編集が容易で実用的なデザイン生成手法",
-    "summary_ja": "近年のLLMは高度な視覚的推論能力を備えており、画像生成専用モデルよりもコードベースで2Dデザインを生成するアプローチの方が圧倒的に実用的だ。 コードによって定義された画像であれば、ユーザーは生成後に微調整が可能であり、ピクセルベースの出力に伴う複雑な修正プロセスを回避できる。 開発者は生成AIの活用において、完成品をそのまま出力させるのではなく、編集可能なコードを生成させることで、より柔軟なクリエイティブワークフローを実現できる。",
-    "translations": {
-      "ja": {
-        "title": "Gemini 4 Neonが証明する「コード駆動型AIイラスト」の優位性：生成後の編集が容易で実用的なデザイン生成手法",
-        "summary": "近年のLLMは高度な視覚的推論能力を備えており、画像生成専用モデルよりもコードベースで2Dデザインを生成するアプローチの方が圧倒的に実用的だ。 コードによって定義された画像であれば、ユーザーは生成後に微調整が可能であり、ピクセルベースの出力に伴う複雑な修正プロセスを回避できる。 開発者は生成AIの活用において、完成品をそのまま出力させるのではなく、編集可能なコードを生成させることで、より柔軟なクリエイティブワークフローを実現できる。"
-      },
-      "en": {
-        "title": "Why code-driven AI illustrations from models like Gemini 4 Neon beat traditional image generation",
-        "summary": "Recent frontier LLMs like Gemini 4 Neon demonstrate that generating visual designs via code is significantly more practical than using dedicated image-to-text models. Because these models output functional code rather than static pixels, the resulting illustrations remain fully editable and iterative, avoiding the unpredictable artifacts typically found when trying to refine generated images through successive text prompts. For developers and builders, this paradigm shift implies that leveraging AI for visual tasks is most effective when the output is a programmatically defined vector or design structure. The practical takeaway is to treat AI as a code generator for creative assets, ensuring that you maintain complete control over the final output rather than relying on the black-box results of pixel-based generation tools."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "画像生成"
-    ],
-    "created_at": "2026-11-28T18:02:55.747Z"
-  },
-  {
     "id": "art-1795877195424-jdpkw",
     "source_id": "source-context-dev",
     "source_name": "Context.dev Blog",
@@ -45547,32 +45603,6 @@
       "開発"
     ],
     "created_at": "2026-11-28T03:16:55.790Z"
-  },
-  {
-    "id": "art-1795825918885-m722n",
-    "source_id": "source-simonwillison",
-    "source_name": "Simon Willison's Weblog",
-    "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-    "published_at": "2026-11-27T00:26:17.000Z",
-    "og_image_url": null,
-    "title_ja": "Datasette向けMCPサーバー「datasette-mcp」がバージョン0.4へアップデート、Datasette 1.0a44との完全な互換性を確保",
-    "summary_ja": "DatasetteのデータをModel Context Protocol (MCP) を通じてAIエージェントに提供する「datasette-mcp」が0.4にアップデートされた。 今回の変更により、開発版であるDatasette 1.0a44との互換性が確保され、最新のAPI変更に対応している。 ローカルLLMやClaude Desktop等のMCP対応クライアントでDatasette上のデータセットを検索・利用する開発者は、このバージョンへの追従が推奨される。",
-    "translations": {
-      "ja": {
-        "title": "Datasette向けMCPサーバー「datasette-mcp」がバージョン0.4へアップデート、Datasette 1.0a44との完全な互換性を確保",
-        "summary": "DatasetteのデータをModel Context Protocol (MCP) を通じてAIエージェントに提供する「datasette-mcp」が0.4にアップデートされた。 今回の変更により、開発版であるDatasette 1.0a44との互換性が確保され、最新のAPI変更に対応している。 ローカルLLMやClaude Desktop等のMCP対応クライアントでDatasette上のデータセットを検索・利用する開発者は、このバージョンへの追従が推奨される。"
-      },
-      "en": {
-        "title": "Datasette-mcp 0.4 release adds full compatibility for Datasette 1.0a44 to stream local data into AI agents",
-        "summary": "The team behind datasette-mcp has rolled out version 0.4, introducing critical fixes to ensure full compatibility with the evolving Datasette 1.0a44 release. This update is essential for developers relying on the Model Context Protocol (MCP) to bridge local SQLite datasets with AI agents like Claude Desktop. By enabling AI models to query structured data directly via the MCP standard, this tool streamlines the process of building intelligent, context-aware workflows that leverage your own data. For engineers integrating local LLM environments, this release signifies a necessary maintenance step to keep data access stable amidst ongoing Datasette API shifts. Implementing robust connectors between local database layers and AI clients is a key architectural step for production-grade agentic development."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-28T00:31:58.885Z"
   },
   {
     "id": "art-1795821414117-y35h4",
@@ -54444,32 +54474,5 @@
       "開発"
     ],
     "created_at": "2026-11-17T22:17:08.548Z"
-  },
-  {
-    "id": "art-1794952918078-fnwtu",
-    "source_id": "source-publickey",
-    "source_name": "Publickey",
-    "url": "https://www.publickey1.jp/blog/26/aimai_code_2mai_code_2_flash.html",
-    "published_at": "2026-11-17T21:48:15.000Z",
-    "og_image_url": "https://www.publickey1.jp/2026/maicode2-ann01.png",
-    "title_ja": "マイクロソフト、コーディング特化AIモデル「MAI Code 2」と軽量版「MAI Code 2 Flash」を発表、高性能と低価格を両立",
-    "summary_ja": "Microsoft Ignite 2026にて、コーディング専用AIモデルの最新版「MAI Code 2」と、コスト効率を極めた「MAI Code 2 Flash」が発表された。 従来モデルを上回る推論性能を維持しつつ、API利用料金を大幅に引き下げたのが特徴である。 開発者はプロジェクトの規模やレイテンシ要件に応じてモデルを使い分けることで、アプリケーションのAI実装コストを最適化できる。",
-    "translations": {
-      "ja": {
-        "title": "マイクロソフト、コーディング特化AIモデル「MAI Code 2」と軽量版「MAI Code 2 Flash」を発表、高性能と低価格を両立",
-        "summary": "Microsoft Ignite 2026にて、コーディング専用AIモデルの最新版「MAI Code 2」と、コスト効率を極めた「MAI Code 2 Flash」が発表された。 従来モデルを上回る推論性能を維持しつつ、API利用料金を大幅に引き下げたのが特徴である。 開発者はプロジェクトの規模やレイテンシ要件に応じてモデルを使い分けることで、アプリケーションのAI実装コストを最適化できる。"
-      },
-      "en": {
-        "title": "Microsoft debuts MAI Code 2 and MAI Code 2 Flash for high-performance, cost-effective AI software development",
-        "summary": "At Microsoft Ignite 2026, Microsoft officially unveiled 'MAI Code 2,' its latest flagship coding-specific AI model, alongside a high-efficiency 'MAI Code 2 Flash' variant. The release emphasizes a deliberate strategy to outperform existing benchmarks while aggressively lowering API pricing for developers. By offering two tiers—one for complex reasoning and a cheaper version for speed—Microsoft aims to help teams optimize AI implementation costs without sacrificing code quality. For software builders, this launch signals a pivot away from expensive, monolithic coding models toward highly specialized, cost-optimized architectures that directly impact product profitability. The practical takeaway is that integrating these tiered models allows engineers to balance latency requirements against budget constraints far more effectively than using a single, expensive general-purpose model."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-11-17T22:01:58.078Z"
   }
 ]
