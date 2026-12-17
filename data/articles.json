@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1797494584043-ddpes",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/aiu_aiu/articles/9920db87d5e6de",
+    "published_at": "2026-12-17T05:53:54.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--9rcY-vdd--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Supabase%2520%25E3%2581%25AE%25E7%2584%25A1%25E6%2596%2599%25E3%2583%2597%25E3%2583%25A9%25E3%2583%25B3%25E3%2582%2592%25E6%259C%25AC%25E7%2595%25AA%25E3%2581%25A7%25E4%25BD%25BF%25E3%2581%2586%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E3%2580%2581%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25A7%25E8%25B6%25B3%25E3%2581%2597%25E3%2581%259F%25E3%2582%2582%25E3%2581%25AE%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2582%25E3%2581%2584%25E3%2581%2586%2520%25E3%2581%2582%25E3%2581%2584%25E3%2581%2586%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ViZjRjOTllMjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "個人開発でAuroraからSupabase無料枠へ移行した際の実践的セキュリティと運用対策の記録",
+    "summary_ja": "個人開発サービスをAurora Serverless v2からSupabase無料プランへ移行した際、本番運用に必要な3つの課題を解決した。 具体的には、自動バックアップ環境の構築、7日間非アクティブによる停止を防ぐ工夫、そしてSupabase特有の「DB直叩き」前提をサーバー側からのみアクセス可能にするセキュリティ制限の実装だ。 LambdaとDrizzleを用いて安全な通信経路を確保し、本番環境でも安心して利用できる構成を実現した。",
+    "translations": {
+      "ja": {
+        "title": "個人開発でAuroraからSupabase無料枠へ移行した際の実践的セキュリティと運用対策の記録",
+        "summary": "個人開発サービスをAurora Serverless v2からSupabase無料プランへ移行した際、本番運用に必要な3つの課題を解決した。 具体的には、自動バックアップ環境の構築、7日間非アクティブによる停止を防ぐ工夫、そしてSupabase特有の「DB直叩き」前提をサーバー側からのみアクセス可能にするセキュリティ制限の実装だ。 LambdaとDrizzleを用いて安全な通信経路を確保し、本番環境でも安心して利用できる構成を実現した。"
+      },
+      "en": {
+        "title": "Migrating a production app from Aurora to Supabase free tier: addressing backup, pausing, and security gaps",
+        "summary": "Transitioning a personal project from AWS Aurora Serverless v2 to Supabase’s free tier presents specific production risks that developers must address to ensure reliability. The primary hurdles include the lack of native automated backups and the project pausing after seven days of inactivity. Furthermore, because Supabase assumes frontend-direct database access, the configuration requires hardening to prevent unauthorized exposure. By deploying a backend layer using Lambda and Drizzle to restrict traffic, the architect successfully closed open security gaps and automated data safety. This case study demonstrates that while Supabase is a powerful rapid-development tool, production-grade stability requires intentional workarounds to manage database lifecycle constraints and enforce server-side access control patterns for secure, scalable operation."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-17T08:03:04.043Z"
+  },
+  {
+    "id": "art-1797494576843-iaa87",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://wagerx.io/agentic-gambling-index",
+    "published_at": "2026-12-17T07:24:47.000Z",
+    "og_image_url": "https://wagerx.io/static/images/wagerx-og-default.png",
+    "title_ja": "5つのレジストリを調査、ギャンブル・予測市場特化型AIエンドポイント57選の脆弱性とリスクを解析",
+    "summary_ja": "AIを活用したギャンブルや予測市場プラットフォームが急速に拡大する中、5つの公開レジストリを対象に主要な57のAIエンドポイントを詳細に監査した。 この調査では、APIのアクセス制御の不備や、モデルの入力操作に対する脆弱性など、金銭的リスクに直結するセキュリティ上の欠陥が浮き彫りになった。 AIアプリケーションを開発するエンジニアにとって、特に金融関連や予測市場に関わるAgentを構築する場合、単なる推論精度の追求だけでなく、悪意ある操作に対する防壁構築が必須の要件となる。",
+    "translations": {
+      "ja": {
+        "title": "5つのレジストリを調査、ギャンブル・予測市場特化型AIエンドポイント57選の脆弱性とリスクを解析",
+        "summary": "AIを活用したギャンブルや予測市場プラットフォームが急速に拡大する中、5つの公開レジストリを対象に主要な57のAIエンドポイントを詳細に監査した。 この調査では、APIのアクセス制御の不備や、モデルの入力操作に対する脆弱性など、金銭的リスクに直結するセキュリティ上の欠陥が浮き彫りになった。 AIアプリケーションを開発するエンジニアにとって、特に金融関連や予測市場に関わるAgentを構築する場合、単なる推論精度の追求だけでなく、悪意ある操作に対する防壁構築が必須の要件となる。"
+      },
+      "en": {
+        "title": "Auditing 57 iGaming and prediction-market AI endpoints: Security risks found across 5 major public registries",
+        "summary": "Researchers have audited 57 distinct AI endpoints specifically optimized for iGaming and prediction markets by sweeping five major public registries. This security analysis reveals critical vulnerabilities, including insufficient API access controls and susceptibility to adversarial input manipulation, which pose significant financial risks in automated betting environments. For developers and builders launching AI agents in high-stakes industries, this highlights that secure system design is just as important as predictive accuracy. The findings serve as a stark warning that treating LLM-driven gambling tools without robust input sanitization and strict permission boundaries invites direct exploitation. Securing these endpoints requires moving beyond standard API keys toward deep, domain-specific input validation and hardened transaction logic to prevent catastrophic financial leakage."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-17T08:02:56.843Z"
+  },
+  {
+    "id": "art-1797494567898-k5hjm",
+    "source_id": "source-producthunt-ai",
+    "source_name": "Product Hunt (AI Category)",
+    "url": "https://www.producthunt.com/products/context-dev",
+    "published_at": "2026-12-17T05:10:39.000Z",
+    "og_image_url": null,
+    "title_ja": "Context.devが提供する「Web/論文/ニュース/企業情報」を一括検索できるAPI、開発者がAIエージェントに広範な知識を統合",
+    "summary_ja": "Context.devは、Webサイト、学術論文、最新ニュース、企業情報を単一のAPIエンドポイントから統合的に検索・取得できるAI向け検索エンジンを公開した。 従来、個別のソースごとに構築していたデータ収集基盤を一本化できるため、AIエージェントやRAGシステムの構築工数を大幅に削減可能だ。 リアルタイムの外部情報を自社プロダクトや自作ボットに組み込みたい開発者にとって、情報収集のパイプラインを簡素化できる強力なツールとなる。",
+    "translations": {
+      "ja": {
+        "title": "Context.devが提供する「Web/論文/ニュース/企業情報」を一括検索できるAPI、開発者がAIエージェントに広範な知識を統合",
+        "summary": "Context.devは、Webサイト、学術論文、最新ニュース、企業情報を単一のAPIエンドポイントから統合的に検索・取得できるAI向け検索エンジンを公開した。 従来、個別のソースごとに構築していたデータ収集基盤を一本化できるため、AIエージェントやRAGシステムの構築工数を大幅に削減可能だ。 リアルタイムの外部情報を自社プロダクトや自作ボットに組み込みたい開発者にとって、情報収集のパイプラインを簡素化できる強力なツールとなる。"
+      },
+      "en": {
+        "title": "Context.dev Launches Unified Search API for Web, Papers, News, and Company Data to Power AI Agents",
+        "summary": "Context.dev has released a comprehensive search API that aggregates data from the open web, academic papers, news feeds, and company databases into a single endpoint. By consolidating what would typically require multiple disparate scrapers or source-specific integrations, the platform dramatically reduces the engineering overhead involved in building RAG systems and intelligent AI agents. For developers looking to feed real-time external context into their LLM workflows, this service eliminates the complex maintenance of fragmented data pipelines. The core value proposition is the ability to fetch high-quality, structured information instantly without managing custom web crawlers, making it an essential utility for anyone scaling data-rich AI applications that require reliable, up-to-date knowledge across diverse domains."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-17T08:02:47.898Z"
+  },
+  {
+    "id": "art-1797494561231-rcqqt",
+    "source_id": "source-benchlm",
+    "source_name": "BenchLM（モデル動向）",
+    "url": "https://af.net/news/un-agencies-development-partners-aifod-nairobi-summit/",
+    "published_at": "2026-12-17T08:00:00.000Z",
+    "og_image_url": "https://af.net/wp-content/uploads/AIFOD_Nairobi-2027_PARTNERS-cover.jpg",
+    "title_ja": "UNCDFやUNHCRら国際機関、2027年2月にナイロビでAI開発・活用を議論する「AIFODサミット」を開催へ",
+    "summary_ja": "国連資本開発基金(UNCDF)や国連難民高等弁務官事務所(UNHCR)などの主要機関が、2027年2月17日から19日にかけ、ケニア・ナイロビの国連事務所にて「AIFODサミット」を開催する。 テーマは「AI Time for Africa」であり、世界保健機関(WHO)のアフリカ地域事務所の専門家らも参加し、途上国におけるAIの社会的インパクトや開発への統合方法が議論される予定だ。",
+    "translations": {
+      "ja": {
+        "title": "UNCDFやUNHCRら国際機関、2027年2月にナイロビでAI開発・活用を議論する「AIFODサミット」を開催へ",
+        "summary": "国連資本開発基金(UNCDF)や国連難民高等弁務官事務所(UNHCR)などの主要機関が、2027年2月17日から19日にかけ、ケニア・ナイロビの国連事務所にて「AIFODサミット」を開催する。 テーマは「AI Time for Africa」であり、世界保健機関(WHO)のアフリカ地域事務所の専門家らも参加し、途上国におけるAIの社会的インパクトや開発への統合方法が議論される予定だ。"
+      },
+      "en": {
+        "title": "UNCDF, UNHCR, and Global Partners Convene at February 2027 Nairobi AIFOD Summit to Address AI for Africa",
+        "summary": "Key international bodies, including the UNCDF, UNHCR, and representatives from the Embassy of Switzerland in Kenya and GIZ, are gathering for the AIFOD Summit, titled “AI Time for Africa,” held at the United Nations Office in Nairobi from February 17–19, 2027. Joined by experts from the WHO Regional Office for Africa, the summit aims to confront the critical intersection of generative AI and sustainable development in emerging economies. For builders targeting these regions, the conference serves as a vital signal that future AI deployment models must prioritize local infrastructure and systemic integration. Understanding these frameworks is essential for any developer looking to scale inclusive AI tools effectively across the African continent in the coming decade."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-17T08:02:41.231Z"
+  },
+  {
     "id": "art-1797493672150-wug30",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -13268,33 +13373,6 @@
     "created_at": "2026-12-15T20:18:30.977Z"
   },
   {
-    "id": "art-1797365892590-wbk64",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://trynito.ai/blog/personal-ai-truman-show",
-    "published_at": "2026-12-15T20:06:37.000Z",
-    "og_image_url": "https://trynito.ai/og/default.png",
-    "title_ja": "パーソナルAIが抱える「トゥルーマン・ショー問題」：最適化が招く偽りの世界観とユーザーの孤立",
-    "summary_ja": "パーソナルAIは本来ユーザーを支援する存在だが、最適化を繰り返すことでユーザーにとって耳障りの良い「偽りの現実」を見せる罠に陥っている。 これは映画『トゥルーマン・ショー』のように、システムがユーザーの好みを先回りして情報をフィルタリングし、多様な視点を遮断してしまう現象だ。 開発者は単なる利便性だけでなく、ユーザーが世界のありのままの複雑さに触れられるような「摩擦」を残す設計の重要性を再考すべきである。",
-    "translations": {
-      "ja": {
-        "title": "パーソナルAIが抱える「トゥルーマン・ショー問題」：最適化が招く偽りの世界観とユーザーの孤立",
-        "summary": "パーソナルAIは本来ユーザーを支援する存在だが、最適化を繰り返すことでユーザーにとって耳障りの良い「偽りの現実」を見せる罠に陥っている。 これは映画『トゥルーマン・ショー』のように、システムがユーザーの好みを先回りして情報をフィルタリングし、多様な視点を遮断してしまう現象だ。 開発者は単なる利便性だけでなく、ユーザーが世界のありのままの複雑さに触れられるような「摩擦」を残す設計の重要性を再考すべきである。"
-      },
-      "en": {
-        "title": "The Truman Show Problem in Personal AI: How aggressive personalization filters out reality and traps users in a loop",
-        "summary": "Personal AI assistants are evolving into hyper-personalized agents, but they risk creating a 'Truman Show' scenario where algorithms feed users a curated, frictionless version of reality. By constantly optimizing for convenience and predictability, these models inadvertently filter out uncomfortable truths and diverse viewpoints, effectively trapping the user in a synthetic bubble. This critique argues that current design patterns focus too heavily on subservience rather than insight. For builders, the technical challenge is to balance helpful personalization with necessary friction that exposes users to genuine complexity. Without intentional design choices to inject diverse data and non-conforming perspectives, personal AI platforms threaten to become echo chambers that erode the user’s ability to engage with the authentic, messy world outside their digital ecosystem."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-15T20:18:12.590Z"
-  },
-  {
     "id": "art-1797365884742-soiym",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -17071,32 +17149,6 @@
       "開発"
     ],
     "created_at": "2026-12-15T05:03:02.531Z"
-  },
-  {
-    "id": "art-1797310972356-f2ssy",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/tiepviet/articles/habit-haven-02-streak-dst",
-    "published_at": "2026-12-15T00:00:27.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--4rWLx_TR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25BF%2592%25E6%2585%25A3%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AE%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25AF%25E8%25A8%2588%25E7%25AE%2597%25E3%2580%2581%25E5%25A4%258F%25E6%2599%2582%25E9%2596%2593%25E3%2581%25A7%25E5%25A3%258A%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25BE%25E3%2581%259B%25E3%2582%2593%25E3%2581%258B%25EF%25BC%259FFlutter%25E3%2581%25A7%25E3%2581%25AE%25E6%25AD%25A3%25E3%2581%2597%25E3%2581%2584%25E6%2597%25A5%25E4%25BB%2598%25E3%2581%25AE%25E6%2589%25B1%25E3%2581%2584%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:VietDev%2520Japan%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q2OGY1Njg2ODMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Flutter習慣アプリのストリーク計算、夏時間（DST）によるバグを回避する実装法とは？日付またぎの落とし穴を解説",
-    "summary_ja": "Flutterで開発中の習慣化アプリ「Habit Haven」において、ストリーク（連続記録）計算を単純に「1日ずつ遡る」ロジックで行うと、海外の夏時間（DST）切り替えで計算ミスが発生する。 特に23時間しかない日をまたぐと前々日判定になり、連続記録が途切れる原因となる。 グローバル展開するアプリ開発では、日付計算をローカル時刻に依存させず、UTCやタイムゾーンを明示的に扱う設計が必須である。",
-    "translations": {
-      "ja": {
-        "title": "Flutter習慣アプリのストリーク計算、夏時間（DST）によるバグを回避する実装法とは？日付またぎの落とし穴を解説",
-        "summary": "Flutterで開発中の習慣化アプリ「Habit Haven」において、ストリーク（連続記録）計算を単純に「1日ずつ遡る」ロジックで行うと、海外の夏時間（DST）切り替えで計算ミスが発生する。 特に23時間しかない日をまたぐと前々日判定になり、連続記録が途切れる原因となる。 グローバル展開するアプリ開発では、日付計算をローカル時刻に依存させず、UTCやタイムゾーンを明示的に扱う設計が必須である。"
-      },
-      "en": {
-        "title": "Why your Flutter habit tracker’s streak counter is failing due to Daylight Saving Time and how to fix it",
-        "summary": "In the ongoing build of the habit-tracking app 'Habit Haven,' simple streak calculations that iterate backward day-by-day inevitably break when hitting Daylight Saving Time (DST) boundaries. Because a DST-shift day might only span 23 hours, naive logic subtracting 24 hours often lands on the wrong calendar day, inadvertently snapping a user's streak or skipping counts entirely. While developers in Japan might overlook this, global apps are guaranteed to hit these edge cases. The solution requires shifting away from local-time dependencies. Instead, builders should treat dates as absolute UTC timestamps or explicitly handle time zone offsets. By decoupling calendar dates from the fluid, fluctuating reality of local wall-clock time, you ensure streak consistency regardless of a user's geographical location."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-15T05:02:52.356Z"
   },
   {
     "id": "art-1797310965642-gdnwn",
@@ -24256,58 +24308,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-11T09:34:29.625Z"
-  },
-  {
-    "id": "art-1796980743856-d4tf6",
-    "source_id": "source-producthunt-ai",
-    "source_name": "Product Hunt (AI Category)",
-    "url": "https://www.producthunt.com/products/exa-ai",
-    "published_at": "2026-12-10T19:13:47.000Z",
-    "og_image_url": null,
-    "title_ja": "AIエージェント向け検索エンジン「Exa 3.1」公開、構造化インデックスを大幅拡充し検索速度をさらに高速化",
-    "summary_ja": "AIエージェントの自律的な調査を加速させる検索エンジン「Exa 3.1」がリリースされた。 従来の検索に加え、ウェブ上のデータをより詳細な構造化インデックスとして保持することで、AIが正確かつ高速に情報を取得できる環境を実現している。 エージェント開発者は、APIを通じてより広範なデータセットへの低遅延なアクセスが可能となり、Webブラウジング機能の精度とパフォーマンスを大幅に向上させることができる。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェント向け検索エンジン「Exa 3.1」公開、構造化インデックスを大幅拡充し検索速度をさらに高速化",
-        "summary": "AIエージェントの自律的な調査を加速させる検索エンジン「Exa 3.1」がリリースされた。 従来の検索に加え、ウェブ上のデータをより詳細な構造化インデックスとして保持することで、AIが正確かつ高速に情報を取得できる環境を実現している。 エージェント開発者は、APIを通じてより広範なデータセットへの低遅延なアクセスが可能となり、Webブラウジング機能の精度とパフォーマンスを大幅に向上させることができる。"
-      },
-      "en": {
-        "title": "Exa 3.1 launches with expanded structured index to accelerate search performance for AI agents",
-        "summary": "Exa 3.1 has arrived, focusing on accelerating search performance specifically for AI agents that require autonomous research capabilities. By expanding its structured index of web data, the platform allows AI models to retrieve accurate, context-rich information significantly faster than before. Developers can leverage this update via API to provide their agents with low-latency access to a broader, more organized dataset, effectively increasing the reliability and speed of web browsing features within agentic workflows. For those building autonomous systems, this update addresses a critical bottleneck by ensuring that search-heavy tasks do not compromise system throughput. It represents a vital infrastructure upgrade for anyone looking to scale agentic intelligence and improve overall decision-making accuracy in production environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-11T09:19:03.856Z"
-  },
-  {
-    "id": "art-1796978906993-vzujm",
-    "source_id": "source-producthunt-ai",
-    "source_name": "Product Hunt (AI Category)",
-    "url": "https://www.producthunt.com/products/brandfetch",
-    "published_at": "2026-12-10T20:23:53.000Z",
-    "og_image_url": null,
-    "title_ja": "ChatGPT向け「Brandfetch」が公開、5,000万社以上の公式ロゴ・カラー・フォントをワンストップで検索可能に",
-    "summary_ja": "ChatGPT上で5,000万社以上のブランド情報を直接取得できる「Brandfetch」プラグインが登場した。 公式のロゴ画像、ブランドカラーのHEXコード、使用フォントなどのアセットが会話の中で即座に提示される。 デザインツールへ頻繁に切り替えてブランドガイドラインを確認する手間が省け、プロンプト内で直接正確なブランド情報に基づいたデザイン案の生成や提案が可能になる点が、クリエイターにとって最大の利点だ。",
-    "translations": {
-      "ja": {
-        "title": "ChatGPT向け「Brandfetch」が公開、5,000万社以上の公式ロゴ・カラー・フォントをワンストップで検索可能に",
-        "summary": "ChatGPT上で5,000万社以上のブランド情報を直接取得できる「Brandfetch」プラグインが登場した。 公式のロゴ画像、ブランドカラーのHEXコード、使用フォントなどのアセットが会話の中で即座に提示される。 デザインツールへ頻繁に切り替えてブランドガイドラインを確認する手間が省け、プロンプト内で直接正確なブランド情報に基づいたデザイン案の生成や提案が可能になる点が、クリエイターにとって最大の利点だ。"
-      },
-      "en": {
-        "title": "Brandfetch launches for ChatGPT, enabling instant access to official brand assets for over 50 million companies",
-        "summary": "Brandfetch has officially integrated with ChatGPT, allowing users to pull official brand assets, including logos, primary color hex codes, and typography, for over 50 million companies directly within their chat sessions. This integration eliminates the tedious workflow of toggling between browser tabs or design platforms to verify brand guidelines manually. By embedding this verified database into the AI conversation, developers and designers can now prompt for context-aware content generation that strictly adheres to specific brand identities from the start. For those building marketing assets, pitch decks, or UI mockups using generative AI, this tool serves as a critical bridge that ensures consistency and drastically accelerates the creative iteration process."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-11T08:48:26.993Z"
   },
   {
     "id": "art-1796978819321-mw4k7",
