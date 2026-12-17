@@ -1,5 +1,88 @@
 [
   {
+    "id": "art-1797524263066-paxfl",
+    "source_id": "source-aws-ml",
+    "source_name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+    "published_at": "2026-12-17T16:07:20.000Z",
+    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part1-featured-image.png",
+    "title_ja": "AWS、大規模モデル学習のGPUノード間分割を最適化する「Placement-Aware」手法を公開（スループットの半減を回避）",
+    "summary_ja": "AWSがマルチノード学習において、ネットワーク帯域のボトルネックによりスループットが最大50%低下する問題を解決する「Placement-Aware（配置認識）」ワークフローを公開した。 EFA転送の検証からネットワークトポロジーの把握、GPUランク順の最適化、ノード配置スケジューリングまでを体系化。 分散学習をスケールさせる際、物理的なネットワーク配置を無視した分割が致命的な遅延を招くことを示し、インフラ構成レベルでの最適化の重要性を説いている。",
+    "translations": {
+      "ja": {
+        "title": "AWS、大規模モデル学習のGPUノード間分割を最適化する「Placement-Aware」手法を公開（スループットの半減を回避）",
+        "summary": "AWSがマルチノード学習において、ネットワーク帯域のボトルネックによりスループットが最大50%低下する問題を解決する「Placement-Aware（配置認識）」ワークフローを公開した。 EFA転送の検証からネットワークトポロジーの把握、GPUランク順の最適化、ノード配置スケジューリングまでを体系化。 分散学習をスケールさせる際、物理的なネットワーク配置を無視した分割が致命的な遅延を招くことを示し、インフラ構成レベルでの最適化の重要性を説いている。"
+      },
+      "en": {
+        "title": "AWS details placement-aware workflow to optimize multi-node GPU model training and avoid 50% network throughput loss",
+        "summary": "AWS released a guide for building placement-aware workflows on Amazon EKS and SageMaker HyperPod, specifically addressing how inefficient model splitting across GPU nodes can slash training throughput by nearly 50% due to network latency. The framework provides a systematic approach for distributed training: verifying EFA transport, mapping network topology, intelligently ordering ranks, and enforcing placement-aware scheduling. By aligning software partitioning with physical hardware constraints, engineering teams can prevent the massive performance degradation typical of naive parallelization. For builders managing large-scale LLM training clusters, the takeaway is that software-only parallelism isn't enough; you must explicitly account for network topology and physical node layout early in your infrastructure design to maximize hardware utilization and reduce training times."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-17T16:17:43.066Z"
+  },
+  {
+    "id": "art-1797524256468-x1obj",
+    "source_id": "source-firecrawl",
+    "source_name": "Firecrawl Releases / Blog",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.974",
+    "published_at": "2026-12-17T16:16:35.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+    "title_ja": "Firecrawl、最新のAPIイメージ「v2.11.974」を公開—Webクローリング・抽出機能の安定性と処理性能が向上",
+    "summary_ja": "Firecrawlは、Webサイトの情報をLLM向けに最適化して取得するAPIの最新バージョン「v2.11.974」をリリースした。 本アップデートによりAPIイメージの安定性が強化され、複雑なWeb構造からのデータ抽出速度と精度の向上が図られている。 スクレイピング環境の信頼性はAIエージェントの出力品質に直結するため、開発者はこのパッチを適用し、最新の安定した環境でパイプラインを運用すべきだ。",
+    "translations": {
+      "ja": {
+        "title": "Firecrawl、最新のAPIイメージ「v2.11.974」を公開—Webクローリング・抽出機能の安定性と処理性能が向上",
+        "summary": "Firecrawlは、Webサイトの情報をLLM向けに最適化して取得するAPIの最新バージョン「v2.11.974」をリリースした。 本アップデートによりAPIイメージの安定性が強化され、複雑なWeb構造からのデータ抽出速度と精度の向上が図られている。 スクレイピング環境の信頼性はAIエージェントの出力品質に直結するため、開発者はこのパッチを適用し、最新の安定した環境でパイプラインを運用すべきだ。"
+      },
+      "en": {
+        "title": "Firecrawl launches API image v2.11.974, boosting stability and extraction performance for AI-ready web data pipelines",
+        "summary": "Firecrawl has officially deployed its latest API image, v2.11.974, delivering critical stability improvements and enhanced processing capabilities for web data extraction. This update optimizes how the engine traverses complex site structures, leading to faster data ingestion and more accurate outputs when converting raw web content into LLM-ready formats. Because scraping reliability serves as a primary bottleneck for agentic AI applications, maintaining up-to-date image versions is crucial for reducing downtime and preventing ingestion errors. Builders and engineers should prioritize migrating to this specific release to ensure their data ingestion pipelines remain robust, performant, and compatible with the latest scraping requirements for high-frequency AI agent workflows."
+      }
+    },
+    "tool_tags": [
+      "Firecrawl"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-17T16:17:36.468Z"
+  },
+  {
+    "id": "art-1797524249399-0qfcc",
+    "source_id": "source-appfigures",
+    "source_name": "Appfigures ASO Blog",
+    "url": "https://appfigures.com/resources/guides/how-to-choose-aso-keywords-by-popularity",
+    "published_at": "2026-12-17T16:17:29.399Z",
+    "og_image_url": "https://af-resources.s3.amazonaws.com/evaluating-keywords/aso-tools-choosing-keywords-cover-2.png",
+    "title_ja": "App Store/Google PlayのASO戦略：検索ボリュームと競争率を掛け合わせた「勝てる」キーワード選定の最適解",
+    "summary_ja": "ASO（アプリストア最適化）で成果を出すには、検索ボリュームだけでなく、競争率を考慮してキーワードを選ぶ必要がある。 Appfiguresが推奨するのは、ボリュームと競争率のバランスを見極め、自社のアプリが確実に上位表示を狙えるキーワードに優先的にリソースを投じる戦略だ。 ビッグワードだけを追い求めるのではなく、ニッチかつ需要のある検索語句を特定することで、ダウンロード獲得効率を最大化できる。",
+    "translations": {
+      "ja": {
+        "title": "App Store/Google PlayのASO戦略：検索ボリュームと競争率を掛け合わせた「勝てる」キーワード選定の最適解",
+        "summary": "ASO（アプリストア最適化）で成果を出すには、検索ボリュームだけでなく、競争率を考慮してキーワードを選ぶ必要がある。 Appfiguresが推奨するのは、ボリュームと競争率のバランスを見極め、自社のアプリが確実に上位表示を狙えるキーワードに優先的にリソースを投じる戦略だ。 ビッグワードだけを追い求めるのではなく、ニッチかつ需要のある検索語句を特定することで、ダウンロード獲得効率を最大化できる。"
+      },
+      "en": {
+        "title": "Mastering ASO: How to Select High-Performing Keywords by Balancing Search Popularity and Ranking Competition",
+        "summary": "Successful App Store Optimization demands more than just targeting high-traffic terms; you must evaluate both search popularity and keyword competitiveness simultaneously. Appfigures outlines a strategic framework for prioritizing keywords where your app can realistically capture rank, rather than wasting effort on ultra-competitive terms that provide zero visibility. By cross-referencing search volume data with competitive difficulty scores, developers can identify the 'sweet spot' keywords that drive meaningful downloads without requiring a top-tier brand presence. For indie builders and product managers, the practical takeaway is to pivot from high-volume vanity metrics to high-probability rank acquisition. This tactical approach turns keyword research into a repeatable growth engine for your mobile application by focusing on achievable reach rather than impossible competition."
+      }
+    },
+    "tool_tags": [
+      "Appfigures"
+    ],
+    "genre_tags": [
+      "マーケ・集客・ASO",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-17T16:17:29.399Z"
+  },
+  {
     "id": "art-1797523410471-18n4k",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -32848,34 +32931,6 @@
     "created_at": "2026-12-08T19:04:26.150Z"
   },
   {
-    "id": "art-1796755674460-5ef43",
-    "source_id": "source-firecrawl",
-    "source_name": "Firecrawl Releases / Blog",
-    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.909",
-    "published_at": "2026-12-08T18:01:56.000Z",
-    "og_image_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
-    "title_ja": "Firecrawlがバージョン2.11.909を公開、APIイメージのリリースで自前サーバーへの展開プロセスを効率化",
-    "summary_ja": "Webスクレイピング基盤のFirecrawlがバージョン2.11.909をリリースし、新たにAPIイメージの提供を開始した。 この更新により、Docker環境等でのセットアップが簡素化され、開発者は自前環境への導入スピードを大幅に向上できる。 スクレイピング環境のコンテナ化は、安定性とスケーラビリティを担保する上で不可欠であり、今回のAPIイメージ配布は、高頻度なデータ収集パイプラインを構築する開発者にとって運用の手間を削減する重要な改善となる。",
-    "translations": {
-      "ja": {
-        "title": "Firecrawlがバージョン2.11.909を公開、APIイメージのリリースで自前サーバーへの展開プロセスを効率化",
-        "summary": "Webスクレイピング基盤のFirecrawlがバージョン2.11.909をリリースし、新たにAPIイメージの提供を開始した。 この更新により、Docker環境等でのセットアップが簡素化され、開発者は自前環境への導入スピードを大幅に向上できる。 スクレイピング環境のコンテナ化は、安定性とスケーラビリティを担保する上で不可欠であり、今回のAPIイメージ配布は、高頻度なデータ収集パイプラインを構築する開発者にとって運用の手間を削減する重要な改善となる。"
-      },
-      "en": {
-        "title": "Firecrawl Rolls Out v2.11.909 with New API Image to Streamline Self-Hosted Deployment and Scaling Workflows",
-        "summary": "Firecrawl has officially released version 2.11.909, introducing a dedicated API image designed to streamline the deployment of scraping infrastructure. This update significantly simplifies the setup process within containerized environments like Docker, allowing developers to spin up reliable, self-hosted crawling pipelines with minimal configuration overhead. For builders managing high-volume data extraction, standardizing the deployment artifact via a dedicated image is a critical operational improvement that ensures environment consistency across development and production stages. By reducing the friction involved in orchestrating these services, Firecrawl enables engineering teams to focus less on infrastructure management and more on the logic of their data processing pipelines. This release marks a key step in simplifying scalable web scraping workflows."
-      }
-    },
-    "tool_tags": [
-      "Firecrawl"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-08T18:47:54.460Z"
-  },
-  {
     "id": "art-1796755666385-l3n6g",
     "source_id": "source-claude-platform",
     "source_name": "Claude Platform Release Notes",
@@ -52580,32 +52635,6 @@
     "created_at": "2026-11-19T01:31:49.170Z"
   },
   {
-    "id": "art-1795050128816-xj15s",
-    "source_id": "source-aws-ml",
-    "source_name": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/exa-boosts-embedding-throughput-by-50-to-index-billions-of-documents-on-aws-ai-chips/",
-    "published_at": "2026-11-18T23:58:22.000Z",
-    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/13/ML-22138-featured-image-1.png",
-    "title_ja": "ExaがAWS推論チップでベクトル検索を加速、ドキュメントのインデックス処理性能を約50%向上させコスト効率も改善",
-    "summary_ja": "ウェブ検索エンジンのExaは、数十億規模のドキュメントを効率的にインデックスするため、AWSのAIチップ「Inferentia2」「Trainium2」上で埋め込み処理を最適化している。 独自に開発したNKI（Neuron Kernel Interface）カーネルを導入したことで、ベクトル埋め込み処理のパフォーマンスが約47%向上し、ドキュメント100万件あたりの処理コストを大幅に削減した。",
-    "translations": {
-      "ja": {
-        "title": "ExaがAWS推論チップでベクトル検索を加速、ドキュメントのインデックス処理性能を約50%向上させコスト効率も改善",
-        "summary": "ウェブ検索エンジンのExaは、数十億規模のドキュメントを効率的にインデックスするため、AWSのAIチップ「Inferentia2」「Trainium2」上で埋め込み処理を最適化している。 独自に開発したNKI（Neuron Kernel Interface）カーネルを導入したことで、ベクトル埋め込み処理のパフォーマンスが約47%向上し、ドキュメント100万件あたりの処理コストを大幅に削減した。"
-      },
-      "en": {
-        "title": "Exa optimizes neural search indexing on AWS Neuron chips, boosting embedding throughput by 50% and cutting costs",
-        "summary": "Exa, a neural search engine, has successfully scaled its infrastructure to index tens of billions of web documents by aggressively optimizing embedding inference on AWS hardware. By leveraging custom Neuron Kernel Interface (NKI) kernels for Inferentia2 and Trainium2 chips, the team achieved a 47% performance gain and significantly improved cost efficiency per million processed documents. For builders operating massive-scale vector databases, this case study underscores that off-the-shelf inference libraries often leave performance on the table. Instead, investing in low-level kernel customization allows teams to directly optimize chip utilization, transforming unit economics in compute-heavy AI workflows. This level of optimization is the key to maintaining profitability while indexing the web at truly massive scales."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-11-19T01:02:08.816Z"
-  },
-  {
     "id": "art-1795048293679-avfim",
     "source_id": "source-bolt",
     "source_name": "Bolt.new Blog",
@@ -54439,33 +54468,5 @@
       "開発"
     ],
     "created_at": "2026-11-17T16:31:50.814Z"
-  },
-  {
-    "id": "art-1794932217640-1heuc",
-    "source_id": "source-appfigures",
-    "source_name": "Appfigures ASO Blog",
-    "url": "https://appfigures.com/resources/guides/how-to-evaluate-your-aso-keyword-strategy",
-    "published_at": "2026-11-17T16:16:57.640Z",
-    "og_image_url": "https://af-resources.s3.amazonaws.com/guides/evaluate-keyword-strategy/measuring-success%402x.png",
-    "title_ja": "Appfiguresが提唱する「月次ASOキーワード戦略チェックリスト」：検索順位、インプレッション、ダウンロード数分析とキーワード入れ替えの判断基準を完全網羅",
-    "summary_ja": "Appfiguresの「月次ASOキーワード戦略チェックリスト」は、アプリの検索順位とダウンロード数を最大化する定点観測の手法だ。 具体的には、キーワードの網羅範囲や平均順位、トップ10内キーワード数、インプレッションおよび獲得数を毎月分析し、パフォーマンスの低い単語を即座に入れ替えるフローを推奨する。 ASOは一度設定して終わりではなく、市場の変化に合わせてキーワード資産を常に最適化し続ける運用こそが、持続的なユーザー獲得の成功要件となる。",
-    "translations": {
-      "ja": {
-        "title": "Appfiguresが提唱する「月次ASOキーワード戦略チェックリスト」：検索順位、インプレッション、ダウンロード数分析とキーワード入れ替えの判断基準を完全網羅",
-        "summary": "Appfiguresの「月次ASOキーワード戦略チェックリスト」は、アプリの検索順位とダウンロード数を最大化する定点観測の手法だ。 具体的には、キーワードの網羅範囲や平均順位、トップ10内キーワード数、インプレッションおよび獲得数を毎月分析し、パフォーマンスの低い単語を即座に入れ替えるフローを推奨する。 ASOは一度設定して終わりではなく、市場の変化に合わせてキーワード資産を常に最適化し続ける運用こそが、持続的なユーザー獲得の成功要件となる。"
-      },
-      "en": {
-        "title": "Appfigures Releases Monthly ASO Keyword Strategy Checklist to Optimize Rankings, Impressions, and Download Conversion Rates Through Rigorous Data-Driven Keyword Replacement Decisions",
-        "summary": "Appfigures has published a comprehensive monthly ASO keyword strategy checklist designed to help developers systematically refine app visibility and download performance. The framework advises rigorous monthly tracking of key metrics, including keyword coverage breadth, average ranking positions, the total count of keywords ranking in the top ten, aggregate impressions, and total downloads. Crucially, the process demands more than just measurement; builders must actively use these data points to trigger keyword replacement decisions for underperforming terms. Effective ASO is never a \"set and forget\" task, but rather an iterative cycle of refining search assets against market trends. Maintaining this disciplined review loop is the most reliable way to secure sustainable organic growth in a crowded app ecosystem."
-      }
-    },
-    "tool_tags": [
-      "Appfigures"
-    ],
-    "genre_tags": [
-      "マーケ・集客・ASO",
-      "アップデート"
-    ],
-    "created_at": "2026-11-17T16:16:57.640Z"
   }
 ]
