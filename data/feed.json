@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797507168880-xacnt",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/mohhh_ok/articles/2026-12-codex-not-committing-hook-and-dots",
+    "published_at": "2026-12-17T10:44:27.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--AvIglHOC--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Codex%25E3%2581%258C%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25A7%25E3%2582%25B3%25E3%2583%259F%25E3%2583%2583%25E3%2583%2588%25E3%2581%2597%25E3%2581%25AA%25E3%2581%2584%25E5%2595%258F%25E9%25A1%258C%25E3%2581%25A8%25E3%2580%2581hook%25E3%2581%25A7%25E4%25BF%2583%25E3%2581%2599%25E5%25AF%25BE%25E5%2587%25A6%25E3%2580%2582dots%25E3%2581%25A7%25E3%2581%25AF%25E3%2581%25BE%25E3%2581%25A0%25E5%259B%25B0%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:MOhhh%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSktYYnZmdElNSnlRSHpWTlBOVjlYcThwYTA4eUFEdkppTG5NWEF4cGJsQkRadEVKa0F3dz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Codexがコード変更後にコミットしない問題をGitフックで自動化対処、だがOpenAI「dots」環境では制限があり新たな課題へ",
+    "summary_ja": "Codexで開発する際、コード修正後に自動コミットされず未完了の変更が残り、複数セッション間で作業が混在する問題が発生。 Codex自身に原因調査をさせ、Gitフックを導入してコミットを強制する運用で改善を試みた。 しかし、ChatGPT内で動作するエージェント「dots」ではこのフックが利用できず、再び開発フローの不整合に直面している。 自動化の恩恵を受けられない環境で、いかに一貫した開発状態を維持するかが今後の課題だ。",
+    "translations": {
+      "ja": {
+        "title": "Codexがコード変更後にコミットしない問題をGitフックで自動化対処、だがOpenAI「dots」環境では制限があり新たな課題へ",
+        "summary": "Codexで開発する際、コード修正後に自動コミットされず未完了の変更が残り、複数セッション間で作業が混在する問題が発生。 Codex自身に原因調査をさせ、Gitフックを導入してコミットを強制する運用で改善を試みた。 しかし、ChatGPT内で動作するエージェント「dots」ではこのフックが利用できず、再び開発フローの不整合に直面している。 自動化の恩恵を受けられない環境で、いかに一貫した開発状態を維持するかが今後の課題だ。"
+      },
+      "en": {
+        "title": "Automating Codex commit workflows with Git hooks: Tackling persistent 'uncommitted changes' issues and the limitations of OpenAI's dots environment",
+        "summary": "When using Codex for coding tasks, developers often struggle with the agent failing to commit changes, leaving uncommitted files scattered across the working tree. This creates chaos when running parallel sessions like Claude Code alongside it. The author implemented Git hooks to force commits, which successfully resolved the issue for standalone Codex usage. However, the solution fails within OpenAI's 'dots' environment, where custom hooks are unsupported, reintroducing the original bottleneck of tracking state. The core lesson here is that while hooks bridge automation gaps for local agents, they remain fragile in managed or sandbox environments. Builders need to architect workflows that don't rely solely on environment-specific automation to maintain clean commit histories across AI-powered development sessions."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-17T11:32:48.880Z"
+  },
+  {
+    "id": "art-1797507162240-jslyw",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/doshirouto_try01/n/nf8a0900b3163",
+    "published_at": "2026-12-17T11:00:08.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/351183706/rectangle_large_type_2_ec0d08c51ec3ba78d8a433c4f01edaae.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "AI音声モデル学習の失敗談：BGM混入が引き起こす「音源ノイズ」問題と、高品質なクローン作成に不可欠な「アカペラ録音」の重要性（開発者必見）",
+    "summary_ja": "AIによる声モデルの学習で、背景のBGMまで声の一部として誤認識される「学習ミス」が発生。 数時間の計算処理を終えた後に発覚したこの失敗は、クリーンなアカペラ音声データがいかに重要かを物語っている。 AIモデルを構築する際は、周囲の環境音を徹底的に排除し、純粋な音素データのみを入力することが、モデルの品質とリアリティを左右する決定的な要因となる。",
+    "translations": {
+      "ja": {
+        "title": "AI音声モデル学習の失敗談：BGM混入が引き起こす「音源ノイズ」問題と、高品質なクローン作成に不可欠な「アカペラ録音」の重要性（開発者必見）",
+        "summary": "AIによる声モデルの学習で、背景のBGMまで声の一部として誤認識される「学習ミス」が発生。 数時間の計算処理を終えた後に発覚したこの失敗は、クリーンなアカペラ音声データがいかに重要かを物語っている。 AIモデルを構築する際は、周囲の環境音を徹底的に排除し、純粋な音素データのみを入力することが、モデルの品質とリアリティを左右する決定的な要因となる。"
+      },
+      "en": {
+        "title": "Lessons from a botched AI voice cloning project: Why background noise ruins models and why clean a cappella input is non-negotiable",
+        "summary": "A failed AI voice training project serves as a stark reminder of the \"garbage in, garbage out\" principle. After burning hours of compute time, the developer discovered that background music had been baked into the voice model because the source audio wasn't isolated. This common pitfall highlights why high-fidelity voice cloning demands pristine, a cappella source files; any ambient noise effectively becomes a permanent, undesired artifact in the generated output. For builders creating custom voice agents, this mistake reinforces the absolute necessity of rigorous audio preprocessing. You cannot rely on AI to magically separate your desired voice features from background tracks during training; cleaning your dataset before feeding it into the model is the only way to ensure quality."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-17T11:32:42.240Z"
+  },
+  {
+    "id": "art-1797507153636-uxf1u",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/mkmkdesu/items/d1def2da669c47f496e1",
+    "published_at": "2026-12-17T11:31:14.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTQ3OTU0JTJGZGNlZTcwZTc0YjZjNWYxYzlmMTE3ZThjZGE1N2E5NDAyZTljYzcyZCUyRnhfbGFyZ2UucG5nJTNGMTc5NzMyNTU5Mj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9N2UwODEyMDRkNWVmZWQ3NWRmNWYyNGZiN2I0NjY2NTI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D22ae3aa1923fd7ca331829ae770e6536?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODglRTMlODElQUJCb3QlRTglODclQUElRTglQkElQUIlRTMlODElQUUlRTYlQTklOUYlRTglODMlQkQlRTMlODIlOTIlRTMlODMlODQlRTMlODMlQkMlRTMlODMlQUIlRTMlODElQTglRTMlODElOTclRTMlODElQTYlRTYlQjglQTElRTMlODElOTklRTglQTglQUQlRTglQTglODglMjAlRTMlODAlOUNkaXNjb3JkLnB5JUUzJTgxJUE3JUUzJTgxJUFFJUU2JThCJUExJUU1JUJDJUI1JUUzJTgxJUE4JUU1JUFFJTg5JUU1JTg1JUE4JUU3JUFEJTk2JUUzJTgwJTlDJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGI0OGFhM2UyYWEyMDE3MGNlNThiYWY3MmJjYWI4YTE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBta21rZGVzdSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTliYzZjZDkxNmY4OTkxOWUzYmJhN2RlYjMzMWFhNWZk&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=22da0b1a80090bc4b11860650604af86",
+    "title_ja": "Discord BotをAIエージェント化：Function Callingで機能をツールとして実装する設計と安全策",
+    "summary_ja": "discord.pyを使用したDiscord BotにAIエージェント機能を組み込む際、Bot自身の管理操作をLLMのFunction Calling（ツール呼び出し）として定義する方法を解説する。 単に機能を渡すだけでなく、特定のチャンネルへの投稿制限や実行権限のスコープ管理、LLMの幻覚を抑制する安全策の統合が重要だ。",
+    "translations": {
+      "ja": {
+        "title": "Discord BotをAIエージェント化：Function Callingで機能をツールとして実装する設計と安全策",
+        "summary": "discord.pyを使用したDiscord BotにAIエージェント機能を組み込む際、Bot自身の管理操作をLLMのFunction Calling（ツール呼び出し）として定義する方法を解説する。 単に機能を渡すだけでなく、特定のチャンネルへの投稿制限や実行権限のスコープ管理、LLMの幻覚を抑制する安全策の統合が重要だ。"
+      },
+      "en": {
+        "title": "Transforming Discord Bots into AI Agents: Implementing Features via Function Calling with Safety Controls",
+        "summary": "This guide details how to transform a standard discord.py bot into an autonomous AI agent by exposing bot administrative capabilities as LLM-native tools through Function Calling. Instead of merely passing API endpoints, the author emphasizes building robust safety wrappers, including strict execution scope management for specific channels and authorization checks to prevent LLM-driven misuse. The piece demonstrates that integrating these tools requires more than just schema definition; it mandates defensive validation and human-in-the-loop confirmation steps before any state-changing actions occur. For builders deploying agentic workflows, the lesson is clear: treating your bot's internal functions as a toolset requires rigid input sanitization and strict execution boundaries to prevent the AI from exceeding its intended operational domain."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-17T11:32:33.636Z"
+  },
+  {
+    "id": "art-1797507147303-etmiu",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/zach0028/oxil/blob/main/docs/DIRECT_METAL_ENGINE.md",
+    "published_at": "2026-12-17T10:59:34.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/1494263296/775d9191-dae8-4bc5-afcd-73cdfcdc06e5",
+    "title_ja": "RustとMetalで構築された「OXIL」公開：Appleシリコンで162 tok/s、コールドスタート3.3秒を実現する超軽量LLM推論エンジン",
+    "summary_ja": "OXILは、RustとMetalを組み合わせたAppleシリコン特化型のLLM推論エンジン。 メモリマッピングと直接的なGPUカーネル制御により、モデルロード時のコールドスタートを3.3秒（500Kパラメータ相当）に抑えつつ、M1 Max環境で162 tok/sという高いスループットを実現した。 Python等の抽象化層を通さず直接ハードウェアを叩く設計は、デバイス上のローカルAIアプリにおけるレイテンシ問題を解決する有力な選択肢となる。",
+    "translations": {
+      "ja": {
+        "title": "RustとMetalで構築された「OXIL」公開：Appleシリコンで162 tok/s、コールドスタート3.3秒を実現する超軽量LLM推論エンジン",
+        "summary": "OXILは、RustとMetalを組み合わせたAppleシリコン特化型のLLM推論エンジン。 メモリマッピングと直接的なGPUカーネル制御により、モデルロード時のコールドスタートを3.3秒（500Kパラメータ相当）に抑えつつ、M1 Max環境で162 tok/sという高いスループットを実現した。 Python等の抽象化層を通さず直接ハードウェアを叩く設計は、デバイス上のローカルAIアプリにおけるレイテンシ問題を解決する有力な選択肢となる。"
+      },
+      "en": {
+        "title": "OXIL debuts as a hybrid Rust and Metal LLM engine, achieving 162 tok/s on M1 Max with 3.3s cold starts",
+        "summary": "OXIL introduces a specialized LLM inference engine built on a hybrid stack of Rust and Metal, designed specifically for Apple Silicon performance. By utilizing memory mapping and direct GPU kernel control, it slashes cold start times to just 3.3 seconds for a 500K-parameter model while sustaining a throughput of 162 tokens per second on an M1 Max chip. This architecture circumvents the performance overhead typically introduced by Python abstractions, interacting directly with underlying hardware to minimize latency in on-device AI applications. For developers building performant local AI tools, this demonstrates how bypassing high-level frameworks to leverage Metal directly remains the most effective strategy for squeezing peak inference speed out of consumer Apple hardware."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-17T11:32:27.303Z"
+  },
+  {
     "id": "art-1797506295695-prnm1",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9954,32 +10058,6 @@
     "created_at": "2026-12-16T10:02:24.302Z"
   },
   {
-    "id": "art-1797414463431-907lx",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/ai_fukuro/n/n7b4a97f646f9",
-    "published_at": "2026-12-16T09:42:37.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/350151662/rectangle_large_type_2_8437ddf25c5ad7c10e08dd0efee4a725.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "Claude Codeで213行のドキュメントを91機能へ拡張、たった31分半で「漏れ」を補完し開発者体験を劇的に向上させた実戦手法",
-    "summary_ja": "開発者が自身の配布ページの説明文に対し「機能の書き漏れ」を懸念していたところ、Claude Codeを活用して213行の原稿を91項目の詳細機能リストへと31分30秒で再構築した。 AIは単なる要約ではなく、わずか3語のソースから「実装可能」と推論した23項目を生成し、人間が見落としていた説明の不足を埋めた。 記述不足を恐れるよりも、AIに構造化を任せることで、隠れた機能を顕在化させ、配布ページの質を飛躍的に高める戦略が有効だ。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeで213行のドキュメントを91機能へ拡張、たった31分半で「漏れ」を補完し開発者体験を劇的に向上させた実戦手法",
-        "summary": "開発者が自身の配布ページの説明文に対し「機能の書き漏れ」を懸念していたところ、Claude Codeを活用して213行の原稿を91項目の詳細機能リストへと31分30秒で再構築した。 AIは単なる要約ではなく、わずか3語のソースから「実装可能」と推論した23項目を生成し、人間が見落としていた説明の不足を埋めた。 記述不足を恐れるよりも、AIに構造化を任せることで、隠れた機能を顕在化させ、配布ページの質を飛躍的に高める戦略が有効だ。"
-      },
-      "en": {
-        "title": "Boosting tool documentation with Claude Code: Expanding 213 lines into 91 features in 31 minutes",
-        "summary": "A developer struggling with sparse documentation for their tools leveraged Claude Code to rewrite a 213-line explanation into a comprehensive 91-item feature list in just 31 minutes and 30 seconds. Rather than merely filling gaps, the AI identified 23 new capabilities based on just three words of source context, effectively surfacing features the creator had overlooked. This experiment demonstrates that AI-driven structural expansion is far superior to manual editing when ensuring documentation completeness. For builders, the lesson is clear: stop worrying about missing details manually. By feeding raw documentation into LLM agents to infer and categorize hidden functionalities, you can transform thin landing pages into robust, professional resources that better convert users and articulate your product's true value."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-16T09:47:43.431Z"
-  },
-  {
     "id": "art-1797414454080-20xlj",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -14002,33 +14080,6 @@
     "created_at": "2026-12-15T21:17:53.230Z"
   },
   {
-    "id": "art-1797368612930-tdc2i",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/kskwtnk/items/2f5c6ceefefe97f69fa4",
-    "published_at": "2026-12-15T20:58:20.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjE0Njc3JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzY4MDQ1NzczP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04YTE4Y2QyY2ZkYThjMWE4OTEwZTIxMDM4OWExZWJmMA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D33abf5287547d31e063e883d2037c456?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUFFJUUzJTgzJUE1JUUzJTgyJTg5JUUzJTgyJThDJUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgyJTg4JUUzJTgxJTg2JUUzJTgxJUFCJUU1JUFEJUE2JUUzJTgxJUIzJUU3JUI2JTlBJUUzJTgxJTkxJUUzJTgyJThCJUUzJTgzJTk3JUUzJTgzJUFEJUUzJTgyJUJCJUUzJTgyJUI5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9N2YzYWE1NmNiODQ3ZGM5MzEwMjNjNzY3YzM4NmJiNjc&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrc2t3dG5rJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MWRhZDZmYmQ2NjY4MTMzODA1YzMwYjZmZjJhM2M0MmM&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ab5c7ad2db96d8058766523b8ac814a4",
-    "title_ja": "AI時代の「ギュられない」学習術：広範な知識を横断し、変化の激しい技術トレンドを継続的にキャッチアップする3つのプロセス",
-    "summary_ja": "AIの台頭により学習効率が劇的に向上する中、特定の領域に固定されず変化に適応し続ける学習プロセスを提唱する。 情報を収集・構造化する段階でAIを副操縦士として活用し、学んだ内容を即座にアウトプットへ繋げる仕組みが重要だ。 個人開発者にとって、技術の陳腐化を恐れずAIを駆使して「学び方自体をハックする」ことこそが、中長期的な競争優位性を築く鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "AI時代の「ギュられない」学習術：広範な知識を横断し、変化の激しい技術トレンドを継続的にキャッチアップする3つのプロセス",
-        "summary": "AIの台頭により学習効率が劇的に向上する中、特定の領域に固定されず変化に適応し続ける学習プロセスを提唱する。 情報を収集・構造化する段階でAIを副操縦士として活用し、学んだ内容を即座にアウトプットへ繋げる仕組みが重要だ。 個人開発者にとって、技術の陳腐化を恐れずAIを駆使して「学び方自体をハックする」ことこそが、中長期的な競争優位性を築く鍵となる。"
-      },
-      "en": {
-        "title": "How to stay adaptable in the AI era: A 3-step learning framework to master new domains without getting pigeonholed",
-        "summary": "As AI dramatically lowers the barrier to entry for mastering new skills, the ability to rapidly synthesize cross-disciplinary knowledge has become a critical competitive advantage for developers. This framework focuses on leveraging AI as a co-pilot to rapidly structure information, move past basic conceptual understanding, and immediately bridge theoretical learning into active building projects. The core insight for builders is that technical skills inevitably depreciate, but the meta-skill of learning quickly does not. By integrating AI into every stage of your knowledge acquisition cycle, you can avoid getting stuck in niche silos and maintain the agility needed to pivot your development focus as market trends shift, ultimately turning the learning process itself into your primary asset."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "研究"
-    ],
-    "created_at": "2026-12-15T21:03:32.930Z"
-  },
-  {
     "id": "art-1797368604954-j2q0i",
     "source_id": "source-github-trending",
     "source_name": "GitHub Trending (AI / TypeScript / Python)",
@@ -17361,32 +17412,6 @@
       "研究"
     ],
     "created_at": "2026-12-15T07:33:15.098Z"
-  },
-  {
-    "id": "art-1797319098705-vjvyf",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/zozotech/articles/c1a48567f59ef4",
-    "published_at": "2026-12-15T00:00:28.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--YE13iReW--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25AE.claude%252Frules%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2581%25A6%25E3%2580%2581%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25AC%25E3%2582%25AF%25E3%2583%2588%25E3%2583%25AA%25E3%2581%2594%25E3%2581%25A8%25E3%2581%25AECLAUDE.md%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%2595%25E3%2581%25A3%25E3%2581%25A8%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY0ZmQ2ZmJhZjQuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BEZOZO%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc5NzA4ZGUwNTUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeのシステムプロンプト最適化術：.claude/rulesからディレクトリ別CLAUDE.mdへの移行で起動時指示を7割削減",
-    "summary_ja": "Claude Codeにおいて、起動時に全読み込みされる「.claude/rules/」の運用を見直し、ディレクトリ単位で有効になる「CLAUDE.md」へ移行することで、システムプロンプトを245行から71行まで劇的に圧縮した。 コンテキストサイズ増大はLLMの指示遵守率を下げる要因となるため、不要な情報を削ぎ落とし、必要な範囲のみにルールを適用するこの構成は、大規模プロジェクトにおける開発効率と精度向上に直結する。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeのシステムプロンプト最適化術：.claude/rulesからディレクトリ別CLAUDE.mdへの移行で起動時指示を7割削減",
-        "summary": "Claude Codeにおいて、起動時に全読み込みされる「.claude/rules/」の運用を見直し、ディレクトリ単位で有効になる「CLAUDE.md」へ移行することで、システムプロンプトを245行から71行まで劇的に圧縮した。 コンテキストサイズ増大はLLMの指示遵守率を下げる要因となるため、不要な情報を削ぎ落とし、必要な範囲のみにルールを適用するこの構成は、大規模プロジェクトにおける開発効率と精度向上に直結する。"
-      },
-      "en": {
-        "title": "Optimizing Claude Code: Migrating from .claude/rules to directory-specific CLAUDE.md to cut startup token usage by 70%",
-        "summary": "To improve AI instruction adherence, this developer migrated Claude Code configurations from the global, session-load-intensive '.claude/rules/' directory to targeted 'CLAUDE.md' files located within specific subdirectories. Because all files in the former are loaded at launch, the previous 245-line setup cluttered the context window, causing the model to ignore instructions; migrating to scoped files reduced startup overhead to just 71 lines. This strategy prevents the performance degradation that occurs when model context becomes bloated with irrelevant global rules. For builders working in large codebases, this modular approach ensures that the LLM only consumes relevant behavioral guidelines for the specific files it is currently editing, drastically improving instruction compliance and reducing latency during development cycles."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-15T07:18:18.705Z"
   },
   {
     "id": "art-1797317259718-atfo3",
@@ -54415,32 +54440,5 @@
       "研究"
     ],
     "created_at": "2026-11-17T11:46:37.784Z"
-  },
-  {
-    "id": "art-1794915104084-x85jh",
-    "source_id": "source-benchlm",
-    "source_name": "BenchLM（モデル動向）",
-    "url": "https://af.net/news/western-cape-government-introduces-aifod-across-departments/",
-    "published_at": "2026-11-17T11:26:00.000Z",
-    "og_image_url": "https://af.net/wp-content/uploads/AIFOD-WCG_CapeTown_2026-11-16_PR1_01_Day-overview_IMG5338-1024x683.jpg",
-    "title_ja": "南アフリカ西ケープ州政府が「AIFOD」を導入、インフラから医療までAI活用による行政改革と公共サービス効率化を本格推進",
-    "summary_ja": "南アフリカの西ケープ州政府は、発展途上国向けのAIフォーラムであるAIFODプログラムを導入し、インフラ局、アーカイブ・記録サービス、グルーテ・スール病院など複数部門でAI活用を開始した。 行政業務のデジタル変革と効率化を目的としており、公共サービスの現場にAIを実装することで、市民へのサービス提供を最適化する狙いがある。",
-    "translations": {
-      "ja": {
-        "title": "南アフリカ西ケープ州政府が「AIFOD」を導入、インフラから医療までAI活用による行政改革と公共サービス効率化を本格推進",
-        "summary": "南アフリカの西ケープ州政府は、発展途上国向けのAIフォーラムであるAIFODプログラムを導入し、インフラ局、アーカイブ・記録サービス、グルーテ・スール病院など複数部門でAI活用を開始した。 行政業務のデジタル変革と効率化を目的としており、公共サービスの現場にAIを実装することで、市民へのサービス提供を最適化する狙いがある。"
-      },
-      "en": {
-        "title": "Western Cape Government launches AIFOD initiative to integrate AI across diverse public sectors including infrastructure and healthcare",
-        "summary": "The Western Cape Government in South Africa has formally introduced the AI for Developing Countries Forum (AIFOD) program, deploying AI tools across key departments such as the Department of Infrastructure, the Western Cape Archives, and Groote Schuur Hospital. This initiative aims to accelerate administrative transformation and operational efficiency by embedding AI into essential public services. For developers and civic tech practitioners, this move highlights the practical challenges and strategies involved in scaling AI solutions within government frameworks. Observing how these specific departments navigate the integration of AI models to streamline bureaucratic workflows offers critical insights into the real-world application of public sector DX, proving that government-led digital innovation requires systemic adaptation rather than just technical implementation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-11-17T11:31:44.084Z"
   }
 ]
