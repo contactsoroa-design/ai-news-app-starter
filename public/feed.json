@@ -1,5 +1,114 @@
 [
   {
+    "id": "art-1797525229522-t9nbq",
+    "source_id": "source-aws-ml",
+    "source_name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+    "published_at": "2026-12-17T16:07:06.000Z",
+    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part2-featured-image.png",
+    "title_ja": "AWS、巨大モデル推論をGPUノード間に分散する最適化手法を公開―Amazon EKSとSageMaker HyperPod活用によるスループット最大化の指針",
+    "summary_ja": "AWSは、Amazon EKSとSageMaker HyperPod上で巨大モデルの推論をGPUノード間に分散する最適化戦略を解説した。 モデルのサイズに応じたパイプライン並列化、DeepEPを活用した専門家分散、プリフィルとデコード処理の分離による遅延抑制が鍵となる。 ネットワークのボトルネックを解消し、推論の応答速度を安定させるには、単なる計算リソースの増強ではなく、ワークロード特性に合わせた緻密なノード間配置設計が開発者に求められる。",
+    "translations": {
+      "ja": {
+        "title": "AWS、巨大モデル推論をGPUノード間に分散する最適化手法を公開―Amazon EKSとSageMaker HyperPod活用によるスループット最大化の指針",
+        "summary": "AWSは、Amazon EKSとSageMaker HyperPod上で巨大モデルの推論をGPUノード間に分散する最適化戦略を解説した。 モデルのサイズに応じたパイプライン並列化、DeepEPを活用した専門家分散、プリフィルとデコード処理の分離による遅延抑制が鍵となる。 ネットワークのボトルネックを解消し、推論の応答速度を安定させるには、単なる計算リソースの増強ではなく、ワークロード特性に合わせた緻密なノード間配置設計が開発者に求められる。"
+      },
+      "en": {
+        "title": "AWS Details Strategies for Splitting Large Model Inference Across GPU Nodes on Amazon EKS and SageMaker HyperPod",
+        "summary": "AWS has published a technical guide on optimizing large model inference by splitting workloads across GPU nodes using Amazon EKS and SageMaker HyperPod. The core strategy hinges on matching the architecture to the model size: using replication for models that fit, pipeline parallelism for those that do not, and leveraging DeepEP for expert-wide distribution. Crucially, the guide emphasizes decoupling prefill and decode phases while maintaining close replica placement to mitigate network latency. For builders engineering production AI backends, the takeaway is that raw compute scaling fails without architecture-aware placement; minimizing cross-node network exposure on every token is essential to sustaining high throughput for massive generative AI models at scale."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-17T16:33:49.522Z"
+  },
+  {
+    "id": "art-1797525220948-n9vqp",
+    "source_id": "source-github-copilot",
+    "source_name": "GitHub Copilot Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+    "published_at": "2026-12-17T16:20:31.000Z",
+    "og_image_url": "https://blog.github.com/media/changelog/billing-prerequisites-for-enabling-code-quality-ga/code-quality-billing-social.png",
+    "title_ja": "GitHub、「Code Quality」機能の有効化に課金設定を必須化へ（TeamおよびEnterprise Cloud対象）",
+    "summary_ja": "GitHubは、TeamおよびEnterprise Cloudプランにおいて、プライベートまたは内部リポジトリでの「GitHub Code Quality」有効化に課金設定を必須化しました。 これまでは課金設定なしでも機能を利用できましたが、今後は組織やエンタープライズの支払情報の登録が必須となります。 なお、既に有効化済みの設定には影響しませんが、新規導入時は支払い設定を確認する必要があります。",
+    "translations": {
+      "ja": {
+        "title": "GitHub、「Code Quality」機能の有効化に課金設定を必須化へ（TeamおよびEnterprise Cloud対象）",
+        "summary": "GitHubは、TeamおよびEnterprise Cloudプランにおいて、プライベートまたは内部リポジトリでの「GitHub Code Quality」有効化に課金設定を必須化しました。 これまでは課金設定なしでも機能を利用できましたが、今後は組織やエンタープライズの支払情報の登録が必須となります。 なお、既に有効化済みの設定には影響しませんが、新規導入時は支払い設定を確認する必要があります。"
+      },
+      "en": {
+        "title": "GitHub Now Requires Active Billing to Enable Code Quality Features for Team and Enterprise Cloud Organizations",
+        "summary": "GitHub has updated the requirements for \"GitHub Code Quality,\" now mandating that organizations or enterprises on Team and Enterprise Cloud plans must have active billing information configured before enabling the feature on private or internal repositories. This change specifically targets new enablement; existing configurations remain functional and unaffected. The move aims to streamline license compliance and infrastructure management for corporate accounts. For engineering leads and organization admins, this means payment methods must now be verified prior to onboarding new development tools within the GitHub ecosystem. Builders should audit their organization settings now to ensure that critical quality gates aren't blocked by missing payment details during future repository setup or workflow integrations."
+      }
+    },
+    "tool_tags": [
+      "GitHub Copilot"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-17T16:33:40.948Z"
+  },
+  {
+    "id": "art-1797525189123-ll6jn",
+    "source_id": "source-hf",
+    "source_name": "Hugging Face Blog / Papers",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "published_at": "2026-12-17T00:00:00.000Z",
+    "og_image_url": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+    "title_ja": "Hugging FaceがAI評価の現状を体系化。「専門性・アクセス・オープン性」の3軸で見るAIモデル評価エコシステムの構造",
+    "summary_ja": "Hugging Faceは、複雑化するAIモデルの評価手法を「専門性」「アクセス権」「オープン性」の3軸で分類し、エコシステムの全体像を解明した。 現在の評価は、公開ランキングから秘匿性の高い独自ベンチマークまで混在しており、単一の指標ではモデルの真の性能を測れない。 開発者は、自身のユースケースに合わせ、公開データセットによる一般評価と、特定タスクに特化した独自の信頼性評価を使い分ける戦略が求められる。",
+    "translations": {
+      "ja": {
+        "title": "Hugging FaceがAI評価の現状を体系化。「専門性・アクセス・オープン性」の3軸で見るAIモデル評価エコシステムの構造",
+        "summary": "Hugging Faceは、複雑化するAIモデルの評価手法を「専門性」「アクセス権」「オープン性」の3軸で分類し、エコシステムの全体像を解明した。 現在の評価は、公開ランキングから秘匿性の高い独自ベンチマークまで混在しており、単一の指標ではモデルの真の性能を測れない。 開発者は、自身のユースケースに合わせ、公開データセットによる一般評価と、特定タスクに特化した独自の信頼性評価を使い分ける戦略が求められる。"
+      },
+      "en": {
+        "title": "Hugging Face Maps the AI Evaluation Ecosystem Across Three Key Dimensions: Expertise, Access, and Openness",
+        "summary": "Hugging Face has synthesized the fragmented AI evaluation landscape by categorizing frameworks across three critical dimensions: expert involvement, accessibility, and openness levels. The report highlights that evaluation is no longer a single metric challenge but a complex ecosystem where public leaderboards provide general benchmarks while bespoke, private assessments remain necessary for reliability. For builders deploying models, the core takeaway is that reliance on generic benchmarks is insufficient for production-grade quality. You must design a hybrid strategy that combines public evaluation data for broad alignment with specialized, task-specific testing environments. This shift from simple “vibes” to structured, rigorous evaluation architectures is essential for verifying model performance in high-stakes, real-world applications where reliability is non-negotiable."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-17T16:33:09.123Z"
+  },
+  {
+    "id": "art-1797525179401-ym2wk",
+    "source_id": "source-appfigures",
+    "source_name": "Appfigures ASO Blog",
+    "url": "https://appfigures.com/resources/guides/how-to-ab-test-app-store-connect",
+    "published_at": "2026-12-17T16:32:59.401Z",
+    "og_image_url": "https://resources-cdn.appfigures.com/guides/ab-testing-app-store-connect/cover.png",
+    "title_ja": "App Store Connectのプロダクトページ最適化：A/Bテストの実施手順と有意差を導くための統計的なサンプルサイズ設計の鉄則",
+    "summary_ja": "App Store Connectを用いたプロダクトページ最適化のA/Bテストにおいて、スクリーンショットやアイコンの変更がコンバージョン率に与える影響を正確に測定する方法を解説。 誤った結果を招かないための適切なサンプルサイズの設定や、期間の選定、結果の解釈における統計的な注意点を詳述する。 ASOを最適化し、アプリのダウンロード数を最大化したい開発者やマーケターにとって、テストの信頼性を確保するための必読のガイドラインだ。",
+    "translations": {
+      "ja": {
+        "title": "App Store Connectのプロダクトページ最適化：A/Bテストの実施手順と有意差を導くための統計的なサンプルサイズ設計の鉄則",
+        "summary": "App Store Connectを用いたプロダクトページ最適化のA/Bテストにおいて、スクリーンショットやアイコンの変更がコンバージョン率に与える影響を正確に測定する方法を解説。 誤った結果を招かないための適切なサンプルサイズの設定や、期間の選定、結果の解釈における統計的な注意点を詳述する。 ASOを最適化し、アプリのダウンロード数を最大化したい開発者やマーケターにとって、テストの信頼性を確保するための必読のガイドラインだ。"
+      },
+      "en": {
+        "title": "Mastering Product Page Optimization: How to Run Rigorous A/B Tests and Validate Results in App Store Connect",
+        "summary": "Appfigures outlines the essential framework for running effective A/B tests within App Store Connect, specifically focusing on product page experiments like screenshot and icon variants. The guide emphasizes the critical importance of calculating sufficient sample sizes to ensure statistical significance, preventing developers from making hasty decisions based on noisy data. It walks through the process of setting test durations, segmenting audiences, and interpreting conversion rate fluctuations to avoid common pitfalls in ASO strategy. For builders and mobile marketers, the takeaway is clear: optimizing your store presence requires more than just launching experiments—it demands a disciplined approach to data collection and analysis to truly drive sustainable growth in app downloads and user acquisition."
+      }
+    },
+    "tool_tags": [
+      "Appfigures"
+    ],
+    "genre_tags": [
+      "マーケ・集客・ASO",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-17T16:32:59.401Z"
+  },
+  {
     "id": "art-1797524263066-paxfl",
     "source_id": "source-aws-ml",
     "source_name": "AWS Machine Learning Blog",
@@ -42360,35 +42469,6 @@
     "created_at": "2026-12-01T18:32:07.269Z"
   },
   {
-    "id": "art-1796149025576-6yaaj",
-    "source_id": "source-github-copilot",
-    "source_name": "GitHub Copilot Changelog",
-    "url": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
-    "published_at": "2026-11-30T19:41:45.000Z",
-    "og_image_url": "https://blog.github.com/changelog-social/improvements.jpg",
-    "title_ja": "GitHub Copilot「Code Quality」設定の不具合を修正、組織レベルの適用漏れと不要な課金を防止",
-    "summary_ja": "GitHubは、組織レベルで設定した「Code Quality」機能の有効・無効化が個別のリポジトリへ正常に反映されない不具合を修正した。 これまで設定が正しく伝搬せず、無効にしたはずの機能が有効なまま残り、予期せぬ課金が発生するリスクがあった。 今回の修正により、組織全体でのポリシー適用が確実になり、不要な使用料の発生を防ぐことができるようになる。 管理者にとっては、設定管理の信頼性が向上し、コストコントロールが容易になるアップデートだ。",
-    "translations": {
-      "ja": {
-        "title": "GitHub Copilot「Code Quality」設定の不具合を修正、組織レベルの適用漏れと不要な課金を防止",
-        "summary": "GitHubは、組織レベルで設定した「Code Quality」機能の有効・無効化が個別のリポジトリへ正常に反映されない不具合を修正した。 これまで設定が正しく伝搬せず、無効にしたはずの機能が有効なまま残り、予期せぬ課金が発生するリスクがあった。 今回の修正により、組織全体でのポリシー適用が確実になり、不要な使用料の発生を防ぐことができるようになる。 管理者にとっては、設定管理の信頼性が向上し、コストコントロールが容易になるアップデートだ。"
-      },
-      "en": {
-        "title": "GitHub patches Code Quality settings bug to prevent inconsistent enforcement and accidental billing charges",
-        "summary": "GitHub has resolved a critical bug where organization-level GitHub Code Quality settings failed to propagate consistently across individual repositories. Previously, these synchronization errors meant that disabling the feature at the organizational level might not actually stop it across all projects, leading to lingering functionality and—more critically—unexpected usage charges. This fix ensures that compliance and security settings are strictly enforced globally, allowing engineering managers to trust their policy configurations. For teams relying on GitHub Copilot for automated code review, this update eliminates the risk of paying for unwanted tool overhead, providing much-needed clarity and control over enterprise-wide operational costs as teams scale their CI/CD workflows and code maintenance strategies."
-      }
-    },
-    "tool_tags": [
-      "GitHub Copilot"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "コスト・API料金",
-      "開発"
-    ],
-    "created_at": "2026-12-01T18:17:05.576Z"
-  },
-  {
     "id": "art-1796149018722-z4bqx",
     "source_id": "source-openrouter",
     "source_name": "OpenRouter Announcements",
@@ -52496,32 +52576,6 @@
     "created_at": "2026-11-19T07:16:36.976Z"
   },
   {
-    "id": "art-1795057355375-ljs70",
-    "source_id": "source-aws-ml",
-    "source_name": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard/",
-    "published_at": "2026-11-18T22:31:04.000Z",
-    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/18/ML-22496-featured-image.png",
-    "title_ja": "AWS、SageMaker JumpStartに「モデルリーダーボード」を導入。70種類超の基盤モデルを精度・速度・コストで即座に比較可能に",
-    "summary_ja": "AWSはSageMaker JumpStartに、70種類を超える基盤モデルを横並びで比較できるリーダーボード機能を追加した。 開発者はモデルの品質、推論速度、コスト効率をSageMaker Studio上で直接確認できるため、ユースケースに最適なモデル選定を迅速に行える。 特定のタスクに対するモデルのベンチマーク結果だけでなく、選定からデプロイまでのワークフローが統合されており、LLM導入時のモデル検証フェーズを大幅に短縮する重要なツールとなる。",
-    "translations": {
-      "ja": {
-        "title": "AWS、SageMaker JumpStartに「モデルリーダーボード」を導入。70種類超の基盤モデルを精度・速度・コストで即座に比較可能に",
-        "summary": "AWSはSageMaker JumpStartに、70種類を超える基盤モデルを横並びで比較できるリーダーボード機能を追加した。 開発者はモデルの品質、推論速度、コスト効率をSageMaker Studio上で直接確認できるため、ユースケースに最適なモデル選定を迅速に行える。 特定のタスクに対するモデルのベンチマーク結果だけでなく、選定からデプロイまでのワークフローが統合されており、LLM導入時のモデル検証フェーズを大幅に短縮する重要なツールとなる。"
-      },
-      "en": {
-        "title": "AWS launches SageMaker JumpStart Model Leaderboard to compare 70+ foundation models on quality, speed, and cost",
-        "summary": "AWS has unveiled the SageMaker JumpStart Model Leaderboard, a native feature allowing developers to evaluate over 70 foundation models side-by-side directly within SageMaker Studio. This dashboard provides critical performance metrics, including model quality, inference latency, and total cost, simplifying the decision-making process for production AI workloads. By integrating these benchmarks directly into the deployment pipeline, teams can bypass manual testing silos and move faster from model selection to final deployment. For builders, this functionality shifts model evaluation from guesswork to data-driven selection, drastically reducing the time spent vetting candidates for specific applications. It effectively standardizes how engineering teams balance the inherent trade-offs between speed, accuracy, and operational overhead when integrating large language models into enterprise environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-19T03:02:35.375Z"
-  },
-  {
     "id": "art-1795054609969-evyot",
     "source_id": "source-heygen-ugc",
     "source_name": "HeyGen API Changelog",
@@ -52549,33 +52603,6 @@
       "SNS・ショート動画"
     ],
     "created_at": "2026-11-19T02:16:49.969Z"
-  },
-  {
-    "id": "art-1795052853900-ry3sd",
-    "source_id": "source-aws-ml",
-    "source_name": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-workload-recovery-and-expanded-infrastructure-checks-on-amazon-sagemaker-hyperpod/",
-    "published_at": "2026-11-18T23:03:29.000Z",
-    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/17/ML-22383-featured-image.png",
-    "title_ja": "AWS、SageMaker HyperPodにワークロード復旧と拡張インフラ診断機能を導入―大規模LLM学習の停止を防ぎ、計算効率（Goodput）を向上",
-    "summary_ja": "AWSは「Amazon SageMaker HyperPod」をアップデートし、学習ジョブの自動復旧機能と詳細なインフラ診断機能を追加した。 これにより、個々のノードが正常に見えても発生する計算エラーやハングアップを早期検出し、大規模モデル学習における「Goodput（実効計算量）」を最大化する。 複雑な分散学習環境におけるデバッグコストを削減し、安定したAI開発パイプラインを維持するための必須機能といえる。",
-    "translations": {
-      "ja": {
-        "title": "AWS、SageMaker HyperPodにワークロード復旧と拡張インフラ診断機能を導入―大規模LLM学習の停止を防ぎ、計算効率（Goodput）を向上",
-        "summary": "AWSは「Amazon SageMaker HyperPod」をアップデートし、学習ジョブの自動復旧機能と詳細なインフラ診断機能を追加した。 これにより、個々のノードが正常に見えても発生する計算エラーやハングアップを早期検出し、大規模モデル学習における「Goodput（実効計算量）」を最大化する。 複雑な分散学習環境におけるデバッグコストを削減し、安定したAI開発パイプラインを維持するための必須機能といえる。"
-      },
-      "en": {
-        "title": "AWS updates SageMaker HyperPod with automated workload recovery and enhanced infrastructure diagnostics to boost AI training goodput",
-        "summary": "AWS has updated Amazon SageMaker HyperPod to include automated workload recovery and expanded infrastructure health checks designed to address the common issue where training jobs stall or produce corrupted results despite individual nodes appearing healthy. By identifying these silent failures earlier, the system significantly improves the 'goodput' of massive LLM training runs. This feature set directly tackles the operational overhead inherent in large-scale distributed computing, where debugging stalled jobs can often become more costly than the compute time itself. For AI engineers managing large clusters, this update simplifies the maintenance of stable training pipelines, allowing teams to focus on model performance rather than manually triaging and restarting failed distributed jobs in complex infrastructure environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "アップデート"
-    ],
-    "created_at": "2026-11-19T01:47:33.900Z"
   },
   {
     "id": "art-1795051920285-htugh",
@@ -54440,33 +54467,5 @@
       "開発"
     ],
     "created_at": "2026-11-17T16:47:05.816Z"
-  },
-  {
-    "id": "art-1794933110814-61bjq",
-    "source_id": "source-appfigures",
-    "source_name": "Appfigures ASO Blog",
-    "url": "https://appfigures.com/resources/guides/how-to-find-competitor-app-keywords",
-    "published_at": "2026-11-17T16:31:50.814Z",
-    "og_image_url": "https://af-resources.s3.amazonaws.com/guides/competitor-keyword-analysis/competitor-keywor-analysis-cover-compressor.png",
-    "title_ja": "App StoreとGoogle Playで競合アプリがランクインしているキーワードを特定し、ASO戦略を強化するための実戦的な抽出メソッドを解説",
-    "summary_ja": "ASOの改善において、競合他社がどのキーワードで検索上位を獲得しているかを把握することは不可欠だ。 本記事では、App StoreおよびGoogle Playにおける競合アプリの特定方法や、タイトル・サブタイトルからキーワードを抽出する具体的な手法を解説する。 単に競合を追うだけでなく、抽出したキーワードを元に自身のASOリストを拡充することで、検索流入を最大化し、新規ユーザー獲得効率を高めるための実践的なロードマップとして活用できる。",
-    "translations": {
-      "ja": {
-        "title": "App StoreとGoogle Playで競合アプリがランクインしているキーワードを特定し、ASO戦略を強化するための実戦的な抽出メソッドを解説",
-        "summary": "ASOの改善において、競合他社がどのキーワードで検索上位を獲得しているかを把握することは不可欠だ。 本記事では、App StoreおよびGoogle Playにおける競合アプリの特定方法や、タイトル・サブタイトルからキーワードを抽出する具体的な手法を解説する。 単に競合を追うだけでなく、抽出したキーワードを元に自身のASOリストを拡充することで、検索流入を最大化し、新規ユーザー獲得効率を高めるための実践的なロードマップとして活用できる。"
-      },
-      "en": {
-        "title": "How to reverse-engineer competitor keyword rankings on the App Store and Google Play to maximize your ASO visibility",
-        "summary": "Understanding exactly which keywords drive search rankings for competitor apps is a cornerstone of effective App Store Optimization. This guide breaks down the essential process for reverse-engineering competitor strategies on both the Apple App Store and Google Play. It focuses on mapping your specific product against direct competitors and rigorously mining their metadata, including app titles and subtitles, to reveal the hidden terms driving their traffic. By systematically harvesting these terms and integrating them into your own ASO keyword lists, you can significantly broaden your reach and sharpen your discovery strategy. For developers and marketers aiming to capture more organic downloads, this is a repeatable framework to identify high-value search terms and ultimately outperform rivals in the store results."
-      }
-    },
-    "tool_tags": [
-      "Appfigures"
-    ],
-    "genre_tags": [
-      "マーケ・集客・ASO",
-      "開発"
-    ],
-    "created_at": "2026-11-17T16:31:50.814Z"
   }
 ]
