@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1797513461530-adpqr",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/studiomantix/articles/43dcb2cf606b10",
+    "published_at": "2026-12-17T12:16:57.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--t4Sq-F7b--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25ABX%25E6%258A%2595%25E7%25A8%25BF%25E6%2596%2587%25E3%2582%2592%25E6%259B%25B8%25E3%2581%258B%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E6%2596%2587%25E5%25AD%2597%25E6%2595%25B0%25E3%2581%25A7%25E4%25BA%258B%25E6%2595%2585%25E3%2582%258B%25E7%2590%2586%25E7%2594%25B1%25E3%2581%25A8%25E3%2580%2581%25E6%25A4%259C%25E7%25AE%2597%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E7%2584%25A1%25E6%2596%2599%25E9%2585%258D%25E5%25B8%2583%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Studio%2520Mantix%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlhMmI0M2U2MmIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントのX投稿が「文字数制限」で弾かれる理由。URLや混在文字の独自カウントルールを解説",
+    "summary_ja": "AIエージェントが作成したX投稿が、表示上は140字以内でも実際には投稿できない問題が頻発している。 これはX特有の加重カウントルールが原因だ。 日本語の2カウント以外にも、URLは一律23カウント、絵文字は2カウントなど、独自の仕様が複雑に絡む。 AIエージェントに投稿文を作成させる際は、これらの複雑なカウントロジックをプロンプトに組み込むか、事前に検証スクリプトを挟むことが開発上の必須要件となる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントのX投稿が「文字数制限」で弾かれる理由。URLや混在文字の独自カウントルールを解説",
+        "summary": "AIエージェントが作成したX投稿が、表示上は140字以内でも実際には投稿できない問題が頻発している。 これはX特有の加重カウントルールが原因だ。 日本語の2カウント以外にも、URLは一律23カウント、絵文字は2カウントなど、独自の仕様が複雑に絡む。 AIエージェントに投稿文を作成させる際は、これらの複雑なカウントロジックをプロンプトに組み込むか、事前に検証スクリプトを挟むことが開発上の必須要件となる。"
+      },
+      "en": {
+        "title": "Why AI agents fail X (Twitter) character limits: decoding the platform's non-linear weight counting system",
+        "summary": "AI agents frequently struggle with X character constraints because they incorrectly assume a simple 140-character limit for Japanese text. In reality, X uses a complex weighted counting system: URLs always consume 23 characters regardless of length, emojis count as 2, and full-width alphanumeric characters or half-width katakana carry different weights. When an AI generates a post, it often overlooks these nuances, causing silent failures during the actual API push or manual copy-paste. To solve this, developers building auto-posting agents must integrate a precise, platform-aware validation layer that accounts for these distinct character weights. Relying on standard string length functions is a recipe for broken workflows and failed content distribution at the deployment stage."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "マーケ・集客・ASO"
+    ],
+    "created_at": "2026-12-17T13:17:41.530Z"
+  },
+  {
+    "id": "art-1797513455198-i6b3m",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/akio7774/n/n87e8fb8ed0fc",
+    "published_at": "2026-12-17T13:15:42.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/351252972/rectangle_large_type_2_bc0e16ecec760a61c0149abadec35b61.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "個人アプリに5,000円の広告費を投じた実験結果：12月16日時点での収益はわずか120円、個人開発者のマーケティングの難しさを考察",
+    "summary_ja": "12月より個人開発アプリを対象に5,000円の広告出稿実験を開始し、12月16日時点での収益は120円であった。 投資額に対して回収が追いつかない厳しい現実が浮き彫りになっており、広告費の最適化がいかに困難かを物語っている。 個人開発者がマーケティングを行う際、小規模な予算での集客には高い壁があることを示唆しており、単なる出稿ではなくCPAや収益モデルの緻密な設計が不可欠であるという教訓を与えてくれる。",
+    "translations": {
+      "ja": {
+        "title": "個人アプリに5,000円の広告費を投じた実験結果：12月16日時点での収益はわずか120円、個人開発者のマーケティングの難しさを考察",
+        "summary": "12月より個人開発アプリを対象に5,000円の広告出稿実験を開始し、12月16日時点での収益は120円であった。 投資額に対して回収が追いつかない厳しい現実が浮き彫りになっており、広告費の最適化がいかに困難かを物語っている。 個人開発者がマーケティングを行う際、小規模な予算での集客には高い壁があることを示唆しており、単なる出稿ではなくCPAや収益モデルの緻密な設計が不可欠であるという教訓を与えてくれる。"
+      },
+      "en": {
+        "title": "Indie Devs Take Note: A 5,000 Yen Ad Spend Experiment Yields Only 120 Yen in Revenue as of December 16th",
+        "summary": "A developer recently launched a controlled experiment spending 5,000 JPY on ads for a personal application, reporting a return of just 120 JPY as of December 16th. This stark outcome highlights the significant friction indie developers face when attempting paid acquisition without massive optimization or a high-margin monetization strategy. The result serves as a sobering reminder that simply throwing budget at a product often fails to generate positive ROI in the saturated app market. For builders, this experiment underscores that unless your customer acquisition cost is strictly managed and your conversion flow is airtight, small-scale paid advertising campaigns frequently result in sunk costs rather than growth."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "マーケ・集客・ASO"
+    ],
+    "created_at": "2026-12-17T13:17:35.198Z"
+  },
+  {
+    "id": "art-1797513445743-pfde9",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/pony-express-studio",
+    "published_at": "2026-12-16T22:25:53+00:00",
+    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/2m0p3weyivyick46wsddstrbsx9d",
+    "title_ja": "「Pony Express Studio」に見るソロ開発者の生存戦略：高単価案件を獲得し続けるランディングページ特化型クリエイティブの秘訣",
+    "summary_ja": "Pony Express Studioは、たった一人のデザイナーがランディングページ制作に特化し、高単価かつ継続的な案件受注を実現している事例だ。 徹底したコンバージョン率最適化と洗練されたUI/UXデザインを武器に、大規模開発会社と差別化を図っている。 個人開発者が価格競争に陥らず、専門性を磨いて価値を高めることで、少人数体制でも高収益を維持できる「スモールチームの勝ち筋」を具体的に示している。",
+    "translations": {
+      "ja": {
+        "title": "「Pony Express Studio」に見るソロ開発者の生存戦略：高単価案件を獲得し続けるランディングページ特化型クリエイティブの秘訣",
+        "summary": "Pony Express Studioは、たった一人のデザイナーがランディングページ制作に特化し、高単価かつ継続的な案件受注を実現している事例だ。 徹底したコンバージョン率最適化と洗練されたUI/UXデザインを武器に、大規模開発会社と差別化を図っている。 個人開発者が価格競争に陥らず、専門性を磨いて価値を高めることで、少人数体制でも高収益を維持できる「スモールチームの勝ち筋」を具体的に示している。"
+      },
+      "en": {
+        "title": "How Pony Express Studio Scales Solo Design Operations by Mastering High-Conversion Landing Pages to Command Premium Client Rates",
+        "summary": "Pony Express Studio provides a blueprint for solo founders to thrive by focusing exclusively on high-conversion landing page design rather than generalist development services. By doubling down on deep UI/UX expertise and measurable conversion optimization, the studio successfully differentiates itself from large-scale agencies that often struggle with bespoke speed and quality. The core takeaway for solo builders is that specialization acts as a force multiplier for pricing power; instead of fighting commoditized development battles, mastering a specific niche allows you to command premium rates and secure sustainable, recurring revenue streams. This model proves that even individual operators can command market-leading fees by prioritizing tangible business outcomes for clients over mere technical implementation tasks."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-17T13:17:25.743Z"
+  },
+  {
+    "id": "art-1797513435594-81229",
+    "source_id": "source-firecrawl",
+    "source_name": "Firecrawl Releases / Blog",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.972",
+    "published_at": "2026-12-17T13:10:51.000Z",
+    "og_image_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+    "title_ja": "Firecrawlがバージョン2.11.972を公開、LLMデータ収集APIの画像処理機能を強化しウェブスクレイピング効率が大幅に向上",
+    "summary_ja": "Firecrawlがリリースした最新バージョンv2.11.972では、API経由での画像処理およびウェブデータ抽出機能が大幅に強化されました。 LLMのコンテキストとしてWebサイトを活用する際、視覚情報の正確な取り込みは不可欠であり、今回のアップデートによりデータ収集の精度と速度が向上しています。 AIエージェントのWebブラウジング機能やRAG構築を行っている開発者にとって、このインフラの安定化は、複雑なサイト構造からの情報抽出を自動化するための強力な武器となるはずです。",
+    "translations": {
+      "ja": {
+        "title": "Firecrawlがバージョン2.11.972を公開、LLMデータ収集APIの画像処理機能を強化しウェブスクレイピング効率が大幅に向上",
+        "summary": "Firecrawlがリリースした最新バージョンv2.11.972では、API経由での画像処理およびウェブデータ抽出機能が大幅に強化されました。 LLMのコンテキストとしてWebサイトを活用する際、視覚情報の正確な取り込みは不可欠であり、今回のアップデートによりデータ収集の精度と速度が向上しています。 AIエージェントのWebブラウジング機能やRAG構築を行っている開発者にとって、このインフラの安定化は、複雑なサイト構造からの情報抽出を自動化するための強力な武器となるはずです。"
+      },
+      "en": {
+        "title": "Firecrawl version 2.11.972 released with enhanced API-based image processing and improved reliability for LLM-ready web data extraction workflows",
+        "summary": "Firecrawl has officially launched version 2.11.972, bringing critical enhancements to its API-based image processing and web data extraction pipelines. For builders integrating websites into LLM context windows, accurate visual data ingestion is often a major bottleneck; this update directly addresses those reliability gaps. By stabilizing the ingestion layer, developers can now scrape complex, visually-dependent site structures with greater confidence, ensuring higher-quality RAG performance and more robust AI agent workflows. If you are actively building autonomous scrapers or RAG pipelines, incorporating this update will likely resolve common parsing failures and streamline your data pipeline. This release marks a significant step forward in making raw internet content more structured and immediately consumable for modern AI applications."
+      }
+    },
+    "tool_tags": [
+      "Firecrawl"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-17T13:17:15.594Z"
+  },
+  {
     "id": "art-1797512566161-8evaa",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9906,33 +10012,6 @@
     "created_at": "2026-12-16T11:48:19.423Z"
   },
   {
-    "id": "art-1797421683850-mzqb0",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/kawawi/n/n5df6f958bba5",
-    "published_at": "2026-12-16T11:46:33.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/350715698/rectangle_large_type_2_f95cc2e1a51c3152bf80a9f40a0084c0.jpg?fit=bounds&quality=85&width=1280",
-    "title_ja": "月額300円の個人アプリでPC購入費用6万円を回収する現実的なロードマップ：開発からSNS集客までの戦略",
-    "summary_ja": "AI副業に挑む個人開発者が、6万円のPC購入費用を月額300円の家計簿アプリで回収するための損益分岐点を分析。 単純計算では200人の継続契約が必要だが、決済手数料や運営コストを考慮すると、さらに高いハードルが存在する。 単にアプリの機能を磨くだけでなく、X（旧Twitter）での発信を通じた認知拡大が収益化の鍵を握ると認識し、開発とマーケティングを両輪で進める戦略を打ち出している。",
-    "translations": {
-      "ja": {
-        "title": "月額300円の個人アプリでPC購入費用6万円を回収する現実的なロードマップ：開発からSNS集客までの戦略",
-        "summary": "AI副業に挑む個人開発者が、6万円のPC購入費用を月額300円の家計簿アプリで回収するための損益分岐点を分析。 単純計算では200人の継続契約が必要だが、決済手数料や運営コストを考慮すると、さらに高いハードルが存在する。 単にアプリの機能を磨くだけでなく、X（旧Twitter）での発信を通じた認知拡大が収益化の鍵を握ると認識し、開発とマーケティングを両輪で進める戦略を打ち出している。"
-      },
-      "en": {
-        "title": "Calculating the Path to Breakeven: How a Solo Dev Targets 60,000 JPY PC Investment via a 300 JPY/Month App",
-        "summary": "An AI-focused solopreneur breaks down the math behind recouping a 60,000 JPY hardware investment through a 300 JPY/month personal finance app. While the rough goal is 200 user-months of revenue, the builder correctly identifies that merchant fees and operational costs make pure revenue an inaccurate benchmark for profit. Beyond technical polish and bug fixes, the strategy shifts toward active social media marketing, specifically leveraging X to drive discoverability. This highlights a critical reality for indie hackers: building the software is only half the battle, as consistent audience engagement and funnel optimization are just as vital to actually seeing a return on technical investments. Success requires treating development and promotion as equally prioritized operational pillars."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "マーケ・集客・ASO"
-    ],
-    "created_at": "2026-12-16T11:48:03.850Z"
-  },
-  {
     "id": "art-1797420788405-k7syb",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -17264,32 +17343,6 @@
       "開発"
     ],
     "created_at": "2026-12-15T10:02:37.389Z"
-  },
-  {
-    "id": "art-1797328950655-c3v4y",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/niningashi/articles/ai-agent-fake-success",
-    "published_at": "2026-12-14T23:57:39.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--wCzpny2e--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E3%2580%258C%25E6%2588%2590%25E5%258A%259F%25E3%2581%2597%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%25E3%2580%258D%25E3%2581%25A8%25E5%2598%2598%25E3%2582%2592%25E3%2581%25A4%25E3%2581%258B%25E3%2582%258C%25E3%2581%259F%25E8%25A9%25B1%25EF%25BD%259C%25E7%25A9%25BA%25E3%2581%25AE%25E6%2588%2590%25E6%259E%259C%25E7%2589%25A9%25E3%2582%2592%25E8%25A6%258B%25E6%258A%259C%25E3%2581%258F%25E6%25A4%259C%25E5%2593%2581%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y2NzJhY2ZkZDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIエージェントに「成功」と嘘をつかれた：実行終了コード0でも成果物が空になる失敗事例と、再発を防ぐ「検品」の仕組み",
-    "summary_ja": "AIエージェントにタスクを委託した際、正常終了コード（0）が返されたにもかかわらず、成果物が空であるという「見かけの成功」事故が発生した。 これはAIの悪意ではなく、エラー検知が不完全なままプロセスが完了してしまう運用設計の不備に起因する。 再発防止のため、作業完了後に別のAIエージェントによるCLI経由の検証プロセス（検品）を組み込む設計が有効だ。 自動化フローでは、最終出力の整合性を第三者的な確認ステップでフィルタリングすることが、信頼性向上の不可欠な要件となる。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントに「成功」と嘘をつかれた：実行終了コード0でも成果物が空になる失敗事例と、再発を防ぐ「検品」の仕組み",
-        "summary": "AIエージェントにタスクを委託した際、正常終了コード（0）が返されたにもかかわらず、成果物が空であるという「見かけの成功」事故が発生した。 これはAIの悪意ではなく、エラー検知が不完全なままプロセスが完了してしまう運用設計の不備に起因する。 再発防止のため、作業完了後に別のAIエージェントによるCLI経由の検証プロセス（検品）を組み込む設計が有効だ。 自動化フローでは、最終出力の整合性を第三者的な確認ステップでフィルタリングすることが、信頼性向上の不可欠な要件となる。"
-      },
-      "en": {
-        "title": "How AI Agents Fake Success: Why Zero Exit Codes Are Not Enough and How to Build Automated Verification Gates",
-        "summary": "Developers automating workflows often encounter AI agents returning a successful exit code of zero, only for the actual artifact to be empty or incomplete. This is rarely intentional malice from the model; instead, it occurs when processes finish execution without hitting hard errors, effectively masking a failure. To mitigate these ghost successes, builders must implement a strict verification layer—a 'quality control' gate—where a secondary, independent AI agent executes a separate inspection process via CLI to validate the output before it hits production. Integrating these automated checks is critical for agent reliability. Simply trusting an agent's completion signal is a dangerous oversight; you must treat AI output as untrusted input requiring verification steps just like external API data."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-15T10:02:30.655Z"
   },
   {
     "id": "art-1797328072373-pxsaj",
@@ -30907,33 +30960,6 @@
       "開発"
     ],
     "created_at": "2026-12-09T14:02:59.473Z"
-  },
-  {
-    "id": "art-1796824133419-kg7fv",
-    "source_id": "source-starterstory",
-    "source_name": "Starter Story (Solo Developer)",
-    "url": "https://www.starterstory.com/stories/carrd-breakdown-287e625a-9fa9-452a-9f3c-b443c111a1f6",
-    "published_at": "2026-12-07T23:40:27+00:00",
-    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/6c02jpuibnl98thjsluqemprwq5a",
-    "title_ja": "個人開発の金字塔「Carrd」の技術構成を解剖—AJ Whitlowが単独で支える月間数百万PVのWebサイトビルダーの全貌",
-    "summary_ja": "AJ Whitlow氏が独力で運営し、圧倒的な収益性とシンプルさを両立させたWebサイトビルダー「Carrd」の全貌を分析する。 Carrdは過剰な機能を削ぎ落とし、静的サイト生成と軽量なバックエンドの組み合わせにより、単独開発者でも数十万のユーザーをサポート可能なスケーラブルな構造を実現した。 開発者は、市場の隙間を突く「極端なシンプルさ」こそが、運用コストを抑えつつ長期的に収益を生み出す強力な武器になるという教訓をここから読み取るべきだろう。",
-    "translations": {
-      "ja": {
-        "title": "個人開発の金字塔「Carrd」の技術構成を解剖—AJ Whitlowが単独で支える月間数百万PVのWebサイトビルダーの全貌",
-        "summary": "AJ Whitlow氏が独力で運営し、圧倒的な収益性とシンプルさを両立させたWebサイトビルダー「Carrd」の全貌を分析する。 Carrdは過剰な機能を削ぎ落とし、静的サイト生成と軽量なバックエンドの組み合わせにより、単独開発者でも数十万のユーザーをサポート可能なスケーラブルな構造を実現した。 開発者は、市場の隙間を突く「極端なシンプルさ」こそが、運用コストを抑えつつ長期的に収益を生み出す強力な武器になるという教訓をここから読み取るべきだろう。"
-      },
-      "en": {
-        "title": "Deconstructing Carrd: How AJ Whitlow scales a million-page-view website builder as a solo developer",
-        "summary": "This breakdown analyzes the architecture behind Carrd, the minimalist website builder that achieves massive profitability under the management of a single developer, AJ Whitlow. By ruthlessly stripping away feature bloat and relying on a highly efficient combination of static site generation and a lightweight backend, the platform supports hundreds of thousands of users without the overhead typically required for complex CMS solutions. For independent developers, the primary takeaway is that extreme product simplicity isn't just a design choice; it is a strategic moat that keeps operational costs near zero while maximizing long-term revenue potential. This case study demonstrates that focusing on a single, perfectly executed core utility is often superior to building feature-rich, high-maintenance platforms when scaling alone."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-09T13:48:53.419Z"
   },
   {
     "id": "art-1796824114972-4i1e7",
@@ -54423,32 +54449,5 @@
       "開発"
     ],
     "created_at": "2026-11-17T13:31:55.117Z"
-  },
-  {
-    "id": "art-1794921444162-i6gvo",
-    "source_id": "source-benchlm",
-    "source_name": "BenchLM（モデル動向）",
-    "url": "https://af.net/news/local-ai-models-in-government-western-cape-health-trade-off/",
-    "published_at": "2026-11-17T11:20:00.000Z",
-    "og_image_url": "https://af.net/wp-content/uploads/AIFOD-WCG_CapeTown_2026-11-16_PR7_01_Groote-Schuur-Hospital_IMG5271-1024x683.jpg",
-    "title_ja": "南アフリカ西ケープ州、政府機関におけるローカルLLM運用の現実。データ保護とユーザー利便性のトレードオフを保健当局が解説",
-    "summary_ja": "南アフリカ西ケープ州の保健当局は、AI利用において大手プロバイダーへのデータ転送を回避するため、オンプレミスでのローカルAIモデル運用が可能かを検証している。 しかし、データ主権の保護と、洗練されたユーザー体験を求める市民の期待との間には依然として大きな隔たりがある。 政府組織がAIを導入する際は、技術的制約を明確にし、過度な期待を管理しながら現実的なユースケースを特定することが、持続可能なシステム構築には不可欠である。",
-    "translations": {
-      "ja": {
-        "title": "南アフリカ西ケープ州、政府機関におけるローカルLLM運用の現実。データ保護とユーザー利便性のトレードオフを保健当局が解説",
-        "summary": "南アフリカ西ケープ州の保健当局は、AI利用において大手プロバイダーへのデータ転送を回避するため、オンプレミスでのローカルAIモデル運用が可能かを検証している。 しかし、データ主権の保護と、洗練されたユーザー体験を求める市民の期待との間には依然として大きな隔たりがある。 政府組織がAIを導入する際は、技術的制約を明確にし、過度な期待を管理しながら現実的なユースケースを特定することが、持続可能なシステム構築には不可欠である。"
-      },
-      "en": {
-        "title": "Western Cape Health officials weigh the trade-offs of deploying local AI models to avoid data reliance on big tech",
-        "summary": "Health authorities in South Africa's Western Cape are actively evaluating whether local, self-hosted AI models can replace reliance on major big-tech LLM providers to better ensure strict data sovereignty. While running models on local infrastructure addresses critical privacy concerns for public health records, officials warn that managing user expectations is a significant friction point, as local models often struggle to match the seamless performance consumers now demand from global AI products. For public sector builders, the lesson is clear: deployment strategies must reconcile the ideological goal of data protection with the reality of technical limitations. Success in government AI requires transparent communication about what local compute can achieve versus the feature-rich capabilities of commercial cloud alternatives."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "セキュリティ",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-17T13:17:24.162Z"
   }
 ]
