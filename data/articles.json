@@ -1,5 +1,113 @@
 [
   {
+    "id": "art-1797515252827-j1ho7",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/ai_mv_generator/articles/seedance-3-0-router-failover-design",
+    "published_at": "2026-12-17T09:16:17.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Jfs2IfJq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Seedance%25203.0%2520API%2520%25E7%25A7%25BB%25E8%25A1%258C%25E3%2581%25AB%25E5%2582%2599%25E3%2581%2588%25E3%2582%258B%25E5%258B%2595%25E7%2594%25BB%25E7%2594%259F%25E6%2588%2590%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E8%25A8%25AD%25E8%25A8%2588%25EF%25BC%259A%25E7%258F%25BE%25E8%25A1%258C%25205%2520%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E6%25AF%2594%25E8%25BC%2583%25E3%2581%25A8%25E3%2583%2595%25E3%2582%25A7%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Bizmuse%2520AI%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc4MTdhNDBhM2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "ByteDance、動画生成AI「Seedance 3.0」API公開に向けたルーター設計術：5モデル比較と自動フェイルオーバーでリスクを回避",
+    "summary_ja": "2026年12月10日のSeedance 3.0 API一斉公開に備え、単一モデル依存を避け、重み付きカナリア配信と自動フェイルオーバーを統合した動画生成ルーターを構築すべきだ。 トラフィックの10%から段階的にSeedance 3.0へ移行する設計を先行させることで、API公開当日の障害リスクを最小化できる。 実務では、現行5モデルの特性を考慮したルーティング戦略が、安定運用と品質維持の鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "ByteDance、動画生成AI「Seedance 3.0」API公開に向けたルーター設計術：5モデル比較と自動フェイルオーバーでリスクを回避",
+        "summary": "2026年12月10日のSeedance 3.0 API一斉公開に備え、単一モデル依存を避け、重み付きカナリア配信と自動フェイルオーバーを統合した動画生成ルーターを構築すべきだ。 トラフィックの10%から段階的にSeedance 3.0へ移行する設計を先行させることで、API公開当日の障害リスクを最小化できる。 実務では、現行5モデルの特性を考慮したルーティング戦略が、安定運用と品質維持の鍵となる。"
+      },
+      "en": {
+        "title": "ByteDance readies Seedance 3.0 API launch: Why developers need a multi-model video generation router for safe deployment",
+        "summary": "With ByteDance confirming the Seedance 3.0 API public release for December 10, 2026, building a resilient video generation router is now critical. Rather than hard-coding dependencies, developers must implement a router featuring weighted canary deployments and automated failover. This architecture allows traffic to shift incrementally—starting at 10%—onto the new model, mitigating risks associated with a direct, all-or-nothing cutover. By benchmarking current models and preparing failover logic now, teams can ensure service continuity regardless of initial API stability or latency spikes. For builders, treating model access as an abstraction layer rather than a static endpoint is the only way to navigate the rapid evolution of foundational video models safely."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "動画",
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-17T13:47:32.827Z"
+  },
+  {
+    "id": "art-1797515246300-bha6s",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/likeseadive/articles/c3c7c90b239de6",
+    "published_at": "2026-12-17T09:40:06.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--65zGk6xq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2583%2587%25E3%2583%25BC%25E3%2583%2588%25EF%25BD%259CKids%2520Travelers%25E3%2582%2592%25E5%2585%25AC%25E9%2596%258B%25E3%2580%2581iOS%25E7%2589%2588%25E3%2581%25A8Web%25E7%2589%2588%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E3%2582%2592%25E5%2588%2586%25E3%2581%2591%25E3%2581%25A6%25E8%2580%2583%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:LikeSeaDive%25EF%25BD%259C%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25BBWeb%25E9%2596%258B%25E7%2599%25BA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkzMjFjOWExYTUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "個人開発アプリ「Kids Travelers」iOS版をリリース：iOSとWeb版のリリース戦略を分離する開発・管理の勘所",
+    "summary_ja": "Like Sea Diveは日本語学習と日本旅行を支援する新アプリ「Kids Travelers」のiOS版を公開した。 個人開発において単一製品をマルチプラットフォーム展開する場合、機能や提供状態を完全に同期させる必要はない。 プラットフォームごとに案内、リンク、サポート情報を分離して管理する戦略をとることで、各環境の特性に合わせた柔軟なリリース運用が可能となる。",
+    "translations": {
+      "ja": {
+        "title": "個人開発アプリ「Kids Travelers」iOS版をリリース：iOSとWeb版のリリース戦略を分離する開発・管理の勘所",
+        "summary": "Like Sea Diveは日本語学習と日本旅行を支援する新アプリ「Kids Travelers」のiOS版を公開した。 個人開発において単一製品をマルチプラットフォーム展開する場合、機能や提供状態を完全に同期させる必要はない。 プラットフォームごとに案内、リンク、サポート情報を分離して管理する戦略をとることで、各環境の特性に合わせた柔軟なリリース運用が可能となる。"
+      },
+      "en": {
+        "title": "Individual developer launches 'Kids Travelers' on iOS, outlining a strategy to decouple release cycles between mobile and web",
+        "summary": "Like Sea Dive has officially released version 1.0 of 'Kids Travelers,' an app designed to help children learn Japanese and engage with travel, onto the Apple App Store. The developer highlights an essential architectural mindset for solo builders: when deploying a single product across multiple environments like iOS and Web, you do not need to enforce feature parity or synchronous release dates. By treating each platform as a distinct operational entity—specifically by managing documentation, deep links, and support resources independently—developers can avoid the logistical overhead of forced synchronization. This decoupling strategy allows builders to ship features faster on one platform while carefully iterating on others, ultimately reducing the release burden inherent in cross-platform individual projects."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-17T13:47:26.300Z"
+  },
+  {
+    "id": "art-1797515239883-tmwpl",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/enuapps/n/n3667d24cb041",
+    "published_at": "2026-12-17T13:46:27.000Z",
+    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/af52b7640f36de161e47e09b093defa032d6481b.png",
+    "title_ja": "個人開発「デイトレ帳」が開発停止へ、ChatGPT APIの過剰なクレジット消費によるコスト高騰が直撃（2026年12月17日時点）",
+    "summary_ja": "個人開発ツール「デイトレ帳」において、実装予定だった機能の実装直前に開発が停止する事態となった。 ChatGPT APIの仕様変更によるものと見られ、短時間の会話で膨大なクレジットが消費され開発コストが急騰している。 今後は別モデルへの切り替えも検討されるが、現状ではリリースの目処は立っていない。 API料金の不安定さが個人開発の継続性を脅かす典型的な事例であり、開発者はコスト管理の難しさを痛感している。",
+    "translations": {
+      "ja": {
+        "title": "個人開発「デイトレ帳」が開発停止へ、ChatGPT APIの過剰なクレジット消費によるコスト高騰が直撃（2026年12月17日時点）",
+        "summary": "個人開発ツール「デイトレ帳」において、実装予定だった機能の実装直前に開発が停止する事態となった。 ChatGPT APIの仕様変更によるものと見られ、短時間の会話で膨大なクレジットが消費され開発コストが急騰している。 今後は別モデルへの切り替えも検討されるが、現状ではリリースの目処は立っていない。 API料金の不安定さが個人開発の継続性を脅かす典型的な事例であり、開発者はコスト管理の難しさを痛感している。"
+      },
+      "en": {
+        "title": "Solo Developer Halts Progress on 'DayTradeBook' After ChatGPT API Credit Consumption Spikes Become Prohibitively Expensive to Maintain",
+        "summary": "The developer behind the personal project 'DayTradeBook' has officially paused all feature updates, citing an unexpected and severe spike in ChatGPT API credit consumption that drains resources in minutes. While the developer had planned to ship date-shifting features, the current API usage costs have made continued testing and deployment unsustainable. There is a possibility of switching to alternative AI models, but the release roadmap is currently indefinite. This scenario highlights the precarious reality for solo builders relying on opaque API billing models, where minor vendor changes can instantly cripple a project's viability. The developer apologized to users awaiting updates, underscoring the ongoing challenge of maintaining cost-predictability when building products tightly integrated with third-party generative AI services."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-17T13:47:19.883Z"
+  },
+  {
+    "id": "art-1797515230587-ujfmk",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/picjumbo-ddaf231a-aed2-443e-b4f7-d6437d35243a",
+    "published_at": "2026-12-16T19:26:22+00:00",
+    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/zgycpf0nusyhgf4se9di3sas594j",
+    "title_ja": "ストックフォトサイト「Picjumbo」創業物語：収益ゼロから月間数千ドルの不労所得を築くまでの戦略的ロードマップ",
+    "summary_ja": "Picjumboは、写真家Viktor Hanacek氏が独学で立ち上げたストックフォトサービスだ。 大手サイトの厳しい審査に落選した経験から、自身のプラットフォームを構築。 無料提供によるトラフィック獲得と、プレミアムメンバーシップや広告を組み合わせたハイブリッドな収益モデルを確立した。 プラットフォームの構築からマーケティングまでを一人で行う個人開発者にとって、巨大企業のプラットフォームに依存せず、独自の顧客基盤を早期に構築することが安定的な収益確保の要となる。",
+    "translations": {
+      "ja": {
+        "title": "ストックフォトサイト「Picjumbo」創業物語：収益ゼロから月間数千ドルの不労所得を築くまでの戦略的ロードマップ",
+        "summary": "Picjumboは、写真家Viktor Hanacek氏が独学で立ち上げたストックフォトサービスだ。 大手サイトの厳しい審査に落選した経験から、自身のプラットフォームを構築。 無料提供によるトラフィック獲得と、プレミアムメンバーシップや広告を組み合わせたハイブリッドな収益モデルを確立した。 プラットフォームの構築からマーケティングまでを一人で行う個人開発者にとって、巨大企業のプラットフォームに依存せず、独自の顧客基盤を早期に構築することが安定的な収益確保の要となる。"
+      },
+      "en": {
+        "title": "Scaling Picjumbo from zero to consistent monthly passive income: The roadmap for building a successful indie stock photo marketplace",
+        "summary": "Picjumbo serves as a masterclass in indie product creation, built by photographer Viktor Hanacek after being rejected by major stock agencies. Instead of conforming to corporate gatekeepers, he built his own platform from scratch, leveraging free high-quality downloads to drive massive search traffic, which he then monetizes through premium memberships and strategic ad placements. This hybrid revenue model proves that indie builders can outmaneuver massive competitors by prioritizing agility and direct ownership of their audience. The core takeaway for developers and content entrepreneurs is clear: building an independent distribution channel is far more valuable than seeking approval from existing giants. By owning the entire funnel, Hanacek transformed a simple side project into a reliable revenue-generating asset."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "ビジネス",
+      "マーケ・集客・ASO"
+    ],
+    "created_at": "2026-12-17T13:47:10.587Z"
+  },
+  {
     "id": "art-1797514373473-nbsqk",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -9908,32 +10016,6 @@
     "created_at": "2026-12-16T12:18:09.858Z"
   },
   {
-    "id": "art-1797423481956-svbw6",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/sunny_spot_me/n/n8e0aa97d35e9",
-    "published_at": "2026-12-16T12:15:47.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/350713213/rectangle_large_type_2_148ccf557937d916560aed0297683116.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "個人開発者がカジノゲーム第4弾「ひまわり畑のジャックポット」をリリース。リールを指で止める目押し機能を搭載したシンプルかつ中毒性の高いスロット",
-    "summary_ja": "個人開発者が手がけるカジノシリーズ第4弾として、目押し機能を搭載した本格スロットゲーム「ひまわり畑のジャックポット」が公開された。 プレイヤーは指でリールを止めてメダルを揃え、「ひまわりボーナス」の獲得を目指す仕組みだ。 課金要素のない無料ブラウザゲームとして、独自の操作感とシンプルで中毒性の高い設計を実現しており、個人開発におけるミニマルなゲームデザインの好例となっている。",
-    "translations": {
-      "ja": {
-        "title": "個人開発者がカジノゲーム第4弾「ひまわり畑のジャックポット」をリリース。リールを指で止める目押し機能を搭載したシンプルかつ中毒性の高いスロット",
-        "summary": "個人開発者が手がけるカジノシリーズ第4弾として、目押し機能を搭載した本格スロットゲーム「ひまわり畑のジャックポット」が公開された。 プレイヤーは指でリールを止めてメダルを揃え、「ひまわりボーナス」の獲得を目指す仕組みだ。 課金要素のない無料ブラウザゲームとして、独自の操作感とシンプルで中毒性の高い設計を実現しており、個人開発におけるミニマルなゲームデザインの好例となっている。"
-      },
-      "en": {
-        "title": "Indie developer launches fourth casino-themed title 'Sunflower Field Jackpot,' a browser-based slot game featuring manual skill-based reel stopping",
-        "summary": "An independent developer has just released their fourth casino-inspired project, 'Sunflower Field Jackpot,' a browser-based slot game that introduces a manual skill-based 'reel-stop' mechanic. Players actively time their screen taps to align symbols and trigger the 'Sunflower Bonus,' moving beyond passive, automated spinning often found in casual games. By focusing on a simple, low-stakes loop without monetization, the project highlights how indie builders can iterate on classic mechanics to drive user engagement. For developers, this demonstrates the power of shipping distinct, small-scale game concepts rather than chasing complex architectures. It serves as a practical reminder that refined UI interaction is often more critical for player retention than high-end graphics or backend complexity in the indie game space."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-16T12:18:01.956Z"
-  },
-  {
     "id": "art-1797422594061-tzb1j",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -17166,32 +17248,6 @@
     "created_at": "2026-12-15T12:02:50.807Z"
   },
   {
-    "id": "art-1797334340766-t0jld",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/ynosis/articles/daec4affc769a7",
-    "published_at": "2026-12-15T03:53:13.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--70o2tue8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25B8%25A9%25E6%25B3%2589%25E6%25B4%25BB%25E5%258B%2595%25E3%2582%2592AI%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E6%25BA%2596%25E5%2582%2599%2520%25E2%2580%2594%2520AI%25E3%2581%25ABYnosis%25E3%2582%2592%25E3%2581%25A4%25E3%2581%25AA%25E3%2581%2590%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ynosis%25EF%25BD%259C%25E6%25B8%25A9%25E6%25B3%2589%25E3%2582%2592%25E6%2588%2590%25E5%2588%2586%25E3%2581%25A7%25E6%258E%25A2%25E3%2581%2599%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSVV0T0NyZkk1ZmZVRUotWnBUN081cmVGc01UcDdsOXI0aEpKNUN4dHN0ZkgxbkJ3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "温泉データベース「Ynosis」とAIを連携させる実践的ステップ—APIキー発行で約1,600件の温泉成分データをLLMへ直接読み込ませる仕組み",
-    "summary_ja": "温泉情報プラットフォーム「Ynosis」に格納された約1,600件もの詳細な成分データを、AIに活用させるための接続手順を解説する。 APIキーを発行してAIに権限を与えることで、AIが直接データベースを参照可能になり、泉質や特定成分といった詳細な条件に基づいた温泉検索が自動化できる。 LLMが本来持たない専門データを外部から連携させる「API接続」の設計は、特定ドメインに特化したAIツールを構築する際の重要な参考事例となる。",
-    "translations": {
-      "ja": {
-        "title": "温泉データベース「Ynosis」とAIを連携させる実践的ステップ—APIキー発行で約1,600件の温泉成分データをLLMへ直接読み込ませる仕組み",
-        "summary": "温泉情報プラットフォーム「Ynosis」に格納された約1,600件もの詳細な成分データを、AIに活用させるための接続手順を解説する。 APIキーを発行してAIに権限を与えることで、AIが直接データベースを参照可能になり、泉質や特定成分といった詳細な条件に基づいた温泉検索が自動化できる。 LLMが本来持たない専門データを外部から連携させる「API接続」の設計は、特定ドメインに特化したAIツールを構築する際の重要な参考事例となる。"
-      },
-      "en": {
-        "title": "Connecting AI to the Ynosis hot spring database: A guide to building an automated, data-driven温泉 search engine for enthusiasts",
-        "summary": "This guide demonstrates how to integrate AI with Ynosis, a specialized hot spring database containing detailed chemical composition data for approximately 1,600 facilities. By issuing a dedicated API key and establishing a secure connection, builders can enable LLMs to query raw component data directly, moving beyond the model's inherent training limitations. This allows the AI to perform complex, condition-based searches—such as finding springs with specific mineral profiles—that were previously impossible. For developers building domain-specific applications, this process highlights the essential pattern of bridging real-world specialized datasets with LLMs via API gateways, transforming general-purpose chatbots into powerful, expert-level search tools for niche hobbyist communities. This is a foundational step in scaling AI-driven discovery for structured, localized information."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-15T11:32:20.766Z"
-  },
-  {
     "id": "art-1797333477119-ae2ym",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -17319,32 +17375,6 @@
       "開発"
     ],
     "created_at": "2026-12-15T10:32:57.090Z"
-  },
-  {
-    "id": "art-1797329868766-symtj",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/pcnotonari/articles/4e43caca0cc767",
-    "published_at": "2026-12-15T09:59:30.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Aw34d-jx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25AE%25E4%25BC%259A%25E8%25A9%25B1%25E3%2582%25922%25E3%2581%25A4%25E9%2596%258B%25E3%2581%2584%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E7%25A4%25BE%25E5%2593%25A19%25E4%25BA%25BA%25E3%2581%258C7%25E4%25BA%25BA%25E3%2581%25AB%25E5%25B7%25BB%25E3%2581%258D%25E6%2588%25BB%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:pcnotonari%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ1NTkyYTQwMmMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeの並列実行でデータ不整合が発生：複数会話によるJSON同時更新の競合リスクと防ぐべき教訓",
-    "summary_ja": "Claude Codeを使用して社内管理用JSONファイルを自動生成する運用中、2つの会話を同時に走らせたことで古いデータが新しい値を上書きする不整合が発生した。 仕組み側が複数プロセスの同時稼働を想定しておらず、結果として社員数の情報が過去の状態に巻き戻った。 自律型AIエージェントにコード生成を任せる際、ファイルベースのストレージ管理では同時実行による競合リスクが致命的な障害になり得ることを示唆している。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeの並列実行でデータ不整合が発生：複数会話によるJSON同時更新の競合リスクと防ぐべき教訓",
-        "summary": "Claude Codeを使用して社内管理用JSONファイルを自動生成する運用中、2つの会話を同時に走らせたことで古いデータが新しい値を上書きする不整合が発生した。 仕組み側が複数プロセスの同時稼働を想定しておらず、結果として社員数の情報が過去の状態に巻き戻った。 自律型AIエージェントにコード生成を任せる際、ファイルベースのストレージ管理では同時実行による競合リスクが致命的な障害になり得ることを示唆している。"
-      },
-      "en": {
-        "title": "Claude Code concurrent execution leads to data inconsistency: Why multiple AI agents overwriting JSON files creates dangerous race conditions",
-        "summary": "A developer using Claude Code to manage employee data via a JSON file discovered that running two concurrent AI chat sessions caused critical data loss. Because the system was not architected to handle multiple simultaneous agents, the second session blindly overwrote the latest file state with stale information, effectively rolling back the employee count. This incident serves as a stark warning for builders deploying agentic workflows: when autonomous agents rely on simple file-based storage for state management, race conditions are inevitable. If your agentic backend updates local configuration files without proper locking mechanisms, database transactions, or atomic updates, parallelizing your AI workload will inevitably lead to corrupt data and system-level rollbacks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-15T10:17:48.766Z"
   },
   {
     "id": "art-1797329861771-oru9c",
@@ -30638,33 +30668,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-09T16:02:36.617Z"
-  },
-  {
-    "id": "art-1796830370356-vezqt",
-    "source_id": "source-starterstory",
-    "source_name": "Starter Story (Solo Developer)",
-    "url": "https://www.starterstory.com/stories/lazybooks",
-    "published_at": "2026-12-08T16:19:40+00:00",
-    "og_image_url": null,
-    "title_ja": "月間利益20万円超の自動化ツール「Lazybooks」開発者が語る、ニッチ市場の特定とスモールスタート戦略による収益化",
-    "summary_ja": "「Lazybooks」は、会計データ入力を自動化するニッチなツールとして開発され、現在月間約20万円の利益を上げている。 開発者は、広範な会計ソフトを作るのではなく、特定のユーザー層が抱える単一の課題を解決することに注力し、最小限の機能で有料化を実現した。 複雑なプロダクトよりも、市場の隙間を見つけ、素早く構築して販売する手法は、個人開発者が収益化を目指す上で非常に再現性の高いモデルといえる。",
-    "translations": {
-      "ja": {
-        "title": "月間利益20万円超の自動化ツール「Lazybooks」開発者が語る、ニッチ市場の特定とスモールスタート戦略による収益化",
-        "summary": "「Lazybooks」は、会計データ入力を自動化するニッチなツールとして開発され、現在月間約20万円の利益を上げている。 開発者は、広範な会計ソフトを作るのではなく、特定のユーザー層が抱える単一の課題を解決することに注力し、最小限の機能で有料化を実現した。 複雑なプロダクトよりも、市場の隙間を見つけ、素早く構築して販売する手法は、個人開発者が収益化を目指す上で非常に再現性の高いモデルといえる。"
-      },
-      "en": {
-        "title": "Solo developer hits $1,500 monthly profit with Lazybooks, proving niche automation tools outperform broad software",
-        "summary": "Lazybooks demonstrates how a solo developer can build a profitable SaaS by targeting a hyper-specific pain point rather than building broad accounting software. Generating over $1,500 in monthly profit, the tool focuses entirely on automating a narrow slice of financial data entry that legacy platforms ignore. By solving one concrete problem with minimal features, the developer avoided the bloat of enterprise competitors and established a recurring revenue stream early. For indie builders, this case highlights that market penetration is often easier when you ignore general audience demands and strictly optimize for a small, underserved user group willing to pay for immediate time savings. Focus on singular utility to minimize dev time while maximizing pricing leverage."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-09T15:32:50.356Z"
   },
   {
     "id": "art-1796829465309-3io5t",
