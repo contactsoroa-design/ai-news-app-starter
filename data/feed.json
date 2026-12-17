@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1797512566161-8evaa",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/tsukimi_soba/articles/exe-e2e-playwright-ai-testing",
+    "published_at": "2026-12-17T10:10:25.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--VSurnMIt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%255BEXE%255D%2520AI%25E3%2581%25AF%25E8%25A6%258B%25E3%2581%25A4%25E3%2581%2591%25E3%2582%258B%25E4%25BF%2582%25E3%2580%2581%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2581%25A7%25E6%259B%25B8%25E3%2581%2584%25E3%2581%259F%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AF%25E5%25AE%2588%25E3%2582%258B%25E4%25BF%2582%25EF%25BC%259APlaywright%25E3%2581%25A8e2e%25E3%2581%25A7%25E5%2590%258C%25E3%2581%2598%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%259F%25E8%25A8%2598%25E9%258C%25B2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A4%25E3%2581%258D%25E3%2581%25BF%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1NGFkM2I1YTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Playwrightとnpmパッケージ「e2e」の比較検証：定型テストの安定性とAIによる探索的テストの使い分けを徹底解説",
+    "summary_ja": "PlaywrightとAI駆動のテストライブラリ「e2e」を用いて、同じテストシナリオを構築し特性を比較した。 Playwrightはコードベースの確実なUI操作と検証に長けている一方、e2eは自然言語指示による探索的テストが可能であり、定型的な回帰テストと未知のバグを発見するAIテストの棲み分けが重要となる。 コードによる厳密な検証とAIによる動的な探索を組み合わせることで、テスト自動化の質を最大化するアプローチが今求められている。",
+    "translations": {
+      "ja": {
+        "title": "Playwrightとnpmパッケージ「e2e」の比較検証：定型テストの安定性とAIによる探索的テストの使い分けを徹底解説",
+        "summary": "PlaywrightとAI駆動のテストライブラリ「e2e」を用いて、同じテストシナリオを構築し特性を比較した。 Playwrightはコードベースの確実なUI操作と検証に長けている一方、e2eは自然言語指示による探索的テストが可能であり、定型的な回帰テストと未知のバグを発見するAIテストの棲み分けが重要となる。 コードによる厳密な検証とAIによる動的な探索を組み合わせることで、テスト自動化の質を最大化するアプローチが今求められている。"
+      },
+      "en": {
+        "title": "Comparing Playwright vs the 'e2e' NPM package: Balancing deterministic code-based testing with AI-driven exploratory automated workflows",
+        "summary": "This comparison evaluates Playwright against the 'e2e' NPM package by implementing identical test scenarios to understand where each shines. While Playwright excels at deterministic, code-defined UI interactions and assertions, the 'e2e' package introduces natural language prompts that allow for dynamic, exploratory testing capabilities. The findings highlight a critical architectural distinction: code-based testing remains the gold standard for regression stability, whereas AI-driven testing effectively uncovers edge cases that rigid scripts miss. For developers, the strategy shifts toward a hybrid testing stack—relying on code to enforce functional boundaries while leveraging AI agents to roam and stress-test the application flow in ways that manual scripts cannot reliably cover or maintain."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-17T13:02:46.161Z"
+  },
+  {
+    "id": "art-1797512560068-k4gb6",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/dapper_oriole149/n/nd3d5c6aa32f0",
+    "published_at": "2026-12-17T12:28:19.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/350362988/rectangle_large_type_2_fa17857d59287808a95dde8f852782f8.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "自作音楽アプリでiPhoneのバックグラウンド再生が停止するバグを解決：クロスフェードを前面限定に制限する実装回避策",
+    "summary_ja": "自作の音楽アプリにおいて、曲間のクロスフェード再生を実装したところ、アプリをバックグラウンドに移動させると再生が停止する不具合が発生しました。 原因はiOSのバックグラウンド処理制限とオーディオセッションの競合にあります。 解決策として、画面が表示されている間のみクロスフェードを実行し、アプリがバックグラウンドに移行した瞬間に通常再生へ切り替える手法を採用しました。 複雑なオーディオ機能を実装する際は、OSの省電力挙動を考慮したフォールバック設計が不可欠です。",
+    "translations": {
+      "ja": {
+        "title": "自作音楽アプリでiPhoneのバックグラウンド再生が停止するバグを解決：クロスフェードを前面限定に制限する実装回避策",
+        "summary": "自作の音楽アプリにおいて、曲間のクロスフェード再生を実装したところ、アプリをバックグラウンドに移動させると再生が停止する不具合が発生しました。 原因はiOSのバックグラウンド処理制限とオーディオセッションの競合にあります。 解決策として、画面が表示されている間のみクロスフェードを実行し、アプリがバックグラウンドに移行した瞬間に通常再生へ切り替える手法を採用しました。 複雑なオーディオ機能を実装する際は、OSの省電力挙動を考慮したフォールバック設計が不可欠です。"
+      },
+      "en": {
+        "title": "Solving iOS background playback crashes in custom music apps: Restricting crossfading to foreground-only execution",
+        "summary": "While building a custom music app, the developer discovered that implementing crossfading between tracks caused the audio engine to crash whenever the app was minimized or the device was locked. The issue stems from iOS's strict resource management and audio session limitations in the background, which conflict with complex crossfading logic. To fix this, the developer implemented a conditional strategy: the high-fidelity crossfading logic only fires while the app is actively in the foreground, reverting to standard sequential playback the moment the app transitions to the background. This practical workaround demonstrates that when building media applications, it is vital to design adaptive fallback states for backgrounding to avoid violating OS power-saving constraints."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-17T13:02:40.068Z"
+  },
+  {
+    "id": "art-1797512553639-c7nz8",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/shohs26/articles/861e0d7241e5ca",
+    "published_at": "2026-12-17T12:55:16.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s---2RubMoa--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25A7%25E4%25B8%2580%25E7%2595%25AA%25E3%2581%25A4%25E3%2582%2589%25E3%2581%2584%25E3%2581%25AE%25E3%2581%25AF%25E3%2580%258C%25E8%25AA%25B0%25E3%2581%25AB%25E3%2582%2582%25E8%25A6%258B%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2588%25E3%2581%25AA%25E3%2581%2584%25E3%2580%258D%25E3%2581%2593%25E3%2581%25A8%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25E3%2580%2582%25E3%2581%25A0%25E3%2581%258B%25E3%2582%2589%25E4%25BD%259C%25E5%2593%2581%25E3%2581%25AE%25E8%25A6%258B%25E3%2581%259B%25E5%25A0%25B4%25E3%2580%258C%25E3%2583%259F%25E3%2582%25BB%25E3%2583%2590%25E3%2580%258D%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:SHOHS%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZiMDY4ZTFkMGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "個人開発の「作ったのに誰にも見てもらえない」を打破する：作品の魅力に特化したショーケースプラットフォーム「ミセバ」の挑戦",
+    "summary_ja": "個人開発アプリがSNSのTLに埋もれ、誰の目にも触れない現状を打破するため、作品の魅力を深掘りする新たなショーケース「ミセバ」が立ち上がった。 従来のSNSのように流れる情報の海に投げ込むのではなく、開発者の苦労や機能のこだわりを丁寧にアーカイブし、本当に熱量のあるファンへ届けるための場所だ。 個人のプロダクトこそ、単なる宣伝よりも背景ストーリーを可視化することが、長期的なファン獲得の唯一の道である。",
+    "translations": {
+      "ja": {
+        "title": "個人開発の「作ったのに誰にも見てもらえない」を打破する：作品の魅力に特化したショーケースプラットフォーム「ミセバ」の挑戦",
+        "summary": "個人開発アプリがSNSのTLに埋もれ、誰の目にも触れない現状を打破するため、作品の魅力を深掘りする新たなショーケース「ミセバ」が立ち上がった。 従来のSNSのように流れる情報の海に投げ込むのではなく、開発者の苦労や機能のこだわりを丁寧にアーカイブし、本当に熱量のあるファンへ届けるための場所だ。 個人のプロダクトこそ、単なる宣伝よりも背景ストーリーを可視化することが、長期的なファン獲得の唯一の道である。"
+      },
+      "en": {
+        "title": "Breaking the 'Zero Visibility' Curse in Solo Development: Why the New Showcase Platform 'Miseba' Focuses on Deep Product Storytelling",
+        "summary": "Solo developers often face a demoralizing reality: weeks of effort disappear instantly into the void of social media timelines with almost zero engagement. To combat this, a new platform called 'Miseba' has launched, shifting the focus from fleeting viral posts to permanent, deep-dive showcases of individual applications. Instead of fighting algorithms, the platform acts as a curated archive where the developer's journey, specific feature craftsmanship, and the underlying intent behind the build are highlighted. For indie creators, the lesson is clear: meaningful discovery doesn't come from a quick blast to followers, but by building a repository of context that allows potential users to appreciate the effort and unique problem-solving embedded in the code."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "マーケ・集客・ASO",
+      "開発"
+    ],
+    "created_at": "2026-12-17T13:02:33.639Z"
+  },
+  {
+    "id": "art-1797512546576-so5xy",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/lhjjjk4/items/5a4fbe06a6b320534953",
+    "published_at": "2026-12-17T12:59:30.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUFUWEFKejRJUk9sRzB3UnBpYlA1b0YzWHo2Y291MTdHYXVwYkw1X3dTUUIlM0RzNTAtbW8_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWIyZjY1NmMxN2E4ZTk4ZGYyY2VkYmU5MmUzM2MwOTQ3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd01cdc4a99f3e3f94b607574520e6034?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9SGVybWVzJTIwQWdlbnQlMjB2MS4wJTIwJUMzJTk3JTIwVGVsZWdyYW0lRUYlQkMlOUElRTUlQUUlOUElRTYlOUMlOUYlRTMlODMlQUMlRTMlODMlOUQlRTMlODMlQkMlRTMlODMlODglRTMlODElQUIlRTglQkYlOTQlRTQlQkYlQTElRTMlODElOTclRTMlODElQTYlRTclQjYlOUElRTMlODElOEQlRTMlODIlOTIlRTglODElOUUlRTMlODElOTElRTMlODIlOEIlRTMlODIlODglRTMlODElODYlRTMlODElQUIlRTMlODElOTklRTMlODIlOEIlRTglQTglQUQlRTUlQUUlOUEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0xNjBjMzM2YWY5NWRiZjczZDNlYzkzODM0MjE3ZGVhOA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBsaGpqams0JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NTUwY2Y1ZTE4YzU4OWQ1NDhlYzgyYTBkYjQ4NzI2MTQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=fb71301417342dcfe45cc9ba16767d99",
+    "title_ja": "Hermes Agent v1.0とTelegramを連携し、毎朝の定期レポート対話機能を実装する：チャット返信で詳細を引き出す設定手順",
+    "summary_ja": "Hermes Agent v1.0とTelegramを組み合わせ、定期タスクで送られるレポートに対して、ユーザーがチャットで質問を送るだけで続きを深掘りできる対話フローの構築手法を解説する。 この設定にはHermes Agentの接続済みTelegramアカウントと、毎朝自動実行される定期タスクが一つ必要だ。",
+    "translations": {
+      "ja": {
+        "title": "Hermes Agent v1.0とTelegramを連携し、毎朝の定期レポート対話機能を実装する：チャット返信で詳細を引き出す設定手順",
+        "summary": "Hermes Agent v1.0とTelegramを組み合わせ、定期タスクで送られるレポートに対して、ユーザーがチャットで質問を送るだけで続きを深掘りできる対話フローの構築手法を解説する。 この設定にはHermes Agentの接続済みTelegramアカウントと、毎朝自動実行される定期タスクが一つ必要だ。"
+      },
+      "en": {
+        "title": "Building an interactive Telegram bot with Hermes Agent v1.0 for on-demand follow-up questions to daily automated reports",
+        "summary": "This guide details how to integrate Hermes Agent v1.0 with Telegram to transform static morning reports into an interactive conversation flow. By setting up a single recurring task, users can reply directly to the report in Telegram with specific follow-up questions, allowing the AI to generate deeper insights on demand. The process requires an active Hermes Agent instance and about ten minutes of configuration time to bridge the reporting task with the chat interface. Implementing this bidirectional feedback loop significantly improves daily information consumption, moving beyond passive alerts to a collaborative assistant model. Builders should view this as a practical pattern for adding conversational capabilities to existing scheduled notification services without overhauling core backend logic."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-17T13:02:26.577Z"
+  },
+  {
     "id": "art-1797511667286-x0kfi",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -9881,32 +9986,6 @@
     "created_at": "2026-12-16T11:33:01.477Z"
   },
   {
-    "id": "art-1797420770085-u3w4f",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/keeyo0711/n/n316f3b9aaf42",
-    "published_at": "2026-12-16T11:30:44.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/352424b0a620cbf1c46bd56fa743262a5ea1c708.png",
-    "title_ja": "エンジニアが陥る「理想の開発環境構築」の罠：なぜ完璧な設定を追い求めてアプリ完成が遠のくのか、生産性を守る科学的教訓",
-    "summary_ja": "エンジニアが開発環境を完璧に整えようとする「環境構築依存症」は、生産性を殺しアプリ完成を妨げる最大の敵となる。 脳のリソースを本質的なコーディングではなく無意味なツール設定やカスタマイズに費やすことは、認知心理学的な観点からもプロジェクト遂行を阻害する行為だ。 初期設定のまま速やかに実装を始めることは単なる妥協ではなく、むしろ「先送り」を回避するための戦略的選択である。 開発者は、環境への執着を捨て、まずアウトプットを出すことに集中するべきだ。",
-    "translations": {
-      "ja": {
-        "title": "エンジニアが陥る「理想の開発環境構築」の罠：なぜ完璧な設定を追い求めてアプリ完成が遠のくのか、生産性を守る科学的教訓",
-        "summary": "エンジニアが開発環境を完璧に整えようとする「環境構築依存症」は、生産性を殺しアプリ完成を妨げる最大の敵となる。 脳のリソースを本質的なコーディングではなく無意味なツール設定やカスタマイズに費やすことは、認知心理学的な観点からもプロジェクト遂行を阻害する行為だ。 初期設定のまま速やかに実装を始めることは単なる妥協ではなく、むしろ「先送り」を回避するための戦略的選択である。 開発者は、環境への執着を捨て、まずアウトプットを出すことに集中するべきだ。"
-      },
-      "en": {
-        "title": "Why perfecting your dev environment kills software projects: The scientific argument for shipping with default settings and avoiding customization traps",
-        "summary": "The pursuit of the 'perfect' developer environment is often a subtle form of procrastination that sabotages actual product completion. By obsessing over IDE configurations, complex plugin stacks, or bespoke tooling, engineers burn cognitive bandwidth that should be reserved for logic and implementation. Science suggests that excessive decision-making regarding environment setup creates artificial friction that delays shipping. For builders, sticking to default settings isn't a sign of laziness or lack of skill; it is a calculated strategy to maintain momentum and minimize decision fatigue. To ship faster, developers must resist the urge to optimize the environment before a single line of business logic is written, prioritizing output over perfect tooling setups."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-16T11:32:50.085Z"
-  },
-  {
     "id": "art-1797420760990-h2rap",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -17083,32 +17162,6 @@
     "created_at": "2026-12-15T10:47:59.800Z"
   },
   {
-    "id": "art-1797331671640-key7w",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/dokusy/articles/ea2b488215a0bc",
-    "published_at": "2026-12-15T10:09:31.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ktxPGxT2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BC%259A%25E7%25A4%25BE%25E3%2581%25AEPC%25E3%2581%25A7%25E3%2582%2582LazyVim%25E3%2581%25AE%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AA%25E6%2593%258D%25E4%25BD%259C%25E6%2584%259F%25E3%2581%258C%25E6%25AC%25B2%25E3%2581%2597%25E3%2581%258F%25E3%2581%25A6%25E3%2580%2581%25E4%25BB%2598%25E7%25AE%258B%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A9%25E3%2581%2585%25E3%2581%258F%25E3%2581%2597%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRiYTU0YmQxZDcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "会社PCの制限下で「LazyVim」の快適さを再現：メモ作業をVimキーバインド化する自作付箋アプリ開発の全貌",
-    "summary_ja": "会社のWindows PC環境で「LazyVim」の操作感を再現したいというモチベーションから、標準の付箋アプリを置き換えるVimライクな付箋アプリを自作した。 セキュリティ制限によりフル機能のエディタ導入が難しい環境でも、必要最小限の機能に絞った軽量なメモツールであれば、馴染みの操作感で生産性を維持できる。 キーボード駆動開発を好む開発者にとって、環境依存を解消するための自作ツールというアプローチは、日々のストレスを軽減する非常に有効な解決策だ。",
-    "translations": {
-      "ja": {
-        "title": "会社PCの制限下で「LazyVim」の快適さを再現：メモ作業をVimキーバインド化する自作付箋アプリ開発の全貌",
-        "summary": "会社のWindows PC環境で「LazyVim」の操作感を再現したいというモチベーションから、標準の付箋アプリを置き換えるVimライクな付箋アプリを自作した。 セキュリティ制限によりフル機能のエディタ導入が難しい環境でも、必要最小限の機能に絞った軽量なメモツールであれば、馴染みの操作感で生産性を維持できる。 キーボード駆動開発を好む開発者にとって、環境依存を解消するための自作ツールというアプローチは、日々のストレスを軽減する非常に有効な解決策だ。"
-      },
-      "en": {
-        "title": "Bringing the LazyVim Experience to Windows: Building a Custom Keyboard-Driven Sticky Note App for Restricted Work Environments",
-        "summary": "Frustrated by the inability to use LazyVim on a restrictive company Windows PC, this developer built a custom sticky note application that mimics familiar Vim keybindings. By focusing on a lightweight, specialized tool rather than trying to force a full-featured IDE through corporate security hurdles, they successfully replicated their preferred editing environment for quick tasks. This case study demonstrates that for developers who rely on keyboard-driven workflows, building bespoke micro-tools is a highly practical way to bypass software restrictions and maintain productivity. It serves as a reminder that when standardized tools are blocked, a custom-built solution with minimal feature sets can be just as effective as complex, heavy configurations for daily efficiency and workflow consistency."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-15T10:47:51.640Z"
-  },
-  {
     "id": "art-1797330777090-u5d8l",
     "source_id": "source-arxiv",
     "source_name": "arXiv (cs.AI / cs.CL)",
@@ -17421,31 +17474,6 @@
       "開発"
     ],
     "created_at": "2026-12-15T09:02:46.417Z"
-  },
-  {
-    "id": "art-1797324474456-y81w2",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/holidai/articles/2af3a7cb11bfa3",
-    "published_at": "2026-12-14T21:11:24.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--UvDHQiDJ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:CLAUDE.md%25E3%2581%25AB1%25E3%2581%25A4%25E8%25B6%25B3%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581AI%25E3%2581%258C%25E9%25A0%25BC%25E3%2582%2593%25E3%2581%25A7%25E3%2581%2584%25E3%2581%25AA%25E3%2581%2584%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%2592%25E5%25A4%2589%25E3%2581%2588%25E3%2582%258B%25E5%259B%259E%25E3%2581%258C5%252F5%25E3%2581%258B%25E3%2582%25890%252F5%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2586%25E3%2583%25BC%25E3%2581%2598%25E3%2582%2585%25E3%2581%2582%25E3%2582%258B%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU1Y2FkYzgxZjUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claudeで「不要なファイル修正」を防ぐ：CLAUDE.mdへの一行追加で誤操作率を100%から0%へ低減させた検証結果",
-    "summary_ja": "AIコーディング中に頼んでいないファイルが改変される問題に対し、Claude Opus 5.5環境で『CLAUDE.md』にルールを一行追加する手法を検証した。 結果、誤操作率が5回中5回発生する状態から0回へと完全に改善された。 単に「触るな」と指示すると必要な改善まで阻害されるため、変更対象を一覧で出力させる制約を加えるのがポイントだ。 AIエージェントの自律的なファイル操作を制御し、意図しない破壊的変更を防ぐための実践的な知見である。",
-    "translations": {
-      "ja": {
-        "title": "Claudeで「不要なファイル修正」を防ぐ：CLAUDE.mdへの一行追加で誤操作率を100%から0%へ低減させた検証結果",
-        "summary": "AIコーディング中に頼んでいないファイルが改変される問題に対し、Claude Opus 5.5環境で『CLAUDE.md』にルールを一行追加する手法を検証した。 結果、誤操作率が5回中5回発生する状態から0回へと完全に改善された。 単に「触るな」と指示すると必要な改善まで阻害されるため、変更対象を一覧で出力させる制約を加えるのがポイントだ。 AIエージェントの自律的なファイル操作を制御し、意図しない破壊的変更を防ぐための実践的な知見である。"
-      },
-      "en": {
-        "title": "Stopping unintended file edits in Claude: How one rule in CLAUDE.md reduced error rates from 100% to 0% in testing",
-        "summary": "To solve the frustration of AI agents modifying files without explicit permission, this experiment tested adding a specific directive to the CLAUDE.md file using Claude Opus 5.5. Across five consecutive trials, the instruction successfully reduced unauthorized file edits from a 5/5 failure rate to 0/5. The key is avoiding a blunt 'do not edit' rule, which might inadvertently block necessary refactors; instead, the strategy forces the model to list all planned changes first, allowing the developer to approve only the desired scope. For builders relying on AI for complex coding tasks, this method provides a lightweight, effective constraint system to maintain repository integrity and prevent cascading bugs caused by overly aggressive AI file manipulation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-15T08:47:54.456Z"
   },
   {
     "id": "art-1797324467082-z0xnp",
@@ -54422,31 +54450,5 @@
       "ビジネス"
     ],
     "created_at": "2026-11-17T13:17:24.162Z"
-  },
-  {
-    "id": "art-1794920516647-y3y9a",
-    "source_id": "source-benchlm",
-    "source_name": "BenchLM（モデル動向）",
-    "url": "https://af.net/news/aifod-proposes-collective-negotiation-on-ai-western-cape-hub/",
-    "published_at": "2026-11-17T11:21:00.000Z",
-    "og_image_url": "https://af.net/wp-content/uploads/AIFOD-WCG_CapeTown_2026-11-16_PR6_01_Groote-Schuur-Hospital_IMG4793-1024x683.jpg",
-    "title_ja": "AIFODがアフリカ諸国のAI交渉力強化を提唱、西ケープ州をハブに巨大テックと対等な条件を目指す（発展途上国フォーラム）",
-    "summary_ja": "AI発展途上国フォーラム（AIFOD）の共同創設者Tianze Zhang氏は、アフリカ諸国が団結して巨大AI・クラウドベンダーと交渉する枠組みを提案した。 南アフリカの西ケープ州を中核拠点とし、個別交渉では不利な小国が協力することで、公平なライセンスやアクセス条件の確保を目指す。 AIインフラの独占的状況に直面する新興市場にとって、単独ではなくブロックとして交渉力を最大化する戦略は、持続可能な技術導入に向けた現実的なアプローチとなるだろう。",
-    "translations": {
-      "ja": {
-        "title": "AIFODがアフリカ諸国のAI交渉力強化を提唱、西ケープ州をハブに巨大テックと対等な条件を目指す（発展途上国フォーラム）",
-        "summary": "AI発展途上国フォーラム（AIFOD）の共同創設者Tianze Zhang氏は、アフリカ諸国が団結して巨大AI・クラウドベンダーと交渉する枠組みを提案した。 南アフリカの西ケープ州を中核拠点とし、個別交渉では不利な小国が協力することで、公平なライセンスやアクセス条件の確保を目指す。 AIインフラの独占的状況に直面する新興市場にとって、単独ではなくブロックとして交渉力を最大化する戦略は、持続可能な技術導入に向けた現実的なアプローチとなるだろう。"
-      },
-      "en": {
-        "title": "AIFOD Pushes for Collective Bargaining Against AI Giants, Proposing Western Cape as Africa’s Tech Hub",
-        "summary": "AIFOD co-founder Tianze Zhang has proposed that African nations should unify to collectively negotiate fair terms with global AI and cloud providers. Speaking at Groote Schuur Hospital, Zhang argued for establishing the Western Cape as a centralized hub to consolidate bargaining power, allowing smaller markets to resist unfavorable terms imposed by major tech monopolies. This shift toward regional cooperation aims to ensure that AI adoption across the continent is not dictated by the unilateral pricing and accessibility constraints of external vendors. For developers and tech leaders in emerging markets, this strategy highlights the rising importance of cross-border alliances to secure infrastructure, effectively balancing the playing field against global giants who otherwise leverage isolated markets for maximum margin."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-11-17T13:01:56.647Z"
   }
 ]
