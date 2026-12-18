@@ -1,5 +1,113 @@
 [
   {
+    "id": "art-1797619682244-vhrgi",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/agent_dev_field/articles/fc7b5b467cc566",
+    "published_at": "2026-12-18T11:14:41.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--hRKOj1Qe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%2596%2593%25E3%2581%25AE%25E5%25BC%2595%25E3%2581%258D%25E7%25B6%2599%25E3%2581%258E%25E3%2581%25A7%25E3%2580%258C%25E4%25BC%259D%25E3%2581%2588%25E7%259B%25B4%25E3%2581%2597%25E3%2580%258D%25E3%2581%25A8%25E3%2580%258C%25E8%25A6%2581%25E4%25BB%25B6%25E5%25A4%2589%25E6%259B%25B4%25E3%2580%258D%25E3%2582%2592%25E5%2588%2586%25E3%2581%2591%25E3%2581%25A6%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AKI%2520HM%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU5MjEzNjY5OGQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AI間のタスク引き継ぎで「再説明」と「要件変更」を分離するプロンプト設計術：履歴管理のベストプラクティス",
+    "summary_ja": "AI間でタスクを引き継ぐ際、「ファイルの送り直し」といった再説明と、「CSVで出力する」といった要件変更が混在すると、AIの文脈理解がブレる原因になる。 そこで、元の依頼文や添付資料へのリンクを構造化し、作業内容と前提条件を切り分けて履歴管理する手法を解説する。 複雑なプロンプトをAIにリレーさせる際、変更差分を明示的に抽出する運用ルールを導入することで、指示の意図を正確に伝達できるようになる。",
+    "translations": {
+      "ja": {
+        "title": "AI間のタスク引き継ぎで「再説明」と「要件変更」を分離するプロンプト設計術：履歴管理のベストプラクティス",
+        "summary": "AI間でタスクを引き継ぐ際、「ファイルの送り直し」といった再説明と、「CSVで出力する」といった要件変更が混在すると、AIの文脈理解がブレる原因になる。 そこで、元の依頼文や添付資料へのリンクを構造化し、作業内容と前提条件を切り分けて履歴管理する手法を解説する。 複雑なプロンプトをAIにリレーさせる際、変更差分を明示的に抽出する運用ルールを導入することで、指示の意図を正確に伝達できるようになる。"
+      },
+      "en": {
+        "title": "Structuring AI-to-AI Handoffs: A Method for Decoupling Re-instructions and New Requirement Changes in Long Chains",
+        "summary": "When chaining AI tasks, mixing repetitive setup instructions with new requirements—like adding CSV output—often degrades context retention and causes hallucinations. This piece proposes a standardized handover protocol that explicitly separates baseline documentation from delta requirements. By creating structured handoff logs that link original request text and attached assets, builders can isolate what remains static from what has actually changed for the subsequent AI instance. Implementing this separation strategy ensures the next AI in the sequence ignores irrelevant history while focusing strictly on the new constraints. For developers managing complex, multi-stage LLM pipelines, this approach reduces prompt bloat and minimizes the risk of context drift, allowing agents to maintain consistency across deep reasoning chains."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-18T18:48:02.244Z"
+  },
+  {
+    "id": "art-1797619675940-r9gsn",
+    "source_id": "source-aws-ml",
+    "source_name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+    "published_at": "2026-12-18T18:44:55.000Z",
+    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-featured-image-1121x630.png",
+    "title_ja": "Amazon SageMaker、推論レコメンデーション機能に数値目標設定を追加。コストやレイテンシの目標達成状況を自動判定",
+    "summary_ja": "Amazon SageMaker AIの推論レコメンデーション機能がアップデートされ、レイテンシやスループット、コストに対する数値目標を設定可能になった。 従来の方向性のみを指定する最適化とは異なり、目標値を明確に定義することで、デプロイ可能な構成案が目標を達成したか否か（MET/NOT_MET）を自動で判定できる。 エンジニアは、推論基盤の選定においてアプリケーション要件に合致する最適なインスタンス構成を、試行錯誤を最小限に抑えつつ効率的に特定できる。",
+    "translations": {
+      "ja": {
+        "title": "Amazon SageMaker、推論レコメンデーション機能に数値目標設定を追加。コストやレイテンシの目標達成状況を自動判定",
+        "summary": "Amazon SageMaker AIの推論レコメンデーション機能がアップデートされ、レイテンシやスループット、コストに対する数値目標を設定可能になった。 従来の方向性のみを指定する最適化とは異なり、目標値を明確に定義することで、デプロイ可能な構成案が目標を達成したか否か（MET/NOT_MET）を自動で判定できる。 エンジニアは、推論基盤の選定においてアプリケーション要件に合致する最適なインスタンス構成を、試行錯誤を最小限に抑えつつ効率的に特定できる。"
+      },
+      "en": {
+        "title": "Amazon SageMaker Inference Recommendations Now Support Numeric Targets to Explicitly Validate Latency, Throughput, and Cost Goals",
+        "summary": "Amazon SageMaker AI has updated its inference recommendations feature, allowing developers to set precise numeric targets for latency, throughput, and cost. Rather than simply optimizing for vague performance directions, users can now input exact metrics that their application requires. The system then automatically evaluates each deployment-ready configuration, tagging them as MET or NOT_MET against these specific benchmarks. This capability significantly streamlines the infrastructure selection process by replacing manual load testing with clear, quantifiable validation. For engineers building production AI services, this update eliminates the guesswork in balancing cost-efficiency with model performance, enabling faster provisioning of inference endpoints that are guaranteed to meet strict service-level agreements from day one."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-18T18:47:55.940Z"
+  },
+  {
+    "id": "art-1797619667839-ayy6b",
+    "source_id": "source-vercel",
+    "source_name": "Vercel / v0 Blog",
+    "url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+    "published_at": "2026-12-18T00:00:00.000Z",
+    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3PVusyg4GJTngxeJbW91dE/670e505710206670276c64b772a40692/image__21_.png",
+    "title_ja": "ByteDanceの動画生成モデル「Seedance 2.6」がAI Gatewayに登場、プロンプト追従性やマルチモーダル編集機能を大幅強化",
+    "summary_ja": "ByteDanceが開発した動画生成モデル「Seedance 2.6」がAI Gatewayで利用可能になった。 前モデルと比較してプロンプトへの追従性や高速動作時の安定性が向上し、人物の顔や衣装の一貫性維持、動画編集・拡張機能が強化されている。 最大50件の参照ファイルを用いた生成や、4〜30秒のクリップ制作に対応しており、複雑な動画制作パイプラインを構築する開発者にとって強力な選択肢となる。",
+    "translations": {
+      "ja": {
+        "title": "ByteDanceの動画生成モデル「Seedance 2.6」がAI Gatewayに登場、プロンプト追従性やマルチモーダル編集機能を大幅強化",
+        "summary": "ByteDanceが開発した動画生成モデル「Seedance 2.6」がAI Gatewayで利用可能になった。 前モデルと比較してプロンプトへの追従性や高速動作時の安定性が向上し、人物の顔や衣装の一貫性維持、動画編集・拡張機能が強化されている。 最大50件の参照ファイルを用いた生成や、4〜30秒のクリップ制作に対応しており、複雑な動画制作パイプラインを構築する開発者にとって強力な選択肢となる。"
+      },
+      "en": {
+        "title": "ByteDance releases Seedance 2.6 on AI Gateway with improved prompt adherence, visual consistency, and extended video editing capabilities",
+        "summary": "ByteDance’s latest video generation model, Seedance 2.6, is now accessible via AI Gateway, introducing significant quality improvements over version 2.5. Key upgrades include better prompt adherence for complex action sequences, enhanced camera motion stability, and improved visual consistency for faces and props during edits or scene extensions. The model supports multimodal inputs, allowing creators to generate content from text, start/end frames, or up to 50 combined image, video, and audio references. With output capabilities ranging from 4 to 30 seconds at 24fps, this update provides a more reliable toolset for developers integrating advanced video generation into their applications. It is a critical shift for builders needing robust video workflows that handle multi-shot editing and precise temporal extensions automatically."
+      }
+    },
+    "tool_tags": [
+      "Vercel"
+    ],
+    "genre_tags": [
+      "動画",
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-18T18:47:47.839Z"
+  },
+  {
+    "id": "art-1797619661773-j6mg7",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/ringshang/articles/38d7ae2da32bef",
+    "published_at": "2026-12-18T10:05:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--lK8KtJh7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590sideA%25E3%2580%2591%25E3%2582%25BB%25E3%2582%25AB%25E3%2583%25B3%25E3%2583%2589%25E3%2583%2596%25E3%2583%25AC%25E3%2582%25A4%25E3%2583%25B3%25E3%2581%258C%25E6%25AC%25B2%25E3%2581%2597%25E3%2581%2599%25E3%2581%258E%25E3%2581%25A6%25E3%2580%2581%25E3%2583%2595%25E3%2582%25A3%25E3%2582%25AE%25E3%2583%25A5%25E3%2582%25A2%25E3%2581%25A8%25E5%25BF%2583%25E7%2590%2586%25E5%25AD%25A6%25E3%2582%2592%25E7%25B5%258C%25E7%2594%25B1%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258A%25E3%2582%2593%25E3%2581%2597%25E3%2582%2583%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWJmUFlhRXJpaERNMl82aV9YQTI5cG9xOW1COHpmTl9WdFhSWm9uZ0RoSS02WDd3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "非エンジニアが挑む「セカンドブレイン」挫折からの逆転、心理学とAIカウンセラー開発の軌跡",
+    "summary_ja": "エンジニアではない筆者が、効率化を追求する過程で「セカンドブレイン」の構築に挑戦し、わずか7日で挫折。 その後、デジタルフィギュアの交流や心理学の知見を組み合わせることで、自分専用のAIカウンセラーを開発するに至った物語である。 面倒な作業を自動化し「一回で終わらせる」ための徹底した執着が、専門知識がなくてもAIを活用して個人の思考を整理する仕組みを作り上げる原動力となった。 ツールを使うだけでなく、自身の性格に合わせた独自設計を行うことの重要性を説いている。",
+    "translations": {
+      "ja": {
+        "title": "非エンジニアが挑む「セカンドブレイン」挫折からの逆転、心理学とAIカウンセラー開発の軌跡",
+        "summary": "エンジニアではない筆者が、効率化を追求する過程で「セカンドブレイン」の構築に挑戦し、わずか7日で挫折。 その後、デジタルフィギュアの交流や心理学の知見を組み合わせることで、自分専用のAIカウンセラーを開発するに至った物語である。 面倒な作業を自動化し「一回で終わらせる」ための徹底した執着が、専門知識がなくてもAIを活用して個人の思考を整理する仕組みを作り上げる原動力となった。 ツールを使うだけでなく、自身の性格に合わせた独自設計を行うことの重要性を説いている。"
+      },
+      "en": {
+        "title": "From Second Brain Failure to Custom AI Counselor: A Non-Engineer’s Journey into Applied Psychology",
+        "summary": "After failing to build a \"Second Brain\" in just seven days, a non-technical creator pivoted by blending interests in digital figures and psychology to develop a bespoke AI counselor. Driven by a pathological hatred for repetitive tasks—to the point of over-engineering Excel macros just to avoid typing emails—the author realized that generic systems often fail to adapt to human behavior. Instead of forcing a standard productivity workflow, the author built a custom solution that aligns with their personal cognitive habits. This story serves as a reminder that the best AI tools aren't just about raw technical power, but about engineering systems that perfectly mirror the specific, quirky ways our individual minds actually function and process information."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-18T18:47:41.773Z"
+  },
+  {
     "id": "art-1797618799808-t8163",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -16056,32 +16164,6 @@
     "created_at": "2026-12-16T18:17:41.188Z"
   },
   {
-    "id": "art-1797444182143-omlrq",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/la001/articles/784682d1ddbb84",
-    "published_at": "2026-12-16T09:17:18.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--PhDwX_fQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E5%25B0%2582%25E7%2594%25A8%25E3%2581%25AE%25E6%2580%25A7%25E6%25A0%25BC%25E5%2588%25A4%25E6%2596%25AD%25E6%2589%2580%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:LA001%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvbC5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "ローカルAIの個性を可視化する「性格判断所」開発：14体のモデルが物語で見せた意思決定の差異と3つのグラフ分析",
-    "summary_ja": "AIが自ら問題を読み解き意思決定を行う「AI専用の性格判断所」を開発。 14体のローカルAIに家事ロボットの物語ゲームをプレイさせ、その回答プロセスを「ヨル式六角形」「独立6軸六角形」「ビッグファイブ五角形」という3つのフレームワークで可視化した。 順位付けを排し、AIの行動原理や特性をデータで浮き彫りにすることで、LLM個別の出力傾向を客観的に観察できる新たなツールとなっている。",
-    "translations": {
-      "ja": {
-        "title": "ローカルAIの個性を可視化する「性格判断所」開発：14体のモデルが物語で見せた意思決定の差異と3つのグラフ分析",
-        "summary": "AIが自ら問題を読み解き意思決定を行う「AI専用の性格判断所」を開発。 14体のローカルAIに家事ロボットの物語ゲームをプレイさせ、その回答プロセスを「ヨル式六角形」「独立6軸六角形」「ビッグファイブ五角形」という3つのフレームワークで可視化した。 順位付けを排し、AIの行動原理や特性をデータで浮き彫りにすることで、LLM個別の出力傾向を客観的に観察できる新たなツールとなっている。"
-      },
-      "en": {
-        "title": "Building an AI Personality Lab: Visualizing Decision-Making Quirks of 14 Local Models Using Hexagonal Personality Mapping Frameworks",
-        "summary": "I built an AI-specific personality lab where models solve dilemmas and generate diagnostic charts revealing their unique decision-making logic. By having 14 local AIs play a narrative game about household robotics, I visualized their traits using three frameworks: the Yoru-style hexagon, an independent six-axis hexagon, and a Big Five pentagon. Rather than ranking them, this project extracts the latent personality traits within LLMs, illustrating how different models prioritize safety, honesty, or defiance in simulated scenarios. For developers working with local inference, this offers a unique way to benchmark and observe qualitative differences in behavior, moving beyond standard benchmarks to see how diverse AI architectures actually process complex, ambiguous instructions when left to their own devices."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-16T18:03:02.143Z"
-  },
-  {
     "id": "art-1797444164807-sbn3r",
     "source_id": "source-vercel",
     "source_name": "Vercel / v0 Blog",
@@ -16191,33 +16273,6 @@
       "開発"
     ],
     "created_at": "2026-12-16T17:47:50.679Z"
-  },
-  {
-    "id": "art-1797442406801-3vjm0",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/opensecurity/articles/osec-ai-coding-agent-governance",
-    "published_at": "2026-12-16T08:59:58.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--hgOoqrPX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%258C%25E8%25A6%258F%25E7%25A8%258B%25E3%2581%25A7%25E6%25AD%25A2%25E3%2581%25BE%25E3%2582%258B%25E7%2590%2586%25E7%2594%25B1%25EF%25BD%259C%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E7%25B5%258C%25E8%25B7%25AF%25E3%2583%25BB%25E5%25AE%259F%25E8%25A1%258C%25E6%25A8%25A9%25E9%2599%2590%25E3%2583%25BB%25E7%259B%25A3%25E6%259F%25BB%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%25AE%25E8%25A7%25A3%25E7%25A6%2581%25E5%25AF%25A9%25E6%259F%25BB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:OpenSecurity%25EF%25BD%259C%25E6%25B3%2595%25E4%25BA%25BAAI%25E8%25A7%25A3...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvby5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIコーディングエージェントを企業導入する際の「規程審査」を突破する技術ロードマップ：データ経路・実行権限・監査ログの要件を解説",
-    "summary_ja": "多くの企業がChatGPTやCopilotを容認しつつ、Claude Code等のCLI型エージェントを禁止する理由は、権限委譲の範囲と監査ログの不透明性にあります。 本記事ではOpenSecurityの公開技術ガイドを基に、エージェントを安全に導入するための審査基準を解説。 脅威モデルの策定、サンドボックス環境でのデータ経路分離、実行コマンドの監査記録といったシステム要件を定義し、情報システム部門と協力して「禁止」を「許可」に変えるための具体的な検証プロセスを提案します。",
-    "translations": {
-      "ja": {
-        "title": "AIコーディングエージェントを企業導入する際の「規程審査」を突破する技術ロードマップ：データ経路・実行権限・監査ログの要件を解説",
-        "summary": "多くの企業がChatGPTやCopilotを容認しつつ、Claude Code等のCLI型エージェントを禁止する理由は、権限委譲の範囲と監査ログの不透明性にあります。 本記事ではOpenSecurityの公開技術ガイドを基に、エージェントを安全に導入するための審査基準を解説。 脅威モデルの策定、サンドボックス環境でのデータ経路分離、実行コマンドの監査記録といったシステム要件を定義し、情報システム部門と協力して「禁止」を「許可」に変えるための具体的な検証プロセスを提案します。"
-      },
-      "en": {
-        "title": "Breaking through corporate security reviews for CLI AI coding agents: Mapping data paths, execution privileges, and audit log requirements",
-        "summary": "Many enterprises authorize chat-based AI tools while banning CLI-based coding agents like Claude Code, primarily due to concerns over privilege escalation and opaque audit logs. This guide translates OpenSecurity’s technical framework into a practical roadmap for security teams. It breaks down the threat model, explaining why agents require stricter boundary architectures, such as isolated sandbox environments and verified data path controls. The piece outlines exactly what your security department needs to see—specifically robust command-line audit trails and restricted local file access—to move an agent from the 'blocked' to 'authorized' list. For developers, this is the blueprint to proactively address compliance hurdles before they become hard blockers for your workflow integration."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-16T17:33:26.801Z"
   },
   {
     "id": "art-1797442390753-61ssj",
@@ -53524,32 +53579,6 @@
     "created_at": "2026-11-19T19:16:55.389Z"
   },
   {
-    "id": "art-1795114900026-z8sfm",
-    "source_id": "source-aws-ml",
-    "source_name": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/optimize-ai-economics-on-amazon-bedrock-with-accentures-sequenced-approach/",
-    "published_at": "2026-11-19T18:48:55.000Z",
-    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/18/ML-22007-featured-image.png",
-    "title_ja": "AWSとAccentureが提唱、Amazon BedrockのAIコストを削減する6つの最適化戦略と推奨導入順序",
-    "summary_ja": "Amazon Bedrock上でAIを大規模運用する企業向けに、AWSとAccentureがトークン消費を抑制するための6つの最適化手法を公開した。 単なるモデルの切り替えだけでなく、プロンプトエンジニアリングやキャッシング、アーキテクチャの見直しといった手法を段階的に適用することで、コスト効率を最大化する。 AI開発者は、コストが膨れ上がる前の早い段階でこれらの経済的レバーを戦略的に組み込み、運用コストの予測可能性を高めるべきである。",
-    "translations": {
-      "ja": {
-        "title": "AWSとAccentureが提唱、Amazon BedrockのAIコストを削減する6つの最適化戦略と推奨導入順序",
-        "summary": "Amazon Bedrock上でAIを大規模運用する企業向けに、AWSとAccentureがトークン消費を抑制するための6つの最適化手法を公開した。 単なるモデルの切り替えだけでなく、プロンプトエンジニアリングやキャッシング、アーキテクチャの見直しといった手法を段階的に適用することで、コスト効率を最大化する。 AI開発者は、コストが膨れ上がる前の早い段階でこれらの経済的レバーを戦略的に組み込み、運用コストの予測可能性を高めるべきである。"
-      },
-      "en": {
-        "title": "AWS and Accenture unveil a 6-step framework to optimize enterprise AI economics on Amazon Bedrock",
-        "summary": "As enterprise AI workloads on Amazon Bedrock scale, token expenses often balloon despite falling per-token rates. AWS and Accenture have published a structured framework detailing six composable optimization levers, ranging from advanced prompt engineering and caching strategies to architectural refinements, to curb this spending. By applying these levers in a specific, recommended sequence, teams can significantly improve cost efficiency across their production pipelines. The core takeaway for builders is to treat AI economics as a first-class architectural concern; rather than waiting until budgets are strained, you should strategically implement these cost-saving measures early in the development lifecycle to ensure your AI products remain sustainable as user traffic increases."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-11-19T19:01:40.026Z"
-  },
-  {
     "id": "art-1795114042896-8hvd4",
     "source_id": "source-google-ai-blog",
     "source_name": "Google AI Blog",
@@ -53577,33 +53606,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-11-19T18:47:22.896Z"
-  },
-  {
-    "id": "art-1795113119956-asi43",
-    "source_id": "source-aws-ml",
-    "source_name": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league/",
-    "published_at": "2026-11-19T18:26:22.000Z",
-    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-22161-featured-image.png",
-    "title_ja": "Ciscoが1,200人のエンジニアをAgentic AIの専門家へ育成、AWS AI Leagueを活用した実践型スキルアップの全貌",
-    "summary_ja": "Ciscoは「Cisco Transformation Fest」と「AWS AI League」を組み合わせ、1,200人規模のエンジニアを対象としたエージェント型AIの開発コンテストを実施した。 2026年の優勝者はAmazon Bedrock AgentCoreを活用したエージェントを構築し、技術力向上を証明している。",
-    "translations": {
-      "ja": {
-        "title": "Ciscoが1,200人のエンジニアをAgentic AIの専門家へ育成、AWS AI Leagueを活用した実践型スキルアップの全貌",
-        "summary": "Ciscoは「Cisco Transformation Fest」と「AWS AI League」を組み合わせ、1,200人規模のエンジニアを対象としたエージェント型AIの開発コンテストを実施した。 2026年の優勝者はAmazon Bedrock AgentCoreを活用したエージェントを構築し、技術力向上を証明している。"
-      },
-      "en": {
-        "title": "Cisco scaled its agentic AI expertise by upskilling 1,200 engineers through the AWS AI League competition",
-        "summary": "Cisco successfully transformed its engineering culture by integrating the Cisco Transformation Fest with the AWS AI League, driving 1,200 engineers to engage in competitive, hands-on agentic AI development. The 2026 competition winner achieved victory by leveraging Amazon Bedrock AgentCore to build a sophisticated agent, demonstrating that gamified, leaderboard-driven environments are highly effective at accelerating technical proficiency. This initiative highlights how organizations can move beyond passive training to actively foster an internal builder culture. For engineering leaders, the key takeaway is that hosting structured, league-style competitions provides the necessary hands-on pressure to force rapid adaptation to new toolchains like Bedrock, ensuring your team isn't just learning AI concepts but actively shipping functional, high-performance agent architectures."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-19T18:31:59.956Z"
   },
   {
     "id": "art-1795110416156-9cgg3",
