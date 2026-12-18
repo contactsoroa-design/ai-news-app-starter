@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797558497731-899mp",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/jinsights/articles/9eb03209e1c474",
+    "published_at": "2026-12-18T00:16:56.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Bh93rs50--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25AE%25E3%2580%258C%25E4%25BB%258A%25E5%25BE%258C%25E3%2581%25AF%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%2597%25E3%2581%25AA%25E3%2581%2584%25E3%2580%258D%25E3%2581%25A8Git%25E9%2599%25A4%25E5%25A4%2596%25E3%2582%2592%25E5%2588%2586%25E3%2581%2591%25E3%2581%25A6%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Hiromitsu%2520Jin%2540JAXIA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQyNzJlNWY3ZjYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeの「承認の恒久化」機能によるAPIキー流出リスクと、Git管理下における安全な設定運用ガイドラインを徹底解説",
+    "summary_ja": "Anthropicの「Claude Code」が提供する承認スキップ機能は便利だが、設定ファイルにコマンド履歴や機密情報が保存されるため、不用意にGitHubへプッシュすると情報漏洩につながる。 IPAのAIセキュリティ短信やApiiroの調査報告を基に、恒久的な許可設定を保存する際の注意点と、Git除外設定の重要性を整理する。 利便性とセキュリティを両立させるため、承認範囲の管理やgitignoreの適切な運用を開発現場で徹底する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの「承認の恒久化」機能によるAPIキー流出リスクと、Git管理下における安全な設定運用ガイドラインを徹底解説",
+        "summary": "Anthropicの「Claude Code」が提供する承認スキップ機能は便利だが、設定ファイルにコマンド履歴や機密情報が保存されるため、不用意にGitHubへプッシュすると情報漏洩につながる。 IPAのAIセキュリティ短信やApiiroの調査報告を基に、恒久的な許可設定を保存する際の注意点と、Git除外設定の重要性を整理する。 利便性とセキュリティを両立させるため、承認範囲の管理やgitignoreの適切な運用を開発現場で徹底する必要がある。"
+      },
+      "en": {
+        "title": "Claude Code's persistent approval feature poses API credential leak risks: Managing Git configurations and sensitive command history securely",
+        "summary": "Anthropic's Claude Code features a convenient approval-skip mechanism, but it stores command history and sensitive flags within local configuration files, creating a significant risk of accidental data exposure if pushed to public Git repositories. Drawing on insights from IPA’s AI security bulletins and Apiiro’s analysis, this breakdown clarifies why persistent approval settings must be treated as sensitive data. Developers often conflate usability with security, yet the convenience of bypassing prompts requires rigorous management of project-specific gitignore rules. The core lesson is clear: developers must distinguish between local automation preferences and repository cleanliness, ensuring that automated agent workflows do not inadvertently broadcast API keys or sensitive project infrastructure to version control systems."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-18T01:48:17.731Z"
+  },
+  {
+    "id": "art-1797558490956-fokpn",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/charm_impala250/n/ncc8c3c4944a8",
+    "published_at": "2026-12-18T01:45:15.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/351437918/rectangle_large_type_2_bb568b64f15a5d0c5aaf9ef97d02c975.jpg?fit=bounds&quality=85&width=1280",
+    "title_ja": "AIによる自己チェックの限界と信頼性確保のジレンマ：個人開発におけるAI実装の仕様凍結と品質維持の戦略的アプローチ",
+    "summary_ja": "AI開発では、AI自身が生成したコードや仕様をAIが検証する「自己チェック」のループには、過信によるバグ見逃しのリスクが潜む。 一度決めた要件を死守する「仕様凍結」と、人間による評価フェーズを意図的に組み込む設計こそが、開発効率と品質を両立させる鍵となる。 個人開発においては、AIの利便性に溺れず、重要な決定ポイントで必ず人間の介入を強制するワークフローの確立が不可欠である。",
+    "translations": {
+      "ja": {
+        "title": "AIによる自己チェックの限界と信頼性確保のジレンマ：個人開発におけるAI実装の仕様凍結と品質維持の戦略的アプローチ",
+        "summary": "AI開発では、AI自身が生成したコードや仕様をAIが検証する「自己チェック」のループには、過信によるバグ見逃しのリスクが潜む。 一度決めた要件を死守する「仕様凍結」と、人間による評価フェーズを意図的に組み込む設計こそが、開発効率と品質を両立させる鍵となる。 個人開発においては、AIの利便性に溺れず、重要な決定ポイントで必ず人間の介入を強制するワークフローの確立が不可欠である。"
+      },
+      "en": {
+        "title": "The pitfalls of AI self-validation in development workflows: Balancing automated coding speed with human-led quality assurance",
+        "summary": "In AI-driven development, relying solely on AI agents to verify their own generated code creates a dangerous feedback loop where bugs go unnoticed due to overconfidence in model logic. Maintaining project velocity without compromising reliability requires strict adherence to frozen specifications and the intentional integration of human review gates at critical milestones. For independent developers, the lesson is clear: while AI drastically accelerates production, failing to enforce human oversight at key decision points invites technical debt that becomes difficult to debug later. You must design workflows that force human intervention during validation phases, ensuring that the final output is not just generated quickly, but validated against original requirements to guarantee system integrity before deployment."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-18T01:48:10.956Z"
+  },
+  {
+    "id": "art-1797558484150-jsxu7",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://sites.google.com/view/josiehlavinka/statement-on-functorial-hms-for-acyclic-cluster-varieties?pli=1&authuser=0",
+    "published_at": "2026-12-18T01:26:31.000Z",
+    "og_image_url": null,
+    "title_ja": "数学の難問「非巡回クラスター多様体に対する関手的ホモロジーミラー対称性」を解決、若手数学者Josie Hlavinka氏による研究成果",
+    "summary_ja": "数学者Josie Hlavinka氏は、代数幾何学における長年の難問である「非巡回クラスター多様体に対する関手的ホモロジーミラー対称性（HMS）」を証明したと発表した。 この成果は、クラスター多様体の表現論と幾何学的構造の間の深い結びつきを明らかにするもので、数学の理論基盤を大きく前進させる。 研究者や数学に興味を持つ開発者にとって、代数構造が幾何学的な空間の対称性とどのように対応するのかを理解する重要なマイルストーンとなる。",
+    "translations": {
+      "ja": {
+        "title": "数学の難問「非巡回クラスター多様体に対する関手的ホモロジーミラー対称性」を解決、若手数学者Josie Hlavinka氏による研究成果",
+        "summary": "数学者Josie Hlavinka氏は、代数幾何学における長年の難問である「非巡回クラスター多様体に対する関手的ホモロジーミラー対称性（HMS）」を証明したと発表した。 この成果は、クラスター多様体の表現論と幾何学的構造の間の深い結びつきを明らかにするもので、数学の理論基盤を大きく前進させる。 研究者や数学に興味を持つ開発者にとって、代数構造が幾何学的な空間の対称性とどのように対応するのかを理解する重要なマイルストーンとなる。"
+      },
+      "en": {
+        "title": "Josie Hlavinka proves functorial homological mirror symmetry for acyclic cluster varieties, advancing fundamental algebraic geometry research",
+        "summary": "Mathematical researcher Josie Hlavinka has formally announced a breakthrough proof establishing functorial homological mirror symmetry (HMS) for acyclic cluster varieties, a complex long-standing problem in algebraic geometry. By bridging the gap between representation theory and geometric structure, this work provides a rigorous framework for understanding how mirror symmetry functions within these specific algebraic domains. For researchers and technically-inclined developers interested in the deep theory underpinning complex algorithms, this result serves as a landmark advancement, demonstrating how abstract algebraic structures correspond directly to geometric symmetries. The proof marks a significant milestone in modern mathematics, offering new tools to classify and analyze cluster varieties which are increasingly relevant in theoretical physics and advanced computational topology fields."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究"
+    ],
+    "created_at": "2026-12-18T01:48:04.150Z"
+  },
+  {
+    "id": "art-1797558477494-3nipu",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/quotidia/items/b48e0484865984c81214",
+    "published_at": "2026-12-18T01:45:01.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDQzMzI3MSUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc3OTAwNzIzNT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YWY5NDIyNzdmMjZlOGJhMzVmYmZlY2IwOGU2ZWQ2NTA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df59d4b48280797c581d3f62880665fc3?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUIlRTMlODMlOUUlRTMlODMlODMlRTMlODMlODElRTMlODMlQjMlRTMlODIlQjAlRTMlODIlQTIlRTMlODMlOTclRTMlODMlQUElRTMlODIlOTIlRTUlOEIlQTclRTMlODIlODElRTMlODIlODklRTMlODIlOEMlRTMlODElOUYlRTQlQkElQkElRTMlODElQUUlRTglQUElQkYlRTYlOUYlQkIlRTMlODIlOTIlRTUlODglODYlRTYlQUYlOEQlRTMlODElOEIlRTMlODIlODklRTglQUElQUQlRTMlODIlODAlRUYlQkMlOUExJTJDMDAwJUU0JUJBJUJBJUUzJTgzJUJCODQzJUU0JUJBJUJBJUUzJTgzJUJCNDcwJUU0JUJBJUJBJUUzJTgxJUFFJUU2JUFFJUI1JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MzdjNDVhMjczN2Q3OWNiNzRkNzc2MDc5ZTU5MDk1Njk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBxdW90aWRpYSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTRhNjI0NjUzMTU4ODhjZWUzZDIxNjI0N2Q4Y2JjZDY2&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6ae5aebe9b5be8a62ec90b48560f8513",
+    "title_ja": "MMD研究所調査：AIのお勧めをきっかけにマッチングアプリを開始したユーザーは55.8%に上る事実と、843人の調査データが示す示唆",
+    "summary_ja": "MMD研究所が2026年12月10日に発表した調査によると、AIから具体的なマッチングサービスを提案された843人のうち、55.8%がその推薦をきっかけに利用を開始したことが判明した。 単なる認知拡大だけでなく、AIによる「パーソナライズされた文脈」がユーザーの行動変容を強力に促していることがわかる。 個人開発者やマーケターは、AIエージェント経由のコンバージョン経路を無視できず、今後の獲得施策にはAIの推薦アルゴリズムにどう最適化するかが重要な戦略的課題となる。",
+    "translations": {
+      "ja": {
+        "title": "MMD研究所調査：AIのお勧めをきっかけにマッチングアプリを開始したユーザーは55.8%に上る事実と、843人の調査データが示す示唆",
+        "summary": "MMD研究所が2026年12月10日に発表した調査によると、AIから具体的なマッチングサービスを提案された843人のうち、55.8%がその推薦をきっかけに利用を開始したことが判明した。 単なる認知拡大だけでなく、AIによる「パーソナライズされた文脈」がユーザーの行動変容を強力に促していることがわかる。 個人開発者やマーケターは、AIエージェント経由のコンバージョン経路を無視できず、今後の獲得施策にはAIの推薦アルゴリズムにどう最適化するかが重要な戦略的課題となる。"
+      },
+      "en": {
+        "title": "MMD Research survey: 55.8% of users started using matching apps after AI recommendations, based on 843 survey respondents",
+        "summary": "A survey published by the MMD Research Institute on December 10, 2026, reveals that among 843 individuals who received specific matching service recommendations from AI, 55.8% actually started using the suggested application. This data confirms that AI agents are not merely driving awareness but are now powerful catalysts for consumer behavior changes through highly contextualized suggestions. For indie developers and growth marketers, the conversion funnel originating from AI agents has become impossible to ignore. The practical takeaway is that future user acquisition strategies must prioritize optimizing for AI recommendation engines, as these agents increasingly dictate user choice in saturated markets, effectively serving as the new gateway for new app discovery and subsequent service adoption."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "マーケ・集客・ASO",
+      "ビジネス",
+      "研究"
+    ],
+    "created_at": "2026-12-18T01:47:57.494Z"
+  },
+  {
     "id": "art-1797557608088-pufwb",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9126,31 +9230,6 @@
     "created_at": "2026-12-17T02:03:42.133Z"
   },
   {
-    "id": "art-1797472995112-sfm9l",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/rich_deer268/n/n3c8c1650a128",
-    "published_at": "2026-12-17T02:00:26.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/350956828/rectangle_large_type_2_7c9d25ea3d43bedb75a6cf8c6fb9f877.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "Claude Codeでゲーム攻略を自動化：AIに36回試行させ最短クリア経路を発見する「自律検証ループ」構築の実践的アプローチ",
-    "summary_ja": "Addy Osmani氏がClaude Codeを活用し、ゲーム「Shred The Halls」の開発とデバッグを自動化した手法が注目を集めている。 単なるコーディング支援に留まらず、AI自身に36回以上の試行と失敗を繰り返させ、乱数シード調整やオートパイロット機能を実装して攻略ルートを導き出す「自律検証ループ」を構築した。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeでゲーム攻略を自動化：AIに36回試行させ最短クリア経路を発見する「自律検証ループ」構築の実践的アプローチ",
-        "summary": "Addy Osmani氏がClaude Codeを活用し、ゲーム「Shred The Halls」の開発とデバッグを自動化した手法が注目を集めている。 単なるコーディング支援に留まらず、AI自身に36回以上の試行と失敗を繰り返させ、乱数シード調整やオートパイロット機能を実装して攻略ルートを導き出す「自律検証ループ」を構築した。"
-      },
-      "en": {
-        "title": "How Addy Osmani uses Claude Code to let AI play games 36 times and debug its own logic",
-        "summary": "Addy Osmani demonstrates a paradigm shift in AI development by tasking Claude Code with building and mastering the game 'Shred The Halls' entirely autonomously. Instead of asking for granular code snippets, he constructed a validation loop allowing Claude to execute over 36 self-directed test runs, implementing fixed seed randomization and autopilot controls to locate winning strategies. By shifting the workload from human debugging to an autonomous loop where the AI runs its own simulations, Osmani successfully identified exploits and optimized the code rapidly. The key takeaway for builders is to stop treating AI as a mere code-completion tool; by designing environments where AI can play, fail, and fix its own errors, developers can achieve significantly faster iterations and more robust applications."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-17T02:03:15.112Z"
-  },
-  {
     "id": "art-1797472982979-1u1lt",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -9201,32 +9280,6 @@
       "開発"
     ],
     "created_at": "2026-12-17T02:02:49.851Z"
-  },
-  {
-    "id": "art-1797472104670-afpb1",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/juicy_iguana4653/n/n908e16145dee",
-    "published_at": "2026-12-17T01:25:23.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/350947121/rectangle_large_type_2_135de86b581434bd5ce1c1635027a703.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "ローカル実行型音楽生成AI「ACE Music V1 Flash」の魅力と導入要件——PC環境からライセンス規約までを完全解説",
-    "summary_ja": "ACE Music V1 Flashは、歌声を含む楽曲をローカル環境で生成可能な音楽生成AIモデルだ。 クラウド経由のサービスとは異なり、ネット環境に依存せずプライバシーを確保しながら高品質な音楽制作が手元で完結する。 実行には一定のGPU性能が必須となるため、導入前に必要なVRAM容量や推奨PCスペック、さらには商用利用を含むライセンス条件を事前に確認することが、快適な音楽開発環境を構築する鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "ローカル実行型音楽生成AI「ACE Music V1 Flash」の魅力と導入要件——PC環境からライセンス規約までを完全解説",
-        "summary": "ACE Music V1 Flashは、歌声を含む楽曲をローカル環境で生成可能な音楽生成AIモデルだ。 クラウド経由のサービスとは異なり、ネット環境に依存せずプライバシーを確保しながら高品質な音楽制作が手元で完結する。 実行には一定のGPU性能が必須となるため、導入前に必要なVRAM容量や推奨PCスペック、さらには商用利用を含むライセンス条件を事前に確認することが、快適な音楽開発環境を構築する鍵となる。"
-      },
-      "en": {
-        "title": "Deep dive into ACE Music V1 Flash: Local music generation requirements, hardware specs, and licensing considerations for builders",
-        "summary": "ACE Music V1 Flash enables developers to generate high-quality music, including vocals, directly on local hardware rather than relying on cloud-based APIs. This local-first approach grants users complete control over data privacy and eliminates latency issues associated with network connectivity, making it a compelling option for offline creative projects. However, running the model effectively requires significant GPU resources; potential users must carefully assess VRAM requirements and PC specifications before deployment. Furthermore, understanding the model's licensing agreements, specifically regarding commercial usage rights, is critical for anyone planning to integrate these generated assets into broader production workflows. For developers, this model represents a shift toward more sovereign, private, and customizable AI audio production pipelines."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "音声"
-    ],
-    "created_at": "2026-12-17T01:48:24.670Z"
   },
   {
     "id": "art-1797472098195-5z6j3",
@@ -16728,32 +16781,6 @@
     "created_at": "2026-12-15T23:47:45.448Z"
   },
   {
-    "id": "art-1797377593327-nlyfd",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/zundamon_tools/articles/storybook-setup-existing-react-app",
-    "published_at": "2026-12-15T21:40:47.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--c1pcl2lp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2597%25A2%25E5%25AD%2598%25E3%2581%25AE%2520React%2520%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AB%2520Storybook%252011%2520beta%2520%25E3%2582%2592%25E5%2585%25A5%25E3%2582%258C%25E3%2580%2581%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%259D%25E3%2583%25BC%25E3%2583%258D%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25BC%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%2592%2520Claud...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%259A%25E3%2582%2593%25E3%2581%25A0%25E3%2582%2582%25E3%2582%2593%25E3%2581%25AE%25E5%25AE%259F%25E9%25A8%2593%25E9%2581%2593%25E5%2585%25B7%25E7%25AE%25B1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJiNGRhMmQyODEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "既存ReactアプリにStorybook 11 betaを導入しClaude Codeでストーリー作成を完全自動化、手作業ゼロで9ファイル生成に成功",
-    "summary_ja": "Storybook 11 betaを既存のReact＋Viteアプリに導入し、Claude Codeにコンポーネントのストーリー生成を依頼することで、既存コードを一切修正せずにストーリーファイルを自動作成する手法が注目されている。 わずか1文の指示で8つのコンポーネントと1つの画面ストーリー、計9ファイルが生成され、全31件のテストをパスした。",
-    "translations": {
-      "ja": {
-        "title": "既存ReactアプリにStorybook 11 betaを導入しClaude Codeでストーリー作成を完全自動化、手作業ゼロで9ファイル生成に成功",
-        "summary": "Storybook 11 betaを既存のReact＋Viteアプリに導入し、Claude Codeにコンポーネントのストーリー生成を依頼することで、既存コードを一切修正せずにストーリーファイルを自動作成する手法が注目されている。 わずか1文の指示で8つのコンポーネントと1つの画面ストーリー、計9ファイルが生成され、全31件のテストをパスした。"
-      },
-      "en": {
-        "title": "Integrating Storybook 11 Beta into Legacy React Apps: Using Claude Code to Automate Story Generation Without Manual Refactoring",
-        "summary": "By integrating the Storybook 11 beta into an existing React and Vite application and leveraging Claude Code, developers can fully automate the creation of component stories without altering a single line of original production code. A single command prompt successfully generated nine files—covering eight components and one page—while passing 31 total tests. This approach highlights how LLM agents can handle the tedious task of retrofitting documentation tools onto mature codebases, effectively bypassing the need to write boilerplate story files manually. For builders managing legacy frontends, the practical lesson is that modern AI agents have reached a level of reliability where they can reliably map complex UI components to isolated stories, drastically reducing the friction of adopting documentation standards."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-15T23:33:13.327Z"
-  },
-  {
     "id": "art-1797377586799-loh18",
     "source_id": "source-github-copilot",
     "source_name": "GitHub Copilot Changelog",
@@ -17364,32 +17391,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-15T21:32:52.592Z"
-  },
-  {
-    "id": "art-1797370366177-45un1",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/minoryorg/books/ai-shorts-rulebook",
-    "published_at": "2026-12-15T14:06:02.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--n2gZ-3Ey--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci9mN2MwNWMzMWIyLnBuZw==%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE",
-    "title_ja": "Claude Codeを活用してYouTubeショート動画を自動生成・改善する運用ガイド――継続的な視聴維持率向上のための指示体系とチェックリストを公開",
-    "summary_ja": "Claude Codeを用いてYouTubeショートの毎日投稿を自動化する運用ルール集。 動画制作のサブエージェント定義や、公開前の機械的チェックリスト13項目、視聴維持率に基づく台本改善のフィードバックループ構築を詳説する。 完成コードそのものではなく、AIを自分の開発環境に組み込み、継続的にコンテンツ品質を高めるための「指示文のセット」と「思考フレームワーク」を提供している点が特徴だ。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeを活用してYouTubeショート動画を自動生成・改善する運用ガイド――継続的な視聴維持率向上のための指示体系とチェックリストを公開",
-        "summary": "Claude Codeを用いてYouTubeショートの毎日投稿を自動化する運用ルール集。 動画制作のサブエージェント定義や、公開前の機械的チェックリスト13項目、視聴維持率に基づく台本改善のフィードバックループ構築を詳説する。 完成コードそのものではなく、AIを自分の開発環境に組み込み、継続的にコンテンツ品質を高めるための「指示文のセット」と「思考フレームワーク」を提供している点が特徴だ。"
-      },
-      "en": {
-        "title": "Building an Autonomous YouTube Shorts Pipeline with Claude Code: Operational Rules, Automated Checklist Prompts, and Retention-Based Content Loops",
-        "summary": "This guide details a framework for automating daily YouTube Shorts production using Claude Code, focusing on creating sustainable feedback loops for content iteration. Rather than delivering a turnkey script, it provides the essential architecture for your development environment: sub-agent definitions, a 13-point automated pre-publish checklist, and specific prompt engineering for scoring video hooks against audience retention metrics. The system forces your AI agent to treat video scripts as testable code, using performance data to iteratively refine the output. For builders looking to scale automated content without relying on black-box tools, this manual-as-code approach offers a clear path to integrating performance-driven, programmatic creative workflows directly into your local LLM stack."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "SNS・ショート動画"
-    ],
-    "created_at": "2026-12-15T21:32:46.177Z"
   },
   {
     "id": "art-1797370357051-cawg9",
