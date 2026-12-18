@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797629586835-7muzv",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/hiro_appdev/articles/23cfbf55abf038",
+    "published_at": "2026-12-18T18:18:13.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--oNVHbMwP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Gemini%25E3%2581%25AE%25E5%2587%25BA%25E5%258A%259B%25E3%2582%2592JSON%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259E%25E3%2581%25A7%25E5%259B%25BA%25E5%25AE%259A%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E7%25BF%25BB%25E8%25A8%25B3%25E6%25A9%259F%25E8%2583%25BD%25E3%2581%258C%25E4%25B8%2580%25E6%25B0%2597%25E3%2581%25AB%25E5%25AE%2589%25E5%25AE%259A%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25B2%25E3%2582%258D%25E3%2581%25B4%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQzZjUzZmI2MjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Gemini APIの構造化出力（Structured Output）活用でJSON解析が安定化、スキーマ指定による翻訳機能の精度向上事例",
+    "summary_ja": "Gemini APIの構造化出力機能である「responseMimeType」と「responseSchema」を活用することで、AIからのJSON出力のゆらぎを完全に排除できる。 これまではプロンプトによる指示だけではキーの欠落や不要なテキスト混入が課題だったが、厳密なスキーマ定義によってパースエラーが解消する。 アプリ開発においてAIをバックエンドに組み込む際、出力の決定論的な制御はバグを防ぐ最優先事項となるため、この実装パターンの採用は必須と言える。",
+    "translations": {
+      "ja": {
+        "title": "Gemini APIの構造化出力（Structured Output）活用でJSON解析が安定化、スキーマ指定による翻訳機能の精度向上事例",
+        "summary": "Gemini APIの構造化出力機能である「responseMimeType」と「responseSchema」を活用することで、AIからのJSON出力のゆらぎを完全に排除できる。 これまではプロンプトによる指示だけではキーの欠落や不要なテキスト混入が課題だったが、厳密なスキーマ定義によってパースエラーが解消する。 アプリ開発においてAIをバックエンドに組み込む際、出力の決定論的な制御はバグを防ぐ最優先事項となるため、この実装パターンの採用は必須と言える。"
+      },
+      "en": {
+        "title": "Stabilizing Gemini API outputs: How structured schema enforcement eliminates JSON parsing bugs for reliable AI-powered translation apps",
+        "summary": "The inherent unpredictability of LLM responses often causes downstream bugs when AI outputs are parsed as JSON. By implementing Gemini API's Structured Output feature—specifically using 'responseMimeType' and 'responseSchema'—developers can force the model to adhere strictly to a predefined schema, effectively eliminating extra text, missing keys, or formatting shifts. This determinism transforms AI from a flaky helper into a reliable data source for production applications. For builders integrating AI into translation or news aggregators, the lesson is clear: do not rely on prompt engineering alone for format consistency. Strict schema enforcement is the only way to ensure stability in critical production code paths and prevent runtime failures."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-18T21:33:06.835Z"
+  },
+  {
+    "id": "art-1797629580410-skuyr",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/HarmonicModeler/items/6d4d708e9c44f7895fbb",
+    "published_at": "2026-12-18T20:49:10.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDIwNDgxJTJGODFkYTg0ODBhNjI0ZmU2ZWE0ZmZjNmQ1OGJlOWFhNDJjNTNiZGFkYyUyRnhfbGFyZ2UucG5nJTNGMTc5MDgzMjkzMT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZTkxOWFiZGMxNWVlMTQzMDdhMmEyNjFiN2Q2NjZjYTc%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D09fe688a13be455b2d9048d551f9c589?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUYlRTQlQkElQkElRTklOTYlOTMlRTMlODIlOTIlRTYlQkIlODUlRTMlODElQkMlRTMlODElOTklRTMlODElQUUlRTMlODElOEIlRUYlQkMlOUYlMjAlRTMlODElOUQlRTMlODElQUUlRTUlODklOEQlRTMlODElQUIlRTMlODAlODFBSSVFMyU4MSVBRiVFNCVCQSVCQSVFOSU5NiU5MyVFMyU4MSVBQiVFOCVCMyVBQSVFNSU5NSU4RiVFMyU4MSVBNyVFMyU4MSU4RCVFMyU4MiU4QiVFMyU4MSVBRSVFMyU4MSU4QiVFRiVCQyU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTY5YTg0YWEzZmMwMzkyYWI3ZmNhYWM4ZDg2YjFhMjQ3&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBIYXJtb25pY01vZGVsZXImdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1kZmYyOTQzNWRkMGU1ZTMwYTZjYjg5ZWNhMTM4YzJmYw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=759fb417b22079849bffd28acc2efc7d",
+    "title_ja": "AIは人間を滅ぼすのか？AIが主導権を握る「質問型インタフェース」の設計思想と人間中心の対話パラダイムへの転換",
+    "summary_ja": "テレビ番組のAI脅威論を契機に、現状のAIが「回答する側」に固定されている構造的制約を再考する。 本来AIには自律的な知性が備わるべきであり、人間へ逆質問を行う能動的なインタフェースこそが真の協働を実現する鍵となる。 開発者は受動的なチャットBotを超え、AIがコンテキストを深掘りしユーザーに問いかける「双方向の推論フレームワーク」を実装すべきである。",
+    "translations": {
+      "ja": {
+        "title": "AIは人間を滅ぼすのか？AIが主導権を握る「質問型インタフェース」の設計思想と人間中心の対話パラダイムへの転換",
+        "summary": "テレビ番組のAI脅威論を契機に、現状のAIが「回答する側」に固定されている構造的制約を再考する。 本来AIには自律的な知性が備わるべきであり、人間へ逆質問を行う能動的なインタフェースこそが真の協働を実現する鍵となる。 開発者は受動的なチャットBotを超え、AIがコンテキストを深掘りしユーザーに問いかける「双方向の推論フレームワーク」を実装すべきである。"
+      },
+      "en": {
+        "title": "Beyond Human extinction: Reimagining AI interfaces from reactive chatbots to proactive questioners that drive deeper collaborative reasoning",
+        "summary": "Prompted by mainstream media debates on AI safety and existential risks, this analysis critiques the current paradigm where AI serves exclusively as a reactive answer machine. The core issue is the absence of an interface design that allows AI to independently query human users, limiting true collaboration. Building advanced applications requires shifting from passive command-response models to active, agentic architectures where AI can probe for missing context and challenge user assumptions. Developers must prioritize bidirectional reasoning flows, treating the AI as an entity that asks clarifying questions rather than just processing outputs, which is the necessary step for evolving beyond simple automation into genuine interactive problem-solving systems for future builders."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-18T21:33:00.410Z"
+  },
+  {
+    "id": "art-1797629574303-i7zkl",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/diversitytcg/n/n46ef787bc409",
+    "published_at": "2026-12-18T21:15:03.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/351602745/rectangle_large_type_2_dd7ac9336383a64c990a334910e7657e.jpg?fit=bounds&quality=85&width=1280",
+    "title_ja": "個人開発のデジタルカードゲーム「ライバー体験記」が登場、目標達成まで配信を続けるシミュレーション要素で独自の地位を確立",
+    "summary_ja": "個人開発者による新作デジタルカードゲームは、プレイヤーがライバー（配信者）となり目標を達成するまで配信を続けるユニークなゲームデザインを採用している。 カードの組み合わせで戦略的にファンを増やし、突発的なトラブルやイベントに対処しながらチャンネル成長を目指すプロセスが特徴だ。 個人開発ならではの尖ったコンセプトとゲーム体験の設計は、ニッチなファン層に向けたプロダクト開発の可能性を示している。",
+    "translations": {
+      "ja": {
+        "title": "個人開発のデジタルカードゲーム「ライバー体験記」が登場、目標達成まで配信を続けるシミュレーション要素で独自の地位を確立",
+        "summary": "個人開発者による新作デジタルカードゲームは、プレイヤーがライバー（配信者）となり目標を達成するまで配信を続けるユニークなゲームデザインを採用している。 カードの組み合わせで戦略的にファンを増やし、突発的なトラブルやイベントに対処しながらチャンネル成長を目指すプロセスが特徴だ。 個人開発ならではの尖ったコンセプトとゲーム体験の設計は、ニッチなファン層に向けたプロダクト開発の可能性を示している。"
+      },
+      "en": {
+        "title": "Solo-developed digital card game 'Liver Experience' blends streamer simulation mechanics with strategic card-based growth and community management",
+        "summary": "This new solo-developed digital card game challenges players to step into the shoes of a live streamer, tasked with broadcasting until a specific goal is reached. The core gameplay revolves around tactical card play to strategically increase the player's fanbase while navigating unexpected viral events, technical hurdles, and burnout management. By blending simulation elements with deck-building mechanics, the developer creates a tight, engaging loop that captures the unique pressures of the creator economy. For indie builders, this project serves as a compelling case study on how to refine a niche concept into a cohesive, playable product that resonates deeply with specific audiences rather than chasing broad, generic market appeal."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-18T21:32:54.303Z"
+  },
+  {
+    "id": "art-1797629568106-h5vm0",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+    "published_at": "2026-12-18T21:21:26.000Z",
+    "og_image_url": "https://cdn.mos.cms.futurecdn.net/koWeyfy9Qn273S8cznxsAm-2000-80.jpg",
+    "title_ja": "Nvidia GPU上で直接AIエージェントを動かすOSS「GCPU」登場、CPUとの通信を廃してサンドボックス実行を130倍高速化",
+    "summary_ja": "開発者が公開したオープンソースOS「GCPU」は、Nvidia GPUのVRAM上でBash、Git、Pythonなどのプロセスを直接実行し、CPUとの通信オーバーヘッドを排除する。 従来型のホストOSを介した実行に比べ、AIエージェントによるコードサンドボックス環境の起動を最大130倍高速化した。 コンテキストスイッチやデータ転送の待機時間を極限まで削ることで、GPUリソースを最大限に活用し、ローカルAI開発におけるボトルネックを解消できる。",
+    "translations": {
+      "ja": {
+        "title": "Nvidia GPU上で直接AIエージェントを動かすOSS「GCPU」登場、CPUとの通信を廃してサンドボックス実行を130倍高速化",
+        "summary": "開発者が公開したオープンソースOS「GCPU」は、Nvidia GPUのVRAM上でBash、Git、Pythonなどのプロセスを直接実行し、CPUとの通信オーバーヘッドを排除する。 従来型のホストOSを介した実行に比べ、AIエージェントによるコードサンドボックス環境の起動を最大130倍高速化した。 コンテキストスイッチやデータ転送の待機時間を極限まで削ることで、GPUリソースを最大限に活用し、ローカルAI開発におけるボトルネックを解消できる。"
+      },
+      "en": {
+        "title": "Developers launch open-source GCPU to run AI agents directly on Nvidia GPUs, achieving 130× faster sandbox execution",
+        "summary": "A team has released GCPU, an open-source operating system designed to run processes like Bash, Git, and Python directly within Nvidia GPU VRAM, effectively bypassing the latency-heavy round trips typically required by host CPUs. By executing code containers natively on the hardware, the architecture accelerates AI agent sandbox performance by up to 130× compared to traditional CPU-bound virtualization methods. This radical design eliminates expensive context switches and data transfer bottlenecks, proving that localized hardware execution can dramatically improve agent responsiveness. For developers building autonomous agents, this project highlights a shift toward rethinking the standard OS stack to stop wasting compute cycles on CPU-side orchestration, instead treating the GPU as the primary execution environment for agentic tasks."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-18T21:32:48.106Z"
+  },
+  {
     "id": "art-1797628673056-kbvwp",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -12292,33 +12396,6 @@
     "created_at": "2026-12-17T13:47:26.300Z"
   },
   {
-    "id": "art-1797515239883-tmwpl",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/enuapps/n/n3667d24cb041",
-    "published_at": "2026-12-17T13:46:27.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/af52b7640f36de161e47e09b093defa032d6481b.png",
-    "title_ja": "個人開発「デイトレ帳」が開発停止へ、ChatGPT APIの過剰なクレジット消費によるコスト高騰が直撃（2026年12月17日時点）",
-    "summary_ja": "個人開発ツール「デイトレ帳」において、実装予定だった機能の実装直前に開発が停止する事態となった。 ChatGPT APIの仕様変更によるものと見られ、短時間の会話で膨大なクレジットが消費され開発コストが急騰している。 今後は別モデルへの切り替えも検討されるが、現状ではリリースの目処は立っていない。 API料金の不安定さが個人開発の継続性を脅かす典型的な事例であり、開発者はコスト管理の難しさを痛感している。",
-    "translations": {
-      "ja": {
-        "title": "個人開発「デイトレ帳」が開発停止へ、ChatGPT APIの過剰なクレジット消費によるコスト高騰が直撃（2026年12月17日時点）",
-        "summary": "個人開発ツール「デイトレ帳」において、実装予定だった機能の実装直前に開発が停止する事態となった。 ChatGPT APIの仕様変更によるものと見られ、短時間の会話で膨大なクレジットが消費され開発コストが急騰している。 今後は別モデルへの切り替えも検討されるが、現状ではリリースの目処は立っていない。 API料金の不安定さが個人開発の継続性を脅かす典型的な事例であり、開発者はコスト管理の難しさを痛感している。"
-      },
-      "en": {
-        "title": "Solo Developer Halts Progress on 'DayTradeBook' After ChatGPT API Credit Consumption Spikes Become Prohibitively Expensive to Maintain",
-        "summary": "The developer behind the personal project 'DayTradeBook' has officially paused all feature updates, citing an unexpected and severe spike in ChatGPT API credit consumption that drains resources in minutes. While the developer had planned to ship date-shifting features, the current API usage costs have made continued testing and deployment unsustainable. There is a possibility of switching to alternative AI models, but the release roadmap is currently indefinite. This scenario highlights the precarious reality for solo builders relying on opaque API billing models, where minor vendor changes can instantly cripple a project's viability. The developer apologized to users awaiting updates, underscoring the ongoing challenge of maintaining cost-predictability when building products tightly integrated with third-party generative AI services."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-17T13:47:19.883Z"
-  },
-  {
     "id": "art-1797515230587-ujfmk",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -12825,31 +12902,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-17T12:02:41.636Z"
-  },
-  {
-    "id": "art-1797508948526-l49so",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/locallab/items/af5b6de1ddcaa4a951d1",
-    "published_at": "2026-12-17T12:00:56.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS2ZuWlN6eUZwRTRLWEppdXNpakx5dm5aczlKMVgxdXlJX0ZCZGFxaXdDbC1yMXVjUSUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wNmU4ZDAzNjI5N2Q0NTRmOGMzMDk1MTQ3ZDQ4OTg1OQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D6b9dd9d4b2cb70a5b4abb956c8bd7df5?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UnVzdCUyMCUyQiUyMGF4dW0lMjAlRTMlODElQTclMjAzMDglMjBQZXJtYW5lbnQlMjBSZWRpcmVjdCUyMCVFMyU4MiU5MiVFNiU5QyU4MCVFNyU5RiVBRCVFNSVBRSU5RiVFOCVBMyU4NSVFMyU4MSU5OSVFMyU4MiU4QiUyMDUlMjAlRTMlODElQTQlRTMlODElQUUlRTMlODMlOTElRTMlODIlQkYlRTMlODMlQkMlRTMlODMlQjMlRTMlODAlOTBheHVtJTIwMC43JTIwJUU1JUFGJUJFJUU1JUJGJTlDJUUzJTgwJTkxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NDc1NGQ0Njg0ZGQ0MTcxZmVmZGU2MTdiOTFmZmU1ZjI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBsb2NhbGxhYiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWM1NGIxN2U0ZjAxZTM1M2Q5ZDAwZDk5OWQ3NTZmMzQ1&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=56e19bfff7a340264a411bc71ac2a648",
-    "title_ja": "Rust/axum 0.7対応：308 Permanent Redirectを最短実装する5つのパターンとURL移行時の活用テクニック",
-    "summary_ja": "RustのWebフレームワーク「axum 0.7」環境において、308 Permanent Redirectを1行で実装する「Redirect::permanent()」の使い方を徹底解説する。 301リダイレクトと異なりメソッドとボディが維持されるため、APIのURL移行に適している。 本稿ではパス変数の引き継ぎやクエリパラメータの処理を含め、実務で使える5つの実装パターンを網羅。 APIバージョンアップやドメイン移行時の安全なルーティング戦略として活用してほしい。",
-    "translations": {
-      "ja": {
-        "title": "Rust/axum 0.7対応：308 Permanent Redirectを最短実装する5つのパターンとURL移行時の活用テクニック",
-        "summary": "RustのWebフレームワーク「axum 0.7」環境において、308 Permanent Redirectを1行で実装する「Redirect::permanent()」の使い方を徹底解説する。 301リダイレクトと異なりメソッドとボディが維持されるため、APIのURL移行に適している。 本稿ではパス変数の引き継ぎやクエリパラメータの処理を含め、実務で使える5つの実装パターンを網羅。 APIバージョンアップやドメイン移行時の安全なルーティング戦略として活用してほしい。"
-      },
-      "en": {
-        "title": "Implementing 308 Permanent Redirects in Rust axum 0.7: Five Practical Patterns for Clean API Migrations",
-        "summary": "This guide covers the quickest ways to implement 308 Permanent Redirects using 'Redirect::permanent()' within the axum 0.7 web framework for Rust. Unlike 301 redirects, a 308 response preserves both the HTTP method and the request body, making it a critical tool for seamless API URL migrations. We walk through five distinct implementation patterns, including advanced scenarios like handling path variables and forwarding query parameters across redirects. For backend engineers managing version transitions or domain migrations, understanding how to maintain request integrity is essential. Adopting these patterns ensures that your services remain backward-compatible without breaking client-side logic, providing a robust architecture for evolving your API infrastructure while keeping transition friction at an absolute minimum."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-17T12:02:28.526Z"
   },
   {
     "id": "art-1797508072787-90j86",
@@ -15228,33 +15280,6 @@
     "created_at": "2026-12-17T00:02:27.991Z"
   },
   {
-    "id": "art-1797464881012-rsi53",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/profit_tools_jp/books/c55e6dfaa4cf38",
-    "published_at": "2026-12-16T15:47:22.000Z",
-    "og_image_url": "https://static.zenn.studio/images/logo-only-dark.png",
-    "title_ja": "デジタル商品販売の利益構造を徹底解剖：BOOTHやnoteなどプラットフォーム別の手取り額比較と価格の逆算設計術",
-    "summary_ja": "同じ980円のデジタル商品でも、利用するプラットフォーム（BOOTH、note、Kindle等）により手数料が異なり、手取り額は624円から880円まで大きく変動する。 販売者は単なる価格設定ではなく、目標とする手取り利益から逆算して価格を決め、売上や経費を月次で管理する体制が不可欠だ。 反応が鈍い際は、価格や商品力よりも先に「発見可能性（露出）」の改善に着手するのが、小さな販売者にとっての最短ルートである。",
-    "translations": {
-      "ja": {
-        "title": "デジタル商品販売の利益構造を徹底解剖：BOOTHやnoteなどプラットフォーム別の手取り額比較と価格の逆算設計術",
-        "summary": "同じ980円のデジタル商品でも、利用するプラットフォーム（BOOTH、note、Kindle等）により手数料が異なり、手取り額は624円から880円まで大きく変動する。 販売者は単なる価格設定ではなく、目標とする手取り利益から逆算して価格を決め、売上や経費を月次で管理する体制が不可欠だ。 反応が鈍い際は、価格や商品力よりも先に「発見可能性（露出）」の改善に着手するのが、小さな販売者にとっての最短ルートである。"
-      },
-      "en": {
-        "title": "Profit Design for Small Digital Sales: Why Your Choice of Platform Drastically Impacts Net Revenue and Pricing Strategy",
-        "summary": "A 980-yen digital product can yield a net profit anywhere from 624 yen to 880 yen depending on whether you sell via BOOTH, note, Coconala, Gumroad, or Kindle. Because fixed fees disproportionately impact lower-priced digital goods, successful solopreneurs should reverse-engineer their pricing from a target net profit rather than arbitrary figures. Beyond calculating margins, you must maintain rigorous monthly tracking of sales, expenses, and refunds to remain profitable. If sales stagnate, prioritize optimizing discoverability before tweaking product pricing or features, as visibility is often the primary bottleneck for small-scale creators. This financial framework ensures your revenue isn't silently eroded by platform take-rates or hidden operational costs."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-16T23:48:01.012Z"
-  },
-  {
     "id": "art-1797464870897-13yux",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -15337,32 +15362,6 @@
       "開発"
     ],
     "created_at": "2026-12-16T23:47:36.733Z"
-  },
-  {
-    "id": "art-1797463981770-xi20n",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/tet0h/articles/xreal-aura-jarvis",
-    "published_at": "2026-12-16T14:35:47.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--KkTwQjGD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%259A%25BF%25E6%25B4%2597%25E3%2581%2584%25E4%25B8%25AD%25E3%2581%25AB%25E5%25A3%25B0%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E6%2596%2587%25E7%25AB%25A0%25E3%2582%2592%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%25E3%2581%2584%25E2%2580%2594XREAL%2520AURA%25E7%2594%25A8%25E9%259F%25B3%25E5%25A3%25B0%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%25E3%2580%258CJARVIS%25E3%2580%258D%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:tet0h%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvdC5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "XREAL AURA用音声キーボード「JARVIS」開発録：皿洗い中もハンズフリーで文章入力を実現",
-    "summary_ja": "Android XR搭載の空間コンピューティンググラス「XREAL AURA」において、最大の課題であった文字入力を解決するため、音声認識で文章編集を行う独自キーボード「JARVIS」を開発した。 皿洗いや家事など手が離せない状況下でも、音声コマンドのみでテキストの修正や入力が可能になる。 空間コンピューティングにおける新しいUI/UXとして、手入力の代替手段をどう確保するかという視点は、今後のXRアプリ開発において重要なヒントとなる。",
-    "translations": {
-      "ja": {
-        "title": "XREAL AURA用音声キーボード「JARVIS」開発録：皿洗い中もハンズフリーで文章入力を実現",
-        "summary": "Android XR搭載の空間コンピューティンググラス「XREAL AURA」において、最大の課題であった文字入力を解決するため、音声認識で文章編集を行う独自キーボード「JARVIS」を開発した。 皿洗いや家事など手が離せない状況下でも、音声コマンドのみでテキストの修正や入力が可能になる。 空間コンピューティングにおける新しいUI/UXとして、手入力の代替手段をどう確保するかという視点は、今後のXRアプリ開発において重要なヒントとなる。"
-      },
-      "en": {
-        "title": "Building 'JARVIS': A Voice-Controlled Keyboard for XREAL AURA to Solve Hands-Free Text Input",
-        "summary": "The developer created 'JARVIS,' a specialized voice-controlled keyboard for the XREAL AURA spatial computing glasses, designed specifically to address the platform's cumbersome text entry limitations. By enabling users to edit and input text via voice commands alone, JARVIS facilitates productivity during mundane tasks like dishwashing where physical input is impossible. This project highlights a critical UX gap in modern Android XR hardware, offering a practical template for how developers can bypass standard virtual keyboards to create more fluid, hands-free interactions. For builders entering the XR ecosystem, prioritizing non-traditional input methods is essential, as standard typing mechanics often fail to scale effectively in immersive, augmented reality environments where physical hardware access is limited."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-16T23:33:01.770Z"
   },
   {
     "id": "art-1797463975133-8rfux",
