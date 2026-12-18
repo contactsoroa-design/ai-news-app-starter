@@ -1,5 +1,86 @@
 [
   {
+    "id": "art-1797617875269-nxr81",
+    "source_id": "source-vercel",
+    "source_name": "Vercel / v0 Blog",
+    "url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+    "published_at": "2026-12-18T00:00:00.000Z",
+    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/i0oRT2o51SUhdHsAYvaPt/6384cc1de86e8b92738b6e8cc09d92bd/observability_plus.png",
+    "title_ja": "Vercel、Observability Plusの課金体系を改定：ISRキャッシュ書き込みや画像最適化をCDNリクエスト数から除外",
+    "summary_ja": "Vercelは「Observability Plus」の課金ロジックを変更し、ISRや画像最適化によるキャッシュ書き込みをCDNリクエスト数から除外した。 これにより、画像書き込みは無料化され、ISR書き込みは別途「ISR Writes」イベントとして計上される。 Flat Rate CDNを利用するProチームは、2027年1月19日までは追加費用なしで利用可能だが、20日以降は100万イベントあたり1.20ドルの課金が開始される。",
+    "translations": {
+      "ja": {
+        "title": "Vercel、Observability Plusの課金体系を改定：ISRキャッシュ書き込みや画像最適化をCDNリクエスト数から除外",
+        "summary": "Vercelは「Observability Plus」の課金ロジックを変更し、ISRや画像最適化によるキャッシュ書き込みをCDNリクエスト数から除外した。 これにより、画像書き込みは無料化され、ISR書き込みは別途「ISR Writes」イベントとして計上される。 Flat Rate CDNを利用するProチームは、2027年1月19日までは追加費用なしで利用可能だが、20日以降は100万イベントあたり1.20ドルの課金が開始される。"
+      },
+      "en": {
+        "title": "Vercel updates Observability Plus billing: ISR and Image Optimization writes separated from billable CDN requests",
+        "summary": "Vercel has updated its Observability Plus pricing logic, specifically decoupling ISR and Image Optimization cache writes from standard CDN request counts. Under this change, Image Optimization writes are no longer billable events, while ISR writes are now tracked separately as distinct 'ISR Writes' events. For Pro teams on the Flat Rate CDN plan, these ISR writes remain included in your allowance until January 19, 2027. Starting January 20, they will be billed at $1.20 per million events, with remaining monthly credits applying. Since base infrastructure charges are unaffected, most teams will see their total Observability bill remain flat or decrease. Builders should audit their usage dashboards to account for these billing adjustments effectively."
+      }
+    },
+    "tool_tags": [
+      "Vercel"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "コスト・API料金",
+      "開発"
+    ],
+    "created_at": "2026-12-18T18:17:55.269Z"
+  },
+  {
+    "id": "art-1797617869130-yrsi7",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/maruhana/articles/surface-asr-larger-model",
+    "published_at": "2026-12-18T10:08:12.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0F_vqZ__--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B9%25E3%2583%259E%25E3%2583%25BC%25E3%2583%2588%25E3%2582%25B0%25E3%2583%25A9%25E3%2582%25B9%25E3%2581%25AE%25E5%25AD%2597%25E5%25B9%2595%25E3%2582%2592%25E5%25A4%25A7%25E3%2581%258D%25E3%2581%2584%2520whisper%2520%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E5%25B0%2582%25E9%2596%2580%25E7%2594%25A8%25E8%25AA%259E%25E3%2581%25AE%25E5%25BD%2593%25E3%2581%259F%25E3%2582%258A%25E3%2581%25AF%25201%2520%25E8%25AA%259E%25E3%2581%25B6%25E3%2582%2593%25E3%2581%2597%25E3%2581%258B%25E5%25A2%2597%25E3%2581%2588%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:maruhana%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NmNWIyZmJmNTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "スマートグラス音声認識の限界検証：Whisper大型モデル導入でも専門用語の認識精度は「わずか1語」しか改善せず",
+    "summary_ja": "スマートグラスを通じたリアルタイム文字起こしにおいて、Whisperの大型モデル（large-v3等）へ切り替えても専門用語の認識精度は劇的に向上しないことが明らかになった。 検証の結果、高精度な録音環境ですら改善はわずか1語にとどまり、雑音環境下ではモデルの大型化が逆に幻聴（存在しない文の生成）を誘発し精度を下げた。 リアルタイム文字起こしの精度向上には、モデルサイズよりも環境ノイズの除去とコンテキスト補完の設計が本質的な鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "スマートグラス音声認識の限界検証：Whisper大型モデル導入でも専門用語の認識精度は「わずか1語」しか改善せず",
+        "summary": "スマートグラスを通じたリアルタイム文字起こしにおいて、Whisperの大型モデル（large-v3等）へ切り替えても専門用語の認識精度は劇的に向上しないことが明らかになった。 検証の結果、高精度な録音環境ですら改善はわずか1語にとどまり、雑音環境下ではモデルの大型化が逆に幻聴（存在しない文の生成）を誘発し精度を下げた。 リアルタイム文字起こしの精度向上には、モデルサイズよりも環境ノイズの除去とコンテキスト補完の設計が本質的な鍵となる。"
+      },
+      "en": {
+        "title": "Testing Whisper's large models for smart glasses: Why increasing model size barely improves technical terminology accuracy",
+        "summary": "In a performance test for real-time transcription using smart glasses, upgrading to Whisper’s large-v3 model yielded negligible improvements in technical terminology recognition, adding only one correctly identified word. The experiment demonstrated that even in optimal recording conditions, hardware-heavy model scaling offers diminishing returns. Furthermore, in noisy environments, the larger model paradoxically increased transcription errors by hallucinating nonexistent sentences rather than ignoring them. For builders developing real-time transcription tools, this finding highlights that simply throwing compute at the problem is ineffective. True accuracy gains in interactive AI transcription depend more on advanced environmental noise suppression and context-aware post-processing strategies than on simply swapping in larger foundation models."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-18T18:17:49.130Z"
+  },
+  {
+    "id": "art-1797617862436-p8204",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/ultraagent/articles/f2dff46af03889",
+    "published_at": "2026-12-18T13:57:46.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--kCn7gCxA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25B5%2581%25E5%2585%25A5%25E5%2585%2583%25E3%2581%258C%25E5%2585%25A8%25E9%2583%25A8%25E3%2580%258E%25E4%25B8%258D%25E6%2598%258E%25E3%2580%258F%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25A7%25E3%2580%2581%25E8%25A8%2588%25E6%25B8%25AC%25E3%2582%2592%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ultraagent-jikken%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvdS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "流入元が『不明』になる問題を解決：URLクエリ文字列を活用したカスタム計測基盤の構築手法",
+    "summary_ja": "Webサイトのアクセス解析で流入元が「不明」と表示される課題に対し、リンクに「? ref=」パラメータを付与するシンプルな計測基盤を導入して解決した。 リファラ情報に頼らず、URLクエリ文字列を直接読み取る実装に切り替えることで、どの記事や場所からの流入がコンバージョンに貢献しているかを正確に把握可能になった。 分析における「どこから来たか」の可視化は、個人開発における収益化の最適化判断において不可欠なステップである。",
+    "translations": {
+      "ja": {
+        "title": "流入元が『不明』になる問題を解決：URLクエリ文字列を活用したカスタム計測基盤の構築手法",
+        "summary": "Webサイトのアクセス解析で流入元が「不明」と表示される課題に対し、リンクに「? ref=」パラメータを付与するシンプルな計測基盤を導入して解決した。 リファラ情報に頼らず、URLクエリ文字列を直接読み取る実装に切り替えることで、どの記事や場所からの流入がコンバージョンに貢献しているかを正確に把握可能になった。 分析における「どこから来たか」の可視化は、個人開発における収益化の最適化判断において不可欠なステップである。"
+      },
+      "en": {
+        "title": "Fixing 'Unknown' Referral Traffic: Implementing Custom Analytics via URL Query Parameters for Precise Source Tracking",
+        "summary": "When website analytics consistently reported traffic sources as 'Unknown,' the author bypassed traditional referral header limitations by implementing a custom tracking system using '? ref=' query parameters. By shifting to a solution that directly reads these URL strings, the developer gained granular visibility into exactly which articles or specific link placements drive user engagement and conversions. Relying solely on automatic referral logging proved insufficient for identifying high-performing channels. This approach demonstrates why building explicit, manual tracking into your links is a critical infrastructure task for any solo builder trying to optimize monetization. Without knowing the origin of your traffic, you cannot make data-driven decisions on where to double down your efforts for growth."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-18T18:17:42.436Z"
+  },
+  {
     "id": "art-1797616994230-pbrqe",
     "source_id": "source-openai",
     "source_name": "OpenAI 公式",
@@ -16722,33 +16803,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-16T15:47:44.118Z"
-  },
-  {
-    "id": "art-1797435189628-n736l",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/mamemarc/articles/151b63f69432ac",
-    "published_at": "2026-12-16T12:04:28.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--hfOEcNXL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%25A4%25E5%25BC%2595%25E3%2581%258D%25E4%25BA%25A4%25E6%25B8%2589%25E3%2581%25AE%25E8%25BF%2594%25E4%25BF%25A1%25E3%2581%25AF%25E3%2580%2581%25E9%2587%2591%25E9%25A1%258D%25E3%2581%25AE%25E5%2589%258D%25E3%2581%25AB%25E3%2580%258C%25E6%2596%25B9%25E9%2587%259D%25E3%2580%258D%25E3%2582%2592%25E6%25B1%25BA%25E3%2582%2581%25E3%2582%258B%25E3%2580%2582%25E3%2582%25B7%25E3%2583%259F%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%259E%25E3%2583%25A1%25E3%2583%259E%25E3%2583%25AB%25E3%2582%25AF%25E5%25B7%25A5%25E5%25BB%25A0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmYjU5M2MzYzcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "フリーランス必見、値引き交渉に迷わない「方針決定シミュレーター」開発談—AIを使いすぎない思考の自動化と効率的な返信術",
-    "summary_ja": "フリーランスにとって頭の痛い「値引き交渉」に対し、見積額や条件を入力するだけで「断る」「条件付きで下げる」「そのまま下げる」という方針を自動判定し、返信を作成するシミュレーターを開発した。 AIに全てを丸投げするのではなく、まずは自らの判断基準（方針）をシステム化させることで、感情に流されず、ビジネスの持続可能性を確保しつつ即座に納得感のある回答を作成できる。 駆け引きの時間を削減したいエンジニアやクリエイターにとって、思考を仕組み化する実例として非常に示唆に富んでいる。",
-    "translations": {
-      "ja": {
-        "title": "フリーランス必見、値引き交渉に迷わない「方針決定シミュレーター」開発談—AIを使いすぎない思考の自動化と効率的な返信術",
-        "summary": "フリーランスにとって頭の痛い「値引き交渉」に対し、見積額や条件を入力するだけで「断る」「条件付きで下げる」「そのまま下げる」という方針を自動判定し、返信を作成するシミュレーターを開発した。 AIに全てを丸投げするのではなく、まずは自らの判断基準（方針）をシステム化させることで、感情に流されず、ビジネスの持続可能性を確保しつつ即座に納得感のある回答を作成できる。 駆け引きの時間を削減したいエンジニアやクリエイターにとって、思考を仕組み化する実例として非常に示唆に富んでいる。"
-      },
-      "en": {
-        "title": "Why freelancers need a negotiation simulator: How to automate decision-making before letting AI write your discount replies",
-        "summary": "Freelancers often struggle with price reduction requests, wasting time weighing lost revenue against the risk of losing the client. To solve this, the author built a custom simulator that forces a strategic decision—reject, negotiate terms, or accept—before drafting a response. Instead of letting AI blindly generate a discount letter, this tool uses input parameters like quoted price and floor rates to suggest the optimal business strategy first. By systematizing the policy-making process, the developer avoids emotional, reactive pricing and ensures sustainable margins. This approach demonstrates a crucial lesson for builders: automate the logic behind your professional decisions to save time and protect your bottom line, rather than just automating the text generation itself."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-16T15:33:09.628Z"
   },
   {
     "id": "art-1797435180908-phphc",
@@ -40738,35 +40792,6 @@
     "created_at": "2026-12-03T22:32:13.365Z"
   },
   {
-    "id": "art-1796337119315-4km6m",
-    "source_id": "source-vercel",
-    "source_name": "Vercel / v0 Blog",
-    "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
-    "published_at": "2026-12-03T05:00:00.000Z",
-    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7f3IG5rYXr2Riyf4NTmNQT/c3a54a4d55c0c3c8601c21a5151acea6/post-quantum-cryptography.png",
-    "title_ja": "VercelがNSAの耐量子暗号化指針に対応完了—デプロイ済みドメインでデフォルト適用済み、次世代セキュリティへの備えを強化",
-    "summary_ja": "米国家安全保障局（NSA）がAIの暗号解読能力向上を見越した「耐量子暗号（PQC）」導入の推奨指針を発表した。 これを受け、Vercelはホスティング環境で既にTLSベストプラクティスとしてPQCをデフォルト適用していると発表。 さらにOIDCトークンの署名方式もPQCへ移行中だ。 開発者はインフラレベルの暗号化強化に意識を割く必要はなく、プラットフォームの安全性確保に任せてアプリケーション開発に注力できる環境が提供されている。",
-    "translations": {
-      "ja": {
-        "title": "VercelがNSAの耐量子暗号化指針に対応完了—デプロイ済みドメインでデフォルト適用済み、次世代セキュリティへの備えを強化",
-        "summary": "米国家安全保障局（NSA）がAIの暗号解読能力向上を見越した「耐量子暗号（PQC）」導入の推奨指針を発表した。 これを受け、Vercelはホスティング環境で既にTLSベストプラクティスとしてPQCをデフォルト適用していると発表。 さらにOIDCトークンの署名方式もPQCへ移行中だ。 開発者はインフラレベルの暗号化強化に意識を割く必要はなく、プラットフォームの安全性確保に任せてアプリケーション開発に注力できる環境が提供されている。"
-      },
-      "en": {
-        "title": "Vercel bolsters post-quantum cryptography posture in response to recent NSA guidance, ensuring default TLS protection for all hosted domains",
-        "summary": "Following the NSA's recent directive to accelerate industry adoption of post-quantum cryptography due to AI’s advanced cryptanalytic capabilities, Vercel confirmed its platform is already meeting these security standards. The company stated that all domains hosted on its infrastructure now utilize post-quantum TLS by default, while current runtimes support quantum-resistant outgoing connections. Furthermore, Vercel is proactively migrating digitally signed OIDC tokens to post-quantum signatures to future-proof customer workloads. For builders, this proactive platform alignment means high-stakes cryptographic compliance is handled at the infrastructure layer, allowing teams to focus on shipping features without needing to manually re-architect their security stacks or worry about impending quantum threats to transport layer protocols."
-      }
-    },
-    "tool_tags": [
-      "Vercel"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-03T22:31:59.315Z"
-  },
-  {
     "id": "art-1796337109439-jyj7o",
     "source_id": "source-github-copilot",
     "source_name": "GitHub Copilot Changelog",
@@ -54430,34 +54455,5 @@
       "研究"
     ],
     "created_at": "2026-11-18T18:32:57.934Z"
-  },
-  {
-    "id": "art-1795025836605-phk8p",
-    "source_id": "source-deepmind",
-    "source_name": "Google DeepMind / Gemini",
-    "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-    "published_at": "2026-11-18T18:13:42.000Z",
-    "og_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png",
-    "title_ja": "Google DeepMindが次世代ワールドモデル「Genie 4」を発表、テキストから対話的2Dゲーム環境を生成する新たなAI技術",
-    "summary_ja": "Google DeepMindは、テキストや画像、スケッチから即座にインタラクティブな2Dゲーム世界を生成する次世代モデル「Genie 4」を公開した。 従来技術を上回る物理の一貫性と生成速度を実現し、ユーザーの操作に応じて環境が動的に反応する点が最大の特徴だ。 ゲーム開発者がAIを活用してプロトタイプ制作を加速させるための強力な基盤となる。 単なる動画生成を超え、アクションが物理的に正しく伝播するシミュレーション能力は、次世代の創造的ツールとして大きな可能性を秘めている。",
-    "translations": {
-      "ja": {
-        "title": "Google DeepMindが次世代ワールドモデル「Genie 4」を発表、テキストから対話的2Dゲーム環境を生成する新たなAI技術",
-        "summary": "Google DeepMindは、テキストや画像、スケッチから即座にインタラクティブな2Dゲーム世界を生成する次世代モデル「Genie 4」を公開した。 従来技術を上回る物理の一貫性と生成速度を実現し、ユーザーの操作に応じて環境が動的に反応する点が最大の特徴だ。 ゲーム開発者がAIを活用してプロトタイプ制作を加速させるための強力な基盤となる。 単なる動画生成を超え、アクションが物理的に正しく伝播するシミュレーション能力は、次世代の創造的ツールとして大きな可能性を秘めている。"
-      },
-      "en": {
-        "title": "Google DeepMind releases Genie 4, a next-gen world model capable of generating interactive 2D game environments from text",
-        "summary": "Google DeepMind has launched Genie 4, an advanced world model that generates playable, interactive 2D game environments directly from text, images, or simple sketches. Unlike standard video generation models, Genie 4 maintains high physical consistency and responds dynamically to user inputs, allowing the environment to evolve based on gameplay actions. This breakthrough offers game developers a powerful mechanism to accelerate prototyping, turning static ideas into fully functional simulation sandboxes instantly. By pushing beyond passive video output to active physics-based interaction, Genie 4 sets a new standard for generative creative tools. For builders exploring AI-driven game design, this represents a significant shift from simple asset generation to complex, real-time world construction that developers can immediately manipulate and test."
-      }
-    },
-    "tool_tags": [
-      "Gemini"
-    ],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "画像生成"
-    ],
-    "created_at": "2026-11-18T18:17:16.606Z"
   }
 ]
