@@ -1,5 +1,31 @@
 [
   {
+    "id": "art-1797580078515-fuifk",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2612.27552",
+    "published_at": "2026-12-18T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "エージェントのパッケージ学習能力を最大化する新フレームワーク「acumen」公開：プロンプトベースのスキルを反復評価・最適化し実行コストを削減",
+    "summary_ja": "コーディングエージェントがパッケージ固有の知識を習得する際、従来の指示ベースのスキルには「本当に性能が向上するのか」「エージェントが適切に読み込んでいるか」という不確実性があった。 新フレームワーク「acumen」は、エージェントの失敗フィードバックとウィキ形式の長期記憶を組み合わせて、タスク成功率、読み込み頻度、実行コストを反復的に最適化する。 モデルパラメータを書き換えずに開発者の生産性を高めるには、指示そのものをデータ駆動型で洗練させる仕組みが不可欠となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "エージェントのパッケージ学習能力を最大化する新フレームワーク「acumen」公開：プロンプトベースのスキルを反復評価・最適化し実行コストを削減",
+        "summary": "コーディングエージェントがパッケージ固有の知識を習得する際、従来の指示ベースのスキルには「本当に性能が向上するのか」「エージェントが適切に読み込んでいるか」という不確実性があった。 新フレームワーク「acumen」は、エージェントの失敗フィードバックとウィキ形式の長期記憶を組み合わせて、タスク成功率、読み込み頻度、実行コストを反復的に最適化する。 モデルパラメータを書き換えずに開発者の生産性を高めるには、指示そのものをデータ駆動型で洗練させる仕組みが不可欠となるだろう。"
+      },
+      "en": {
+        "title": "Researchers unveil 'acumen' to optimize package-specific agentic skills through iterative evaluation and quantitative feedback loops for coding models",
+        "summary": "Coding agents rely on written instructions to master package-specific tasks without retraining, but the efficacy of these prompts often remains unverified. The new 'acumen' framework addresses this by measuring task success, skill adoption rates, and execution costs, using agent failure data and wiki-style memory to iteratively refine instructions. By systematically debugging prompt-based skills, developers can significantly boost agent reliability while keeping compute costs in check. For builders integrating LLMs into codebases, the key takeaway is that treating agentic skills as a data-driven optimization problem—rather than static documentation—is essential to ensuring these systems actually perform reliably in production environments where accuracy matters most."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-18T07:47:58.515Z"
+  },
+  {
     "id": "art-1797579184344-z26st",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -30559,32 +30585,6 @@
       "研究"
     ],
     "created_at": "2026-12-10T06:32:46.480Z"
-  },
-  {
-    "id": "art-1796883455143-33lub",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2612.13878",
-    "published_at": "2026-12-10T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "旧型GPUでもMoE推論を高速化：CPUを主力演算器として活用する新ランタイム「Myla」登場",
-    "summary_ja": "Mylaは、最新の混合エキスパート（MoE）推論において、旧型のハードウェア構成でも効率的な処理を可能にする新たなランタイムだ。 MylaはCPUを単なるオフロード先ではなく「主力演算器」として最適化し、各環境のGPUメモリやCPUスループット、PCIe帯域幅をリアルタイムで測定しながら、エキスパート実行を動的に割り当てる。 高価な最新GPUを揃えられず、手元のリソースに制約がある環境でも、実用的な推論速度を引き出すための新しい設計指針といえるだろう。",
-    "translations": {
-      "ja": {
-        "title": "旧型GPUでもMoE推論を高速化：CPUを主力演算器として活用する新ランタイム「Myla」登場",
-        "summary": "Mylaは、最新の混合エキスパート（MoE）推論において、旧型のハードウェア構成でも効率的な処理を可能にする新たなランタイムだ。 MylaはCPUを単なるオフロード先ではなく「主力演算器」として最適化し、各環境のGPUメモリやCPUスループット、PCIe帯域幅をリアルタイムで測定しながら、エキスパート実行を動的に割り当てる。 高価な最新GPUを揃えられず、手元のリソースに制約がある環境でも、実用的な推論速度を引き出すための新しい設計指針といえるだろう。"
-      },
-      "en": {
-        "title": "Myla runtime optimizes resource-constrained CPU-GPU systems for efficient local MoE inference on older hardware",
-        "summary": "Myla is a novel runtime designed to unlock efficient local Mixture-of-Experts (MoE) inference on legacy or resource-constrained hardware by treating the CPU as a primary compute engine rather than a passive offload device. The system dynamically adapts to specific platform constraints, including GPU memory, CPU throughput, and PCIe bandwidth, while leveraging granular hardware measurements to decide whether to execute experts on the GPU or stream them via the CPU. By balancing expert residency based on phase-specific execution requirements, Myla ensures that older compute clusters can handle modern workloads that typically demand newer architectures. For builders operating in constrained environments, Myla proves that intelligent scheduling across hybrid CPU-GPU architectures can drastically maximize yield without requiring expensive new hardware upgrades."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-10T06:17:35.143Z"
   },
   {
     "id": "art-1796879039744-98kao",
