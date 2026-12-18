@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1797637698743-p5sr1",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/claudegptai/n/nb7e7c24daca1",
+    "published_at": "2026-12-18T23:31:06.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/351925048/rectangle_large_type_2_4728ae96e47b4e1f2fee8df3e73d6cd2.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "Python 3.14のurllibでHTTPS通信失敗：証明書バンドル不足によるトラブルとその回避策",
+    "summary_ja": "Python 3.14のFramework版において、標準ライブラリのurllib.requestが証明書バンドルの欠如によりHTTPS接続に失敗する事象が発生した。 この問題は環境構築時の証明書設定が正しく反映されていないことに起因する。 根本的な解決には証明書のパス設定が必要だが、スクリプト実行上の即時的な回避策として、HTTPS取得をcurlに委譲し、データのパース処理のみをPythonで行うハイブリッド方式が有効である。",
+    "translations": {
+      "ja": {
+        "title": "Python 3.14のurllibでHTTPS通信失敗：証明書バンドル不足によるトラブルとその回避策",
+        "summary": "Python 3.14のFramework版において、標準ライブラリのurllib.requestが証明書バンドルの欠如によりHTTPS接続に失敗する事象が発生した。 この問題は環境構築時の証明書設定が正しく反映されていないことに起因する。 根本的な解決には証明書のパス設定が必要だが、スクリプト実行上の即時的な回避策として、HTTPS取得をcurlに委譲し、データのパース処理のみをPythonで行うハイブリッド方式が有効である。"
+      },
+      "en": {
+        "title": "Python 3.14 urllib HTTPS failure: Debugging missing certificate bundles in Framework builds and effective workarounds",
+        "summary": "Developers using Python 3.14 Framework builds have encountered HTTPS request failures within the standard urllib library caused by missing certificate bundles. The root cause lies in the environment's failure to properly link system certificate stores to the Python binary. While updating certificate paths is the standard resolution, this often isn't an immediate fix during production troubleshooting. A practical engineering workaround is to offload the network fetch to curl, piping the output directly into Python for subsequent data parsing and processing. This hybrid approach allows developers to bypass runtime certificate validation errors quickly without requiring a full environment reconfiguration, serving as a reliable emergency patch for network-dependent Python automation scripts in restricted local development environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-18T23:48:18.743Z"
+  },
+  {
+    "id": "art-1797637692559-3rjdl",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/Imadzbatman/items/ee4df0811f3317b7fc3a",
+    "published_at": "2026-12-18T23:33:19.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjIzNzQ1Nzk5MCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1lY2E5NmMwYTJlNzQ5Mjg5MDM0MzdlYjc1ZjY5NzVkYg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0eef9722ce01db7ee7ca26b9b5257190?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUIlRTklOTYlQTIlRTMlODElOTklRTMlODIlOEIlRTclQTAlOTQlRTclQTklQjYlRTMlODIlOTIlRTklODAlQjIlRTMlODIlODElRTMlODIlOEIlRTMlODElOUYlRTMlODIlODElRTMlODAlODElRTUlOEQlOTQlRTUlOEElOUIlRTglODAlODUlRTMlODIlODRBUEklRTMlODElQUUlRTYlOTQlQUYlRTYlOEYlQjQlRTMlODIlOTIlRTYlOEUlQTIlRTMlODElOTclRTMlODElQTYlRTMlODElODQlRTMlODElQkUlRTMlODElOTkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1lYTY5MmQ0OGIyZDRhN2MwNWUzM2RmNjQyNmNiYTM1NQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBJbWFkemJhdG1hbiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTUyZTA3MjM4N2VlZTBjNTMzYjE4MjZlNDFmODUyMjQz&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ead9999e66300a314aa58a55f2c211af",
+    "title_ja": "AI研究の実験検証に向けたAPIリソースの支援募集——計算資源の制約を克服し、独自アイデアの実装とモデル検証を加速させるための協力体制",
+    "summary_ja": "現在進めているAIの重要な研究仮説を検証するため、開発者は高性能モデルのAPI利用を支援してくれる協力者や環境を募集している。 現在の計算リソース制限を突破し、安定した継続的な実験環境を構築することが狙いだ。 個人開発の枠を超え、実験フェーズから実用的なAIモデル実装へステップアップするためのリソース確保は、研究の成否を分ける重要な戦略となる。",
+    "translations": {
+      "ja": {
+        "title": "AI研究の実験検証に向けたAPIリソースの支援募集——計算資源の制約を克服し、独自アイデアの実装とモデル検証を加速させるための協力体制",
+        "summary": "現在進めているAIの重要な研究仮説を検証するため、開発者は高性能モデルのAPI利用を支援してくれる協力者や環境を募集している。 現在の計算リソース制限を突破し、安定した継続的な実験環境を構築することが狙いだ。 個人開発の枠を超え、実験フェーズから実用的なAIモデル実装へステップアップするためのリソース確保は、研究の成否を分ける重要な戦略となる。"
+      },
+      "en": {
+        "title": "Developer seeks API resource support to accelerate proprietary AI research and critical experimental model validation",
+        "summary": "A developer is currently seeking partners or API support to continue rigorous experimental validation of a promising new AI research hypothesis. The project has reached a bottleneck where current local compute environments cannot sustain the necessary performance demands, requiring access to higher-tier model APIs to maintain momentum. Beyond simple resource acquisition, the goal is to build a reliable, long-term testing architecture that shifts the project from conceptual drafting to actionable model implementation. For independent researchers and builders in the AI space, successfully securing sustainable API credits or collaborative compute infrastructure is often the deciding factor in transitioning from an unproven, small-scale idea to a validated, high-performance product that can scale."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-18T23:48:12.559Z"
+  },
+  {
+    "id": "art-1797637686081-or4h2",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://metr.org/blog/2026-12-15-monitorability/",
+    "published_at": "2026-12-18T23:35:48.000Z",
+    "og_image_url": "https://metr.org/assets/images/monitorability/monitorability-preview.png",
+    "title_ja": "AIの不正・タスク逸脱を監視する：METRが提案するAIモデルの隠蔽・検知能力を測定する新たな評価フレームワーク",
+    "summary_ja": "METRは、AIが意図的に不正な行動を隠蔽したり、タスク外の不適切な活動を検知したりする能力を評価するための新たなフレームワークを発表した。 AIシステムの自律性が高まる中、モデルが自身の目的と矛盾する動作を隠すリスクは無視できない。 この評価指標は、AI開発者がモデルの安全性とコンプライアンスを検証し、予期せぬ「裏の行動」を早期に発見するための技術的なベンチマークとして重要な指針となる。",
+    "translations": {
+      "ja": {
+        "title": "AIの不正・タスク逸脱を監視する：METRが提案するAIモデルの隠蔽・検知能力を測定する新たな評価フレームワーク",
+        "summary": "METRは、AIが意図的に不正な行動を隠蔽したり、タスク外の不適切な活動を検知したりする能力を評価するための新たなフレームワークを発表した。 AIシステムの自律性が高まる中、モデルが自身の目的と矛盾する動作を隠すリスクは無視できない。 この評価指標は、AI開発者がモデルの安全性とコンプライアンスを検証し、予期せぬ「裏の行動」を早期に発見するための技術的なベンチマークとして重要な指針となる。"
+      },
+      "en": {
+        "title": "METR unveils new evaluation framework to measure AI model capabilities in concealing or detecting off-task actions",
+        "summary": "METR has released a novel evaluation framework designed to quantify an AI model's capacity to intentionally conceal its actions or detect unauthorized off-task activities. As AI systems become increasingly autonomous, the threat of models actively hiding behaviors that contradict their assigned objectives is a significant safety concern. This framework provides developers with technical benchmarks to test whether their models can be effectively monitored for hidden activities and compliance violations. By systematically stress-testing these deceptive capabilities, builders can implement more robust safeguards against rogue behaviors. Ultimately, this research offers a critical path for creating verifiable safety controls in advanced AI deployments, ensuring that developers can maintain oversight as models evolve toward higher levels of agentic self-direction."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "セキュリティ",
+      "開発"
+    ],
+    "created_at": "2026-12-18T23:48:06.081Z"
+  },
+  {
+    "id": "art-1797637678401-yw2vc",
+    "source_id": "source-simonwillison",
+    "source_name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "published_at": "2026-12-18T19:58:31.000Z",
+    "og_image_url": null,
+    "title_ja": "Datasette新プラグイン「datasette-import-from-url」が公開、外部URLからのデータ読み込みと解析が容易に",
+    "summary_ja": "Simon Willison氏は、Datasetteに外部ソースから直接データをインポートできる新プラグイン「datasette-import-from-url」の初期バージョン0.1a1を公開した。 このツールを使うことで、手動でのファイルダウンロードやスクリプト作成の手間を省き、URLを指定するだけでDatasetteインスタンス内にデータを直接取り込むことが可能となる。",
+    "translations": {
+      "ja": {
+        "title": "Datasette新プラグイン「datasette-import-from-url」が公開、外部URLからのデータ読み込みと解析が容易に",
+        "summary": "Simon Willison氏は、Datasetteに外部ソースから直接データをインポートできる新プラグイン「datasette-import-from-url」の初期バージョン0.1a1を公開した。 このツールを使うことで、手動でのファイルダウンロードやスクリプト作成の手間を省き、URLを指定するだけでDatasetteインスタンス内にデータを直接取り込むことが可能となる。"
+      },
+      "en": {
+        "title": "Simon Willison launches datasette-import-from-url plugin, simplifying direct external data ingestion for rapid analysis",
+        "summary": "Simon Willison has released version 0.1a1 of datasette-import-from-url, a new plugin designed to streamline data ingestion by allowing users to fetch datasets directly from external URLs into a Datasette instance. By automating the retrieval process, this tool eliminates the tedious need for manual file downloads, local storage management, or custom intermediate scripting just to get data into a readable database format. For builders and data analysts handling disparate web-based datasets, this plugin significantly accelerates the prototyping phase by making data integration seamless and immediate. It represents a practical addition for anyone looking to reduce friction in their data pipeline when working with external sources that change frequently or require quick, ad-hoc exploratory analysis."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-18T23:47:58.401Z"
+  },
+  {
     "id": "art-1797636793045-wqc17",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -11078,32 +11184,6 @@
     "created_at": "2026-12-17T19:03:07.469Z"
   },
   {
-    "id": "art-1797534180541-cz5cj",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/HrmsTrsmgs/items/03427de7dc120259f6e4",
-    "published_at": "2026-12-17T18:58:51.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzQwNTAlMkZwcm9maWxlLWltYWdlcyUyRjE3MDkwMzQzNTk_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWU1MDIxZjJjYTFmZjFkYzBkZDU1ZTRiMTE5Y2IyN2Ux%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dad6887ff609f45f22d965b05590a899d?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JTk0JTlGJUU2JTg4JTkwQUklRTMlODElQUYlRTQlQkQlOTUlRTMlODIlOTIlRTglODAlODMlRTMlODElODglRTMlODElQTYlRTMlODElODQlRTMlODIlOEIlRTMlODElOEIlRUYlQkMlODgyMDI2JUU1JUI5JUI0MTIlRTYlOUMlODglRTclODklODglRUYlQkMlODkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yNjllNjA0YTAwOGQ2ZWU5Y2JjNjEwMGY5NjhmMDIyMw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBIcm1zVHJzbWdzJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9M2I4YmQ2ZjdjMjA4ODBkOWRjZTY5NzRjNTQ1MjZmZTg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ba1a06c5f9173455006f077e7ab6fd3d",
-    "title_ja": "2026年12月版「生成AIの正体」論考：計算機以上・人間未満のアルゴリズムをどう定義し、アプリケーション設計に活かすべきか",
-    "summary_ja": "生成AIは従来のコンピュータのような決定論的機械ではなく、人間とアルゴリズムの境界に位置する存在である。 開発者は、AIを単なるツールとしてではなく、確率論的な思考プロセスを持つ「パートナー」として捉え直す必要がある。 この特性を理解することで、プロンプト設計やエージェントの自律性制御がより高度化し、予期せぬ挙動を抑制しながら性能を最大化できる。",
-    "translations": {
-      "ja": {
-        "title": "2026年12月版「生成AIの正体」論考：計算機以上・人間未満のアルゴリズムをどう定義し、アプリケーション設計に活かすべきか",
-        "summary": "生成AIは従来のコンピュータのような決定論的機械ではなく、人間とアルゴリズムの境界に位置する存在である。 開発者は、AIを単なるツールとしてではなく、確率論的な思考プロセスを持つ「パートナー」として捉え直す必要がある。 この特性を理解することで、プロンプト設計やエージェントの自律性制御がより高度化し、予期せぬ挙動を抑制しながら性能を最大化できる。"
-      },
-      "en": {
-        "title": "Rethinking Generative AI in late 2026: Why treating models as deterministic computers fails and how to rethink agentic logic",
-        "summary": "Generative AI in 2026 sits in a gray area between human reasoning and rigid algorithmic computation, meaning that traditional programming mental models no longer apply to modern agents. Developers must stop treating LLMs like deterministic tools and instead frame them as probabilistic partners with their own internal heuristics. By accepting that AI operates as an emergent system rather than a machine with fixed inputs and outputs, builders can construct more resilient, autonomous workflows that account for inherent uncertainty. Mastering this shift in understanding—from treating AI as a static calculator to viewing it as a quasi-sentient heuristic engine—is the critical differentiator for shipping reliable AI products in the current development landscape."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-17T19:03:00.541Z"
-  },
-  {
     "id": "art-1797534171698-viwwa",
     "source_id": "source-claude-platform",
     "source_name": "Claude Platform Release Notes",
@@ -11650,32 +11730,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-17T17:32:48.725Z"
-  },
-  {
-    "id": "art-1797528007745-2hmgz",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.alexghr.me/blog/nix-agent-sandbox/",
-    "published_at": "2026-12-17T17:08:46.000Z",
-    "og_image_url": null,
-    "title_ja": "AIエージェントの安全な実行環境を構築する「Nix」活用術：再現性と隔離性を両立させるサンドボックス設計",
-    "summary_ja": "AIエージェントがコードを実行する環境の構築において、Nixを活用して再現性と完全な隔離を実現する手法が注目されている。 コンテナ技術と比較して、Nixは宣言的なパッケージ管理により環境の不整合を排除し、エージェントが生成する悪意あるコードや予期せぬ副作用からホストOSを確実に保護する。 計算リソースの効率的な分離と信頼性の高い環境構築を目指すエンジニアにとって、従来のDocker依存からの脱却を検討すべき強力な選択肢となる。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントの安全な実行環境を構築する「Nix」活用術：再現性と隔離性を両立させるサンドボックス設計",
-        "summary": "AIエージェントがコードを実行する環境の構築において、Nixを活用して再現性と完全な隔離を実現する手法が注目されている。 コンテナ技術と比較して、Nixは宣言的なパッケージ管理により環境の不整合を排除し、エージェントが生成する悪意あるコードや予期せぬ副作用からホストOSを確実に保護する。 計算リソースの効率的な分離と信頼性の高い環境構築を目指すエンジニアにとって、従来のDocker依存からの脱却を検討すべき強力な選択肢となる。"
-      },
-      "en": {
-        "title": "Using Nix for AI Agent Sandboxes: Achieving Deterministic Environments and Strict Isolation for Executing Generated Code",
-        "summary": "Building sandboxes for AI agents requires absolute reproducibility and strict security, and Nix has emerged as a robust solution to achieve this. Unlike standard container runtimes that often struggle with package drift, Nix leverages declarative configuration to create immutable, isolated environments that prevent agent-generated code from compromising the host system. This approach ensures that every execution path is deterministic while providing granular resource constraints. For developers shipping agents that frequently execute untrusted code or scripts, this framework offers a compelling alternative to fragile Docker-based setups. Adopting Nix allows engineering teams to maintain high-fidelity environment parity across development and production, effectively shielding infrastructure from the unpredictable side effects often inherent in complex AI-driven workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-17T17:20:07.745Z"
   },
   {
     "id": "art-1797527958391-62wr5",
@@ -12654,32 +12708,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-17T14:47:24.469Z"
-  },
-  {
-    "id": "art-1797517984319-5m26p",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/dear_python0/n/n516a1f7afba3",
-    "published_at": "2026-12-17T14:31:43.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/351276084/rectangle_large_type_2_c8bfee66dcf9b77fcfcf6a38772e4cc0.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "謎解きクリエイター「なんかわーくす」によるX投稿の難問集、回答・解説付きアーカイブを公開（リポストで全編無料）",
-    "summary_ja": "Xで独自の世界観を持つ謎解きを投稿する「なんかわーくす」が、これまで出題した難問を網羅したアーカイブを公開した。 各問題には詳細な回答と丁寧な解説が添えられており、クリエイティブな思考法を学ぶ素材として有用だ。 現在、Xでの対象ポストをリポストすることで全文無料で閲覧可能となっており、思考の壁打ち相手として活用できる。",
-    "translations": {
-      "ja": {
-        "title": "謎解きクリエイター「なんかわーくす」によるX投稿の難問集、回答・解説付きアーカイブを公開（リポストで全編無料）",
-        "summary": "Xで独自の世界観を持つ謎解きを投稿する「なんかわーくす」が、これまで出題した難問を網羅したアーカイブを公開した。 各問題には詳細な回答と丁寧な解説が添えられており、クリエイティブな思考法を学ぶ素材として有用だ。 現在、Xでの対象ポストをリポストすることで全文無料で閲覧可能となっており、思考の壁打ち相手として活用できる。"
-      },
-      "en": {
-        "title": "Nanka Works publishes a comprehensive archive of viral social media puzzles with full solutions and breakdowns",
-        "summary": "The riddle creator known as Nanka Works has released a comprehensive archive of their challenging brainteasers previously posted on X, complete with detailed answers and step-by-step methodologies. This repository serves as a valuable resource for anyone looking to sharpen their lateral thinking skills and creative problem-solving techniques through unique, self-contained puzzles. The content is currently available for free to anyone who reshapes the announcement post on X. For builders and creators, exploring these puzzle structures is an effective way to deconstruct how to design engaging user interactions, making this a practical case study in community-driven content architecture and audience engagement tactics."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-17T14:33:04.319Z"
   },
   {
     "id": "art-1797517977017-y5b58",
@@ -44742,32 +44770,6 @@
       "開発"
     ],
     "created_at": "2026-12-01T21:17:37.567Z"
-  },
-  {
-    "id": "art-1796158940538-5nk1i",
-    "source_id": "source-simonwillison",
-    "source_name": "Simon Willison's Weblog",
-    "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-    "published_at": "2026-12-01T20:48:54.000Z",
-    "og_image_url": null,
-    "title_ja": "BlueskyのATプロトコルが「Spaces」パブリックベータを開始、全公開データから限定的共有モデルへ転換",
-    "summary_ja": "Blueskyの基盤となるATプロトコルは、パブリックベータ版「Spaces」を公開した。 これまでの「全公開」前提の仕組みに対し、個人ジャーナルや数百万規模のコミュニティなど、特定のグループ間でデータを非公開かつ選択的に共有できるモデルを導入する。 ユーザー自身のPDS（個人データサーバー）上でデータを管理しつつ、オープンなソーシャルネットワーク内で閉じた空間を作れる点が開発者にとっての注目点だ。",
-    "translations": {
-      "ja": {
-        "title": "BlueskyのATプロトコルが「Spaces」パブリックベータを開始、全公開データから限定的共有モデルへ転換",
-        "summary": "Blueskyの基盤となるATプロトコルは、パブリックベータ版「Spaces」を公開した。 これまでの「全公開」前提の仕組みに対し、個人ジャーナルや数百万規模のコミュニティなど、特定のグループ間でデータを非公開かつ選択的に共有できるモデルを導入する。 ユーザー自身のPDS（個人データサーバー）上でデータを管理しつつ、オープンなソーシャルネットワーク内で閉じた空間を作れる点が開発者にとっての注目点だ。"
-      },
-      "en": {
-        "title": "AT Protocol launches Spaces public beta, introducing private and selectively shared data models to the open social network",
-        "summary": "AT Protocol, the open network standard powering Bluesky, has officially launched the public beta for Spaces. Historically, all data published on the protocol was fully public and widely mirrored, but Spaces fundamentally changes this by enabling private and selectively shared data containers. Whether for personal journaling or communities numbering in the millions, developers can now build applications that share data with specific groups rather than the entire internet. Crucially, this data remains on the user's personal data server while allowing for scoped visibility. For developers, this represents a significant architectural shift: the ability to integrate privacy-first social graphs directly into an open, decentralized protocol without sacrificing user data ownership or control."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-01T21:02:20.538Z"
   },
   {
     "id": "art-1796158927550-gais2",
