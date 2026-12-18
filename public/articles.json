@@ -1,5 +1,108 @@
 [
   {
+    "id": "art-1797560295756-ldv5w",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/nuits_jp/articles/2026-12-18-muse-gadget-sdk-vs-tailscale-hook",
+    "published_at": "2026-12-17T23:06:50.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Xlx2KrG2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Meta%2520Muse%25E3%2581%25AE%25E5%25A4%2596%25E9%2583%25A8%25E9%2580%25A3%25E6%2590%25BA%25E3%2581%25AFTailscale%25E3%2581%25A7%25E7%25B0%25A1%25E7%2595%25A5%25E5%258C%2596%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E3%2581%258B%2520%25E2%2580%2594%2520Gadget%2520SDK%25E3%2581%25A8Hook%2520Long-P...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Atsushi%2520Nakamura%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2kxcWVVUGV3Z1lrYXhhaE1uWW1rQnRRT0RVLWtNemJiMEhfTHo4MkE9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Meta Museと自前サーバー連携の最適解検証：Tailscale方式はMuse Gadget SDKの代替になり得るか",
+    "summary_ja": "MetaのパーソナルAI「Muse」と自前サーバーを双方向連携させる際、TailscaleとHook（Long-Poll）を用いる代替手法を検証したところ、現状は公式の「Muse Gadget SDK」の方が圧倒的に適していることが判明した。 Tailscale経由ではVMへの直接通信経路が確保できず、Hook方式は応答に最大13.5秒を要し、直列的な待ち時間も発生するためだ。",
+    "translations": {
+      "ja": {
+        "title": "Meta Museと自前サーバー連携の最適解検証：Tailscale方式はMuse Gadget SDKの代替になり得るか",
+        "summary": "MetaのパーソナルAI「Muse」と自前サーバーを双方向連携させる際、TailscaleとHook（Long-Poll）を用いる代替手法を検証したところ、現状は公式の「Muse Gadget SDK」の方が圧倒的に適していることが判明した。 Tailscale経由ではVMへの直接通信経路が確保できず、Hook方式は応答に最大13.5秒を要し、直列的な待ち時間も発生するためだ。"
+      },
+      "en": {
+        "title": "Can Tailscale replace Meta Muse's Gadget SDK for server integrations? A latency and capability deep dive",
+        "summary": "This technical investigation evaluates whether Tailscale combined with Hook Long-Polling can replace Meta’s official Muse Gadget SDK for bidirectional communication between a custom backend and a Muse personal AI agent. Testing confirms that the Muse Gadget SDK remains the only viable solution for low-latency interactivity. Attempts to bypass the SDK via Tailscale fail because there is no direct inbound path from custom servers to the Muse VM. Furthermore, the Hook-based approach introduces critical bottlenecks, requiring 8.7 to 13.5 seconds per response and triggering serial queuing issues that degrade the user experience. For developers building agent integrations, the findings emphasize prioritizing official SDKs over workarounds, as safety compliance and severe latency spikes currently render alternative network tunnel approaches ineffective for real-time chat agents."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-18T02:18:15.756Z"
+  },
+  {
+    "id": "art-1797560288870-k9drg",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/kt_infralab/n/n1e3479863f3f",
+    "published_at": "2026-12-18T02:16:58.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/351465878/rectangle_large_type_2_03b4ceceeef9bd63179386626e560760.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "チャットの依頼忘れを防ぐ個人開発：依頼事項を即座にキャプチャするタスク管理アプリを構築・公開",
+    "summary_ja": "仕事のチャットで埋もれがちな「ちょっとした依頼」を逃さず管理するために、タスクキャプチャに特化した個人開発アプリを構築。 チャット画面から離れずにワンクリックで記憶し、ToDoを自動整理する仕組みを実装した。 複雑なプロジェクト管理ツールよりも、コミュニケーションの合間に発生する短期的なメモの欠落を防ぐことが、個人の生産性を維持する最も現実的な解決策となる。",
+    "translations": {
+      "ja": {
+        "title": "チャットの依頼忘れを防ぐ個人開発：依頼事項を即座にキャプチャするタスク管理アプリを構築・公開",
+        "summary": "仕事のチャットで埋もれがちな「ちょっとした依頼」を逃さず管理するために、タスクキャプチャに特化した個人開発アプリを構築。 チャット画面から離れずにワンクリックで記憶し、ToDoを自動整理する仕組みを実装した。 複雑なプロジェクト管理ツールよりも、コミュニケーションの合間に発生する短期的なメモの欠落を防ぐことが、個人の生産性を維持する最も現実的な解決策となる。"
+      },
+      "en": {
+        "title": "Developer builds custom micro-app to stop tasks from vanishing in noisy enterprise chat streams",
+        "summary": "The developer built a lightweight, dedicated task-capture app designed specifically to solve the problem of buried action items in business chat threads. By focusing on friction-free entry, the tool allows users to grab requests instantly without leaving their workflow or getting lost in the conversation backlog. Rather than adopting heavy, bloated project management suites, the builder realized that solving the cognitive load of 'did I miss that? ' requires a simpler, dedicated scratchpad for ephemeral requests. The core takeaway for builders is that niche, single-purpose utilities often solve professional pain points more effectively than all-in-one platforms, especially when dealing with the high-velocity, fragmented nature of modern workplace communication."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-18T02:18:08.870Z"
+  },
+  {
+    "id": "art-1797560282023-rxy9w",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
+    "published_at": "2026-12-18T01:36:44.000Z",
+    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004172/10015218/2048",
+    "title_ja": "GitHub、プルリクエストに画像・図表を直接埋め込める新機能「Pull request artifacts」のパブリックプレビューを公開",
+    "summary_ja": "GitHubは、プルリクエスト上で画像や図、グラフなどの視覚資料を直接共有できる新機能「Pull request artifacts」のパブリックプレビューを開始した。 コード変更の背景や影響範囲、アーキテクチャ図を視覚的に提示することで、レビュアーの文脈理解が深まり、承認までのやり取りが大幅に効率化される。 複雑な機能変更やUI修正において、ドキュメントを行き来せずプルリク上で直感的な共有が可能になる点は開発体験として大きなメリットとなる。",
+    "translations": {
+      "ja": {
+        "title": "GitHub、プルリクエストに画像・図表を直接埋め込める新機能「Pull request artifacts」のパブリックプレビューを公開",
+        "summary": "GitHubは、プルリクエスト上で画像や図、グラフなどの視覚資料を直接共有できる新機能「Pull request artifacts」のパブリックプレビューを開始した。 コード変更の背景や影響範囲、アーキテクチャ図を視覚的に提示することで、レビュアーの文脈理解が深まり、承認までのやり取りが大幅に効率化される。 複雑な機能変更やUI修正において、ドキュメントを行き来せずプルリク上で直感的な共有が可能になる点は開発体験として大きなメリットとなる。"
+      },
+      "en": {
+        "title": "GitHub launches public preview of 'Pull request artifacts' to embed images, diagrams, and charts directly into PRs",
+        "summary": "GitHub has unveiled the public preview of 'Pull request artifacts,' a new feature that allows developers to attach images, diagrams, and charts directly to their pull requests. By surfacing visual context like architectural flows or UI change comparisons right where the code review happens, developers can streamline communication and reduce the friction of explaining complex logic or visual updates to team members. Rather than relying on external wikis or cluttered comment threads for documentation, this integration keeps the review process centralized and intuitive. For engineering teams managing high-complexity features, this is a significant quality-of-life upgrade that ensures reviewers have the full context they need to approve changes without context-switching between different documentation tools."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-18T02:18:02.023Z"
+  },
+  {
+    "id": "art-1797560275766-5zx24",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/a1221/articles/openapi-ref-graph-unused-schemas",
+    "published_at": "2026-12-17T14:15:56.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--SjxKBC_G--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:OpenAPI%2520%25E3%2581%25AE%2520%2524ref%2520%25E3%2582%2592%25E3%2581%259F%25E3%2581%25A9%25E3%2581%25A3%25E3%2581%25A6%25E3%2580%2581%25E6%259C%25AA%25E4%25BD%25BF%25E7%2594%25A8%25E3%2581%25AE%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259E%25E3%2581%25A8%25E5%25BE%25AA%25E7%2592%25B0%25E3%2582%2592%25E8%25A6%258B%25E3%2581%25A4%25E3%2581%2591%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:devtoolkits.app%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZkY2RlMmQ0ZDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "OpenAPIの$refを解析し、肥大化したcomponents/schemasの未使用定義や循環参照を可視化して整理する自作ツール開発記録",
+    "summary_ja": "OpenAPI仕様が巨大化すると、どのエンドポイントからも参照されない「死にスキーマ」がcomponents/schemas内に蓄積しがちです。 本記事では、ブラウザ上でOpenAPI仕様を読み込み、エンドポイントからスキーマ、そして$refによる依存関係を解析して依存グラフを生成するツールの実装手法を解説します。 未使用スキーマの特定や循環参照の検知を自動化することで、複雑化したAPIドキュメントのメンテナンス負荷を劇的に軽減できます。",
+    "translations": {
+      "ja": {
+        "title": "OpenAPIの$refを解析し、肥大化したcomponents/schemasの未使用定義や循環参照を可視化して整理する自作ツール開発記録",
+        "summary": "OpenAPI仕様が巨大化すると、どのエンドポイントからも参照されない「死にスキーマ」がcomponents/schemas内に蓄積しがちです。 本記事では、ブラウザ上でOpenAPI仕様を読み込み、エンドポイントからスキーマ、そして$refによる依存関係を解析して依存グラフを生成するツールの実装手法を解説します。 未使用スキーマの特定や循環参照の検知を自動化することで、複雑化したAPIドキュメントのメンテナンス負荷を劇的に軽減できます。"
+      },
+      "en": {
+        "title": "Building a browser-based OpenAPI visualizer to identify unused schemas and circular dependencies within complex components definitions",
+        "summary": "As OpenAPI specifications grow, components/schemas often become bloated with zombie definitions that are no longer referenced by any endpoints, complicating maintenance. This post details how to build a browser-native utility that parses OpenAPI specs to traverse $ref chains, generating dependency graphs that map connections from endpoints down to individual schemas. By visualizing these complex trees, developers can easily spot unused schemas and circular dependencies that typically plague large API specifications. The implementation serves as a practical blueprint for anyone looking to automate API documentation auditing, proving that tracking recursive $ref relationships is the most effective way to keep API contracts clean and maintainable without relying on external, black-box legacy tools."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-18T02:17:55.766Z"
+  },
+  {
     "id": "art-1797559365875-dwlkr",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -9096,32 +9199,6 @@
     "created_at": "2026-12-17T02:47:47.661Z"
   },
   {
-    "id": "art-1797474785835-02naq",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/awai_web/n/n823358bbe173",
-    "published_at": "2026-12-17T02:14:06.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/1106ed58b5e3beb4c8e413e920a49ed5a10a68c6.png",
-    "title_ja": "スマホ画面録画でタップ箇所を見せる「操作の可視化」術―15秒の動画でゲーム性を直感的に伝える動画マーケティング手法",
-    "summary_ja": "スマホ画面録画で操作の可視化が不足すると、視聴者は何が起きているか理解できず、ゲームやアプリの魅力が半減してしまう。 タップ箇所を表示するオーバーレイ設定や編集の工夫を取り入れることで、わずか15秒の動画でもユーザーのアクションと反応を明確に伝えられる。 開発者は、操作の直感性を重視した動画制作が、アプリのインストール率やリテンション向上の鍵となることを理解すべきだ。",
-    "translations": {
-      "ja": {
-        "title": "スマホ画面録画でタップ箇所を見せる「操作の可視化」術―15秒の動画でゲーム性を直感的に伝える動画マーケティング手法",
-        "summary": "スマホ画面録画で操作の可視化が不足すると、視聴者は何が起きているか理解できず、ゲームやアプリの魅力が半減してしまう。 タップ箇所を表示するオーバーレイ設定や編集の工夫を取り入れることで、わずか15秒の動画でもユーザーのアクションと反応を明確に伝えられる。 開発者は、操作の直感性を重視した動画制作が、アプリのインストール率やリテンション向上の鍵となることを理解すべきだ。"
-      },
-      "en": {
-        "title": "How to visualize screen taps in short-form mobile captures to make app mechanics instantly intuitive for potential users",
-        "summary": "Failing to visualize tap gestures in mobile screen recordings leaves viewers confused about how your game or app actually functions, effectively wasting your marketing assets. By incorporating on-screen tap indicators or simple editing overlays, you can transform a confusing clip into a clear demonstration of user input and resulting interaction within fifteen seconds. This is critical for mobile developers because the perceived responsiveness of an interface drives install conversion and long-term user retention. The lesson for builders is that high-quality gameplay footage isn't just about the visual output; it is about clearly bridging the gap between user intent and on-screen events to ensure your product feels accessible and intuitive at a glance."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "マーケ・集客・ASO",
-      "SNS・ショート動画"
-    ],
-    "created_at": "2026-12-17T02:33:05.835Z"
-  },
-  {
     "id": "art-1797474774049-y6f1p",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -16778,32 +16855,6 @@
       "研究"
     ],
     "created_at": "2026-12-16T00:02:30.368Z"
-  },
-  {
-    "id": "art-1797378480763-z5fg6",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/jigjp_engineer/articles/a54edccbdacbd5",
-    "published_at": "2026-12-15T12:18:54.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--D4Ts3iM2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25A4%25BE%25E5%2586%2585%25E3%2583%25AA%25E3%2583%259D%25E3%2582%25B8%25E3%2583%2588%25E3%2583%25AA%25E3%2581%25AEAI%25E9%2581%25A9%25E7%2594%25A8%25E5%25BA%25A6%25E3%2582%2592%25E7%2582%25B9%25E6%2595%25B0%25E8%25A9%2595%25E4%25BE%25A1%25E3%2581%2597%25E3%2581%25A6%25E5%25BA%2595%25E4%25B8%258A%25E3%2581%2592%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%2598%25E3%2582%2593%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I5NGQxOTY3NzcuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:jig.jp%2520Engineers%2527%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXhhOUZBUGhwdW04b21uMmFDTm1neTNEbFp0djV2alcteFQxX216WUlqTjBsOFJlX049czk2LWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "社内プロダクトの「AI適用度」を点数評価：すべてのリポジトリをAIエージェント自走可能にするための環境整備戦略",
-    "summary_ja": "jig.jpのAIコーディング支援チームは、「全プロダクトがAIエージェントを自走させる」という目標を掲げ、リポジトリのAI適用度を可視化・点数評価する取り組みを開始した。 これはハーネスエンジニアリングの考え方をベースに、コードベースの構造や文書化の質をAIが扱いやすい形へ整理する戦略だ。 AI開発環境の構築において、単なるAI導入ではなく、コードベース側をAIが自走可能な状態へと整備・最適化することが、開発生産性を劇的に向上させる鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "社内プロダクトの「AI適用度」を点数評価：すべてのリポジトリをAIエージェント自走可能にするための環境整備戦略",
-        "summary": "jig.jpのAIコーディング支援チームは、「全プロダクトがAIエージェントを自走させる」という目標を掲げ、リポジトリのAI適用度を可視化・点数評価する取り組みを開始した。 これはハーネスエンジニアリングの考え方をベースに、コードベースの構造や文書化の質をAIが扱いやすい形へ整理する戦略だ。 AI開発環境の構築において、単なるAI導入ではなく、コードベース側をAIが自走可能な状態へと整備・最適化することが、開発生産性を劇的に向上させる鍵となる。"
-      },
-      "en": {
-        "title": "Quantifying AI Readiness: How to Score and Refine Repositories to Enable Autonomous AI Agent Development",
-        "summary": "The AI coding support team at jig.jp has launched a new initiative to score internal repositories based on their 'AI readiness,' with the ambitious goal of making every active product capable of running autonomous AI agents. By applying harness engineering principles, the team is systematically refactoring codebases, improving documentation quality, and restructuring environments to reduce friction for AI interaction. The core takeaway for engineering teams is that successful AI adoption goes beyond just choosing the right model; it requires proactive maintenance and optimization of the codebase itself to ensure AI agents can operate autonomously. This structured approach to repository health is becoming the essential prerequisite for scaling AI-assisted development across diverse product portfolios, ensuring that developers aren't just coding alongside AI, but empowering AI to lead the implementation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-15T23:48:00.764Z"
   },
   {
     "id": "art-1797378465448-cbnfj",
@@ -26841,33 +26892,6 @@
     "created_at": "2026-12-11T12:03:26.663Z"
   },
   {
-    "id": "art-1796990584179-13pv2",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
-    "published_at": "2026-12-11T07:00:00.000Z",
-    "og_image_url": "https://image.itmedia.co.jp/mn/articles/2612/11/cover_news074.jpg",
-    "title_ja": "TOPPAN、AI活用セキュリティ支援事業を開始。開発から運用まで一気通貫でカバーし、2030年度に売上高10億円の達成を目指す",
-    "summary_ja": "TOPPANはシステムのライフサイクル全体を支援するAI活用型セキュリティソリューションの提供を開始した。 開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開し、急速に複雑化するサイバー攻撃へAIで自動対応する。 単なるツール導入にとどまらず、ライフサイクル全域での自動化を推進することで、高度化する脅威環境下でも安定したシステム開発と運用を両立させ、2030年度には関連事業で10億円の売上高を見込む。",
-    "translations": {
-      "ja": {
-        "title": "TOPPAN、AI活用セキュリティ支援事業を開始。開発から運用まで一気通貫でカバーし、2030年度に売上高10億円の達成を目指す",
-        "summary": "TOPPANはシステムのライフサイクル全体を支援するAI活用型セキュリティソリューションの提供を開始した。 開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開し、急速に複雑化するサイバー攻撃へAIで自動対応する。 単なるツール導入にとどまらず、ライフサイクル全域での自動化を推進することで、高度化する脅威環境下でも安定したシステム開発と運用を両立させ、2030年度には関連事業で10億円の売上高を見込む。"
-      },
-      "en": {
-        "title": "TOPPAN Launches AI-Powered Security Lifecycle Service, Targeting 1 Billion Yen in Revenue by Fiscal Year 2030",
-        "summary": "TOPPAN has officially launched a comprehensive AI-driven security solution designed to protect the entire system lifecycle, ranging from initial vulnerability assessments during development to continuous operational monitoring and incident response. The service encompasses five core modules, leveraging AI to automatically detect and remediate vulnerabilities that manual processes would struggle to keep pace with in modern, complex threat landscapes. By providing end-to-end coverage rather than point-in-time scanning, the company aims to help enterprises balance rapid development with robust security protocols. TOPPAN has set a strategic target of generating 1 billion yen in revenue from this specialized security suite by the fiscal year 2030, reflecting the growing enterprise demand for AI-integrated cyber defense."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-11T12:03:04.179Z"
-  },
-  {
     "id": "art-1796990543715-0xliv",
     "source_id": "source-lovable",
     "source_name": "Lovable Blog / Changelog",
@@ -26921,33 +26945,6 @@
       "開発"
     ],
     "created_at": "2026-12-11T11:49:42.661Z"
-  },
-  {
-    "id": "art-1796989756205-my0jm",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-    "published_at": "2026-12-11T09:00:00.000Z",
-    "og_image_url": "https://image.itmedia.co.jp/ait/articles/2612/11/cover_news039.jpg",
-    "title_ja": "Google CloudがGeminiエージェントを本格提供開始、Gemini 4 Neon最適化やEntra ID連携など企業向けガバナンス機能も強化",
-    "summary_ja": "Google CloudはGeminiエージェントのグローバル提供を開始した。 最新モデル「Gemini 4 Neon」への最適化に加え、特化型AI「minis」やMicrosoft Entra IDとの統合による強固なガバナンス機能を実装している。 単なるAIアシスタントから「AI＝新入社員」レベルの自律性を目指す設計となっており、企業は業務プロセスへの深い統合を見据えた実装戦略が求められる。",
-    "translations": {
-      "ja": {
-        "title": "Google CloudがGeminiエージェントを本格提供開始、Gemini 4 Neon最適化やEntra ID連携など企業向けガバナンス機能も強化",
-        "summary": "Google CloudはGeminiエージェントのグローバル提供を開始した。 最新モデル「Gemini 4 Neon」への最適化に加え、特化型AI「minis」やMicrosoft Entra IDとの統合による強固なガバナンス機能を実装している。 単なるAIアシスタントから「AI＝新入社員」レベルの自律性を目指す設計となっており、企業は業務プロセスへの深い統合を見据えた実装戦略が求められる。"
-      },
-      "en": {
-        "title": "Google Cloud launches Gemini agents globally with Gemini 4 Neon optimization and enterprise-grade Microsoft Entra ID governance integrations",
-        "summary": "Google Cloud has officially launched Gemini agents globally, introducing significant performance optimizations for the Gemini 4 Neon model and specialized \"minis\" AI agents. The release emphasizes enterprise-ready governance, featuring deep integration with Microsoft Entra ID to secure AI-driven workflows. This shift moves AI beyond simple assistance, positioning these agents as autonomous digital employees capable of handling complex operational tasks. For builders, the key takeaway is that effective AI adoption now requires balancing model agility with strict corporate governance frameworks. As AI agents move into production environments, developers must prioritize secure identity management and granular access control to ensure that these autonomous systems operate safely within enterprise boundaries while scaling operational efficiency."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-11T11:49:16.205Z"
   },
   {
     "id": "art-1796989679201-gttit",
