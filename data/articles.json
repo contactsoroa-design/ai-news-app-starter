@@ -1,5 +1,108 @@
 [
   {
+    "id": "art-1797574713353-st4yw",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/koudai0711/articles/5d5152d3af552a",
+    "published_at": "2026-12-17T22:00:13.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--pZlnDqJm--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2582%25921%25E6%2599%2582%25E9%2596%2593%25E6%2594%25BE%25E7%25BD%25AE%25E3%2581%2599%25E3%2582%258B%25E3%2581%25A8%25E6%259C%2580%25E5%25A4%25A7%2520%25247.20%2520%25E9%25A3%259B%25E3%2581%25B6%25E3%2580%258255%25E5%2588%2586%25E3%2581%25A7%25E8%2587%25AA%25E5%258B%2595%25E5%259C%25A7%25E7%25B8%25AE%25E3%2581%2597%25E3%2581%25A69%25E5%2589%25B2%25E5%2589%258A%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:koudai0711%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkhjbHdyaGdveFEyd2g5eFNpSkFiWkZRaEdseURhV3lfamVnclZHV0dyYW5nNVcwREZDZz1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeの1時間セッション切れによる再読込コストを回避、55分で自動圧縮して9割のトークンを削減する節約術",
+    "summary_ja": "Claude Codeは1時間のセッションタイムアウト後、全コンテキストを再キャッシュするため、90万トークンの対話では1回あたり約7.20ドルのコストが発生する。 これを防ぐため、タイムアウト直前の55分経過時に自動でトークンを圧縮する仕組みを構築した。 結果、コンテキスト量を91.4%削減し、処理コストを含めても1回あたり平均1.36ドルの節約に成功。 高額な再キャッシュコストを避けるための現実的な回避策として、約30行のコード実装例を提示している。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの1時間セッション切れによる再読込コストを回避、55分で自動圧縮して9割のトークンを削減する節約術",
+        "summary": "Claude Codeは1時間のセッションタイムアウト後、全コンテキストを再キャッシュするため、90万トークンの対話では1回あたり約7.20ドルのコストが発生する。 これを防ぐため、タイムアウト直前の55分経過時に自動でトークンを圧縮する仕組みを構築した。 結果、コンテキスト量を91.4%削減し、処理コストを含めても1回あたり平均1.36ドルの節約に成功。 高額な再キャッシュコストを避けるための現実的な回避策として、約30行のコード実装例を提示している。"
+      },
+      "en": {
+        "title": "How to save on Claude Code costs by auto-compressing long sessions before the one-hour timeout hits",
+        "summary": "Claude Code incurs significant costs when sessions timeout after one hour, requiring a full rewrite of context to the cache that can hit $7.20 for 900k-token conversations. To mitigate this, an automated approach triggers compression at the 55-minute mark, effectively trimming the context window before the timeout occurs. This strategy successfully reduced overall token volume by 91.4%, moving from 2.7 million to 233k tokens across eight runs, netting an average savings of $1.36 per session after accounting for compression expenses. The author provides a 30-line implementation, demonstrating that proactive context management is essential for developers running multiple simultaneous, long-lived AI coding sessions to avoid wasteful and expensive re-caching charges during standard development cycles."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-18T06:18:33.353Z"
+  },
+  {
+    "id": "art-1797574706630-2a1di",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://blog.triplelog.com/a-game-ai-written-in-z-index/",
+    "published_at": "2026-12-18T05:09:08.000Z",
+    "og_image_url": "https://bearblog.dev/static/og-image.png",
+    "title_ja": "CSSだけでゲームのAIを実現：z-indexとチェックボックスハックを活用して描く、状態管理不要のブラウザゲーム実装手法",
+    "summary_ja": "ブラウザのz-indexとチェックボックスハックを駆使し、外部プログラムやJavaScriptを使わずにCSSのみでAI対戦相手を構築する斬新な手法が公開された。 このアプローチでは、要素の重なり順序と状態変化を巧みに制御することで、プレイヤーの動きに対する動的な反応を実現している。",
+    "translations": {
+      "ja": {
+        "title": "CSSだけでゲームのAIを実現：z-indexとチェックボックスハックを活用して描く、状態管理不要のブラウザゲーム実装手法",
+        "summary": "ブラウザのz-indexとチェックボックスハックを駆使し、外部プログラムやJavaScriptを使わずにCSSのみでAI対戦相手を構築する斬新な手法が公開された。 このアプローチでは、要素の重なり順序と状態変化を巧みに制御することで、プレイヤーの動きに対する動的な反応を実現している。"
+      },
+      "en": {
+        "title": "Building a functional AI opponent using only CSS z-index and checkbox hacks without any JavaScript execution",
+        "summary": "A clever engineering experiment demonstrates how to build an AI game opponent using strictly CSS, relying on z-index layering and checkbox hacks to manage state. By manipulating element order and selector states, the implementation responds dynamically to player input without requiring a single line of JavaScript or external backends. This architectural approach treats CSS selectors as the primary logic layer, offering a fascinating look at how complex state machines can exist within pure stylesheet declarations. For frontend builders, this project serves as an excellent case study in creative constraint-based design, proving that even rudimentary UI primitives can be pushed to emulate game engine logic when leveraged for state management and reactive positioning."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-18T06:18:26.630Z"
+  },
+  {
+    "id": "art-1797574693874-n8sc8",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/mugenweb/items/63d68399274451ae92a4",
+    "published_at": "2026-12-18T06:15:42.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jTGFEMXVhMTJBamkzcEZqNVltXzdGVzVRR1JHSFFNWnJBcXZ1Tkg0Rk9OLUFxNnJBJTNEczk2LWM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWIyNDQwMzc4NGU4NTgxMzAwYjg0ZTdjOWY4NWY3MDYx%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dbf423e75935178b08b4ddb9bbffc1f80?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSVFMyU4MSVBRSVFNSVCQyU5NSVFMyU4MSU4RCVFNyVCNiU5OSVFMyU4MSU4RSVFMyU4MiU5MkhBTkRPVkVSLm1kJUUzJTgxJUFCJUU5JTlCJTg2JUU3JUI0JTg0JUUzJTgxJTk3JUUzJTgwJTgxJUU4JUE5JUIxJUU5JUExJThDJUUzJTgxJThDJUU1JUE0JTg5JUUzJTgyJThGJUUzJTgxJUEzJUUzJTgxJTlGJUUzJTgyJTg5JUU0JUJDJTlBJUU4JUE5JUIxJUUzJTgyJTkyJUU1JTg4JTg3JUUzJTgyJThBJUU2JTlCJUJGJUUzJTgxJTg4JUUzJTgyJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzJlMTM2YTljNThmNjhmNDEyMDVlODQ4ZWU2MDFiYTQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtdWdlbndlYiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTcwZGJkMWY0NGQ3NzQ1ZjhiNzcwNjQyOWQ4YzM5MDdm&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=402b5e42a2a895fa6bcb200cc73d3468",
+    "title_ja": "Claude Codeの長期案件運用術：HANDOVER.mdによる引継ぎ集約と会話の断片化でAIコンテキストの劣化を防ぐ設計（2026年12月実施記録）",
+    "summary_ja": "Claude Codeを活用した長期開発において、数か月続く案件のコンテキスト維持と引き継ぎを最適化する運用手法が公開された。 全ての引き継ぎ情報を「HANDOVER.md」に一元管理し、話題が転換するたびに会話セッションを切り替えるルールを徹底することで、AIモデルの記憶容量やコンテキストウィンドウの枯渇を防いでいる。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの長期案件運用術：HANDOVER.mdによる引継ぎ集約と会話の断片化でAIコンテキストの劣化を防ぐ設計（2026年12月実施記録）",
+        "summary": "Claude Codeを活用した長期開発において、数か月続く案件のコンテキスト維持と引き継ぎを最適化する運用手法が公開された。 全ての引き継ぎ情報を「HANDOVER.md」に一元管理し、話題が転換するたびに会話セッションを切り替えるルールを徹底することで、AIモデルの記憶容量やコンテキストウィンドウの枯渇を防いでいる。"
+      },
+      "en": {
+        "title": "Managing Long-term Claude Code Projects: How Centralized HANDOVER.md Files and Strategic Session Resets Prevent Context Drift",
+        "summary": "Long-term software projects managed via Claude Code often suffer from memory bloat and context drift, leading to degraded AI performance over time. To combat this, this workflow introduces a centralized HANDOVER.md file that acts as the single source of truth for project state, while mandating session resets whenever the development task pivots to a new focus area. This discipline preserves the AI’s attention window, preventing it from getting bogged down in stale conversation history. For builders relying on AI-driven CLI tools for ongoing maintenance, adopting a modular conversation strategy isn't just about clean logs—it is a critical architectural pattern for ensuring your AI agent stays aligned with the current technical roadmap across weeks of work."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-18T06:18:13.874Z"
+  },
+  {
+    "id": "art-1797574683292-qzxp5",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2612.27282",
+    "published_at": "2026-12-18T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "LLMの挙動を制御する「活性化ステアリング」の評価手法を刷新―サンプリング環境下での不安定さを克服するRL最適化アプローチが提案される",
+    "summary_ja": "LLMの重みを変更せず挙動を制御する「活性化ステアリング」は、従来の静的な単一評価では潜在的なリスクを捉えきれないことが判明した。 本研究では6つの手法を評価し、サンプリングを繰り返すとステアリングが不安定化し、強度を上げると回答の質が低下することを明らかにした。 これに対処するため、サンプリングされた回答を用いた強化学習（RL）による同時最適化手法を提案している。 大規模運用を見据える開発者は、単一の応答結果だけでなく、確率的なゆらぎを考慮した堅牢な制御設計が必須となる。",
+    "translations": {
+      "ja": {
+        "title": "LLMの挙動を制御する「活性化ステアリング」の評価手法を刷新―サンプリング環境下での不安定さを克服するRL最適化アプローチが提案される",
+        "summary": "LLMの重みを変更せず挙動を制御する「活性化ステアリング」は、従来の静的な単一評価では潜在的なリスクを捉えきれないことが判明した。 本研究では6つの手法を評価し、サンプリングを繰り返すとステアリングが不安定化し、強度を上げると回答の質が低下することを明らかにした。 これに対処するため、サンプリングされた回答を用いた強化学習（RL）による同時最適化手法を提案している。 大規模運用を見据える開発者は、単一の応答結果だけでなく、確率的なゆらぎを考慮した堅牢な制御設計が必須となる。"
+      },
+      "en": {
+        "title": "Researchers Expose Unreliability of LLM Activation Steering Under Sampling and Propose New Reinforcement Learning Optimization",
+        "summary": "LLM activation steering—a method for controlling model behavior without retraining weights—often fails in production because current evaluation methods rely on static, single-prompt outputs that hide edge-case failures. The researchers tested six common steering methods and discovered they remain highly unstable under repeated sampling, while simply increasing intervention strength frequently degrades answer quality rather than ensuring robustness. To solve this, the study introduces a new optimization framework using reinforcement learning on sampled responses to harmonize steering intensity with output consistency. For builders deploying steerable agents, the takeaway is that relying on deterministic benchmarks is insufficient; you must stress-test your steering interventions across probabilistic sampling distributions to avoid unpredictable behavior at scale."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-18T06:18:03.292Z"
+  },
+  {
     "id": "art-1797573836728-xoeud",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -12073,32 +12176,6 @@
     "created_at": "2026-12-16T21:47:34.719Z"
   },
   {
-    "id": "art-1797456808176-v7s3l",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://github.com/paveljee/dryscala",
-    "published_at": "2026-12-16T21:17:20.000Z",
-    "og_image_url": null,
-    "title_ja": "Scala向けコンパイラプラグイン「DRYScala」公開：AIや開発者が繰り返す既存コードの重複実装を型ベースで自動検出し抑制",
-    "summary_ja": "DRYScalaは、Scala 3の型付きメソッド本体やリテラルを解析し、既に存在するヘルパー関数や定数と重複する実装を検出する新しいコンパイラプラグインだ。 AIによるコード生成で発生しがちな「不要な再実装」を抑制することを目的としている。 単なる構文比較にとどまらず、算術的な等価性までチェックする点が特徴。 AIを活用する開発者が、DRY原則を維持しつつ堅牢なコードベースを保つための実用的なガードレールとして機能する。",
-    "translations": {
-      "ja": {
-        "title": "Scala向けコンパイラプラグイン「DRYScala」公開：AIや開発者が繰り返す既存コードの重複実装を型ベースで自動検出し抑制",
-        "summary": "DRYScalaは、Scala 3の型付きメソッド本体やリテラルを解析し、既に存在するヘルパー関数や定数と重複する実装を検出する新しいコンパイラプラグインだ。 AIによるコード生成で発生しがちな「不要な再実装」を抑制することを目的としている。 単なる構文比較にとどまらず、算術的な等価性までチェックする点が特徴。 AIを活用する開発者が、DRY原則を維持しつつ堅牢なコードベースを保つための実用的なガードレールとして機能する。"
-      },
-      "en": {
-        "title": "DRYScala compiler plugin for Scala automates DRY principle checks to prevent AI coding assistants from reimplementing existing logic",
-        "summary": "DRYScala is a new Scala 3 compiler plugin that automatically detects redundant implementation by analyzing typed method bodies, literals, and arithmetic equivalence against existing helpers and constants. Developed with assistance from Astra 6.3 Pro, the tool acts as a critical guardrail against 'slop'—code that AI assistants might mistakenly rewrite or reimplement despite existing solutions already being in the codebase. By hooking directly into the compiler, DRYScala ensures developers and AI models adhere to the DRY principle without manual code reviews catching every slip. For teams leveraging AI to write Scala, this integration provides an essential safety layer that keeps the codebase lean, prevents logic bloat, and forces architectural consistency by flagging preventable code duplication during the compilation process."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-16T21:33:28.176Z"
-  },
-  {
     "id": "art-1797456794736-pxj0f",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -12948,32 +13025,6 @@
       "開発"
     ],
     "created_at": "2026-12-16T18:47:32.521Z"
-  },
-  {
-    "id": "art-1797445978673-oz2dr",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/shintarou-takahash-723/items/f282295b0e4c355bfd12",
-    "published_at": "2026-12-16T16:40:13.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSUtsRnQ4X21TMEtCb2NsZ0N6c3FBeVp0TUlteU0tbVg0M0VEalM0U21HSzByWlFpcVl0dyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1hOGIxM2M4N2RlYTU3NGEzMjg5ZWRhYWRiYmMzOGZmMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3cc38c5fdbc5c5d4ad090c4f0a34feae?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODIlQjAlRTMlODMlQTklRTMlODIlQjklRTQlQkQlOUMlRTYlODglOTAlRTMlODElQUUlRTklODElOTMlRTMlODElQUUlRTMlODIlOEElMjAlRTIlODAlOTQlMjAlRTklOUYlQjMlRTUlQTMlQjAlRTMlODElQTclRTYlOEMlODclRTclQTQlQkElRTMlODElOTclRTMlODElQTYlRTMlODAlODElRTQlQkElQkElRTklOTYlOTMlRTMlODElQUYlRTklODUlOEQlRTclQjclOUElRTMlODElQTAlRTMlODElOTElRTMlODAlODIlRTQlQjglODAlRTYlOTklQTklRTMlODElQTclRTMlODMlQTklRTMlODIlQkElRTMlODMlOTElRTMlODIlQTQlRTUlQUUlOUYlRTYlQTklOUYlRTMlODElQkUlRTMlODElQTclRTUlOEIlOTUlRTMlODElOEIlRTMlODElOTclRTMlODElOUYlRTglQTglOTglRTklOEMlQjImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0wOGRhMGZmNWNmZGJhNjUyYmVhMmIyNmRhOThlZjlmYw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGludGFyb3UtdGFrYWhhc2gtNzIzJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZjhjZWJiNzAzY2QxY2QzYjkwOWUzN2U0ZjY4N2RhMWY&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=77d95959cf5e2e9043c79d1a420d5ef6",
-    "title_ja": "音声指示だけでAIグラスを一夜でプロトタイプ構築—コーディングからラズパイ実装までAIエージェントに丸投げした開発の全記録",
-    "summary_ja": "人間は物理的な配線作業に徹し、AIエージェントへの音声指示だけでコード生成からRaspberry Piへの実装・動作確認までを一晩で完遂したAIグラス開発プロジェクトの全記録。 AIを開発の主導者に据え、人間は物理レイヤーの制約だけを解決する役割分担を行うことで、極めて迅速なプロトタイピングが可能になった。 生成AIを単なる支援ツールとしてではなく、実行プロセス全体の指揮官として活用するワークフローは、ハードウェア開発のボトルネックを劇的に解消する新たなモデルとなる。",
-    "translations": {
-      "ja": {
-        "title": "音声指示だけでAIグラスを一夜でプロトタイプ構築—コーディングからラズパイ実装までAIエージェントに丸投げした開発の全記録",
-        "summary": "人間は物理的な配線作業に徹し、AIエージェントへの音声指示だけでコード生成からRaspberry Piへの実装・動作確認までを一晩で完遂したAIグラス開発プロジェクトの全記録。 AIを開発の主導者に据え、人間は物理レイヤーの制約だけを解決する役割分担を行うことで、極めて迅速なプロトタイピングが可能になった。 生成AIを単なる支援ツールとしてではなく、実行プロセス全体の指揮官として活用するワークフローは、ハードウェア開発のボトルネックを劇的に解消する新たなモデルとなる。"
-      },
-      "en": {
-        "title": "Building an AI-powered smart glass prototype overnight by offloading all coding and implementation to an AI agent",
-        "summary": "This project chronicles the rapid prototyping of smart glasses where the human solely handled physical wiring, while an AI agent managed the entire software stack, including code generation and deployment to a Raspberry Pi, all in one night. By repositioning AI as the project lead and confining human involvement to physical constraints, the developer demonstrated how to bypass traditional coding bottlenecks. This workflow effectively treats generative AI as a project commander rather than a mere assistant, slashing development time for hardware integration. For independent makers, the takeaway is that when AI controls the execution loop, hardware development shifts from a software-heavy struggle to a purely physical assembly task, drastically accelerating time-to-market for complex IoT proof-of-concepts."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-16T18:32:58.673Z"
   },
   {
     "id": "art-1797445972055-n85iy",
@@ -15833,32 +15884,6 @@
       "研究"
     ],
     "created_at": "2026-12-16T07:32:52.827Z"
-  },
-  {
-    "id": "art-1797405470122-z5oq2",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/laiken/articles/20261216-tech-watch",
-    "published_at": "2026-12-15T21:08:02.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--YG5PeKgN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Tech%2520Watch%25202026-12-16%253A%2520%25E7%2594%25BB%25E9%259D%25A2%25E6%2593%258D%25E4%25BD%259C%25E3%2581%25A8%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2581%25AE%25E5%25A2%2583%25E7%2595%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2589%25E3%2581%2584%25E3%2581%2591%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI3YmM4M2VhNTYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "ChatGPTの画面操作エージェント「Skydive」発表とClaude Code v2.1.347公開：AIとの協働における安全性と介入の境界線",
-    "summary_ja": "OpenAIが発表した「Skydive」は、macOS上で音声やテキスト指示に基づき人間のように画面を操作し、必要に応じてユーザーが介入できるChatGPTの新機能だ。 一方、Claude Code v2.1.347はMCPサーバーとの連携を強化し、開発者の作業をさらに効率化している。 AIが自律的に画面を操作する時代において、速度と安全性のバランスをどう保ち、AIとの協働作業における「人間による監視と介入」を設計するかが、今後のアプリケーション開発の重要な焦点となる。",
-    "translations": {
-      "ja": {
-        "title": "ChatGPTの画面操作エージェント「Skydive」発表とClaude Code v2.1.347公開：AIとの協働における安全性と介入の境界線",
-        "summary": "OpenAIが発表した「Skydive」は、macOS上で音声やテキスト指示に基づき人間のように画面を操作し、必要に応じてユーザーが介入できるChatGPTの新機能だ。 一方、Claude Code v2.1.347はMCPサーバーとの連携を強化し、開発者の作業をさらに効率化している。 AIが自律的に画面を操作する時代において、速度と安全性のバランスをどう保ち、AIとの協働作業における「人間による監視と介入」を設計するかが、今後のアプリケーション開発の重要な焦点となる。"
-      },
-      "en": {
-        "title": "ChatGPT unveils macOS agent 'Skydive' while Claude Code v2.1.347 advances human-in-the-loop development workflows",
-        "summary": "OpenAI has introduced Skydive, a new ChatGPT feature for macOS that executes complex screen-based tasks via natural language or voice commands while allowing users to interrupt operations in real-time. Simultaneously, the latest Claude Code v2.1.347 update enhances integration with MCP servers to streamline developer workflows. These releases highlight a critical shift: as agents become increasingly autonomous in executing screen-based actions at high speeds, the primary engineering challenge moves from purely task execution to designing robust safety guardrails and intuitive human-in-the-loop interfaces. For builders, the takeaway is that seamless collaboration between AI agents and human users requires granular intervention controls, ensuring that increased automation does not compromise operational visibility or safety during live execution."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-16T07:17:50.122Z"
   },
   {
     "id": "art-1797405463574-qx06r",
@@ -33080,32 +33105,6 @@
       "開発"
     ],
     "created_at": "2026-12-09T07:33:52.730Z"
-  },
-  {
-    "id": "art-1796800708812-mmu33",
-    "source_id": "source-arxiv",
-    "source_name": "arXiv (cs.AI / cs.CL)",
-    "url": "https://arxiv.org/abs/2612.11870",
-    "published_at": "2026-12-09T05:00:00.000Z",
-    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "title_ja": "LLMのドローン制御能力を検証する「AeroLab」公開：複雑な巡回ミッションで既存の手法と性能を比較",
-    "summary_ja": "汎用言語モデルを自律エージェントの制御に活用する試みが増える中、LLMの無人航空機（UAV）操縦能力を評価するベンチマーク「AeroLab」が登場した。 橋梁や送電線点検、災害対応など長期間・部分観測下でのミッションを想定し、従来の制御手法や学習済みモデルとLLMベースの制御性能を比較。 実験の結果、永続的なマッププランナーが70.6％の進捗を記録する一方で、LLMの操縦能力には明確な限界があることが示された。",
-    "translations": {
-      "ja": {
-        "title": "LLMのドローン制御能力を検証する「AeroLab」公開：複雑な巡回ミッションで既存の手法と性能を比較",
-        "summary": "汎用言語モデルを自律エージェントの制御に活用する試みが増える中、LLMの無人航空機（UAV）操縦能力を評価するベンチマーク「AeroLab」が登場した。 橋梁や送電線点検、災害対応など長期間・部分観測下でのミッションを想定し、従来の制御手法や学習済みモデルとLLMベースの制御性能を比較。 実験の結果、永続的なマッププランナーが70.6％の進捗を記録する一方で、LLMの操縦能力には明確な限界があることが示された。"
-      },
-      "en": {
-        "title": "Researchers release AeroLab benchmark to test if LLMs can effectively pilot drones in complex missions",
-        "summary": "As developers increasingly integrate generalist language models into embodied agents, researchers have launched AeroLab, a latency-aware benchmark designed to evaluate how LLMs pilot unmanned aerial vehicles (UAVs) during long-horizon, partially observed missions like bridge inspections and disaster response. The study compares classical policies and learned models against LLM-driven controllers, testing them on held-out mission splits and sensor-distribution shifts. Results reveal that while a persistent-map planner achieved 70.6% weighted progress and completed half the missions, LLMs face distinct capability boundaries when handling real-time flight dynamics. For builders deploying AI agents in physical environments, the findings highlight that high-latency reasoning and incomplete state observability remain critical blockers that prevent current LLMs from reliably replacing specialized flight control software."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-09T07:18:28.812Z"
   },
   {
     "id": "art-1796800682985-ccar0",
