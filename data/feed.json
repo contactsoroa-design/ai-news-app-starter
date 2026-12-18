@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1797586376175-n8hp0",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/nrouter_ai1991/items/2f56302e6438403ea027",
+    "published_at": "2026-12-18T09:28:03.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDg4MDkxJTJGMTk2ZWM4ZWI1MGMzZDE0MDlmMzIyMjJiNDNkMjU2YzVmMjE0OTczZSUyRmxhcmdlLnBuZyUzRjE3ODcxMzYwODM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWJlMjY3NjI4NmU5YWUzMTA2OGY3YTEzNTBmZWNhMWNm%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D771476466277c60e9d6196adcec188e2?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q29zdGluZyUyMEVtYmVkZGluZ3MlMjBhbmQlMjBDaGF0JTIwYXMlMjBPbmUlMjBBbnN3ZXImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0zYzAzOTk1MGY0ZWY2N2Y4ODUzMWFkZWEwZmVlNmM4Ng&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBucm91dGVyX2FpMTk5MSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWVkZTExOWYyZWU2NTg0MWI3NTk4MzM0MjQ3NTYxY2Fk&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=eb59bae6eb06e4c16d9fd3996b6e943c",
+    "title_ja": "RAG構築の隠れたコスト：「検索」と「生成」を単一プロセスで最適化するnRouterの設計思想",
+    "summary_ja": "RAG（検索拡張生成）の実装において、埋め込み検索とLLM生成を別々の呼び出しとして扱うとレイテンシとコストの両面で非効率になりやすい。 本記事では、nRouterをゲートウェイとして活用し、検索と生成を一連の処理として統合管理することで、API呼び出し回数の削減とコスト最適化を図る手法を解説する。 分散したAPI処理を単一のパイプラインに集約する設計は、プロダクション環境でのRAG運用におけるスループット向上に直結する。",
+    "translations": {
+      "ja": {
+        "title": "RAG構築の隠れたコスト：「検索」と「生成」を単一プロセスで最適化するnRouterの設計思想",
+        "summary": "RAG（検索拡張生成）の実装において、埋め込み検索とLLM生成を別々の呼び出しとして扱うとレイテンシとコストの両面で非効率になりやすい。 本記事では、nRouterをゲートウェイとして活用し、検索と生成を一連の処理として統合管理することで、API呼び出し回数の削減とコスト最適化を図る手法を解説する。 分散したAPI処理を単一のパイプラインに集約する設計は、プロダクション環境でのRAG運用におけるスループット向上に直結する。"
+      },
+      "en": {
+        "title": "Optimizing RAG economics: Unifying retrieval and generation costs through nRouter gateway design",
+        "summary": "In standard Retrieval-Augmented Generation (RAG) implementations, treating vector search and LLM generation as disjoint API calls often inflates latency and operational overhead. This article details an architectural approach using nRouter as a specialized gateway that unifies these steps into a single atomic operation. By consolidating retrieval and generation into a streamlined pipeline, developers can significantly reduce unnecessary network round-trips and better control token-based billing costs. For builders scaling AI agents, the practical takeaway is that API fragmentation is a hidden tax on RAG performance; treating the retrieval-generation chain as a single, optimized service call is essential for maintaining both low latency and cost efficiency in production-grade AI applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-18T09:32:56.175Z"
+  },
+  {
+    "id": "art-1797586368620-rgmoh",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+    "published_at": "2026-12-18T01:46:27.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--NkLyqdR7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E3%2581%258A%25E5%2589%258D%25E3%2581%25AE%25E3%2581%259D%25E3%2582%258C%25E3%2581%25AF%25E7%25B5%25B6%25E5%25AF%25BE%25E3%2581%25AB%25E5%25A3%25B2%25E3%2582%258C%25E3%2581%25AA%25E3%2581%2584%25E3%2580%258D%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2582%2592%25E3%2583%25AA%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25B9%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E5%2596%25B6%25E6%25A5%25AD%25E8%2581%25B7%25E3%2581%25AE%25E5%258F%258B%25E9%2581%2594%25E3%2581%25AB2%25E6%2599%2582%25E9%2596%2593%25E8%25AA%25AC%25E6%2595%2599%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2586%25E3%2581%25A3%25E3%2581%258D%25E3%2583%25BC%25E3%2580%2582%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzliMzE0MmEyM2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "MCP連携の個人開発アプリ「フリッジー」公開。こだわり抜いた機能に対する「それ、絶対に売れない」という営業職の友人からの厳しい指摘と市場の壁",
+    "summary_ja": "MCP連携の食材管理アプリ「フリッジー」をリリースした開発者が、営業職の友人から受けた「開発者の理想と市場のニーズの乖離」についての指摘を振り返る。 自身が感じていたレシピ・在庫管理の統合や動作の軽快さを追求したものの、既存のレッドオーシャンでマネタイズすることの難しさを痛感させられる内容だ。",
+    "translations": {
+      "ja": {
+        "title": "MCP連携の個人開発アプリ「フリッジー」公開。こだわり抜いた機能に対する「それ、絶対に売れない」という営業職の友人からの厳しい指摘と市場の壁",
+        "summary": "MCP連携の食材管理アプリ「フリッジー」をリリースした開発者が、営業職の友人から受けた「開発者の理想と市場のニーズの乖離」についての指摘を振り返る。 自身が感じていたレシピ・在庫管理の統合や動作の軽快さを追求したものの、既存のレッドオーシャンでマネタイズすることの難しさを痛感させられる内容だ。"
+      },
+      "en": {
+        "title": "Developer Releases 'Fridgey' MCP-Integrated Recipe App, Faces Harsh Reality Check from Sales Friend on Why It Likely Won't Monetize",
+        "summary": "After launching \"Fridgey,\" an MCP-integrated recipe and inventory management app, a developer received an unsolicited two-hour critique from a friend in sales. Despite the app successfully solving the creator's personal pain points—specifically regarding speed, recipe-inventory integration, and AI connectivity—the friend insisted the product was commercially unviable. The critique highlights the painful, often overlooked chasm between building software that feels technically satisfying and crafting a product that actually sells in a crowded, mature market. This experience serves as a stark reminder for solo builders: engineering a perfect solution for your own use case does not automatically guarantee market demand or business scalability. Builders must reconcile personal passion with rigid market validation strategies before investing deep resources."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-18T09:32:48.620Z"
+  },
+  {
+    "id": "art-1797586359371-1j5fa",
+    "source_id": "source-producthunt-ai",
+    "source_name": "Product Hunt (AI Category)",
+    "url": "https://www.producthunt.com/products/findmeprofit",
+    "published_at": "2026-12-18T03:03:11.000Z",
+    "og_image_url": null,
+    "title_ja": "ガレージセールで転売利益を即座に算出するAIアプリ「FindMeProfit」が登場。市場相場をリアルタイムで分析し、掘り出し物を逃さない。",
+    "summary_ja": "「FindMeProfit」は、ガレージセールやフリマでの買い物中に、商品の価値をリアルタイムで判定するAIツール。 カメラで商品をスキャンするだけで、オンライン市場での相場や販売価格を即座に提示し、利益が出るか否かを判断する。 個人間取引の現場において、直感に頼らず客観的な価格データに基づく確実な仕入れ判断を支援するため、せどりやリセールに挑戦する開発者やビジネス層にとって強力な武器となる。",
+    "translations": {
+      "ja": {
+        "title": "ガレージセールで転売利益を即座に算出するAIアプリ「FindMeProfit」が登場。市場相場をリアルタイムで分析し、掘り出し物を逃さない。",
+        "summary": "「FindMeProfit」は、ガレージセールやフリマでの買い物中に、商品の価値をリアルタイムで判定するAIツール。 カメラで商品をスキャンするだけで、オンライン市場での相場や販売価格を即座に提示し、利益が出るか否かを判断する。 個人間取引の現場において、直感に頼らず客観的な価格データに基づく確実な仕入れ判断を支援するため、せどりやリセールに挑戦する開発者やビジネス層にとって強力な武器となる。"
+      },
+      "en": {
+        "title": "FindMeProfit AI Launches to Instantly Calculate Resale Margins During Garage Sales by Analyzing Real-Time Online Market Value Data",
+        "summary": "FindMeProfit is an AI-powered tool designed to act as a second pair of eyes at garage sales and flea markets by instantly calculating potential resale margins. By scanning an item with your camera, the application cross-references real-time market data from various online platforms to deliver precise pricing estimates, helping users determine if an item is truly profitable. The service shifts the procurement process from guesswork to data-driven decision-making, providing a clear edge for resellers and individual entrepreneurs operating in physical secondary markets. For developers exploring retail arbitrage, the tool demonstrates how integrating live e-commerce API data into a simple mobile interface can effectively commoditize sophisticated market analysis for everyday users at the point of sale."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "ビジネス",
+      "開発"
+    ],
+    "created_at": "2026-12-18T09:32:39.371Z"
+  },
+  {
+    "id": "art-1797586353279-895at",
+    "source_id": "source-aismiley",
+    "source_name": "AISmiley（AIニュース）",
+    "url": "https://aismiley.co.jp/ai_news/noetra-frontia-japanese-llm/",
+    "published_at": "2026-12-18T09:03:53.000Z",
+    "og_image_url": "https://aismiley.co.jp/wp-content/uploads/2026/12/noetra-nedo.png",
+    "title_ja": "Noetra、1,100億・2,260億パラメータのLLMを開発――経産省「FRONTia」プロジェクトで国産マルチモーダルモデル実現へ",
+    "summary_ja": "Noetraは、経済産業省とNEDOによる「FRONTiaプロジェクト」において、1,100億パラメータおよび2,260億パラメータのLLM2種類を開発しました。 これは日本国内での高性能なマルチモーダル基盤モデル構築に向けた重要な一歩となります。 単なるパラメータ規模の追求だけでなく、国産技術の競争力を高めるための検証が進められており、LLM開発の主権確保を目指すプロジェクトとして今後の動向が注目されます。",
+    "translations": {
+      "ja": {
+        "title": "Noetra、1,100億・2,260億パラメータのLLMを開発――経産省「FRONTia」プロジェクトで国産マルチモーダルモデル実現へ",
+        "summary": "Noetraは、経済産業省とNEDOによる「FRONTiaプロジェクト」において、1,100億パラメータおよび2,260億パラメータのLLM2種類を開発しました。 これは日本国内での高性能なマルチモーダル基盤モデル構築に向けた重要な一歩となります。 単なるパラメータ規模の追求だけでなく、国産技術の競争力を高めるための検証が進められており、LLM開発の主権確保を目指すプロジェクトとして今後の動向が注目されます。"
+      },
+      "en": {
+        "title": "Noetra develops 110B and 226B parameter LLMs under Japan’s METI-backed FRONTia project to advance domestic multimodal foundation models",
+        "summary": "Noetra has successfully developed two large language models featuring 110 billion and 226 billion parameters respectively as part of the FRONTia project, a strategic initiative backed by Japan’s METI and NEDO. This milestone marks a critical step toward establishing sovereign, high-performance multimodal foundation models within the domestic ecosystem. Rather than merely chasing parameter count, the project focuses on validating the architectural efficiency and competitiveness of Japanese-developed AI infrastructure. For developers and builders tracking the shift toward localized AI sovereignty, this project underscores a transition from relying on external models to building indigenous foundational layers, emphasizing the need for robust national capabilities in training large-scale models to reduce dependency on international tech giants."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-18T09:32:33.279Z"
+  },
+  {
     "id": "art-1797585499118-x4pf8",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -16943,32 +17048,6 @@
     "created_at": "2026-12-16T05:02:38.691Z"
   },
   {
-    "id": "art-1797394670058-7efay",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/gogashare/articles/abf4eb475ffb6e",
-    "published_at": "2026-12-15T13:58:25.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--32WxNC9Y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25AF%258E%25E6%2597%25A5%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%2592%25E9%2585%258D%25E4%25BF%25A1%25E3%2581%2599%25E3%2582%258B%25E3%2582%25AF%25E3%2583%25AA%25E3%2582%25A8%25E3%2582%25A4%25E3%2582%25BF%25E3%2583%25BC%25E3%2581%25AF%25E7%2594%259F%25E3%2581%25BE%25E3%2582%258C%25E3%2582%258B%25E3%2581%258B%2520%25E2%2580%2594%2520AI%25E6%2599%2582%25E4%25BB%25A3%25E3%2580%2581%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E5%258D%2598%25E4%25BD%258D%25E3%2581%258C%25E3%2580%258C%25E4%25BB%258A%25E6%2597%25A5%25E3%2581%25AE1%25E6%259C%25AC%25E3%2580%258D%25E3%2581%25AB%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Gogashare%25E9%2581%258B%25E5%2596%25B6%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkzNmYxMzU3ZGYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "GoogleのAIゲーム開発環境を活用し「1日1ゲーム」をリリースする未来 — 個人開発者がYouTuberのようにクリエイター化する時代の到来",
-    "summary_ja": "GoogleのAIゲーム制作プラットフォームを使い、個人が短時間で高品質なゲームを量産する「毎日1本」の開発スタイルが可能になりつつある。 これは従来の仕様書重視のプランナー職とは異なり、面白い体験を即座に形にして配信する「ゲームクリエイター版YouTuber」の出現を意味する。 開発コストが極限まで下がることで、開発者は「作品を完成させること」そのものよりも、日々の反応を見て継続的にコンテンツを届けるエンターテインメント能力が問われることになるだろう。",
-    "translations": {
-      "ja": {
-        "title": "GoogleのAIゲーム開発環境を活用し「1日1ゲーム」をリリースする未来 — 個人開発者がYouTuberのようにクリエイター化する時代の到来",
-        "summary": "GoogleのAIゲーム制作プラットフォームを使い、個人が短時間で高品質なゲームを量産する「毎日1本」の開発スタイルが可能になりつつある。 これは従来の仕様書重視のプランナー職とは異なり、面白い体験を即座に形にして配信する「ゲームクリエイター版YouTuber」の出現を意味する。 開発コストが極限まで下がることで、開発者は「作品を完成させること」そのものよりも、日々の反応を見て継続的にコンテンツを届けるエンターテインメント能力が問われることになるだろう。"
-      },
-      "en": {
-        "title": "Building 'a game a day' with Google's AI: Why the future of indie dev looks like the YouTuber creator economy",
-        "summary": "Google's AI-driven game production platforms are fundamentally shifting the indie development cadence, enabling solo builders to conceptualize and ship a playable, high-quality game every single day. This shift marks the decline of the traditional, spec-heavy planner role and signals the emergence of game creators who function more like YouTubers, treating software output as daily serialized content rather than a monolithic product launch. As AI drastically lowers the technical barrier to entry, the competitive edge for developers is moving away from purely technical execution and toward entertainment value and audience resonance. For builders, success in this new era means iterating rapidly on engaging mechanics and treating user feedback as a live feedback loop for daily releases."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-16T04:17:50.058Z"
-  },
-  {
     "id": "art-1797394662763-43zi8",
     "source_id": "source-aismiley",
     "source_name": "AISmiley（AIニュース）",
@@ -25152,33 +25231,6 @@
       "開発"
     ],
     "created_at": "2026-12-13T11:47:47.690Z"
-  },
-  {
-    "id": "art-1797155259004-niy82",
-    "source_id": "source-producthunt-ai",
-    "source_name": "Product Hunt (AI Category)",
-    "url": "https://www.producthunt.com/products/brewping",
-    "published_at": "2026-12-07T06:07:32.000Z",
-    "og_image_url": null,
-    "title_ja": "スマホからコーディングAIエージェントをLAN経由で遠隔操作、開発ワークフローを拡張する新ツール「BrewPing」が登場",
-    "summary_ja": "「BrewPing」は、PC上で動作するコーディングエージェントを同一LAN内のスマートフォンから制御・監視可能にする新しい開発ツールである。 離席中や外出先でもエージェントの処理状況の確認や指示出しが可能になり、長時間の実行タスクを効率的に管理できる。 開発プロセスをPCの物理的な制約から解放し、エージェントを常時アクティブなAIペアプログラマーとして手軽に活用したい個人開発者にとって有用な選択肢となる。",
-    "translations": {
-      "ja": {
-        "title": "スマホからコーディングAIエージェントをLAN経由で遠隔操作、開発ワークフローを拡張する新ツール「BrewPing」が登場",
-        "summary": "「BrewPing」は、PC上で動作するコーディングエージェントを同一LAN内のスマートフォンから制御・監視可能にする新しい開発ツールである。 離席中や外出先でもエージェントの処理状況の確認や指示出しが可能になり、長時間の実行タスクを効率的に管理できる。 開発プロセスをPCの物理的な制約から解放し、エージェントを常時アクティブなAIペアプログラマーとして手軽に活用したい個人開発者にとって有用な選択肢となる。"
-      },
-      "en": {
-        "title": "BrewPing launches as a new utility allowing developers to remotely control local coding agents via their phone over LAN",
-        "summary": "BrewPing is a specialized utility designed to bridge the gap between desktop coding environments and mobile devices by enabling control of coding agents over a local network. By turning an iPhone or Android device into a remote interface, developers can monitor agent activity, view real-time logs, and trigger commands even when away from their primary workstation. This utility effectively transforms stationary AI pair programmers into mobile-accessible assistants, solving the friction of managing long-running background tasks. For builders focused on productivity, the tool offers a seamless way to maintain visibility and control over agentic workflows without needing to tether oneself to a desk, making it easier to manage iterative development cycles across different environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-13T09:47:39.004Z"
   },
   {
     "id": "art-1797148963340-5leir",
@@ -46890,33 +46942,6 @@
     "created_at": "2026-11-27T03:01:45.572Z"
   },
   {
-    "id": "art-1795735938814-q25mc",
-    "source_id": "source-aismiley",
-    "source_name": "AISmiley（AIニュース）",
-    "url": "https://aismiley.co.jp/ai_news/chatbot-cost-comparison-guide/",
-    "published_at": "2026-11-26T23:30:29.000Z",
-    "og_image_url": "https://aismiley.co.jp/wp-content/uploads/2026/11/chatbot-cost-guide00.png",
-    "title_ja": "AIポータルメディアAIsmiley、生成AIチャットボット10社の初期費用・月額料金・料金体系を網羅した比較ガイドを無料公開",
-    "summary_ja": "国内最大級のAIメディア「AIsmiley」は、生成AIチャットボット導入を検討する企業向けに、主要10社のサービスを比較した「生成AIチャットボット料金比較ガイド」を無料公開した。 初期費用や月額コスト、料金体系の違いを一覧化し、自社に最適なツール選定を支援する。 チャットボット市場では機能だけでなくコスト構造の透明性が導入の障壁となることも多く、こうした比較資料は検討初期のベンチマークとして活用できる。",
-    "translations": {
-      "ja": {
-        "title": "AIポータルメディアAIsmiley、生成AIチャットボット10社の初期費用・月額料金・料金体系を網羅した比較ガイドを無料公開",
-        "summary": "国内最大級のAIメディア「AIsmiley」は、生成AIチャットボット導入を検討する企業向けに、主要10社のサービスを比較した「生成AIチャットボット料金比較ガイド」を無料公開した。 初期費用や月額コスト、料金体系の違いを一覧化し、自社に最適なツール選定を支援する。 チャットボット市場では機能だけでなくコスト構造の透明性が導入の障壁となることも多く、こうした比較資料は検討初期のベンチマークとして活用できる。"
-      },
-      "en": {
-        "title": "AIsmiley releases free pricing comparison guide covering initial costs and monthly plans for 10 generative AI chatbot vendors",
-        "summary": "The AI media platform AIsmiley has published a comprehensive pricing comparison guide targeting businesses evaluating the adoption or migration of generative AI chatbots. This free resource breaks down the financial models of 10 leading providers, explicitly outlining initial setup fees, recurring monthly subscription costs, and overall pricing architecture. By standardizing these metrics, the report assists stakeholders in navigating the complex cost structures prevalent in the current enterprise chatbot market. For organizations vetting AI solutions, this data serves as a critical benchmark to balance feature requirements against budgetary constraints, ultimately ensuring they select a vendor whose economic model aligns with their long-term operational scale rather than just immediate capability needs."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "コスト・API料金",
-      "ビジネス",
-      "アップデート"
-    ],
-    "created_at": "2026-11-26T23:32:18.814Z"
-  },
-  {
     "id": "art-1795730516788-780yv",
     "source_id": "source-elevenlabs",
     "source_name": "ElevenLabs Blog",
@@ -54431,33 +54456,5 @@
       "アップデート"
     ],
     "created_at": "2026-11-18T10:02:01.660Z"
-  },
-  {
-    "id": "art-1794994311578-vq5t2",
-    "source_id": "source-dify",
-    "source_name": "Dify Blog / Releases",
-    "url": "https://github.com/langgenius/dify/releases/tag/1.20.0",
-    "published_at": "2026-11-18T09:14:51.000Z",
-    "og_image_url": "https://repository-images.githubusercontent.com/626805178/6616f28b-ae4c-44e6-8b4c-e3c3396315e9",
-    "title_ja": "オープンソースLLMアプリ開発プラットフォーム「Dify」がv1.20.0をリリース、機能強化と安定性の向上を実施",
-    "summary_ja": "Difyは最新バージョンv1.20.0を正式公開し、LLMアプリケーション開発における各種機能の強化およびシステムの安定性向上を実現した。 今回のアップデートは、複雑なワークフロー構築や外部ツールとの連携をより強固にし、開発者が本番環境で安心して運用できるインフラの提供を目的としている。 自社AIサービスの基盤としてDifyを導入している開発者にとって、信頼性と拡張性の強化は運用の質を大きく左右する重要な改善となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "オープンソースLLMアプリ開発プラットフォーム「Dify」がv1.20.0をリリース、機能強化と安定性の向上を実施",
-        "summary": "Difyは最新バージョンv1.20.0を正式公開し、LLMアプリケーション開発における各種機能の強化およびシステムの安定性向上を実現した。 今回のアップデートは、複雑なワークフロー構築や外部ツールとの連携をより強固にし、開発者が本番環境で安心して運用できるインフラの提供を目的としている。 自社AIサービスの基盤としてDifyを導入している開発者にとって、信頼性と拡張性の強化は運用の質を大きく左右する重要な改善となるだろう。"
-      },
-      "en": {
-        "title": "Dify releases v1.20.0, upgrading core LLM application development features and improving overall platform stability",
-        "summary": "Dify has officially rolled out version 1.20.0, introducing a series of functional enhancements and critical stability improvements to its open-source LLM application development platform. This release focuses on refining the architecture for complex workflow orchestration and external tool integrations, ensuring that builders can deploy and maintain reliable AI services in production environments with greater confidence. For teams relying on Dify as their primary infrastructure for custom AI applications, these upgrades represent a significant step toward better scalability and operational robustness. The practical takeaway for builders is to prioritize this update to leverage the improved execution reliability, which is essential as AI workflows grow in both complexity and user-facing traffic demands."
-      }
-    },
-    "tool_tags": [
-      "Dify"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-18T09:31:51.578Z"
   }
 ]
