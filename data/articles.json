@@ -1,5 +1,85 @@
 [
   {
+    "id": "art-1797625989102-ghjcp",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/tasty_daphne235/n/ndb23e73ba952",
+    "published_at": "2026-12-18T20:31:04.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/351718728/rectangle_large_type_2_a535e469645909f3d95c97485e24691f.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "Dockerでpip installは成功するのにimportで「cannot open shared object file」と落ちる現象の解決策",
+    "summary_ja": "Dockerコンテナ内でpipによるライブラリのインストールは完了するにもかかわらず、import時に「cannot open shared object file」エラーで失敗する場合、原因はOSレベルの共有ライブラリ（.soファイル）の不足である。 lddコマンドで依存関係を確認し、不足している共有オブジェクトを特定してaptで関連パッケージを導入することで即座に解消可能だ。",
+    "translations": {
+      "ja": {
+        "title": "Dockerでpip installは成功するのにimportで「cannot open shared object file」と落ちる現象の解決策",
+        "summary": "Dockerコンテナ内でpipによるライブラリのインストールは完了するにもかかわらず、import時に「cannot open shared object file」エラーで失敗する場合、原因はOSレベルの共有ライブラリ（.soファイル）の不足である。 lddコマンドで依存関係を確認し、不足している共有オブジェクトを特定してaptで関連パッケージを導入することで即座に解消可能だ。"
+      },
+      "en": {
+        "title": "How to fix 'cannot open shared object file' errors in Docker when Python imports fail despite successful pip installs",
+        "summary": "In Dockerized environments, Python libraries often install successfully via pip, yet crash at runtime with 'cannot open shared object file' errors. This discrepancy stems from missing system-level shared library dependencies that Python packages rely on but do not explicitly install as binaries. By using the 'ldd' command against the offending .so file, developers can pinpoint exactly which system libraries are absent and then install them using apt. This workflow is critical for maintaining stable production containers, as Python dependencies alone are insufficient if the underlying runtime requirements are not met. Mastering this diagnostic pattern ensures your containerized applications remain portable and functional across different base images, preventing hidden runtime failures during deployment."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-18T20:33:09.102Z"
+  },
+  {
+    "id": "art-1797625976890-qfeu3",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/forgetfulcatapp/articles/f721321c384f37",
+    "published_at": "2026-12-18T09:59:09.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--j1moBz_f--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AA%25E3%2583%259E%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25BC1%25E4%25BB%25B6%25E3%2581%25AB%25E4%25BD%2595%25E5%259B%259E%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%25E3%2581%2597%25E3%2581%25A6%25E3%2582%258B%25EF%25BC%259F%2520%25E5%25A3%25B0%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E7%2599%25BB%25E9%258C%25B2%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258BiPhone%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258F%25E3%2581%2599%25E3%2582%258C%25E3%2582%2593%25E3%2581%25BC%25E7%258C%25AB%25EF%25BD%259C%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlo2dXBqZXZLbnlVVUpfcEZKX2pGeXdwTXFOZkE5Vmt5NW96WGJPeUpCRUlBd1FBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "リマインダー登録の「10回タップ」を解消、音声認識で完結するiPhoneアプリ「Anytime 音声リマインダー」を個人開発",
+    "summary_ja": "一般的なリマインダーアプリでタスクを登録する際、アプリ起動から入力、日時設定までの工程で平均10回近いタップが必要な点に着目し、音声入力だけでリマインダーを完結させるiPhoneアプリ「Anytime 音声リマインダー」を開発。 ユーザーはボタンをタップして「明日の夜8時に牛乳を買う」と話すだけでタスクを完了できる。 煩雑な操作を極限まで省く設計思想は、日常のふとした瞬間に生まれるタスク管理を効率化し、開発者にとってUIの摩擦を減らすことの重要性を示している。",
+    "translations": {
+      "ja": {
+        "title": "リマインダー登録の「10回タップ」を解消、音声認識で完結するiPhoneアプリ「Anytime 音声リマインダー」を個人開発",
+        "summary": "一般的なリマインダーアプリでタスクを登録する際、アプリ起動から入力、日時設定までの工程で平均10回近いタップが必要な点に着目し、音声入力だけでリマインダーを完結させるiPhoneアプリ「Anytime 音声リマインダー」を開発。 ユーザーはボタンをタップして「明日の夜8時に牛乳を買う」と話すだけでタスクを完了できる。 煩雑な操作を極限まで省く設計思想は、日常のふとした瞬間に生まれるタスク管理を効率化し、開発者にとってUIの摩擦を減らすことの重要性を示している。"
+      },
+      "en": {
+        "title": "Developer tackles 10-tap reminder friction with 'Anytime', a voice-first iOS app that captures tasks in two taps",
+        "summary": "Conventional reminder apps often force users through nearly ten taps—opening, typing, scheduling, and saving—every time a quick task arises. To solve this, a solo developer built 'Anytime,' an iOS application that streamlines task management via simple voice recognition. By tapping once to start recording and once to finish, users can dictate complex natural language commands like 'Buy milk tomorrow at 8 PM,' which the app automatically parses into a reminder. The design philosophy centers on eliminating UI friction for moments when hands are busy or memory is fleeting. It provides a concrete lesson for indie builders: identifying and removing high-frequency micro-frictions in user workflows can significantly increase the utility and adoption of utility-focused mobile applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-18T20:32:56.890Z"
+  },
+  {
+    "id": "art-1797625968603-cnee1",
+    "source_id": "source-claude-platform",
+    "source_name": "Claude Platform Release Notes",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
+    "published_at": "2026-12-18T00:00:00.000Z",
+    "og_image_url": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+    "title_ja": "Claude、MCPツール経由の画像取得機能をベータ公開――「mcp-client-2026-11-21」でマルチモーダルな拡張を実現",
+    "summary_ja": "Claudeプラットフォームがアップデートされ、Model Context Protocol（MCP）を介してツールから画像を直接取得できる機能がベータ版として実装された。 開発者は指定のベータヘッダー「mcp-client-2026-11-21」を設定することで、MCPツールが返す結果に画像を含め、Claude側で視覚情報を解析・処理させることが可能になる。",
+    "translations": {
+      "ja": {
+        "title": "Claude、MCPツール経由の画像取得機能をベータ公開――「mcp-client-2026-11-21」でマルチモーダルな拡張を実現",
+        "summary": "Claudeプラットフォームがアップデートされ、Model Context Protocol（MCP）を介してツールから画像を直接取得できる機能がベータ版として実装された。 開発者は指定のベータヘッダー「mcp-client-2026-11-21」を設定することで、MCPツールが返す結果に画像を含め、Claude側で視覚情報を解析・処理させることが可能になる。"
+      },
+      "en": {
+        "title": "Claude launches beta support for image retrieval via MCP tools using the mcp-client-2026-11-21 header",
+        "summary": "Claude has officially pushed a new beta update to its platform, enabling the retrieval of images directly through Model Context Protocol (MCP) tools. By including the new 'mcp-client-2026-11-21' beta header in their requests, developers can now allow Claude to ingest and process images returned by tools, which are delivered within the standard 'mcp_tool_result' block. This update is a significant shift for agentic workflows, effectively moving beyond text-only inputs to handle visual data context. For builders working on multi-modal agentic architectures, this feature opens up a broader range of automation tasks, such as analyzing screen captures, charts, or documents retrieved by tools in real-time, essentially bridging the gap between external visual assets and Claude’s native reasoning capabilities."
+      }
+    },
+    "tool_tags": [
+      "Claude"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-18T20:32:48.603Z"
+  },
+  {
     "id": "art-1797625082307-jasvc",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
