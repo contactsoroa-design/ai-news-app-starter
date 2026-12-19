@@ -1,5 +1,84 @@
 [
   {
+    "id": "art-1797717794273-nvjr9",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/agapovms/articles/7b411963b35c51",
+    "published_at": "2026-12-19T15:05:35.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--phJBERhL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25B4%25844%25E4%25B8%2587%25E4%25BB%25B6%25E3%2581%25AE%25E5%2586%2599%25E7%259C%259F%25E3%2583%25BB%25E5%258B%2595%25E7%2594%25BB%25E3%2582%2592%25E6%2589%25B1%25E3%2581%2586iOS%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25A7%25E3%2580%2581%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2581%258C%25E3%2581%2582%25E3%2582%258B%25E3%2581%25AE%25E3%2581%25AB%25E3%2582%25B5%25E3%2583%25A0%25E3%2583%258D%25E3%2582%25A4%25E3%2583%25AB%25E3%2581%258C%25E9%2581%2585%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E7%2590%2586%25E7%2594%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Mikhail%2520Agapov%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzdNb0U0MG9wNkFRTDh1a0ZjX1NMTG5kZEdxdmF4WWhTMVdrRWJTLVdueU8zeTJ3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "約4万件のメディアを扱うiOSアプリ、キャッシュがあるのにサムネイル表示が遅延する問題の正体とは（画像読み込みキューの詰まりを解消）",
+    "summary_ja": "約4万件、合計400GBのメディアを扱うiOSアプリで、キャッシュがあるにもかかわらずサムネイル表示が遅延する問題が発生した。 原因はキャッシュの欠落ではなく、高速スクロール中に過去の表示用リクエストがキューに溜まり、現在必要な処理を阻害する「行列の詰まり」だった。 開発者はキャッシュの有無だけでなく、画像読み込みの優先度管理や不要なリクエストのキャンセル機構を実装することが、メディア多用アプリのUXを維持する鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "約4万件のメディアを扱うiOSアプリ、キャッシュがあるのにサムネイル表示が遅延する問題の正体とは（画像読み込みキューの詰まりを解消）",
+        "summary": "約4万件、合計400GBのメディアを扱うiOSアプリで、キャッシュがあるにもかかわらずサムネイル表示が遅延する問題が発生した。 原因はキャッシュの欠落ではなく、高速スクロール中に過去の表示用リクエストがキューに溜まり、現在必要な処理を阻害する「行列の詰まり」だった。 開発者はキャッシュの有無だけでなく、画像読み込みの優先度管理や不要なリクエストのキャンセル機構を実装することが、メディア多用アプリのUXを維持する鍵となる。"
+      },
+      "en": {
+        "title": "Why your iOS app thumbnails stay slow despite disk caching: solving the request queue bottleneck for high-volume media apps",
+        "summary": "An iOS developer managing a library of 40,000 items, totaling 400GB of media, faced a frustrating performance issue: thumbnails loaded slowly despite having valid on-disk caches. The bottleneck wasn't the cache itself, but a queueing error where requests for images the user had already scrolled past blocked the loading of images currently in view. This \"clogged pipe\" scenario creates artificial latency for the visible UI. The key takeaway for mobile developers is that managing image throughput requires more than just caching files; you must implement intelligent request prioritization and cancel pending loading tasks as users navigate away. Ensuring that current requests jump to the head of the queue is essential for keeping high-volume media apps snappy."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-19T22:03:14.273Z"
+  },
+  {
+    "id": "art-1797717784223-g1kny",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/hajimetekiita/n/n5da85f9efced",
+    "published_at": "2026-12-19T21:36:18.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/352418742/rectangle_large_type_2_f3eb8501c47ad1db75724a4d48674f0e.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "Geminiで実現する「親へのインタビュー」316問からの厳選手法：質問の文脈を変える問いの選び方と家族の物語の深掘り術",
+    "summary_ja": "年末年始の帰省時に親へ昔の話を聞く際、膨大な316問の質問リストから「誰が聞くか」という文脈を考慮して最適な3問を選ぶ手法が注目されている。 AIのGeminiを活用して、単なる質問リストの消化ではなく、聞き手と相手の関係性から引き出せる物語を最大化する選定プロセスを構築した。 家族のルーツや名前の由来など、相手や聞き手によって意味合いが変わる質問を戦略的に選び出すことは、深い対話を生むための重要な設計といえる。",
+    "translations": {
+      "ja": {
+        "title": "Geminiで実現する「親へのインタビュー」316問からの厳選手法：質問の文脈を変える問いの選び方と家族の物語の深掘り術",
+        "summary": "年末年始の帰省時に親へ昔の話を聞く際、膨大な316問の質問リストから「誰が聞くか」という文脈を考慮して最適な3問を選ぶ手法が注目されている。 AIのGeminiを活用して、単なる質問リストの消化ではなく、聞き手と相手の関係性から引き出せる物語を最大化する選定プロセスを構築した。 家族のルーツや名前の由来など、相手や聞き手によって意味合いが変わる質問を戦略的に選び出すことは、深い対話を生むための重要な設計といえる。"
+      },
+      "en": {
+        "title": "How to curate 316 interview questions for parents using Gemini to maximize storytelling during the holiday season",
+        "summary": "When visiting family during the holidays, extracting meaningful life stories from parents can be daunting given a library of 316 potential interview questions. This approach leverages Gemini to act as a curator, prioritizing questions not just by interest, but by who is asking the specific family member. For instance, a question about a child's name origin shifts entirely depending on whether the child or the grandchild is asking. By analyzing context and relational dynamics, the AI helps refine a focused three-question set that transforms casual conversation into a deeper exploration of family history. This method demonstrates how LLMs can serve as effective facilitators for high-quality interpersonal engagement, proving that the right question at the right time unlocks the most valuable family narratives."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-19T22:03:04.223Z"
+  },
+  {
+    "id": "art-1797717776444-xfd25",
+    "source_id": "source-simonwillison",
+    "source_name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "published_at": "2026-12-19T21:53:24.000Z",
+    "og_image_url": null,
+    "title_ja": "AIへの認識を二分する「コーディング活用組」と「テキスト利用組」の深淵：Maciej Cegłowskiが指摘する生成AI評価の断絶",
+    "summary_ja": "AIサミットでの議論から、生成AIの実践者であるエンジニア層と、テキストのみでAIに接する人文社会系の人々の間で、技術に対する評価が決定的に分断されていることが浮き彫りとなった。 実際にコードやデータを生成AIで操作する層は、その変革的な威力を確信している一方、後者は著作権侵害や低品質な文章生成の問題を強調し過大評価だと退ける傾向にある。 開発者にとって重要なのは、この「コードかテキストか」という分断を乗り越え、実務での生産性向上という事実を冷静に伝えることだ。",
+    "translations": {
+      "ja": {
+        "title": "AIへの認識を二分する「コーディング活用組」と「テキスト利用組」の深淵：Maciej Cegłowskiが指摘する生成AI評価の断絶",
+        "summary": "AIサミットでの議論から、生成AIの実践者であるエンジニア層と、テキストのみでAIに接する人文社会系の人々の間で、技術に対する評価が決定的に分断されていることが浮き彫りとなった。 実際にコードやデータを生成AIで操作する層は、その変革的な威力を確信している一方、後者は著作権侵害や低品質な文章生成の問題を強調し過大評価だと退ける傾向にある。 開発者にとって重要なのは、この「コードかテキストか」という分断を乗り越え、実務での生産性向上という事実を冷静に伝えることだ。"
+      },
+      "en": {
+        "title": "The divide between builders and observers: Maciej Cegłowski on why code-heavy AI users see a revolution while others see hype",
+        "summary": "Recent observations from the AI Summit highlight a sharp, irreparable divide between those using AI coding assistants to build software and those strictly interacting with text-based interfaces. Participants who integrate AI into their coding and data workflows overwhelmingly view the technology as transformative and essential, while many in the humanities and social sciences dismiss it as a mere engine for copyright infringement and subpar student writing. This gap makes constructive debate difficult, as practical experience creates a fundamentally different reality than theoretical critique. For builders, the takeaway is that AI’s true value proposition remains invisible to those who don’t actively engineer with it. Recognizing this communication disconnect is crucial when advocating for AI tools to non-technical stakeholders who focus solely on surface-level output quality."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス",
+      "研究"
+    ],
+    "created_at": "2026-12-19T22:02:56.444Z"
+  },
+  {
     "id": "art-1797716896567-uxtkb",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -7798,32 +7877,6 @@
     "created_at": "2026-12-19T01:32:55.496Z"
   },
   {
-    "id": "art-1797643968844-pskyl",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/mightybox/n/n4c3484d3a214",
-    "published_at": "2026-12-19T01:30:39.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/351962890/rectangle_large_type_2_03cbec9d22307a00e50dc4bfe24c8bd8.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "AI時代の開発は「パズル」から「育成」へ？プログラミングの楽しみ方が変容する中でエンジニアが直面する新たな創造的パラダイム",
-    "summary_ja": "AIがコードを書く現代、エンジニアにとって開発は、エラー解決という「パズル」を解く作業から、AIという相棒のポテンシャルを最大化する「育成ゲーム」へとその本質がシフトしている。 手作業での実装に固執する従来の楽しさを喪失したと感じる開発者もいるが、むしろAIを指揮し製品全体のアーキテクチャやユーザー体験を磨く役割へと視点を変えることで、開発体験は再定義できる。",
-    "translations": {
-      "ja": {
-        "title": "AI時代の開発は「パズル」から「育成」へ？プログラミングの楽しみ方が変容する中でエンジニアが直面する新たな創造的パラダイム",
-        "summary": "AIがコードを書く現代、エンジニアにとって開発は、エラー解決という「パズル」を解く作業から、AIという相棒のポテンシャルを最大化する「育成ゲーム」へとその本質がシフトしている。 手作業での実装に固執する従来の楽しさを喪失したと感じる開発者もいるが、むしろAIを指揮し製品全体のアーキテクチャやユーザー体験を磨く役割へと視点を変えることで、開発体験は再定義できる。"
-      },
-      "en": {
-        "title": "Is AI development shifting from puzzle-solving to simulation gaming? Adapting your mindset to stay creative as a software engineer",
-        "summary": "In the era of AI-generated code, the core nature of software development is evolving from solving syntax-heavy puzzles into a role resembling a management simulation game, where the engineer's primary job is maximizing the potential of an AI partner. While many developers grieve the loss of satisfaction found in hand-coding every line, re-framing your role to that of a product director—who orchestrates AI agents and refines global architectural decisions—unlocks a new form of creativity. By shifting your perspective away from mere syntax and toward product-level decision making, you can reclaim the excitement of building. The real leverage for builders today lies not in manual implementation, but in guiding AI models to transform ambitious concepts into fully realized, high-quality digital products."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-19T01:32:48.844Z"
-  },
-  {
     "id": "art-1797643961424-zpty3",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -13211,32 +13264,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-18T03:33:09.772Z"
-  },
-  {
-    "id": "art-1797562056336-ctrf7",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/0xtabbyd/articles/fd29f49ae300fd",
-    "published_at": "2026-12-17T14:01:10.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--olCzBk3n--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%258D%25E3%2583%2583%25E3%2583%2588%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E6%25A7%258B%25E6%2588%2590%25E5%259B%25B3%25E3%2581%25AF%25E3%2580%2581%25E6%258F%258F%25E3%2581%258F%25E3%2582%2582%25E3%2581%25AE%25E3%2581%25A7%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%258F%25E5%2585%25A5%25E5%258A%259B%25E3%2581%2599%25E3%2582%258B%25E3%2582%2582%25E3%2581%25AE%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:0xtabbyd%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZjMThhODk2M2EuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "ネットワーク構成図は「描く」のではなく「入力」するものへ。手動更新の苦痛を解消する構成図生成ツールの開発手法",
-    "summary_ja": "ネットワーク調査後の物理・論理構成図作成という非効率な手作業に終止符を打つべく、コードやデータ入力から図面を自動生成するツールを個人開発した。 PowerPointで図形を配置する従来の手法を捨て、機器情報や接続関係をテキスト入力するだけで自動作図を行うことで、更新の二度手間や現実との乖離を防ぐ。 エンジニアにとって、繰り返される事務的な可視化作業を自動化し、本質的な設計業務に集中するための実践的なアプローチである。",
-    "translations": {
-      "ja": {
-        "title": "ネットワーク構成図は「描く」のではなく「入力」するものへ。手動更新の苦痛を解消する構成図生成ツールの開発手法",
-        "summary": "ネットワーク調査後の物理・論理構成図作成という非効率な手作業に終止符を打つべく、コードやデータ入力から図面を自動生成するツールを個人開発した。 PowerPointで図形を配置する従来の手法を捨て、機器情報や接続関係をテキスト入力するだけで自動作図を行うことで、更新の二度手間や現実との乖離を防ぐ。 エンジニアにとって、繰り返される事務的な可視化作業を自動化し、本質的な設計業務に集中するための実践的なアプローチである。"
-      },
-      "en": {
-        "title": "Stop drawing network diagrams and start inputting them: Building an automated visualization tool to eliminate manual configuration maintenance",
-        "summary": "Tired of the tedious, manual process of manually drawing physical and logical network diagrams in PowerPoint or Excel after field surveys, one developer built a tool that treats network topology as data to be input rather than shapes to be drawn. By shifting to a system where devices and connection paths are defined via text input rather than manual placement, the tool automates diagram generation. This eliminates the burden of updating multiple documents whenever a single device changes, solving the issue of documentation becoming obsolete. For engineers, this approach fundamentally automates repetitive visualization tasks, allowing builders to reclaim time for essential design work and ensuring that documentation always reflects the actual, current network state."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-18T02:47:36.336Z"
   },
   {
     "id": "art-1797561152638-f6mv1",
@@ -54406,31 +54433,5 @@
       "開発"
     ],
     "created_at": "2026-11-19T22:09:27.142Z"
-  },
-  {
-    "id": "art-1795125727914-y8f3h",
-    "source_id": "source-aws-ml",
-    "source_name": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews/",
-    "published_at": "2026-11-19T21:23:20.000Z",
-    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/19/Inside-Amazon-Connect-Talent-The-science-of-structured-AI-interviews-.png",
-    "title_ja": "AWSが「Amazon Connect Talent」発表、採用面接をAIで標準化し数千人規模の評価を公平かつ一貫性のあるものに",
-    "summary_ja": "AWSは、AIを活用した「Amazon Connect Talent」を公開した。 これは、構造化された行動面接と明確な評価基準をAIで自動化し、数千人単位の候補者に対する一貫した評価を実現する仕組みだ。 面接官の主観やバラつきを排除し、職務に関連した質問セットをデータ駆動型で最適化することで、組織の採用の質と効率を同時に高める。 AIによる採用の自動化は、単なる効率化だけでなく、候補者全員に公平な機会を与えるための戦略的アプローチである。",
-    "translations": {
-      "ja": {
-        "title": "AWSが「Amazon Connect Talent」発表、採用面接をAIで標準化し数千人規模の評価を公平かつ一貫性のあるものに",
-        "summary": "AWSは、AIを活用した「Amazon Connect Talent」を公開した。 これは、構造化された行動面接と明確な評価基準をAIで自動化し、数千人単位の候補者に対する一貫した評価を実現する仕組みだ。 面接官の主観やバラつきを排除し、職務に関連した質問セットをデータ駆動型で最適化することで、組織の採用の質と効率を同時に高める。 AIによる採用の自動化は、単なる効率化だけでなく、候補者全員に公平な機会を与えるための戦略的アプローチである。"
-      },
-      "en": {
-        "title": "AWS launches Amazon Connect Talent to standardize high-volume hiring through structured AI-driven behavioral interviews",
-        "summary": "AWS has unveiled Amazon Connect Talent, a platform designed to standardize the chaotic hiring process for organizations recruiting thousands of employees. By leveraging AI to manage structured behavioral interviews with rigorous, research-backed evaluation criteria, the system ensures every candidate faces consistent, job-relevant questioning regardless of who conducts the interview. The platform minimizes subjective bias while gathering clear, data-driven evidence for hiring decisions, essentially turning high-volume recruitment into a predictable, scalable process. For engineering organizations or HR teams, the lesson here is that standardizing the 'signal' in an interview is just as critical as the automated scoring itself; structured methodology paired with AI evaluation is the path to ensuring fairness and quality at an enterprise scale."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-11-19T22:02:07.914Z"
   }
 ]
