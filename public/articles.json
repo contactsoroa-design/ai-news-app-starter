@@ -1,5 +1,108 @@
 [
   {
+    "id": "art-1797669224504-8av8r",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/ryo_hsl/n/nb754dd7bd737",
+    "published_at": "2026-12-19T08:29:00.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/351825683/rectangle_large_type_2_a99b241e4b73e4d6817240c62316cacf.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "「AI Analyst Layer completed」と表示されるも中身は空──Geminiのタスク完了判定における生成プロセスの罠と開発者が知るべき回避策",
+    "summary_ja": "Geminiの分析タスクにおいて「completed」と表示されながらも、レポートが1行も出力されない事象が発生した。 これはAIがプロセスの終了信号を誤認しているか、中間ステップで出力がストールしている可能性を示唆している。 AIエージェントの自動化を構築する際は、単なる「終了フラグ」の確認だけでなく、期待される生成結果そのものが正しく存在するかを検証するバリデーション工程をパイプラインに組み込むことが不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "「AI Analyst Layer completed」と表示されるも中身は空──Geminiのタスク完了判定における生成プロセスの罠と開発者が知るべき回避策",
+        "summary": "Geminiの分析タスクにおいて「completed」と表示されながらも、レポートが1行も出力されない事象が発生した。 これはAIがプロセスの終了信号を誤認しているか、中間ステップで出力がストールしている可能性を示唆している。 AIエージェントの自動化を構築する際は、単なる「終了フラグ」の確認だけでなく、期待される生成結果そのものが正しく存在するかを検証するバリデーション工程をパイプラインに組み込むことが不可欠だ。"
+      },
+      "en": {
+        "title": "Why Gemini displays 'Completed' but delivers empty output: Lessons for developers on AI agent state validation and process stalling",
+        "summary": "A puzzling issue has emerged where Gemini marks an analysis task as 'completed' despite failing to generate a single line of the expected report. This behavior suggests that AI agents may sometimes misinterpret the end of a processing signal while the actual content generation stalls or fails entirely. For builders creating automated workflows, this highlights a critical flaw: relying solely on status flags like 'finished' is insufficient. Developers must implement explicit result validation checks in their pipelines to verify that the generated output actually exists before triggering downstream tasks. Relying on an agent’s internal sense of completion without secondary content verification leads to broken automation flows and wasted API tokens."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-19T08:33:44.504Z"
+  },
+  {
+    "id": "art-1797669217748-g2n5f",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/wise_yaroslav/articles/1f827023e5f0ad",
+    "published_at": "2026-12-19T00:27:35.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--yaeCeOiL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:5%25E3%2581%25A4%25E3%2581%25AEAI%2520IDE%25E3%2581%25A7%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25AB%25E8%25A8%2598%25E6%2586%25B6%25E3%2582%2592%25E5%2585%25B1%25E6%259C%2589%25E3%2581%2599%25E3%2582%258BMIT%25E8%25A3%25BDMCP%25E3%2580%258CCrossMem%2520v1.12.21%25E3%2580%258D%25E3%2581%25A8Gemini%2520De...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:wiseYaroslav%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTDdvV21kY2lKTTRZYzlhMU43d2NESWxrZGNuYXRwUUNqNDVkZFh6UDZ0dVJpWElreWw9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "5つのAI IDEでローカル記憶を共有するMIT製MCP「CrossMem v1.12.21」公開、クラウド不要で設計ルールを横断管理",
+    "summary_ja": "MITライセンスのMCPサーバー「CrossMem v1.12.21」は、複数のAI IDE間でローカルの記憶を共有する。 Google AntiGravityやClaude Desktopなど5つのIDE環境において、単一のSQLite（~/.crossmem/memory.db）を介して設計ルールや過去の失敗ログを同期する仕組みだ。 クラウドDBやテレメトリ送信を一切使用せず完結するため、環境を切り替えるたびに文脈を再入力する手間を排除できる。",
+    "translations": {
+      "ja": {
+        "title": "5つのAI IDEでローカル記憶を共有するMIT製MCP「CrossMem v1.12.21」公開、クラウド不要で設計ルールを横断管理",
+        "summary": "MITライセンスのMCPサーバー「CrossMem v1.12.21」は、複数のAI IDE間でローカルの記憶を共有する。 Google AntiGravityやClaude Desktopなど5つのIDE環境において、単一のSQLite（~/.crossmem/memory.db）を介して設計ルールや過去の失敗ログを同期する仕組みだ。 クラウドDBやテレメトリ送信を一切使用せず完結するため、環境を切り替えるたびに文脈を再入力する手間を排除できる。"
+      },
+      "en": {
+        "title": "MIT-licensed CrossMem MCP synchronizes local design context across 5 different AI IDEs without cloud storage or telemetry",
+        "summary": "The newly released MIT-licensed MCP server, CrossMem v1.12.21, enables seamless local memory sharing across five different AI IDEs, including Google AntiGravity, Claude Desktop, and OpenAI Codex. By utilizing a single local SQLite database located at ~/.crossmem/memory.db, the tool allows developers to persist design rules and failed approaches across diverse environments without ever relying on external cloud databases, user account logins, or telemetry services. This local-first architecture eliminates the friction of manually restating project context whenever switching development tools. For engineers juggling multiple IDEs, this provides a highly secure and efficient way to maintain state consistency across fragmented workflows, effectively treating your entire development stack as a unified, cohesive intelligence memory bank."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-19T08:33:37.748Z"
+  },
+  {
+    "id": "art-1797669211529-72amd",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/Skillselion/items/ab602459177f64478c14",
+    "published_at": "2026-12-19T08:30:02.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnBicy50d2ltZy5jb20lMkZwcm9maWxlX2ltYWdlcyUyRjIwNjYzMjAyNjc3NDQzMDUxNTMlMkZOX1lhNV9YSF9iaWdnZXIuanBnP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1jOTgxNGY2MWE3NzVmZTdiMzNkYzNkNjAwMzk1YzI5ZQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3206f4d753482542d04502a8085fff38?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9c2hhZGNuJTIwJUU1JTg1JUFDJUU1JUJDJThGJUUzJTgyJUE4JUUzJTgzJUJDJUUzJTgyJUI4JUUzJTgyJUE3JUUzJTgzJUIzJUUzJTgzJTg4JUUzJTgyJUI5JUUzJTgyJUFEJUUzJTgzJUFCJUUzJTgxJUFGJUUzJTgzJTk3JUUzJTgzJUFEJUUzJTgyJUI4JUUzJTgyJUE3JUUzJTgyJUFGJUUzJTgzJTg4JUU4JUE4JUFEJUU1JUFFJTlBJUUzJTgyJTkyJUUzJTgxJUE5JUUzJTgxJTg2JUU4JUFBJUFEJUUzJTgyJTgwJUUzJTgxJUFFJUUzJTgxJThCJTNBJTIwaW5mbyUyMC0tanNvbiUyMCVFMyU4MSVBRSVFNiVCMyVBOCVFNSU4NSVBNSVFMyU4MSVBODExJUU1JTgwJThCJUUzJTgxJUFFJTIwS2V5JTIwRmklRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz04ZGRkMzk2ZDEwZDA1MDJkZTRkODQ0YzNiN2M4YzRjOA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBTa2lsbHNlbGlvbiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTQ5MmQ2ZjQ3ZDM3ZjdkZDMzZWFmMTQ5YmYyYjFkYzNj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=db404ccf9edc1885a218c915150d5268",
+    "title_ja": "shadcn公式エージェントスキルがプロジェクト情報を解読する仕組み：info --jsonによる設定注入と11の必須キーフィールド解説",
+    "summary_ja": "shadcnのCLIがエージェントツールに対してどのようにプロジェクト構造を認識させているか、その内部仕様を詳細に解説する。 CLIは『info --json』コマンドを通じて、設定ファイルや依存関係など11のキーフィールドを動的に生成・注入することで、LLMエージェントが高精度にコード修正やコンポーネント追加を行える環境を整えている。 この構造化されたデータ提供こそが、自動化エージェントと開発者のUXを両立させる鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "shadcn公式エージェントスキルがプロジェクト情報を解読する仕組み：info --jsonによる設定注入と11の必須キーフィールド解説",
+        "summary": "shadcnのCLIがエージェントツールに対してどのようにプロジェクト構造を認識させているか、その内部仕様を詳細に解説する。 CLIは『info --json』コマンドを通じて、設定ファイルや依存関係など11のキーフィールドを動的に生成・注入することで、LLMエージェントが高精度にコード修正やコンポーネント追加を行える環境を整えている。 この構造化されたデータ提供こそが、自動化エージェントと開発者のUXを両立させる鍵となる。"
+      },
+      "en": {
+        "title": "Deep dive into shadcn’s agent skills: How info --json injects critical project context and 11 key fields for LLMs",
+        "summary": "This technical breakdown explains how shadcn CLI enables AI agents to understand complex project environments by leveraging the 'info --json' command. By dynamically injecting 11 specific key fields—ranging from dependency lists to configuration paths—the CLI allows LLM agents to perform accurate code modifications and component additions without hallucinating project structures. This standardized interface approach demonstrates that providing clean, machine-readable metadata is the most effective way to ensure AI tools function reliably within existing codebases. For developers building or integrating agentic workflows, the lesson here is that explicit, structured schema injection is mandatory for reliable automation, rather than relying on an agent's ability to browse files blindly. Properly exposing these fields minimizes integration friction significantly."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-19T08:33:31.530Z"
+  },
+  {
+    "id": "art-1797669174965-b8pqc",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/type37/articles/oscillator-mind-03",
+    "published_at": "2026-12-18T22:00:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--vPEMUKeB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A8%2598%25E6%2586%25B6%25E3%2581%25AB%25E3%2582%2588%25E3%2581%25A3%25E3%2581%25A6%25E6%2599%2582%25E9%2596%2593%25E3%2581%25AE%25E9%2580%25B2%25E3%2581%25BF%25E6%2596%25B9%25E3%2581%258C%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258B%25E7%25B4%25A0%25E5%25AD%2590%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:keisuke%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTG1rUjJKb3hqOFRxLTA3dGVJbjVsckpJbnBXNGxSeGl3ZEJEMkY2TVExUkdyWnlRPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "記憶が時間の進み方を決定するAI素子の独自モデル—不応期48ステップで変化する「内部時間」の累積位相メカニズムを解説",
+    "summary_ja": "本記事は、記憶の有無が時間の知覚に影響を与える人工素子の動作メカニズムを詳解している。 発火後の不応期は固定の48ステップだが、その間に進む位相累積量は記憶の状態によって大きく変動する。 筆者はこれを「内部時間」と定義し、物理時間と主観的な時間経過のズレを計算モデルで示した。 AIや神経模倣コンピューティングに関心のあるエンジニアにとって、時系列データの処理に記憶をどう組み込むかの新しい視点となる。",
+    "translations": {
+      "ja": {
+        "title": "記憶が時間の進み方を決定するAI素子の独自モデル—不応期48ステップで変化する「内部時間」の累積位相メカニズムを解説",
+        "summary": "本記事は、記憶の有無が時間の知覚に影響を与える人工素子の動作メカニズムを詳解している。 発火後の不応期は固定の48ステップだが、その間に進む位相累積量は記憶の状態によって大きく変動する。 筆者はこれを「内部時間」と定義し、物理時間と主観的な時間経過のズレを計算モデルで示した。 AIや神経模倣コンピューティングに関心のあるエンジニアにとって、時系列データの処理に記憶をどう組み込むかの新しい視点となる。"
+      },
+      "en": {
+        "title": "Building a memory-driven AI component where perceived time fluctuates based on internal state and phase accumulation",
+        "summary": "This article explores the mechanics of an artificial device where memory fundamentally dictates the passage of time. While the refractory period remains fixed at 48 steps, the cumulative phase progress during this interval varies drastically depending on the internal memory state, which the author defines as \"internal time.\" This model provides a fascinating look at how physical time differs from subjective temporal progression in synthetic systems. For builders and researchers focused on neuromorphic computing or advanced time-series AI, this implementation offers a novel framework for integrating memory states directly into the perception loop. The piece details how these varying phase accumulation rates diverge from external clock cycles, suggesting new approaches for handling temporal data processing in autonomous agents."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-19T08:32:54.965Z"
+  },
+  {
     "id": "art-1797668302670-36lbd",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -10587,32 +10690,6 @@
     "created_at": "2026-12-18T05:02:31.731Z"
   },
   {
-    "id": "art-1797569297450-op0z3",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/legit_owl314/n/nab03303b34e1",
-    "published_at": "2026-12-18T04:46:01.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/351502233/rectangle_large_type_2_ec60c321e849cad8c14afb77ccad2cd1.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "月額サブスク不要の買い切り型暗記アプリ「PureCards」公開。完全オフライン動作とAnki互換で個人開発の「サブスク疲れ」ニーズを突く",
-    "summary_ja": "個人開発者の作者が、既存の学習アプリに蔓延する月額課金モデルや広告表示に疲れ、完全オフラインで動作する買い切り型暗記アプリ「PureCards」を開発。 ユーザー登録不要かつCSV/Ankiデータ取り込みに対応し、シンプルでプライバシーを重視した設計が特徴だ。 過度な収益化に依存しないニッチな高機能アプリは、特定のペインポイントを抱える熱狂的なユーザー層を確実に捉えることができる優れたモデルケースである。",
-    "translations": {
-      "ja": {
-        "title": "月額サブスク不要の買い切り型暗記アプリ「PureCards」公開。完全オフライン動作とAnki互換で個人開発の「サブスク疲れ」ニーズを突く",
-        "summary": "個人開発者の作者が、既存の学習アプリに蔓延する月額課金モデルや広告表示に疲れ、完全オフラインで動作する買い切り型暗記アプリ「PureCards」を開発。 ユーザー登録不要かつCSV/Ankiデータ取り込みに対応し、シンプルでプライバシーを重視した設計が特徴だ。 過度な収益化に依存しないニッチな高機能アプリは、特定のペインポイントを抱える熱狂的なユーザー層を確実に捉えることができる優れたモデルケースである。"
-      },
-      "en": {
-        "title": "PureCards launches as a one-time purchase, offline-first flashcard app, addressing user fatigue with subscription-based study tools and ads",
-        "summary": "Fed up with bloated subscriptions and constant ads in existing study tools, an indie developer created PureCards, a flashcard app that operates entirely offline without requiring user accounts. The app emphasizes data portability by supporting CSV and Anki import, offering a clean, privacy-focused experience for power users. By rejecting the typical SaaS monetization model in favor of a one-time purchase, the developer proves that focusing on specific user pain points—like offline reliability and ad-free interfaces—can be a viable strategy for indie products. This approach demonstrates how resisting industry-standard monetization trends can effectively capture a loyal audience looking for simpler, functional alternatives that respect their data and workflow without recurring financial friction."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-18T04:48:17.450Z"
-  },
-  {
     "id": "art-1797569290961-7oyyr",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -10769,32 +10846,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-18T04:32:48.307Z"
-  },
-  {
-    "id": "art-1797568362100-a2r8r",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/mild_ixia6850/n/n963fedd2e516",
-    "published_at": "2026-12-18T04:32:05.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/b353f976df3d96188e6bedfb86eb1b9cd2a96149.png",
-    "title_ja": "総摂取量だけでは不十分？タンパク質摂取の「時間的配分」を可視化し、筋合成効率を最大化する個人開発アプリの舞台裏",
-    "summary_ja": "多くの栄養管理アプリは総摂取量のみに焦点を当てるが、本プロジェクトはタンパク質の『時間的配分』に着目した。 研究に基づき、筋肉合成効率を最大化するために不可欠な分散摂取の可視化とリマインダー機能を実装。 単なる数値管理から、体のメカニズムに合わせた行動変容を促すデザインへの転換が、ユーザーエンゲージメントを高める鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "総摂取量だけでは不十分？タンパク質摂取の「時間的配分」を可視化し、筋合成効率を最大化する個人開発アプリの舞台裏",
-        "summary": "多くの栄養管理アプリは総摂取量のみに焦点を当てるが、本プロジェクトはタンパク質の『時間的配分』に着目した。 研究に基づき、筋肉合成効率を最大化するために不可欠な分散摂取の可視化とリマインダー機能を実装。 単なる数値管理から、体のメカニズムに合わせた行動変容を促すデザインへの転換が、ユーザーエンゲージメントを高める鍵となる。"
-      },
-      "en": {
-        "title": "Beyond Total Intake: Building a Nutrition App That Optimizes Protein Distribution for Maximum Muscle Synthesis",
-        "summary": "Most nutrition apps focus exclusively on total daily intake, but this project highlights the critical role of temporal protein distribution. Grounded in research suggesting that consistent intake throughout the day maximizes muscle synthesis, the app visualizes protein spacing and implements smart reminders to ensure users avoid 'empty' windows in their dietary patterns. The transition from passive numerical tracking to behavioral design—nudging users to align intake with biological processes—is the core value proposition here. For indie developers, this highlights a proven strategy: identify a specific, scientifically backed gap that mainstream calorie counters ignore, and build a niche utility that solves for behavior rather than just arithmetic. It proves that product differentiation often lies in the quality of the data metrics, not just the interface."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-18T04:32:42.100Z"
   },
   {
     "id": "art-1797567463839-wnlo8",
@@ -15749,32 +15800,6 @@
       "研究"
     ],
     "created_at": "2026-12-17T06:47:39.049Z"
-  },
-  {
-    "id": "art-1797489160857-j0h8s",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/junsoft/articles/9cc2acac3f7915",
-    "published_at": "2026-12-17T06:02:16.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--NWQFhvl---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E9%259F%25B3%25E7%25A8%258B%25E3%2581%25A0%25E3%2581%2591%25E5%25A4%2589%25E3%2581%2588%25E3%2581%25A6%25E3%2580%2581%25E3%2583%2586%25E3%2583%25B3%25E3%2583%259D%25E3%2581%25AF%25E4%25BF%259D%25E3%2581%25A4%25E3%2580%258D%25E2%2580%2594%2520Web%2520Audio%2520%25E3%2581%25A7%25E3%2583%25AA%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2583%25BB%25E3%2583%2594%25E3%2583%2583%25E3%2583%2581%25E3%2582%25B7%25E3%2583%2595%25E3%2583%2588%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%25E3%2581%25A8%25E3%2581%258D%25E3%2581%25AE%25E7%258F%25BE%25E5%25AE%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:JunSoft%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvai5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Web Audio APIでリアルタイム・ピッチシフトを実現する：テンポを維持したまま±12半音の音程変更を実装する際の技術的課題と妥協点",
-    "summary_ja": "YouTube等の楽曲を練習する際、Web Audio APIのplaybackRateで速度を変更すると音程も追従してしまう課題がある。 ToneBrowserの開発者は、テンポを固定したまま±12半音のピッチシフトを実現するため、Web Audioのリアルタイム処理における限界と妥協点を検証した。 リサンプリングによる音程変化を回避し、遅延や音質劣化を抑えつつブラウザ上でオーディオ処理を実装するための設計判断の記録である。",
-    "translations": {
-      "ja": {
-        "title": "Web Audio APIでリアルタイム・ピッチシフトを実現する：テンポを維持したまま±12半音の音程変更を実装する際の技術的課題と妥協点",
-        "summary": "YouTube等の楽曲を練習する際、Web Audio APIのplaybackRateで速度を変更すると音程も追従してしまう課題がある。 ToneBrowserの開発者は、テンポを固定したまま±12半音のピッチシフトを実現するため、Web Audioのリアルタイム処理における限界と妥協点を検証した。 リサンプリングによる音程変化を回避し、遅延や音質劣化を抑えつつブラウザ上でオーディオ処理を実装するための設計判断の記録である。"
-      },
-      "en": {
-        "title": "Real-time pitch shifting via Web Audio API: implementing ±12 semitone shifts without altering tempo for web-based music tools",
-        "summary": "When practicing songs via browser-based YouTube tools, naive playback speed adjustments via Web Audio API's playbackRate inevitably warp the pitch. The developer behind ToneBrowser explores the architectural challenges of decoupling time and pitch to achieve a ±12 semitone shift without affecting the original tempo. This write-up details the specific hurdles encountered when trying to perform high-quality real-time audio manipulation directly in the browser. It documents necessary engineering compromises made to circumvent standard resampling issues while balancing latency and audio fidelity. For builders developing audio applications, this serves as a practical guide on navigating the limitations of current browser audio stacks and making the right trade-offs between processing overhead and perceived output quality."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-17T06:32:40.857Z"
   },
   {
     "id": "art-1797489141929-cnimc",
@@ -54430,31 +54455,5 @@
       "ビジネス"
     ],
     "created_at": "2026-11-19T11:01:49.618Z"
-  },
-  {
-    "id": "art-1795077114481-27sp7",
-    "source_id": "source-langchain",
-    "source_name": "LangChain / LangGraph Blog",
-    "url": "https://www.langchain.com/blog/announcing-data-annotation-queue",
-    "published_at": "2026-11-18T19:33:12.000Z",
-    "og_image_url": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/69cbb0fda2e6df4d389ac515_Screenshot-2023-10-24-at-12.57.26-PM-1.png",
-    "title_ja": "LangSmithにデータアノテーションキュー機能が追加、ログレビューとデータセット構築を統合しLLMアプリの精度改善を加速",
-    "summary_ja": "LangSmithは、LLMアプリのログ確認とデータアノテーションを効率化する新機能「Data Annotation Queues」をリリースした。 本機能により、本番環境のトレースログから評価用データセットを直接構築し、モデルの推論結果を人手で検証・修正するワークフローが統合される。 試作からプロダクション環境への移行において、フィードバックループを回しモデルの精度を継続的に向上させるための実用的な基盤を提供する。",
-    "translations": {
-      "ja": {
-        "title": "LangSmithにデータアノテーションキュー機能が追加、ログレビューとデータセット構築を統合しLLMアプリの精度改善を加速",
-        "summary": "LangSmithは、LLMアプリのログ確認とデータアノテーションを効率化する新機能「Data Annotation Queues」をリリースした。 本機能により、本番環境のトレースログから評価用データセットを直接構築し、モデルの推論結果を人手で検証・修正するワークフローが統合される。 試作からプロダクション環境への移行において、フィードバックループを回しモデルの精度を継続的に向上させるための実用的な基盤を提供する。"
-      },
-      "en": {
-        "title": "LangSmith introduces Data Annotation Queues to streamline LLM log review and dataset creation for production performance",
-        "summary": "LangSmith has officially launched Data Annotation Queues, a new feature designed to streamline the workflow for reviewing LLM application logs and curating evaluation datasets. By enabling developers to pull real-world traces directly into an annotation pipeline, the tool bridges the gap between raw production data and high-quality training sets. This integration simplifies human-in-the-loop verification, allowing teams to systematically validate model outputs and fine-tune performance. For builders moving beyond the prototype stage, this feature effectively codifies the feedback loop required to maintain model reliability. The addition is a significant step toward making LLM observability actionable, ensuring that developers can transform chaotic production logs into structured improvements without disjointed tooling."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-19T08:31:54.481Z"
   }
 ]
