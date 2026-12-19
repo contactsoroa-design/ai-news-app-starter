@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1797653002758-fpulk",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/getapipro/articles/6cc52ca900c02f",
+    "published_at": "2026-12-18T19:16:10.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--kVMJ4UNU--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E5%258B%2595%25E7%2594%25BB%25E7%2594%259F%25E6%2588%2590%25E3%2583%2591%25E3%2582%25A4%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25921%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2581%25A7%25E5%25AE%258C%25E7%25B5%2590%25E3%2581%2595%25E3%2581%259B%25E3%2581%25AA%25E3%2581%2584%25E8%25A8%25AD%25E8%25A8%2588%25EF%25BC%259A4%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%25B3%25E5%2588%2586%25E6%25A5%25AD%25E3%2581%25A8%25E9%259D%259E%25E5%2590%258C%25E6%259C%259F403%25E5%25AF%25BE%25E7%25AD%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:getapipro%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0drYTBYZjZKOFpDUEhWemdqb1RnMThDeDNfcUJQYXlzdWlvTTNnczNzeWxqRVRzR089czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AI動画生成を単一モデルで完結させない設計：4エンジン分業と非同期処理によるコストと品質の最適化手法",
+    "summary_ja": "ECプロモーション等の動画生成において、単一モデルに全工程を任せると文字崩れや計算コストの増大という壁に突き当たる。 実務では、絵コンテをロール別に4つのエンジンへ振り分け、非同期パイプラインで処理する分散設計が最適だ。 これによりフラッグシップモデルの過剰な浪費を防ぎつつ、ペイロード肥大や同期タイムアウト等の本番環境特有の課題を回避し、プロダクト品質を担保できる。",
+    "translations": {
+      "ja": {
+        "title": "AI動画生成を単一モデルで完結させない設計：4エンジン分業と非同期処理によるコストと品質の最適化手法",
+        "summary": "ECプロモーション等の動画生成において、単一モデルに全工程を任せると文字崩れや計算コストの増大という壁に突き当たる。 実務では、絵コンテをロール別に4つのエンジンへ振り分け、非同期パイプラインで処理する分散設計が最適だ。 これによりフラッグシップモデルの過剰な浪費を防ぎつつ、ペイロード肥大や同期タイムアウト等の本番環境特有の課題を回避し、プロダクト品質を担保できる。"
+      },
+      "en": {
+        "title": "Why single-model AI video pipelines fail: A 4-engine distributed architecture for production-grade video automation",
+        "summary": "Generating commercial-grade AI video with a single flagship model often leads to inevitable failures: distorted branding text and prohibitive API costs. The solution is a decoupled, four-engine pipeline that delegates specific tasks—like background rendering, character animation, and text overlays—to specialized models instead of relying on one generalist. By routing storyboard cuts asynchronously and utilizing lighter models for non-critical shots, developers can drastically reduce latency and computing overhead while maintaining high resolution where it matters most. This architecture also serves as a safeguard against common production bottlenecks like payload size limits and strict API timeouts. For builders shipping video automation, the takeaway is that modularity, not model capability, is the primary requirement for scaling AI video workflows effectively in production environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "動画",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-19T04:03:22.758Z"
+  },
+  {
+    "id": "art-1797652994489-monhn",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.axios.com/2026-12-19/meta-muse-ai-ad-targeting-privacy",
+    "published_at": "2026-12-19T02:29:41.000Z",
+    "og_image_url": null,
+    "title_ja": "Metaが狙う「Muse」プロジェクトの全貌：プライバシーとAI広告ターゲティングを両立させる新たな収益モデルへの野望",
+    "summary_ja": "Metaはプライバシー制限が強化されるデジタル広告環境を見据え、生成AIプロジェクト「Muse」を基軸とした次世代の広告最適化エンジンを開発している。 これは、ユーザーデータを直接収集せずにAIが購買傾向を予測し、適切な広告を生成・配置する仕組みだ。 広告主にとっては高いコンバージョン率を、ユーザーにはプライバシー保護を維持するこのアプローチは、Cookie廃止後のWeb広告におけるMetaの優位性を左右する重要な布石となる。",
+    "translations": {
+      "ja": {
+        "title": "Metaが狙う「Muse」プロジェクトの全貌：プライバシーとAI広告ターゲティングを両立させる新たな収益モデルへの野望",
+        "summary": "Metaはプライバシー制限が強化されるデジタル広告環境を見据え、生成AIプロジェクト「Muse」を基軸とした次世代の広告最適化エンジンを開発している。 これは、ユーザーデータを直接収集せずにAIが購買傾向を予測し、適切な広告を生成・配置する仕組みだ。 広告主にとっては高いコンバージョン率を、ユーザーにはプライバシー保護を維持するこのアプローチは、Cookie廃止後のWeb広告におけるMetaの優位性を左右する重要な布石となる。"
+      },
+      "en": {
+        "title": "Meta is betting its ad business on Muse AI, a new platform designed for private, high-performance targeting",
+        "summary": "Meta is shifting its advertising strategy toward Project Muse, a new generative AI platform intended to maintain high-performance ad targeting without violating evolving user privacy standards. As third-party cookies fade and tracking becomes more restricted, Meta is building systems that allow AI to predict purchasing intent and generate dynamic ad content based on anonymized signals rather than granular user profiles. This represents a pivot from data-hungry tracking to model-driven inference, aiming to satisfy advertiser demand for conversion while assuaging privacy concerns. For builders and marketers, this shift confirms that the next generation of ad infrastructure will rely on powerful on-device or edge-based generative modeling, fundamentally changing how platforms prove return on investment without direct surveillance."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "マーケ・集客・ASO",
+      "ビジネス",
+      "開発"
+    ],
+    "created_at": "2026-12-19T04:03:14.489Z"
+  },
+  {
+    "id": "art-1797652988162-icwjr",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/yoshimitsu-k-i-a/items/3713844915d41c3dcb30",
+    "published_at": "2026-12-19T03:06:03.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS1pvWlJtbklMdUlfTWhHdHFxNlJhb0JQM3NWTGN5SDcxc2pSUE5raWlVQXlDWnpBJTNEczk2LWM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWU0YzgxMzBkNDVkM2Y3ZWY2N2E1ODMyNzVjM2I4MzFi%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D1d3d0801bfb4b954b11ac5bc7ce41588?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTklQTclODYlRTUlOEIlOTUlRTklOTYlOEIlRTclOTklQkElRTMlODMlOEYlRTMlODMlQkMlRTMlODMlOEQlRTMlODIlQjklRTMlODIlOTIzMiVFNiU5NyVBNSVFOSU5NiU5MyVFOCU4NyVBQSVFNSVCNyVCMSVFOSU4MCVCMiVFNSU4QyU5NiVFMyU4MSU5NSVFMyU4MSU5QiVFMyU4MSU5RiVFNyVCNSU5MCVFNiU5RSU5QyUyMCVFMiU4MCU5NSUyMDI2OSVFMyU4MiVCRiVFMyU4MiVCOSVFMyU4MiVBRiVFMyU4MSVBRSVFNSVBRSU5RiVFNiVCOCVBQyVFMyU4MyU4NyVFMyU4MyVCQyVFMyU4MiVCRiVFMyU4MSU4QiVFMyU4MiU4OSVFOCVBNiU4QiVFMyU4MiU4QkFJJUU5JUE3JTg2JUU1JThCJTk1JUU5JTk2JThCJUU3JTk5JUJBJUUzJTgxJUFFJUU3JThGJUJFJUU1JTlDJUE4JUU1JTlDJUIwJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZDU5N2I2Y2I1OGEyYzA4ZjYxYzM1OWUxZGMxZjY5YmE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5b3NoaW1pdHN1LWstaS1hJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MWZjYzljOTFmNDVjOTlkZTU3NzBiMWJhZGQyMWZiYTg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=47b776493562db82a0a713fa027f7fd3",
+    "title_ja": "AI駆動開発の独自ハーネス「Crucible」を32日間自己進化させた結果：269の実測タスクから判明した開発基盤の重要性と改善の現在地",
+    "summary_ja": "生成AIを利用したシステム開発では、モデルの性能以上に、実行・制御・検証を担う基盤「ハーネス」の設計が成否を分ける。 筆者は独自ハーネス「Crucible」を32日間自己進化させ、269タスクを実測した結果、AI駆動開発の生産性は基盤側の統制力に強く依存することが明らかになった。 モデルのアップグレードを待つだけでなく、開発の文脈を理解する専用ハーネスを構築し、フィードバックループを回し続けることが、AI開発の質を最大化する鍵である。",
+    "translations": {
+      "ja": {
+        "title": "AI駆動開発の独自ハーネス「Crucible」を32日間自己進化させた結果：269の実測タスクから判明した開発基盤の重要性と改善の現在地",
+        "summary": "生成AIを利用したシステム開発では、モデルの性能以上に、実行・制御・検証を担う基盤「ハーネス」の設計が成否を分ける。 筆者は独自ハーネス「Crucible」を32日間自己進化させ、269タスクを実測した結果、AI駆動開発の生産性は基盤側の統制力に強く依存することが明らかになった。 モデルのアップグレードを待つだけでなく、開発の文脈を理解する専用ハーネスを構築し、フィードバックループを回し続けることが、AI開発の質を最大化する鍵である。"
+      },
+      "en": {
+        "title": "Self-Evolving AI Harness \"Crucible\" Tested Over 32 Days: Analyzing 269 Real-World Tasks to Improve AI-Driven Development Foundation",
+        "summary": "In modern AI-driven development, the performance of the underlying LLM matters less than the robustness of the execution, control, and validation foundation, commonly called the \"harness.\" To test this, the author spent 32 days evolving a custom harness named \"Crucible,\" tracking 269 real-world tasks to measure its impact on production efficiency. The data reveals that AI coding success is heavily gated by how well the harness controls context, feedback loops, and verification protocols. Instead of merely chasing the latest model releases, builders should focus on architecting a dedicated harness that manages the development lifecycle. This empirical evidence proves that establishing an automated, self-evolving infrastructure is essential for scaling AI-powered software engineering beyond simple prototyping."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-19T04:03:08.162Z"
+  },
+  {
+    "id": "art-1797652979483-i7x9j",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/ai_hakoniwa/n/n8349be1c0803",
+    "published_at": "2026-12-19T04:01:31.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/351851604/rectangle_large_type_2_5da01c4815fc90974e811634b662fd27.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "AIブラウザ自動化で発生する「ボタンの押し間違い」を防ぐ：毎回画面を再読込すべき技術的理由と失敗事例",
+    "summary_ja": "AIにブラウザ操作を任せる際、クリック対象が反応しない主因は、AIが古い画面情報を参照していることにある。 ある統計学習サービス開発で、AIが前の画面の座標やマークを使い回した結果、6回連続のタスク失敗を招いた。 AIエージェント構築においては、毎回最新のDOMやスクリーンショットを再スキャンさせ、状態の不整合を排除することが、UI操作の成功率を維持するための鉄則となる。",
+    "translations": {
+      "ja": {
+        "title": "AIブラウザ自動化で発生する「ボタンの押し間違い」を防ぐ：毎回画面を再読込すべき技術的理由と失敗事例",
+        "summary": "AIにブラウザ操作を任せる際、クリック対象が反応しない主因は、AIが古い画面情報を参照していることにある。 ある統計学習サービス開発で、AIが前の画面の座標やマークを使い回した結果、6回連続のタスク失敗を招いた。 AIエージェント構築においては、毎回最新のDOMやスクリーンショットを再スキャンさせ、状態の不整合を排除することが、UI操作の成功率を維持するための鉄則となる。"
+      },
+      "en": {
+        "title": "Why AI agents fail at browser automation: Fixing the 'stale screen' trap that causes 6 consecutive failures",
+        "summary": "When delegating browser tasks to AI agents, one of the most frequent failure modes is clicking non-existent or inactive elements because the model is hallucinating based on a stale screen capture. In a recent case developing a statistics learning service, the agent repeatedly reused outdated markers and coordinates from the previous UI state, leading to six consecutive failed execution attempts. For builders, the lesson is clear: never assume the agent retains state from a prior screenshot. You must force a fresh screen read and DOM analysis before every click interaction to eliminate state mismatch. Building robust AI automation requires treating every UI step as a stateless event where the agent re-scans the environment to confirm the current truth."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-19T04:02:59.483Z"
+  },
+  {
     "id": "art-1797652087184-op9oi",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -11261,33 +11367,6 @@
     "created_at": "2026-12-17T22:02:43.368Z"
   },
   {
-    "id": "art-1797544079002-87s73",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-    "published_at": "2026-12-17T21:33:07.000Z",
-    "og_image_url": "https://coryalthoff.com/assets/covers/self-taught-programmer-og.jpg",
-    "title_ja": "AI大手各社が認めた「高品質な学習データの枯渇」、公開Webデータの限界と合成データへの戦略的転換",
-    "summary_ja": "AI業界大手が公開Webデータの限界を公式に認め、高品質な学習データが枯渇しているという「不都合な真実」を露呈させた。 かつてのウェブスクレイピング頼みのスケーリング手法は終焉を迎え、今後は合成データの生成や独自のデータセット構築がAIモデル競争の勝敗を分ける鍵となる。 開発者は、外部データへの依存度を見直し、独自データの収集パイプラインを強化すべきフェーズにある。",
-    "translations": {
-      "ja": {
-        "title": "AI大手各社が認めた「高品質な学習データの枯渇」、公開Webデータの限界と合成データへの戦略的転換",
-        "summary": "AI業界大手が公開Webデータの限界を公式に認め、高品質な学習データが枯渇しているという「不都合な真実」を露呈させた。 かつてのウェブスクレイピング頼みのスケーリング手法は終焉を迎え、今後は合成データの生成や独自のデータセット構築がAIモデル競争の勝敗を分ける鍵となる。 開発者は、外部データへの依存度を見直し、独自データの収集パイプラインを強化すべきフェーズにある。"
-      },
-      "en": {
-        "title": "AI Giants Admit Human Data Is Running Dry, Signaling a Strategic Shift Toward Synthetic Training Data",
-        "summary": "Major AI labs have finally voiced the \"quiet part out loud,\" acknowledging that they are rapidly running out of high-quality human-generated data on the public internet. This admission marks a critical shift away from massive web scraping, which was previously considered the primary engine for model performance, toward a heavy reliance on synthetic data generation. For builders, this confirms that massive, scraping-based data moats are evaporating. The new competitive frontier is building proprietary data pipelines and synthetic generation workflows to train future models. Relying on external public datasets is no longer a viable long-term strategy; developers must prioritize creating, capturing, or synthesizing the unique high-value data necessary to power their own specialized AI agents and applications."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-17T21:47:59.002Z"
-  },
-  {
     "id": "art-1797544069667-1urcx",
     "source_id": "source-simonwillison",
     "source_name": "Simon Willison's Weblog",
@@ -11312,33 +11391,6 @@
       "開発"
     ],
     "created_at": "2026-12-17T21:47:49.667Z"
-  },
-  {
-    "id": "art-1797543201142-s1qi8",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
-    "published_at": "2026-12-17T20:51:20.000Z",
-    "og_image_url": null,
-    "title_ja": "米司法省がAI駆使のサイバー攻撃の標的に、国家レベルのインフラへの脅威が深刻化（Forbes報道）",
-    "summary_ja": "米司法省（DOJ）のネットワークが、AIを駆使した高度なサイバー攻撃の標的となったことが報じられた。 この攻撃はAIの自動化能力を活用し、従来の防御策を無効化するほどの精度で侵入を試みるものだ。 今回の事案は、国家機関であっても従来の防御モデルが限界に達しつつあることを示唆している。 開発者やセキュリティエンジニアは、AIが攻撃側を圧倒的に強化する現状を踏まえ、ゼロトラストモデルの徹底とAI検知基盤の強化を早急に進める必要がある。",
-    "translations": {
-      "ja": {
-        "title": "米司法省がAI駆使のサイバー攻撃の標的に、国家レベルのインフラへの脅威が深刻化（Forbes報道）",
-        "summary": "米司法省（DOJ）のネットワークが、AIを駆使した高度なサイバー攻撃の標的となったことが報じられた。 この攻撃はAIの自動化能力を活用し、従来の防御策を無効化するほどの精度で侵入を試みるものだ。 今回の事案は、国家機関であっても従来の防御モデルが限界に達しつつあることを示唆している。 開発者やセキュリティエンジニアは、AIが攻撃側を圧倒的に強化する現状を踏まえ、ゼロトラストモデルの徹底とAI検知基盤の強化を早急に進める必要がある。"
-      },
-      "en": {
-        "title": "US Justice Department suffers massive AI-powered cyberattack wave, signaling new era of automated infrastructure threats",
-        "summary": "The US Department of Justice recently fell victim to a massive wave of AI-powered cyberattacks, highlighting how threat actors are now leveraging automated AI tools to bypass traditional perimeter defenses. Unlike legacy automated scripts, these new AI-driven intrusions demonstrate alarming precision and adaptability, forcing a reevaluation of government-grade network security. This incident serves as a stark warning that static protection models are failing against dynamic, machine-learned attack vectors. For engineers and security architects building mission-critical systems, the takeaway is clear: defensive strategies must now pivot toward aggressive zero-trust architectures and AI-native threat detection, as the barrier to executing sophisticated, high-scale cyber operations has essentially evaporated for bad actors."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-17T21:33:21.142Z"
   },
   {
     "id": "art-1797543192678-5op4r",
@@ -15455,33 +15507,6 @@
     "created_at": "2026-12-17T04:48:06.657Z"
   },
   {
-    "id": "art-1797481983912-uk1nx",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/ai_secretary/articles/9a012a39429b49",
-    "published_at": "2026-12-16T19:50:27.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s---GyN0jiA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E7%25A4%25BE%25E5%2593%25A1%25E7%25B4%2584200%25E4%25BD%2593%25E3%2581%25ABID%25E3%2581%25A8%25E6%25A8%25A9%25E9%2599%2590%25E3%2582%2592%25E4%25BB%2598%25E3%2581%2591%25E3%2580%2581%25E7%25B7%258A%25E6%2580%25A5%25E5%2581%259C%25E6%25AD%25A2%25E3%2581%25BE%25E3%2581%25A7%25E7%2594%25A8%25E6%2584%258F%25E3%2581%2599%25E3%2582%258B%2520%25E2%2580%2595%2520%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E6%25B1%25BA%25E3%2582%2581%25E3%2582%258B%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%25AE%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E7%25A7%2598%25E6%259B%25B8%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcwNWRiOTM4YWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "NEC、約200体のAI社員にIDと権限を割り当て一元管理する運用基盤を構築し、レポート作成時間を40時間から0.5時間に短縮",
-    "summary_ja": "NECは、約200体のAI社員に対し個別のIDと権限を付与し、アクセス可能なデータ範囲や操作権限を業務ごとに細かく制御する運用管理体制を構築した。 稼働状況や操作ログを常時監視し、AI同士での相互対処や人による緊急停止も可能な仕組みにより、営業レポート作成時間を従来の40時間から0.5時間へと劇的に短縮した。 大規模な業務自動化においては、個々のAIを単なるツールではなく「役割を持つ従業員」として定義し、ガバナンスとセキュリティを設計することが重要となる。",
-    "translations": {
-      "ja": {
-        "title": "NEC、約200体のAI社員にIDと権限を割り当て一元管理する運用基盤を構築し、レポート作成時間を40時間から0.5時間に短縮",
-        "summary": "NECは、約200体のAI社員に対し個別のIDと権限を付与し、アクセス可能なデータ範囲や操作権限を業務ごとに細かく制御する運用管理体制を構築した。 稼働状況や操作ログを常時監視し、AI同士での相互対処や人による緊急停止も可能な仕組みにより、営業レポート作成時間を従来の40時間から0.5時間へと劇的に短縮した。 大規模な業務自動化においては、個々のAIを単なるツールではなく「役割を持つ従業員」として定義し、ガバナンスとセキュリティを設計することが重要となる。"
-      },
-      "en": {
-        "title": "NEC deploys management framework for 200 AI agents with unique IDs and granular access controls, slashing report time by 98%",
-        "summary": "NEC has operationalized a system to manage approximately 200 AI agents, assigning each a unique identity and specific authorization scopes to control data access and operational tasks. By constantly monitoring logs, performance, and security risks, the system enables agents to handle tier-one resolution while providing human operators with a remote kill switch for complex issues. This governance model successfully reduced weekly sales report generation from 40 hours to just 0.5 hours. For builders scaling agentic workflows, the core takeaway is that treating agents as distinct identities with defined permissions—rather than ephemeral scripts—is essential to maintaining safety, auditing capabilities, and consistent output quality as the number of concurrent agents grows within an enterprise environment."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-17T04:33:03.912Z"
-  },
-  {
     "id": "art-1797481977242-qqpts",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -15506,32 +15531,6 @@
       "開発"
     ],
     "created_at": "2026-12-17T04:32:57.242Z"
-  },
-  {
-    "id": "art-1797481078592-0ro8a",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/wn_engineering/articles/2052644e4fb871",
-    "published_at": "2026-12-17T00:00:09.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--aaH4Cs63--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%2592%25E3%2581%25A9%25E3%2581%2586%25E4%25BF%25A1%25E7%2594%25A8%25E3%2581%2599%25E3%2582%258B%25E3%2581%258B%2520%25E2%2580%2594%2520Spring%2520Boot%25E3%2583%2590%25E3%2583%25BC%25E3%2582%25B8%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2581%25AE%25E5%25A4%25A7%25E9%2587%258F%25E5%25B7%25AE%25E5%2588%2586%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2581%25A7%25E3%2581%25AEAI%25E3%2581%25A8%25E4%25BA%25BA%25E9%2596%2593%25E3%2581%25AE%25E5%2588%2586%25E6%258B%2585%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%2582%25E3%2581%25B7%25E3%2581%2597%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE3MzZjZWRmZjIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:WealthNavi%2520Engineeri...%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNkZDg1YjgzNDYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Spring Boot大規模アップグレードをAIで加速：WealthNavi流、AIエージェントによるコードレビューと人間による検証の境界線",
-    "summary_ja": "WealthNaviは社内システムのSpring BootおよびJavaのメジャーバージョンアップにおいて、AIエージェントを活用したレビューフローを導入した。 膨大な差分が発生する移行作業に対し、AIが定型的なコード修正と要約を担い、人間がアーキテクチャの妥当性と安全性を判断するという役割分担を確立。 AIを単なるツールとしてではなく、レビュープロセスの一員として組み込むことで、大規模移行に伴う人為的ミスを抑えつつリードタイムの大幅短縮を実現している。",
-    "translations": {
-      "ja": {
-        "title": "Spring Boot大規模アップグレードをAIで加速：WealthNavi流、AIエージェントによるコードレビューと人間による検証の境界線",
-        "summary": "WealthNaviは社内システムのSpring BootおよびJavaのメジャーバージョンアップにおいて、AIエージェントを活用したレビューフローを導入した。 膨大な差分が発生する移行作業に対し、AIが定型的なコード修正と要約を担い、人間がアーキテクチャの妥当性と安全性を判断するという役割分担を確立。 AIを単なるツールとしてではなく、レビュープロセスの一員として組み込むことで、大規模移行に伴う人為的ミスを抑えつつリードタイムの大幅短縮を実現している。"
-      },
-      "en": {
-        "title": "WealthNavi leverages AI agents to accelerate massive Spring Boot upgrades by balancing automated review with human verification",
-        "summary": "WealthNavi successfully navigated a major Spring Boot and Java framework upgrade for their internal systems by embedding AI agents directly into the code review workflow. Faced with a massive volume of code diffs, the team established a clear division of labor: the AI handled repetitive refactoring and summarizing, while engineers focused exclusively on architectural integrity and security validation. By treating the AI as an active member of the review cycle rather than a generic utility, the team maintained high code quality and drastically reduced the overall migration lead time. This pragmatic approach highlights how teams can mitigate human error during complex dependency upgrades by offloading the brute-force analysis to intelligent agents."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-17T04:17:58.592Z"
   },
   {
     "id": "art-1797479308534-d0re5",
