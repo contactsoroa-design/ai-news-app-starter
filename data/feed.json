@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1797674561361-27k6q",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/zuck3r/articles/266535a8b4a6b4",
+    "published_at": "2026-12-19T08:56:58.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--02KfgkAb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E8%25A8%25BA%25E6%2596%25AD%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E8%25A7%25A3%25E5%2589%2596%2520%25231%25E3%2580%2591Claude%2520Code%2520%25E3%2581%25AE%2520%252Fsecurity-review%2520%25E3%2581%25AF%25E4%25BD%2595%25E3%2582%2592%25E8%25A6%258B%25E3%2581%25A6%25E4%25BD%2595%25E3%2582%2592%25E8%25A6%258B%25E3%2581%25AA%25E3%2581%2584%25E3%2581%258B%25EF%25BC%2588%25E4%25B8%258A%25EF%25BC%2589...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Zuck3r%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EyMTliM2EzZTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeの「/security-review」コマンド徹底解剖：AIによるコードのセキュリティ自動診断機能は何を検知し何を無視するのか（前編）",
+    "summary_ja": "Claude Codeに標準搭載された「/security-review」コマンドの内部構造を解析する連載の第1回。 この機能がGitHub上のコード変更をどうスキャンし、どのような基準で脆弱性を判断しているのか、その設計思想と限界を明らかにする。 AIによる自動レビューを導入する開発者は、AIが検知可能な範囲と「意図的に報告しない項目」を把握することで、セキュリティ運用のリスク管理を正しく行う必要がある。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの「/security-review」コマンド徹底解剖：AIによるコードのセキュリティ自動診断機能は何を検知し何を無視するのか（前編）",
+        "summary": "Claude Codeに標準搭載された「/security-review」コマンドの内部構造を解析する連載の第1回。 この機能がGitHub上のコード変更をどうスキャンし、どのような基準で脆弱性を判断しているのか、その設計思想と限界を明らかにする。 AIによる自動レビューを導入する開発者は、AIが検知可能な範囲と「意図的に報告しない項目」を把握することで、セキュリティ運用のリスク管理を正しく行う必要がある。"
+      },
+      "en": {
+        "title": "Deep Dive into Claude Code's /security-review: Breaking Down How AI Performs Automated Vulnerability Scanning on Your Codebase",
+        "summary": "This analysis deconstructs the internal mechanics of the /security-review command built into Claude Code, examining how the AI evaluates branch changes for security flaws. The first part of this series establishes the tool's core logic, detailing exactly what it scans and—more importantly—what it intentionally ignores or fails to report. For engineers looking to automate PR reviews, understanding the gap between AI capabilities and manual oversight is critical. By grasping the design philosophy and limitations behind Claude Code's diagnostic prompts, builders can decide where human intervention remains necessary versus where AI scanners provide sufficient coverage to maintain a secure CI/CD pipeline without causing excessive developer friction."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-19T10:02:41.361Z"
+  },
+  {
+    "id": "art-1797674553041-n7mon",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/aiai_lab/n/ndd11f748e250",
+    "published_at": "2026-12-19T09:44:48.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/352187992/rectangle_large_type_2_610dc022653b8bd0f35c5c2d0297a749.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "AI生成画面の「いかにもなUI」を排除。正規表現とチェックリストで405箇所の痕跡を洗い出し、稼働中の現役ファイル10ページへまで絞り込んだ開発手法",
+    "summary_ja": "個人開発者がAIに画面を生成させると陥りやすい「紫のグラデーションや光る影」といったAI特有のUI装飾。 著者はこれを検知する検査ツールを自作し、海外の公開チェックリストを参考に5つの判別基準を追加した。 スキャンした405箇所の痕跡のうち9割は不要な古い控えファイルであり、実際に稼働している10ページを精査することで、過剰なAIデザインの排除に成功した。 AIコード生成に依存する開発者が、独自のプロダクト品質を維持するための実践的なアプローチである。",
+    "translations": {
+      "ja": {
+        "title": "AI生成画面の「いかにもなUI」を排除。正規表現とチェックリストで405箇所の痕跡を洗い出し、稼働中の現役ファイル10ページへまで絞り込んだ開発手法",
+        "summary": "個人開発者がAIに画面を生成させると陥りやすい「紫のグラデーションや光る影」といったAI特有のUI装飾。 著者はこれを検知する検査ツールを自作し、海外の公開チェックリストを参考に5つの判別基準を追加した。 スキャンした405箇所の痕跡のうち9割は不要な古い控えファイルであり、実際に稼働している10ページを精査することで、過剰なAIデザインの排除に成功した。 AIコード生成に依存する開発者が、独自のプロダクト品質を維持するための実践的なアプローチである。"
+      },
+      "en": {
+        "title": "Cleaning up 'AI-flavored' UI: How a dev identified 405 artificial artifacts and refined 10 production pages using regex and curated checklists",
+        "summary": "When developers lean on AI to generate interfaces, their apps often inherit tell-tale design patterns like purple gradients and neon shadows. The author built a custom scanner to detect these artifacts, eventually incorporating five additional criteria from international UI checklists. Upon scanning, 405 instances were identified, though 90% were discovered to be stale backups or reference files rather than active code. By filtering for the ten pages actually in production, the developer successfully scrubbed the AI-generated aesthetic. This process highlights a vital workflow for AI-assisted builders: automated detection combined with rigorous file pruning is essential to maintain professional design standards and move beyond generic, recognizable UI defaults in your own shipped products."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-19T10:02:33.041Z"
+  },
+  {
+    "id": "art-1797674545715-j7skr",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.red5.net/blog/escalating-battle-against-ai-deepfakes-mandates-smart-streaming-decisions/",
+    "published_at": "2026-12-19T09:51:12.000Z",
+    "og_image_url": "https://www.red5.net/wp-content/uploads/2026/09/Escalating-Battle-against-AI-Deepfakes-Mandates-Smart-Streaming-Decisions.png",
+    "title_ja": "生成AIによるディープフェイク脅威への対抗策、ストリーミング配信におけるリアルタイム認証とインフラ最適化の重要性",
+    "summary_ja": "Red5が公開した分析によると、AI生成動画が氾濫する現状では、ライブストリーミングにおける真正性担保が急務となっている。 単なるコンテンツ保護を超え、配信プロトコルレベルでのウォーターマーク注入や、低遅延なリアルタイム認証の導入が、ディープフェイクによる改ざんを阻止する鍵となる。 開発者は、配信パイプラインに強固な暗号化署名を組み込み、エンドツーエンドの検証プロセスを構築することで、プラットフォームの信頼性を守る必要がある。",
+    "translations": {
+      "ja": {
+        "title": "生成AIによるディープフェイク脅威への対抗策、ストリーミング配信におけるリアルタイム認証とインフラ最適化の重要性",
+        "summary": "Red5が公開した分析によると、AI生成動画が氾濫する現状では、ライブストリーミングにおける真正性担保が急務となっている。 単なるコンテンツ保護を超え、配信プロトコルレベルでのウォーターマーク注入や、低遅延なリアルタイム認証の導入が、ディープフェイクによる改ざんを阻止する鍵となる。 開発者は、配信パイプラインに強固な暗号化署名を組み込み、エンドツーエンドの検証プロセスを構築することで、プラットフォームの信頼性を守る必要がある。"
+      },
+      "en": {
+        "title": "Escalating AI Deepfake Threats Demand Real-Time Streaming Authentication and Strategic Infrastructure Hardening for Modern Platforms",
+        "summary": "As AI-generated content floods the web, Red5 highlights the critical necessity for robust authenticity verification within live streaming architectures. The strategy shifts beyond basic content protection, emphasizing the need for injecting watermarks directly into streaming protocols and deploying low-latency real-time authentication to identify AI-driven tampering as it happens. For developers, the takeaway is clear: security can no longer be treated as a perimeter issue. It requires embedding cryptographic signatures deep within the delivery pipeline and building end-to-end verification workflows that can distinguish valid streams from synthetic forgeries. By prioritizing verifiable stream integrity at the infrastructure layer, builders can mitigate the reputational and security risks posed by increasingly sophisticated deepfake attacks on live broadcast services."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "動画",
+      "セキュリティ",
+      "開発"
+    ],
+    "created_at": "2026-12-19T10:02:25.715Z"
+  },
+  {
+    "id": "art-1797674539744-tpvh8",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/ai_lab_0358/items/8abefe4d451d9c94bf70",
+    "published_at": "2026-12-19T09:11:33.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTUxNDMxJTJGODQ1MWFlZGE0NGM1NzUzZmY3OTlhNjliYjhkODg4MTM0M2I1MjkzOCUyRnhfbGFyZ2UucG5nJTNGMTc5NzY1NjczNT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MjcyNmI5MGRlOWNiMTc4ZjA2MjJhMjFhOTJlNzFkN2U%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dc0b63e3f5f2808cbbe44354b029f2528?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q29kZXglMjBDTEklRTUlODUlQTUlRTklOTYlODAlRUYlQkQlOUMlRTMlODIlQTQlRTMlODMlQjMlRTMlODIlQjklRTMlODMlODglRTMlODMlQkMlRTMlODMlQUIlRTMlODElQTglRTYlODklQkYlRTglQUElOEQlRTMlODMlQTIlRTMlODMlQkMlRTMlODMlODklRUYlQkMlODhBdXRvJUUzJTgxJUE4cmVhZC1vbmx5JUUzJTgxJUFFJUU0JUJEJUJGJUUzJTgxJTg0JUU1JTg4JTg2JUUzJTgxJTkxJUVGJUJDJTg5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YWRjOWNmNTAwMWZmY2Y1YzZhMzRlMGE3YjMzZWVkYTE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhaV9sYWJfMDM1OCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWE0MGQ4NzliZjA0NGQ3MjhhOTVjMzQzYjU3ZGIzODlj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=0511284830980e124b399ac7b65ba4a7",
+    "title_ja": "Codex CLI入門：安全なエージェント運用を実現するインストールガイドと承認モード（Auto/Read-only）の徹底活用法",
+    "summary_ja": "Codex CLIを導入する際、最も重要なのはエージェントに許可する操作の制御である。 「Autoモード」ではファイル編集やコマンド実行を自律的に行う一方、「Read-onlyモード」は参照に限定されるため、安全な環境で試行錯誤が可能だ。 エージェントへの過度な依存を避けつつ、サンドボックス環境を活用してリスクを最小化する運用こそが、個人開発における効率的なコーディングの鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "Codex CLI入門：安全なエージェント運用を実現するインストールガイドと承認モード（Auto/Read-only）の徹底活用法",
+        "summary": "Codex CLIを導入する際、最も重要なのはエージェントに許可する操作の制御である。 「Autoモード」ではファイル編集やコマンド実行を自律的に行う一方、「Read-onlyモード」は参照に限定されるため、安全な環境で試行錯誤が可能だ。 エージェントへの過度な依存を避けつつ、サンドボックス環境を活用してリスクを最小化する運用こそが、個人開発における効率的なコーディングの鍵となる。"
+      },
+      "en": {
+        "title": "Getting Started with Codex CLI: A Guide to Safe Agent Operations via Auto and Read-only Modes",
+        "summary": "Integrating Codex CLI effectively requires understanding the distinct safety boundaries between Auto and Read-only modes. While Auto mode grants agents the power to autonomously edit files and execute terminal commands, Read-only mode restricts interaction to inspection, providing a vital safety net for experimentation. By combining these modes with robust sandbox isolation, developers can mitigate the inherent risks of agentic workflows while maintaining high productivity. For builders, the key takeaway is that agent autonomy must always be balanced against control; properly configuring these modes and testing in sandboxed environments allows you to leverage AI assistance without compromising the integrity of your codebase. This approach turns agentic coding from a potential liability into a reliable daily utility."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ",
+      "アップデート"
+    ],
+    "created_at": "2026-12-19T10:02:19.744Z"
+  },
+  {
     "id": "art-1797673660367-xohk0",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -10138,32 +10244,6 @@
     "created_at": "2026-12-18T07:33:04.344Z"
   },
   {
-    "id": "art-1797579177231-cscqe",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/human_duck93/n/ne40536f957f3",
-    "published_at": "2026-12-18T07:32:08.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/351595304/rectangle_large_type_2_41dc466f9900ad204b10524305c048a3.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "AIレシピ提案アプリ「ぱぱっとごはん」で発生する回答遅延とタイムアウト問題、個人開発が直面するAI基盤のスケーラビリティの課題",
-    "summary_ja": "AIレシピ提案アプリ「ぱぱっとごはん」のユーザーから、回答の遅延や時間切れによる表示エラーが報告されている。 これはLLMの応答速度やサーバーサイドの処理限界が原因であり、多くの個人開発者が直面する典型的なボトルネックだ。 APIのストリーミング対応やバックグラウンド処理への移行など、UXを損なわないための最適化が急務となっている。 AI機能をプロダクトに組み込む際、プロンプト調整だけでなく、基盤側の非同期処理設計がユーザー体験を決定づける重要な要素となる。",
-    "translations": {
-      "ja": {
-        "title": "AIレシピ提案アプリ「ぱぱっとごはん」で発生する回答遅延とタイムアウト問題、個人開発が直面するAI基盤のスケーラビリティの課題",
-        "summary": "AIレシピ提案アプリ「ぱぱっとごはん」のユーザーから、回答の遅延や時間切れによる表示エラーが報告されている。 これはLLMの応答速度やサーバーサイドの処理限界が原因であり、多くの個人開発者が直面する典型的なボトルネックだ。 APIのストリーミング対応やバックグラウンド処理への移行など、UXを損なわないための最適化が急務となっている。 AI機能をプロダクトに組み込む際、プロンプト調整だけでなく、基盤側の非同期処理設計がユーザー体験を決定づける重要な要素となる。"
-      },
-      "en": {
-        "title": "Latency and Timeouts in AI-Powered Recipe App Papatto Gohan Highlight Scaling Challenges for Independent AI Product Developers",
-        "summary": "The AI-powered recipe generator Papatto Gohan is currently struggling with intermittent latency and frequent timeout errors, a common pain point for solo developers building on top of large language models. These failures underscore the critical gap between prototyping with LLMs and shipping a robust, production-grade experience where response times are often unpredictable. Developers must move beyond simple prompt engineering to architect asynchronous workflows, implement streaming responses, or optimize backend processing to ensure the UI remains responsive under load. For builders, this scenario serves as a stark reminder that integrating AI requires not just model intelligence, but a rigorous strategy for handling server-side bottlenecks to prevent catastrophic drops in user engagement when traffic scales unexpectedly."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-18T07:32:57.231Z"
-  },
-  {
     "id": "art-1797579167751-lq6fu",
     "source_id": "source-github-trending",
     "source_name": "GitHub Trending (AI / TypeScript / Python)",
@@ -11795,32 +11875,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-18T01:32:54.319Z"
-  },
-  {
-    "id": "art-1797556656017-ycp8o",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/",
-    "published_at": "2026-12-17T23:53:57.000Z",
-    "og_image_url": null,
-    "title_ja": "Adobeが過去最高益を記録する一方で露呈するAI戦略のジレンマ、既存ツールとの共食いと生成AIへの舵取りに揺れる現場",
-    "summary_ja": "Adobeは直近の四半期決算で過去最高の収益を達成したものの、その背景にある「生成AIへの急速な舵取り」と「既存のプロ向けツール事業」との間で深刻なバランスの不整合が起きている。 急進的なAI機能の統合により、従来のクリエイターのワークフローが分断され、使い勝手の悪化という「AIの弊害」に対する不満も根強い。",
-    "translations": {
-      "ja": {
-        "title": "Adobeが過去最高益を記録する一方で露呈するAI戦略のジレンマ、既存ツールとの共食いと生成AIへの舵取りに揺れる現場",
-        "summary": "Adobeは直近の四半期決算で過去最高の収益を達成したものの、その背景にある「生成AIへの急速な舵取り」と「既存のプロ向けツール事業」との間で深刻なバランスの不整合が起きている。 急進的なAI機能の統合により、従来のクリエイターのワークフローが分断され、使い勝手の悪化という「AIの弊害」に対する不満も根強い。"
-      },
-      "en": {
-        "title": "Adobe reports record-breaking quarterly revenue, yet faces scrutiny over the difficult balancing act of integrating aggressive AI features into legacy software",
-        "summary": "Adobe has officially posted record-breaking quarterly revenue, yet the financial success is heavily overshadowed by an increasingly awkward balancing act between their legacy professional creative suite and aggressive generative AI integration. By rushing AI-native features into established software, the company has created friction, frustrating loyal power users who feel their efficient, granular workflows are being sacrificed for headline-grabbing automation. For builders developing creative tooling, this serves as a critical case study: innovation cannot simply replace existing user utility. Success in this vertical requires a delicate, staged approach to integration where new AI capabilities augment rather than disrupt deep professional workflows. Failing to respect the existing user base while pivoting to AI risks alienating the core audience that sustains revenue."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-18T01:17:36.017Z"
   },
   {
     "id": "art-1797556642597-7k9o1",
@@ -14709,33 +14763,6 @@
     "created_at": "2026-12-17T14:03:00.070Z"
   },
   {
-    "id": "art-1797515252827-j1ho7",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/ai_mv_generator/articles/seedance-3-0-router-failover-design",
-    "published_at": "2026-12-17T09:16:17.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Jfs2IfJq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Seedance%25203.0%2520API%2520%25E7%25A7%25BB%25E8%25A1%258C%25E3%2581%25AB%25E5%2582%2599%25E3%2581%2588%25E3%2582%258B%25E5%258B%2595%25E7%2594%25BB%25E7%2594%259F%25E6%2588%2590%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E8%25A8%25AD%25E8%25A8%2588%25EF%25BC%259A%25E7%258F%25BE%25E8%25A1%258C%25205%2520%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E6%25AF%2594%25E8%25BC%2583%25E3%2581%25A8%25E3%2583%2595%25E3%2582%25A7%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Bizmuse%2520AI%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc4MTdhNDBhM2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "ByteDance、動画生成AI「Seedance 3.0」API公開に向けたルーター設計術：5モデル比較と自動フェイルオーバーでリスクを回避",
-    "summary_ja": "2026年12月10日のSeedance 3.0 API一斉公開に備え、単一モデル依存を避け、重み付きカナリア配信と自動フェイルオーバーを統合した動画生成ルーターを構築すべきだ。 トラフィックの10%から段階的にSeedance 3.0へ移行する設計を先行させることで、API公開当日の障害リスクを最小化できる。 実務では、現行5モデルの特性を考慮したルーティング戦略が、安定運用と品質維持の鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "ByteDance、動画生成AI「Seedance 3.0」API公開に向けたルーター設計術：5モデル比較と自動フェイルオーバーでリスクを回避",
-        "summary": "2026年12月10日のSeedance 3.0 API一斉公開に備え、単一モデル依存を避け、重み付きカナリア配信と自動フェイルオーバーを統合した動画生成ルーターを構築すべきだ。 トラフィックの10%から段階的にSeedance 3.0へ移行する設計を先行させることで、API公開当日の障害リスクを最小化できる。 実務では、現行5モデルの特性を考慮したルーティング戦略が、安定運用と品質維持の鍵となる。"
-      },
-      "en": {
-        "title": "ByteDance readies Seedance 3.0 API launch: Why developers need a multi-model video generation router for safe deployment",
-        "summary": "With ByteDance confirming the Seedance 3.0 API public release for December 10, 2026, building a resilient video generation router is now critical. Rather than hard-coding dependencies, developers must implement a router featuring weighted canary deployments and automated failover. This architecture allows traffic to shift incrementally—starting at 10%—onto the new model, mitigating risks associated with a direct, all-or-nothing cutover. By benchmarking current models and preparing failover logic now, teams can ensure service continuity regardless of initial API stability or latency spikes. For builders, treating model access as an abstraction layer rather than a static endpoint is the only way to navigate the rapid evolution of foundational video models safely."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "動画",
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-17T13:47:32.827Z"
-  },
-  {
     "id": "art-1797515246300-bha6s",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -14842,32 +14869,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-17T13:32:39.181Z"
-  },
-  {
-    "id": "art-1797513461530-adpqr",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/studiomantix/articles/43dcb2cf606b10",
-    "published_at": "2026-12-17T12:16:57.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--t4Sq-F7b--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25ABX%25E6%258A%2595%25E7%25A8%25BF%25E6%2596%2587%25E3%2582%2592%25E6%259B%25B8%25E3%2581%258B%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E6%2596%2587%25E5%25AD%2597%25E6%2595%25B0%25E3%2581%25A7%25E4%25BA%258B%25E6%2595%2585%25E3%2582%258B%25E7%2590%2586%25E7%2594%25B1%25E3%2581%25A8%25E3%2580%2581%25E6%25A4%259C%25E7%25AE%2597%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E7%2584%25A1%25E6%2596%2599%25E9%2585%258D%25E5%25B8%2583%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Studio%2520Mantix%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlhMmI0M2U2MmIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIエージェントのX投稿が「文字数制限」で弾かれる理由。URLや混在文字の独自カウントルールを解説",
-    "summary_ja": "AIエージェントが作成したX投稿が、表示上は140字以内でも実際には投稿できない問題が頻発している。 これはX特有の加重カウントルールが原因だ。 日本語の2カウント以外にも、URLは一律23カウント、絵文字は2カウントなど、独自の仕様が複雑に絡む。 AIエージェントに投稿文を作成させる際は、これらの複雑なカウントロジックをプロンプトに組み込むか、事前に検証スクリプトを挟むことが開発上の必須要件となる。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントのX投稿が「文字数制限」で弾かれる理由。URLや混在文字の独自カウントルールを解説",
-        "summary": "AIエージェントが作成したX投稿が、表示上は140字以内でも実際には投稿できない問題が頻発している。 これはX特有の加重カウントルールが原因だ。 日本語の2カウント以外にも、URLは一律23カウント、絵文字は2カウントなど、独自の仕様が複雑に絡む。 AIエージェントに投稿文を作成させる際は、これらの複雑なカウントロジックをプロンプトに組み込むか、事前に検証スクリプトを挟むことが開発上の必須要件となる。"
-      },
-      "en": {
-        "title": "Why AI agents fail X (Twitter) character limits: decoding the platform's non-linear weight counting system",
-        "summary": "AI agents frequently struggle with X character constraints because they incorrectly assume a simple 140-character limit for Japanese text. In reality, X uses a complex weighted counting system: URLs always consume 23 characters regardless of length, emojis count as 2, and full-width alphanumeric characters or half-width katakana carry different weights. When an AI generates a post, it often overlooks these nuances, causing silent failures during the actual API push or manual copy-paste. To solve this, developers building auto-posting agents must integrate a precise, platform-aware validation layer that accounts for these distinct character weights. Relying on standard string length functions is a recipe for broken workflows and failed content distribution at the deployment stage."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "マーケ・集客・ASO"
-    ],
-    "created_at": "2026-12-17T13:17:41.530Z"
   },
   {
     "id": "art-1797513445743-pfde9",
