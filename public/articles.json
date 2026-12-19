@@ -1,5 +1,84 @@
 [
   {
+    "id": "art-1797722287163-94bzd",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/honest_adva0440/n/n4e08c60b2988",
+    "published_at": "2026-12-19T22:52:02.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/352435735/rectangle_large_type_2_5a85a4b3fa7cb1b7e0232bfd51ce85ac.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "OpenAIの新音声モデル「GPT-Live-1.2」の実践活用｜1分0.07ドルのコスト構造と待機時課金の判断基準を徹底解説",
+    "summary_ja": "OpenAIが12月18日に公開した「GPT-Live-1.2」は、視覚・聴覚・発話の同時処理に強みを持つ新モデルだが、音声AI実装時にはコスト設計に注意が必要だ。 待機時間中にも1分あたり0.02ドルのコストが発生するため、常に接続し続けるUIは採算が合わない可能性がある。 開発者は、割り込み応答設定や音声オプションの拡充を活かしつつ、待機時のコスト許容度を明確に定めておくことが実運用上の成功の鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "OpenAIの新音声モデル「GPT-Live-1.2」の実践活用｜1分0.07ドルのコスト構造と待機時課金の判断基準を徹底解説",
+        "summary": "OpenAIが12月18日に公開した「GPT-Live-1.2」は、視覚・聴覚・発話の同時処理に強みを持つ新モデルだが、音声AI実装時にはコスト設計に注意が必要だ。 待機時間中にも1分あたり0.02ドルのコストが発生するため、常に接続し続けるUIは採算が合わない可能性がある。 開発者は、割り込み応答設定や音声オプションの拡充を活かしつつ、待機時のコスト許容度を明確に定めておくことが実運用上の成功の鍵となる。"
+      },
+      "en": {
+        "title": "Deep dive into OpenAI's GPT-Live-1.2: Analyzing the $0.07 per minute cost structure and idle billing implications for developers",
+        "summary": "OpenAI’s GPT-Live-1.2, released on December 18, introduces sophisticated multimodal capabilities by simultaneously processing audio, visual, and speech data. However, builders integrating this into apps must account for the pricing model: while active usage costs $0.07 per minute, users are also billed $0.02 per minute during idle standby times. This creates a hidden cost burden for applications that keep voice sessions open indefinitely. With new features like customizable interruption sensitivity and expanded voice options, developers can create more responsive agents, but they must carefully architect session termination logic. If your backend maintains constant connections, you risk significant overhead; implementing a strategy to manage idle states is essential for keeping your API bills sustainable in production."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-19T23:18:07.163Z"
+  },
+  {
+    "id": "art-1797722280052-e9fer",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/dmorita/articles/086470d452c73e",
+    "published_at": "2026-12-19T18:48:45.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--OmiNEuiI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:harnesstax%2520%25E3%2581%25A7%2520Claude%2520Code%2520%25E3%2581%25A8%2520Codex%2520%25E3%2581%25AE%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E8%25B2%25BB%25E7%2594%25A8%25E3%2581%25AE%25E5%2586%2585%25E8%25A8%25B3%25E3%2582%2592%25E6%25B8%25AC%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Daiki%2520Morita%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y3NmMzZGM1MDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeのトークン消費を「harnesstax」で分析—コストの73%を占める入力過多を特定し、節約の勘所を解説",
+    "summary_ja": "Claude CodeやCodexの開発でトークン費用を最適化するため、ツール「harnesstax」を用いて過去7か月分の使用内訳を調査。 分析の結果、費用の約73%が繰り返し送信される「入力」部分に起因していることが判明した。 単なる総量把握ではなく、入力データと出力データの構成比を可視化することで、自作スキルやCLAUDE.md、開発プロセスの改善に向けた具体的な削減戦略が立てられるようになる。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeのトークン消費を「harnesstax」で分析—コストの73%を占める入力過多を特定し、節約の勘所を解説",
+        "summary": "Claude CodeやCodexの開発でトークン費用を最適化するため、ツール「harnesstax」を用いて過去7か月分の使用内訳を調査。 分析の結果、費用の約73%が繰り返し送信される「入力」部分に起因していることが判明した。 単なる総量把握ではなく、入力データと出力データの構成比を可視化することで、自作スキルやCLAUDE.md、開発プロセスの改善に向けた具体的な削減戦略が立てられるようになる。"
+      },
+      "en": {
+        "title": "Analyzing Claude Code token spend with harnesstax: Identifying why input overhead consumes 73% of your bill",
+        "summary": "To optimize token spend when using Claude Code or Codex, I ran the `harnesstax` tool against my Mac's local history, analyzing seven months of usage data. The breakdown revealed that a staggering 73% of my total costs originated from redundant input tokens being resent repeatedly. This level of granularity is essential; simply looking at aggregate monthly bills obscures the real culprits behind high API costs. By isolating the ratio between input and output tokens, builders can surgically refine their custom skills, CLAUDE.md configurations, and development workflows. If you are serious about controlling your AI dev environment costs, this approach provides the data-driven clarity needed to stop wasting tokens on unnecessary context bloat during every iteration."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-19T23:18:00.052Z"
+  },
+  {
+    "id": "art-1797722273870-1rbal",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://lessig.substack.com/p/the-right-to-read-in-the-age-of-ai",
+    "published_at": "2026-12-19T23:14:47.000Z",
+    "og_image_url": null,
+    "title_ja": "ローレンス・レッシグが説くAI時代の「読む権利」：著作権保護とAI学習の法的な衝突点とクリエイターを守るための新提案",
+    "summary_ja": "法学者のローレンス・レッシグは、AIモデルの学習において著作権保護されたコンテンツを利用する行為が、知的財産権の概念をいかに揺るがしているかを論じている。 彼は、AIが既存の創造物をコピー・解析する現状に対し、ただの「著作権侵害」という枠組みを超えた新たな法体系やライセンス契約の必要性を提唱する。 開発者は、技術的な実装だけでなく、AI開発がもたらす文化的な搾取に対する法的・倫理的なリスクを早期に設計プロセスへ組み込むことが不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "ローレンス・レッシグが説くAI時代の「読む権利」：著作権保護とAI学習の法的な衝突点とクリエイターを守るための新提案",
+        "summary": "法学者のローレンス・レッシグは、AIモデルの学習において著作権保護されたコンテンツを利用する行為が、知的財産権の概念をいかに揺るがしているかを論じている。 彼は、AIが既存の創造物をコピー・解析する現状に対し、ただの「著作権侵害」という枠組みを超えた新たな法体系やライセンス契約の必要性を提唱する。 開発者は、技術的な実装だけでなく、AI開発がもたらす文化的な搾取に対する法的・倫理的なリスクを早期に設計プロセスへ組み込むことが不可欠だ。"
+      },
+      "en": {
+        "title": "Legal Scholar Lawrence Lessig Analyzes the Right to Read in the Age of AI and Copyright Implications for Creators",
+        "summary": "Renowned legal scholar Lawrence Lessig explores how AI training on copyrighted materials fundamentally threatens established intellectual property norms, moving beyond standard copyright infringement discussions. He argues that the current unchecked scraping of creative works by AI models necessitates a radical rethinking of licensing frameworks and legal protections for human authors. Lessig suggests that relying on traditional litigation is insufficient as generative models commoditize creative expression at scale. For builders, this analysis is a critical reminder that integrating AI capabilities is no longer just a technical engineering challenge. Developers must now proactively account for the ethical and legal risks of training data acquisition, recognizing that AI-driven products will face increasing scrutiny regarding their fundamental fairness to human content creators in the coming years."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-19T23:17:53.870Z"
+  },
+  {
     "id": "art-1797721370023-3uvc2",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -7911,32 +7990,6 @@
     "created_at": "2026-12-19T02:32:57.600Z"
   },
   {
-    "id": "art-1797647568329-3hqwy",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/mskobo/n/nf4a646f8edfa",
-    "published_at": "2026-12-19T02:31:51.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/351981763/rectangle_large_type_2_76180ab77c58a33286d536a2fa4ff300.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "Pythonの遅さとメモリ消費に決別。AIアプリ「Local Studio」が推論エンジンを「uzu」から「Magnitude × Qwen4」へ移行し劇的改善",
-    "summary_ja": "個人開発アプリ「Local Studio」の作者が、Python環境のメモリ消費とパフォーマンスの限界に直面し、推論エンジンを従来の「uzu」から「Magnitude × Qwen4」へと全面刷新した。 単なるエンジンの入れ替えにとどまらず、推論速度とリソース効率を劇的に向上させることに成功した。",
-    "translations": {
-      "ja": {
-        "title": "Pythonの遅さとメモリ消費に決別。AIアプリ「Local Studio」が推論エンジンを「uzu」から「Magnitude × Qwen4」へ移行し劇的改善",
-        "summary": "個人開発アプリ「Local Studio」の作者が、Python環境のメモリ消費とパフォーマンスの限界に直面し、推論エンジンを従来の「uzu」から「Magnitude × Qwen4」へと全面刷新した。 単なるエンジンの入れ替えにとどまらず、推論速度とリソース効率を劇的に向上させることに成功した。"
-      },
-      "en": {
-        "title": "Local Studio abandons Python for AI inference: Switching from uzu to Magnitude × Qwen4 drives performance gains",
-        "summary": "The developer behind the AI application Local Studio hit a hard wall regarding Python’s heavy memory consumption and slow execution speeds, prompting a complete architectural overhaul. By abandoning the original uzu inference engine in favor of a transition to Magnitude paired with Qwen4, the team successfully eliminated critical performance bottlenecks. This technical pivot not only solved the immediate resource issues but also highlights a harsh reality for builders: failing to choose the right inference stack early can cripple app growth. For developers scaling AI products, this transition underscores why evaluating low-level execution engines is essential to maintain responsiveness and resource efficiency as user demand increases, proving that architectural refactoring is often the only path forward."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-19T02:32:48.329Z"
-  },
-  {
     "id": "art-1797647561584-21xdw",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7987,32 +8040,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-19T02:17:49.123Z"
-  },
-  {
-    "id": "art-1797646662998-c12a3",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/osusumemo/n/n4c7db150c781",
-    "published_at": "2026-12-19T02:15:50.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/351996301/rectangle_large_type_2_711437e512695bb38b28d566c7f617c2.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "「年齢計算」の罠を回避するWebツール開発：誕生日考慮ロジックと実用的なUI設計の完全ガイド",
-    "summary_ja": "生年月日から満年齢を導き出す計算は、単なる引き算では誕生日を跨ぐ際の誤差が生じるため、正確な日付判定ロジックが不可欠です。 本記事では、履歴書や申込書作成時に役立つ「年齢計算ツール」を題材に、日付の差分を正確に算出する実装方法と、ユーザーが直感的に操作できるシンプルなUI設計のポイントを解説します。 小規模なWebツール開発を通じて、実用的なユーティリティをいかに効率よく構築し、公開するかという個人開発のプロセスを学びます。",
-    "translations": {
-      "ja": {
-        "title": "「年齢計算」の罠を回避するWebツール開発：誕生日考慮ロジックと実用的なUI設計の完全ガイド",
-        "summary": "生年月日から満年齢を導き出す計算は、単なる引き算では誕生日を跨ぐ際の誤差が生じるため、正確な日付判定ロジックが不可欠です。 本記事では、履歴書や申込書作成時に役立つ「年齢計算ツール」を題材に、日付の差分を正確に算出する実装方法と、ユーザーが直感的に操作できるシンプルなUI設計のポイントを解説します。 小規模なWebツール開発を通じて、実用的なユーティリティをいかに効率よく構築し、公開するかという個人開発のプロセスを学びます。"
-      },
-      "en": {
-        "title": "Building a precision age calculator: Solving date-math edge cases and UI best practices for small web utilities",
-        "summary": "Calculating exact age from a birthdate is deceptively tricky; simple subtraction often fails to account for whether a birthday has already passed in the current year, leading to off-by-one errors. This article breaks down the development of a functional age calculator, focusing on the precise date-comparison logic required to ensure accuracy for forms and applications. Beyond the math, it explores building a streamlined, user-friendly interface that prioritizes utility. By walking through the full lifecycle of this small web tool, developers learn how to implement robust core logic while maintaining clean, accessible design. It provides a perfect case study for builders looking to ship lightweight, practical web utilities that solve common, everyday friction points."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-19T02:17:42.998Z"
   },
   {
     "id": "art-1797646655677-shean",
@@ -12024,33 +12051,6 @@
       "開発"
     ],
     "created_at": "2026-12-18T11:18:02.122Z"
-  },
-  {
-    "id": "art-1797592674190-tjws1",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/kei_tsukamoto/articles/87d00eac1aab40",
-    "published_at": "2026-12-18T00:00:06.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--huxQNz5c--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%25E3%2582%2592%25E4%25B9%2597%25E3%2582%258A%25E6%258F%259B%25E3%2581%2588%25E3%2581%25A6%25E3%2582%2582%25E7%2594%259F%25E7%2594%25A3%25E6%2580%25A7%25E3%2581%258C%25E8%2590%25BD%25E3%2581%25A1%25E3%2581%25AA%25E3%2581%2584%25EF%25BC%2581%25E3%2583%258A%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B8%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25BC%25E3%2581%25AE%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E4%25BD%259C%25E6%25A5%25AD%25E7%2592%25B0%25E5%25A2%2583%25EF%25BC%2588%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25EF%25BC%2589%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25A1%259A%25E6%259C%25AC%2520%25E5%259C%25AD%25E4%25B8%2580%25E9%2583%258E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkwZTgyNDA1YTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "特定のAIサービスに依存しない「AIハーネス」の自作と活用術：ナレッジワーカー向け生産性維持フレームワークの全貌",
-    "summary_ja": "ドワンゴ社の塚本氏は、AIサービスの乗り換えや仕様変更に左右されない、ナレッジワーカー向けの自作作業環境「AIハーネス」を構築した。 これはAIの振る舞いを制御する規則やテンプレートを整備することで、特定のツールへの依存を排除する仕組みだ。 生成AIの急速な進化に対応しつつ、長期的に一貫した生産性を維持したいエンジニアや企画職にとって、モデル非依存のシステム構築は最良の戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "特定のAIサービスに依存しない「AIハーネス」の自作と活用術：ナレッジワーカー向け生産性維持フレームワークの全貌",
-        "summary": "ドワンゴ社の塚本氏は、AIサービスの乗り換えや仕様変更に左右されない、ナレッジワーカー向けの自作作業環境「AIハーネス」を構築した。 これはAIの振る舞いを制御する規則やテンプレートを整備することで、特定のツールへの依存を排除する仕組みだ。 生成AIの急速な進化に対応しつつ、長期的に一貫した生産性を維持したいエンジニアや企画職にとって、モデル非依存のシステム構築は最良の戦略となる。"
-      },
-      "en": {
-        "title": "Building an AI Harness: A Framework for Knowledge Workers to Maintain Productivity Despite Frequent AI Service Switching and Tool Updates",
-        "summary": "Dwango’s Tsukamoto developed a custom ‘AI Harness’ for knowledge workers that decouples productivity from specific AI vendor platforms. By standardizing rules, directory templates, and operational workflows, this framework ensures that AI behavior remains consistent even when switching between LLM providers or undergoing major version updates. Rather than relying on vendor-locked features, this harness acts as a stable wrapper that guides AI agents while maintaining control over output quality. For builders and knowledge workers facing the volatility of today’s AI landscape, creating a model-agnostic environment is a superior long-term strategy for sustained productivity. It proves that establishing strict procedural guidelines—rather than chasing the latest chat interface—is the key to reliable, sustainable AI-assisted workflows in any professional setting."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "アップデート"
-    ],
-    "created_at": "2026-12-18T11:17:54.190Z"
   },
   {
     "id": "art-1797591773248-ycqcm",
