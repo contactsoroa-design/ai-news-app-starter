@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1797715107619-teat5",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/goblin_musical/articles/github-apps-workload-federation",
+    "published_at": "2026-12-19T15:08:23.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--O4VsrRoD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GitHub%2520App%25E3%2581%25AE%25E7%25A7%2598%25E5%25AF%2586%25E9%258D%25B5%25E3%2582%2592Secrets%25E3%2581%25AB%25E7%25BD%25AE%25E3%2581%258F%25E3%2581%25AA%25E3%2580%2582Actions%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25BC%25E8%2587%25AA%25E4%25BD%2593%25E3%2581%258C%25E8%25B3%2587%25E6%25A0%25BC%25E6%2583%2585%25E5%25A0%25B1%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Goblin%2520Underground%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU5MmExMTA4NzguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "GitHub Appの秘密鍵をSecretsに置くのは時代遅れ。GitHub Actionsを「資格情報」として直接信頼する認証へ完全移行",
+    "summary_ja": "これまでGitHub Appの操作には秘密鍵の管理が必須であり、ActionsのSecretsに保存するのが定石だったが、鍵が漏洩すれば即座にAppの全権限が奪われるリスクがあった。 しかし、2026年12月以降、GitHubはGitHub Actionsワークフローそのものを資格情報として信頼する認証方式を導入する。 これにより、静的な秘密鍵を一切介さず、Actions環境からAppトークンを直接発行可能になる。",
+    "translations": {
+      "ja": {
+        "title": "GitHub Appの秘密鍵をSecretsに置くのは時代遅れ。GitHub Actionsを「資格情報」として直接信頼する認証へ完全移行",
+        "summary": "これまでGitHub Appの操作には秘密鍵の管理が必須であり、ActionsのSecretsに保存するのが定石だったが、鍵が漏洩すれば即座にAppの全権限が奪われるリスクがあった。 しかし、2026年12月以降、GitHubはGitHub Actionsワークフローそのものを資格情報として信頼する認証方式を導入する。 これにより、静的な秘密鍵を一切介さず、Actions環境からAppトークンを直接発行可能になる。"
+      },
+      "en": {
+        "title": "Stop storing GitHub App private keys in Secrets: Transitioning to GitHub Actions OIDC as a verifiable credential",
+        "summary": "GitHub App automation traditionally required managing static private keys stored within Actions Secrets, creating a high-stakes vulnerability where any leak granted full App control. However, following GitHub's December 2026 announcement, GitHub Actions workflows can now be trusted directly as identity credentials, effectively eliminating the need for long-lived private keys. This major shift allows workflows to mint App installation tokens directly, decoupling authorization from static secrets entirely. For individual builders, the practical takeaway is to pivot away from manual secret rotation and adopt this identity-based authentication model immediately. Transitioning now ensures that your AI agents and CI/CD pipelines operate under the principle of least privilege, drastically reducing the blast radius of any potential repository compromise."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ",
+      "アップデート"
+    ],
+    "created_at": "2026-12-19T21:18:27.619Z"
+  },
+  {
+    "id": "art-1797715093595-ht3vg",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/mhamadajp/items/b3628cdd036558047270",
+    "published_at": "2026-12-19T21:09:59.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY4NDY5NyUyRmIyMDIyNDVjNDc1OTU0NmJmNjc2MDQ2MDllNmU4ODlmYTFlYmMyYjElMkZ4X2xhcmdlLnBuZyUzRjE3NjgxNzIxMjI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWUwZmZkZjAwYWJlMWY3NTExMDQ0YjMxMjIyNWI3NGU3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df81f879edc77740d21ef653d55dd30e5?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JTg1JUFDJUU5JTk2JThCJUUzJTgxJThCJUUzJTgyJTg5JUU2JTk0JUJCJUU2JTkyJTgzJUU4JUE2JUIzJUU2JUI4JUFDJUUzJTgxJUJFJUUzJTgxJUE3JUUzJTgwJTgxJUU0JUI4JUFEJUU1JUE0JUFFJUU1JTgwJUE0JUUzJTgxJUFGMzUlRTYlOTclQTUlRTMlODAlODIzNSVFNiU5NyVBNSVFMyU4MiU5MiVFOCU4NyVBQSVFNyVBNCVCRSVFMyU4MSVBRSVFNSVBRiVCRSVFNSVCRiU5QyVFNiU5QyU5RiVFOSU5OSU5MCVFMyU4MSVBQiVFMyU4MSU5NyVFMyU4MSVBQSVFMyU4MSU4NCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWY0ZDdlZGNlZjg5NDZlOTIxZDE4NTIyZjllZTc3YTM0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtaGFtYWRhanAmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05ZWYyNTRiMzMyODM0Mzc0OTIxZWM4OGY3YTg1MDU1ZQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=5811d6f8272aac98b8fa64b768c12d6e",
+    "title_ja": "脆弱性公開から攻撃発生までの期間は中央値35日――セキュリティ担当者が陥りがちな「公開即パッチ」の認識と現実的な対応期限の設計",
+    "summary_ja": "横浜国立大学の研究グループの調査により、脆弱性情報が公開されてから実際に攻撃が観測されるまでの期間は、中央値でわずか35日であることが明らかになった。 社内システムの調査や修正計画、テストという手作業のプロセスを重ねると、多くの企業で修正完了までに数週間を要し、攻撃者に先回りされるリスクが高い。",
+    "translations": {
+      "ja": {
+        "title": "脆弱性公開から攻撃発生までの期間は中央値35日――セキュリティ担当者が陥りがちな「公開即パッチ」の認識と現実的な対応期限の設計",
+        "summary": "横浜国立大学の研究グループの調査により、脆弱性情報が公開されてから実際に攻撃が観測されるまでの期間は、中央値でわずか35日であることが明らかになった。 社内システムの調査や修正計画、テストという手作業のプロセスを重ねると、多くの企業で修正完了までに数週間を要し、攻撃者に先回りされるリスクが高い。"
+      },
+      "en": {
+        "title": "Vulnerability to exploit window is just 35 days; why your manual patching process is a massive security risk",
+        "summary": "Research from Yokohama National University indicates a median window of just 35 days between the public disclosure of a software vulnerability and the first observed exploitation in the wild. When security teams rely on manual workflows—checking impact, planning fixes, testing, and verifying in production—this process can easily span several weeks, leaving systems wide open long before a patch is ever deployed. Security engineers must stop viewing public disclosure as the start of a relaxed timeline and instead integrate automated patch management directly into CI/CD pipelines. The takeaway for builders is to treat vulnerability remediation as an automated operational requirement rather than a manual task, otherwise, attackers will continue to outpace your internal development cycles every single time."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "開発"
+    ],
+    "created_at": "2026-12-19T21:18:13.595Z"
+  },
+  {
+    "id": "art-1797715086564-oc0df",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/nishi_culture/n/n7c9032244e29",
+    "published_at": "2026-12-19T21:16:12.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/352412876/rectangle_large_type_2_a728003f36a7b1dd8ef5fae4e5b16b08.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "英語力不要のAI音楽配信：ビッグビートでYouTubeチャンネルを伸ばすためのアルゴリズム攻略と全データ公開",
+    "summary_ja": "英語もプロの音楽制作スキルも持たない個人開発者が、AIを用いて作成したビッグビート楽曲をYouTubeに投稿し、グローバル市場を開拓する手法を公開した。 動画の視聴維持率を最大化するために不可欠な視覚的演出や、アルゴリズムに評価されるための投稿頻度、そして音楽性以上に重要な「動画としてのパッケージング」の重要性を詳細なデータと共に解説する。",
+    "translations": {
+      "ja": {
+        "title": "英語力不要のAI音楽配信：ビッグビートでYouTubeチャンネルを伸ばすためのアルゴリズム攻略と全データ公開",
+        "summary": "英語もプロの音楽制作スキルも持たない個人開発者が、AIを用いて作成したビッグビート楽曲をYouTubeに投稿し、グローバル市場を開拓する手法を公開した。 動画の視聴維持率を最大化するために不可欠な視覚的演出や、アルゴリズムに評価されるための投稿頻度、そして音楽性以上に重要な「動画としてのパッケージング」の重要性を詳細なデータと共に解説する。"
+      },
+      "en": {
+        "title": "Scaling AI Music on YouTube: How a Solo Creator Reaches Global Audiences Without Perfect English",
+        "summary": "A solo creator shares how they successfully launched a global YouTube channel for AI-generated Big Beat music despite lacking professional musical training or fluency in English. The breakdown reveals the specific, data-backed strategies that determine whether AI-music videos go viral or plateau, emphasizing that visual packaging and rhythmic consistency often outweigh musical complexity in the algorithm’s eyes. By sharing full performance data, the author demonstrates how to treat AI content as a scalable product rather than just art. For builders and creators looking to expand internationally without localization hurdles, this guide offers a practical roadmap for optimizing video retention, maintaining posting cadences, and effectively packaging AI-generated media to capture attention across diverse markets worldwide."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "SNS・ショート動画",
+      "マーケ・集客・ASO"
+    ],
+    "created_at": "2026-12-19T21:18:06.564Z"
+  },
+  {
+    "id": "art-1797715080216-dsp5e",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://antonioferrara.me/posts/ai-doomscroll/",
+    "published_at": "2026-12-19T20:26:26.000Z",
+    "og_image_url": null,
+    "title_ja": "AIで「ドゥームスクロール」を自動化する個人開発術：フィード収集からLLMによる要約・選別までを完全自動化する実装",
+    "summary_ja": "Antonio Ferrara氏が公開した個人開発の「AIドゥームスクロール」基盤は、SNSフィードを自動スクレイピングし、LLMを活用して関心の高いコンテンツのみを抽出・要約するパイプラインを構築した。 単なる閲覧から能動的なキュレーションへとシフトすることで、情報の摂取効率を最大化する手法だ。 開発者はこの実装を参考に、自身が追いかけたいニュースやトレンドの「自分専用AIエージェント」を構築し、情報のノイズをフィルタリングする仕組みを学べる。",
+    "translations": {
+      "ja": {
+        "title": "AIで「ドゥームスクロール」を自動化する個人開発術：フィード収集からLLMによる要約・選別までを完全自動化する実装",
+        "summary": "Antonio Ferrara氏が公開した個人開発の「AIドゥームスクロール」基盤は、SNSフィードを自動スクレイピングし、LLMを活用して関心の高いコンテンツのみを抽出・要約するパイプラインを構築した。 単なる閲覧から能動的なキュレーションへとシフトすることで、情報の摂取効率を最大化する手法だ。 開発者はこの実装を参考に、自身が追いかけたいニュースやトレンドの「自分専用AIエージェント」を構築し、情報のノイズをフィルタリングする仕組みを学べる。"
+      },
+      "en": {
+        "title": "Building an AI-driven automation pipeline to turn mindless doomscrolling into a curated, LLM-powered intelligence feed",
+        "summary": "Antonio Ferrara recently unveiled his technical approach to automating the doomscrolling experience, moving beyond passive consumption toward a curated AI pipeline. The architecture automatically scrapes target feeds, then utilizes LLMs to parse, filter, and summarize relevant content based on specific user interests. This implementation effectively shifts the burden of information discovery from manual browsing to an automated background agent, maximizing cognitive efficiency while eliminating low-value noise. For builders and developers, this project serves as a blueprint for constructing personalized AI news aggregators or curation tools. By mastering these scraping and summarization workflows, you can build custom ingestion engines that surface meaningful updates while ignoring the rest, essentially turning chaotic social feeds into personalized, actionable intelligence streams."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-19T21:18:00.216Z"
+  },
+  {
     "id": "art-1797714160351-jjis1",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7747,33 +7853,6 @@
     "created_at": "2026-12-19T01:02:28.171Z"
   },
   {
-    "id": "art-1797641298029-j70xh",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/yu_bo2023/n/ne7855149caaa",
-    "published_at": "2026-12-19T00:47:02.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/351955879/rectangle_large_type_2_a170972f4ec42871e583f72557ff922d.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "『キッチンカー経営録』、売上2倍の課金モデルを捨て「完全非P2W」へ転換した決断とv3.0正式リリースまでの4日間",
-    "summary_ja": "個人開発のシミュレーションゲーム『キッチンカー経営録』は、売上を2倍にするはずだった課金要素を全て撤廃し、公平性を重視した「完全非P2W」モデルへ舵を切った。 v1.0の全面ボツ、v2.0での審査落ちを乗り越えた開発者は、直前でマネタイズ戦略を根本から見直し、4日間で正式版のクオリティまで磨き上げた。 短期間で仕様を刷新しリリースへ漕ぎ着ける判断力と、ユーザー体験を最優先する開発姿勢が、個人のアプリ運営における信頼と長期的成長には不可欠である。",
-    "translations": {
-      "ja": {
-        "title": "『キッチンカー経営録』、売上2倍の課金モデルを捨て「完全非P2W」へ転換した決断とv3.0正式リリースまでの4日間",
-        "summary": "個人開発のシミュレーションゲーム『キッチンカー経営録』は、売上を2倍にするはずだった課金要素を全て撤廃し、公平性を重視した「完全非P2W」モデルへ舵を切った。 v1.0の全面ボツ、v2.0での審査落ちを乗り越えた開発者は、直前でマネタイズ戦略を根本から見直し、4日間で正式版のクオリティまで磨き上げた。 短期間で仕様を刷新しリリースへ漕ぎ着ける判断力と、ユーザー体験を最優先する開発姿勢が、個人のアプリ運営における信頼と長期的成長には不可欠である。"
-      },
-      "en": {
-        "title": "Why one dev abandoned a 2× revenue P2W model for 'non-P2W' in the final 4 days before launch",
-        "summary": "The solo developer behind 'Food Truck Chronicles' made a dramatic pivot in the final four days before the v3.0 release, stripping out all pay-to-win (P2W) mechanics despite projections that they would double initial revenue. After navigating a disastrous v1.0 that was scrapped and a v2.0 that failed store reviews, the creator chose to prioritize game balance and user fairness over immediate monetization. This high-pressure refactoring shows the critical importance of being willing to kill profitable features to protect the core player experience. For individual builders, the lesson is clear: long-term sustainability often depends on sacrificing short-term revenue spikes to ensure the product remains engaging and fair, which ultimately builds the community trust necessary for long-term growth."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-19T00:48:18.029Z"
-  },
-  {
     "id": "art-1797641290233-6bk3h",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -9297,32 +9376,6 @@
       "開発"
     ],
     "created_at": "2026-12-18T20:02:48.591Z"
-  },
-  {
-    "id": "art-1797624159915-1mioh",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/maya-bot/items/e6822b9632518fe84645",
-    "published_at": "2026-12-18T19:50:08.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjMzNjM4MjcwMSUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0yY2Y4YzhhODI5MzA1NmYxYTAyMDFjMDQzZDE1NjQ5OQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D2afe22e69d55a0ee5e36b85314c72e34?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUUlRTQlQkIlOTUlRTQlQkElOEIlRTMlODElQUZBSSVFMyU4MSVBQiVFOCVBNiU4QiVFMyU4MSU5QiVFMyU4MiU4QiVFRiVCQyU5QUNsYXVkZSVFMyU4MSU4QyVFNCVCRCU5QyVFMyU4MiU4QSVFMyU4MCU4MUNvZGV4JUUzJTgxJThDJUUzJTgzJUFDJUUzJTgzJTkzJUUzJTgzJUE1JUUzJTgzJUJDJUUzJTgxJTk5JUUzJTgyJThCJUUzJTgwJThDJUU1JTg4JUE1JUUzJTgxJUFFQUklRTMlODElQTclRTclQTIlQkElRTMlODElOEIlRTMlODIlODElRTMlODIlOEIlRTMlODAlOEQlRTQlQkQlOTMlRTUlODglQjYlRTMlODElQUUlRTQlQkQlOUMlRTMlODIlOEElRTYlOTYlQjkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hNTNjMjU5OTIzNTI0MmZkODRjZTE2MzMyMjRhNjYyZA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYXlhLWJvdCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTVkNzlmNDczM2I0MjI2NDIzNjU4ODA4ZDU2MGNhOTVk&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=cfcd837c66a2b8b3acd6e52f6d442386",
-    "title_ja": "AIの成果物を別AIで検品する「AIレビュー体制」の実装：Claudeで作成しCodexやChatGPTで自動監査するワークフローの構築法",
-    "summary_ja": "AIの生成量が増大する中、人間による全件確認は非現実的だ。 本手法では、Claudeが生成したコードや文書を、別のAIであるCodexやChatGPTにレビューさせることで、品質管理を自動化する。 自ら生成し自ら検証するループを構築することで、人間のレビューコストを劇的に削減しつつ、AI固有の hallucination（幻覚）のリスクを低減可能にする。 開発や執筆のパイプラインに、AIによる自動ゲートキーピングを導入する実践的なアプローチである。",
-    "translations": {
-      "ja": {
-        "title": "AIの成果物を別AIで検品する「AIレビュー体制」の実装：Claudeで作成しCodexやChatGPTで自動監査するワークフローの構築法",
-        "summary": "AIの生成量が増大する中、人間による全件確認は非現実的だ。 本手法では、Claudeが生成したコードや文書を、別のAIであるCodexやChatGPTにレビューさせることで、品質管理を自動化する。 自ら生成し自ら検証するループを構築することで、人間のレビューコストを劇的に削減しつつ、AI固有の hallucination（幻覚）のリスクを低減可能にする。 開発や執筆のパイプラインに、AIによる自動ゲートキーピングを導入する実践的なアプローチである。"
-      },
-      "en": {
-        "title": "Scaling AI Workflows: How to Build Automated Quality Review Gates Using Claude to Generate and Codex or ChatGPT to Audit",
-        "summary": "As AI-generated content explodes, manual review becomes the ultimate bottleneck. This approach implements an automated quality gate where code or documents generated by Claude are instantly sent to a secondary model, like Codex or ChatGPT, for audit and validation. By establishing this dual-model workflow, developers can drastically reduce human oversight costs while simultaneously mitigating the risks of hallucinations or logical errors in AI output. The strategy effectively turns AI models into their own editors, creating a continuous feedback loop that ensures higher reliability at scale. For builders handling high volumes of automated tasks, this methodology provides a practical blueprint for integrating rigorous, scalable verification steps directly into your existing development or content pipelines."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-18T20:02:39.915Z"
   },
   {
     "id": "art-1797624152613-xg974",
@@ -13676,32 +13729,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-17T22:47:41.972Z"
-  },
-  {
-    "id": "art-1797546770793-hcxre",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/ljh5494/articles/5cf5a67acd90f3",
-    "published_at": "2026-12-17T16:23:50.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--CjJBQlBI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E8%2587%25AA%25E5%2588%2586%2520vs%2520AI%25E3%2580%258D%25E3%2581%25AE72%25E6%2599%2582%25E9%2596%2593%25E5%258F%2596%25E5%25BC%2595%25E5%25AF%25BE%25E6%25B1%25BA%25E3%2581%25A810%25E5%2588%2586100%25E5%2580%258D%25E3%2582%25B5%25E3%2583%2590%25E3%2582%25A4%25E3%2583%2590%25E3%2583%25AB%25E3%2582%2592%25E3%2580%2581%25E7%2599%25BB%25E9%258C%25B2%25E3%2581%25AA%25E3%2581%2597%25E3%2581%25AEWeb%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25BC%25E3%2583%2588%25E3%2581%25AB%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25EC%259D%25B4%25EC%25A2%2585%25ED%2598%2581%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSnAzLWhpTE1CTkd1YnZORzZ5NHJzaDd4ZXExZVJIa3VQcC1WN3FudGkwbFo5N2tacE89czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "「自分vsAI」の取引対決機能をWebチャートに実装。登録不要で10分間の100倍サバイバルや72時間対戦を無料体験可能に",
-    "summary_ja": "個人開発の無料Webチャートに、ユーザーがAIと取引成績を競う「72時間取引対決」と「10分間100倍サバイバル」機能が追加された。 会員登録やリアルマネーを必要としない模擬取引形式であり、同じ時間・手数料条件下での機械的なAI売買と比較することで、自身の裁量トレードの精度を視覚的に検証できる。 チャート上で直接売買を完結させ、その場でAIとの戦績を比較できるUX設計は、トレードの練習環境として非常に有効だ。",
-    "translations": {
-      "ja": {
-        "title": "「自分vsAI」の取引対決機能をWebチャートに実装。登録不要で10分間の100倍サバイバルや72時間対戦を無料体験可能に",
-        "summary": "個人開発の無料Webチャートに、ユーザーがAIと取引成績を競う「72時間取引対決」と「10分間100倍サバイバル」機能が追加された。 会員登録やリアルマネーを必要としない模擬取引形式であり、同じ時間・手数料条件下での機械的なAI売買と比較することで、自身の裁量トレードの精度を視覚的に検証できる。 チャート上で直接売買を完結させ、その場でAIとの戦績を比較できるUX設計は、トレードの練習環境として非常に有効だ。"
-      },
-      "en": {
-        "title": "Developer adds Human vs. AI trading duel features to web charts with no-registration 100× survival mode",
-        "summary": "An independent developer has integrated a new Human vs. AI trading challenge into their free web charting platform, featuring both a 72-hour duel and a 10-minute 100× survival mode. The system allows users to engage in paper trading simulations without requiring account registration or real capital, directly comparing their manual entries against a mechanical AI bot running under the exact same time, fee, and market conditions. By overlaying trades directly onto the chart and benchmarking performance against an automated counterpart, users can objectively analyze their discretionary trading skills. This UX design provides an effective, low-friction practice environment, demonstrating that high-value educational features can be built directly into lightweight, registration-free web tools to drive user engagement and skill improvement."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-17T22:32:50.793Z"
   },
   {
     "id": "art-1797546757113-tjpz7",
@@ -54407,34 +54434,5 @@
       "コスト・API料金"
     ],
     "created_at": "2026-11-19T21:32:02.953Z"
-  },
-  {
-    "id": "art-1795123011202-akctz",
-    "source_id": "source-bolt",
-    "source_name": "Bolt.new Blog",
-    "url": "https://bolt.new/blog/idea-to-product-the-modern-founder-s-playbook-for-shipping-faster",
-    "published_at": "2026-11-19T00:00:00.000Z",
-    "og_image_url": "https://bolt.new/public-page-assets/media/solutions/idea-to-product-the-modern-founder-s-playbook-for-shipping-faster/idea-to-product-5-stage-founder-playbook.webp",
-    "title_ja": "Bolt.newが提唱する「アイデアから製品化まで」の高速開発術：AIエージェントを活用した開発プロセスの再定義と、現代のファウンダーが取るべき戦略とは",
-    "summary_ja": "Bolt.newが公開した「アイデアから製品化へ」のガイドでは、AIエージェントを核とした現代のプロダクト開発プロセスが提唱されている。 計画や採用に時間をかける従来の手法から脱却し、AIによる高速なイテレーションを繰り返すことで、市場への投入速度を最大化する戦略が鍵となる。 開発者はツールを活用してアイデアの検証サイクルを極限まで短縮し、摩擦を排除することで、個人の力でも複雑な製品を素早く市場に送り出せる時代となっている。",
-    "translations": {
-      "ja": {
-        "title": "Bolt.newが提唱する「アイデアから製品化まで」の高速開発術：AIエージェントを活用した開発プロセスの再定義と、現代のファウンダーが取るべき戦略とは",
-        "summary": "Bolt.newが公開した「アイデアから製品化へ」のガイドでは、AIエージェントを核とした現代のプロダクト開発プロセスが提唱されている。 計画や採用に時間をかける従来の手法から脱却し、AIによる高速なイテレーションを繰り返すことで、市場への投入速度を最大化する戦略が鍵となる。 開発者はツールを活用してアイデアの検証サイクルを極限まで短縮し、摩擦を排除することで、個人の力でも複雑な製品を素早く市場に送り出せる時代となっている。"
-      },
-      "en": {
-        "title": "Bolt.new Outlines the Modern Founder’s Playbook: How to Leverage AI Agents to Accelerate the Path from Idea to Product",
-        "summary": "Bolt.new has published a new playbook for modern founders that fundamentally shifts product development from traditional planning and hiring cycles toward aggressive AI-assisted execution. The strategy emphasizes shrinking the gap between conceptualization and deployment by using AI agents to handle the heavy lifting, allowing individual builders to iterate faster than full-scale legacy teams. By prioritizing rapid prototyping and eliminating technical friction through automated workflows, founders can validate market viability in days rather than months. The core takeaway is that speed of delivery is the ultimate competitive moat; builders must stop treating development as a bottleneck and instead view the entire product lifecycle as a continuous loop of small, AI-accelerated shipping events."
-      }
-    },
-    "tool_tags": [
-      "Bolt"
-    ],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-19T21:16:51.202Z"
   }
 ]
