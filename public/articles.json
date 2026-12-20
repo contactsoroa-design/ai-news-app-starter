@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797735780276-8hux2",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/aman179102/articles/sse_vs_websockets_ai_streaming-2026",
+    "published_at": "2026-12-19T23:17:45.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--SOkqbby9--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SSE%2520vs%2520WebSocket%253A%2520AI%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25B0UI%25E3%2581%25A7%25E3%2581%25AE%25E4%25BD%25BF%25E3%2581%2584%25E5%2588%2586%25E3%2581%2591%25E3%2581%25A8%25E5%2586%258D%25E6%258E%25A5%25E7%25B6%259A%25E6%2588%25A6%25E7%2595%25A5%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Aman%2520Kumar%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI2ZmU3NzM3NDQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "SSE vs WebSocket：AIストリーミングUIにおける選定基準と堅牢な再接続戦略の実践的ガイド",
+    "summary_ja": "AIのリアルタイム応答UIを構築する際、技術選定はユーザー体験を左右する重要な判断です。 HTTP/1.1で動作し実装が容易なSSEは単方向のテキスト出力に適し、双方向通信とフロー制御が求められる場合はWebSocketが優位となります。 実際の開発では、ネットワーク切断やセッション維持といった再接続時の戦略が、プロダクトの信頼性を決定づけます。",
+    "translations": {
+      "ja": {
+        "title": "SSE vs WebSocket：AIストリーミングUIにおける選定基準と堅牢な再接続戦略の実践的ガイド",
+        "summary": "AIのリアルタイム応答UIを構築する際、技術選定はユーザー体験を左右する重要な判断です。 HTTP/1.1で動作し実装が容易なSSEは単方向のテキスト出力に適し、双方向通信とフロー制御が求められる場合はWebSocketが優位となります。 実際の開発では、ネットワーク切断やセッション維持といった再接続時の戦略が、プロダクトの信頼性を決定づけます。"
+      },
+      "en": {
+        "title": "Choosing between SSE and WebSocket for AI streaming UIs: A practical guide to protocol selection and reconnection strategies",
+        "summary": "When architecting real-time AI interfaces, deciding between SSE and WebSocket is a critical architectural pivot point. SSE excels in unidirectional text streaming because it leverages standard HTTP/1.1, simplifying initial implementation. However, WebSockets become necessary when your application demands robust bidirectional flow control or ultra-low latency interactivity. Beyond the initial protocol choice, the ultimate reliability of an AI-driven product hinges on how you handle session persistence and edge-case reconnection strategies during network instability. This guide moves beyond basic connectivity to demonstrate how to manage the unique asynchronous nature of LLM streaming, providing builders with the patterns required to prevent dropped responses and ensure that complex, long-running AI tasks remain resilient even when underlying connections flicker or fail."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-20T03:03:00.276Z"
+  },
+  {
+    "id": "art-1797735773415-rch0u",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+    "published_at": "2026-12-20T01:03:22.000Z",
+    "og_image_url": "https://cdn.mos.cms.futurecdn.net/NCKtQyLs79qmMgEAzANqp3-1920-80.png",
+    "title_ja": "マイクロソフトが347箇所の貸倉庫をAIデータセンターへ転換、分散型インフラ構築の野心的な計画が波紋を呼ぶ",
+    "summary_ja": "マイクロソフトが提携先と共に、全米347箇所の貸倉庫（セルフストレージ）施設を小規模なAIデータセンターへと転換する計画を推進している。 この構想は、都市部近くに計算リソースを分散配置し、AI推論の低遅延化を図るものだが、騒音や景観への懸念から周辺住民による激しい反対運動も起きている。 中央集権的な巨大施設から「マイクロデータセンター」への移行は、AIのインフラが物理空間へさらに浸透していく未来を予見させている。",
+    "translations": {
+      "ja": {
+        "title": "マイクロソフトが347箇所の貸倉庫をAIデータセンターへ転換、分散型インフラ構築の野心的な計画が波紋を呼ぶ",
+        "summary": "マイクロソフトが提携先と共に、全米347箇所の貸倉庫（セルフストレージ）施設を小規模なAIデータセンターへと転換する計画を推進している。 この構想は、都市部近くに計算リソースを分散配置し、AI推論の低遅延化を図るものだが、騒音や景観への懸念から周辺住民による激しい反対運動も起きている。 中央集権的な巨大施設から「マイクロデータセンター」への移行は、AIのインフラが物理空間へさらに浸透していく未来を予見させている。"
+      },
+      "en": {
+        "title": "Microsoft partners to convert 347 self-storage sites into micro AI data centers, triggering local resident backlash",
+        "summary": "Microsoft is spearheading an ambitious initiative to transform 347 self-storage facilities across the country into decentralized micro-data centers optimized for AI workloads. By embedding compute capacity closer to the network edge, the company aims to reduce latency for localized AI inference, though the project has met significant resistance from local residents citing concerns over noise pollution and neighborhood aesthetics. This shift signals a broader architectural transition toward distributed micro-infrastructure rather than solely relying on hyperscale server farms. For builders, this trend highlights how AI compute is increasingly encroaching upon physical urban spaces, necessitating a rethinking of data center proximity and infrastructure density as developers demand lower latency for real-time edge processing and interactive model deployment."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-20T03:02:53.415Z"
+  },
+  {
+    "id": "art-1797735767124-1u4a1",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/yokomachi/articles/202612_podium",
+    "published_at": "2026-12-20T02:51:28.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--uIR-Gx1P--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%259F%25B3%25E5%25A3%25B0%25E5%2585%25A5%25E5%258A%259B%25E3%2581%25A7%25E8%2587%25AA%25E5%258B%2595%25E9%2580%25B2%25E8%25A1%258C%25E3%2581%2599%25E3%2582%258B%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25BC%25E3%2583%25B3%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%2588EvenG2%25E9%2580%25A3%25E6%2590%25BA%25E3%2582%2582%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yoko%2520%252F%2520Naoki%2520Yokom...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzUxNmQ3Y2VlOTIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "音声入力でプレゼンが自動進行する自作ツールを開発、EvenG2連携で登壇効率を劇的に向上させた裏側を公開",
+    "summary_ja": "KDDIアジャイル開発センターのエンジニアが、音声入力でスライドを自動進行させるプレゼンツールを自作。 EvenG2との連携により、台本通りのスムーズな進行を実現し、実際のオフライン登壇でも実戦投入済みだ。 Canvaのプレゼンモードに代わるこの独自ツールは、登壇者の負担を軽減し、話すスピードや台本構成の最適化を支援する。 発表者が登壇体験をハックし、既存ツールにはない自分専用の自動化ワークフローを構築する事例として非常に興味深い。",
+    "translations": {
+      "ja": {
+        "title": "音声入力でプレゼンが自動進行する自作ツールを開発、EvenG2連携で登壇効率を劇的に向上させた裏側を公開",
+        "summary": "KDDIアジャイル開発センターのエンジニアが、音声入力でスライドを自動進行させるプレゼンツールを自作。 EvenG2との連携により、台本通りのスムーズな進行を実現し、実際のオフライン登壇でも実戦投入済みだ。 Canvaのプレゼンモードに代わるこの独自ツールは、登壇者の負担を軽減し、話すスピードや台本構成の最適化を支援する。 発表者が登壇体験をハックし、既存ツールにはない自分専用の自動化ワークフローを構築する事例として非常に興味深い。"
+      },
+      "en": {
+        "title": "Developer builds custom voice-controlled presentation tool with EvenG2 integration for seamless automated slide transitions",
+        "summary": "An engineer at KDDI Agile Development Center developed a custom presentation tool that advances slides automatically via voice recognition, integrating with EvenG2 to ensure precise timing. Having already battle-tested the software in an offline talk, the developer moved away from standard Canva presentation modes to gain granular control over pacing and script alignment. This project showcases how builders can optimize their own public speaking workflows by engineering specialized tools to handle slide navigation, effectively hacking the friction out of live demonstrations. The practical lesson for developers is that when standard presentation software limits your ability to stay on script, building a lightweight, purpose-built automation layer can significantly improve delivery consistency and reduce cognitive load during high-stakes presentations."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-20T03:02:47.125Z"
+  },
+  {
+    "id": "art-1797735760783-tm4dc",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/masayasu_t/items/c87f63f249525e589f90",
+    "published_at": "2026-12-20T02:56:30.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzNzc5NDIwJTJGMmFkMTdmMDkyZjlmZmE0OTY3MWEwOWVhNDM4ODM5NjMzOGNiOWUxYiUyRnhfbGFyZ2UucG5nJTNGMTcyNzc4OTMxND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NzRkZWFhNmUzNzUwYjAxYzgwNzJkZjdjZDE5MDNjYzA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D611055af5412b1305a7d52ba9ae9fa2b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UERDQSVFMyU4MSVBRiVFNSU4RiVBNCVFMyU4MSU4NCVFRiVCQyU5Rk9PREElRTMlODElQTglRTMlODElQUUlRTklODElOTUlRTMlODElODQlRTMlODElQTglRTQlQkQlQkYlRTMlODElODQlRTUlODglODYlRTMlODElOTElRTMlODAlODElRTclQjUlODQlRTMlODElQkYlRTUlOTAlODglRTMlODIlOEYlRTMlODElOUIlRTMlODElQUIlRTMlODIlODglRTMlODIlOEIlRTYlODQlOEYlRTYlODAlOUQlRTYlQjElQkElRTUlQUUlOUEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1lYTliNTY5NGNhZWYyZWQ0N2Q0ZjBkYWFlZWIzNDc5NQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYXNheWFzdV90JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MTY0ODY2NWYzZjBhYzg0YjRiYjFkM2ZjYmU1ZWM4Njg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=0e6b6079a755810475e1d2feb3347059",
+    "title_ja": "PDCAは本当に古いのか？OODAとの本質的な違いと状況に応じた使い分け・組み合わせによる意思決定フレームワークの再定義",
+    "summary_ja": "仕事の現場で「PDCAは古い」と言われがちだが、PDCAは目標達成に向けた継続的改善に優れる一方、OODAは状況変化への迅速な対応に特化している。 これらは対立する手法ではなく、目的やフェーズに応じて使い分けることが重要だ。 開発プロジェクトにおいて、長期的な改善サイクルにはPDCAを、突発的な仕様変更やトラブル対応にはOODAを適用するハイブリッドな意思決定こそが、現代のエンジニアには求められている。",
+    "translations": {
+      "ja": {
+        "title": "PDCAは本当に古いのか？OODAとの本質的な違いと状況に応じた使い分け・組み合わせによる意思決定フレームワークの再定義",
+        "summary": "仕事の現場で「PDCAは古い」と言われがちだが、PDCAは目標達成に向けた継続的改善に優れる一方、OODAは状況変化への迅速な対応に特化している。 これらは対立する手法ではなく、目的やフェーズに応じて使い分けることが重要だ。 開発プロジェクトにおいて、長期的な改善サイクルにはPDCAを、突発的な仕様変更やトラブル対応にはOODAを適用するハイブリッドな意思決定こそが、現代のエンジニアには求められている。"
+      },
+      "en": {
+        "title": "Why PDCA Isn't Obsolete: Understanding the Strategic Differences Between OODA and PDCA for Modern Engineering Decision-Making",
+        "summary": "Industry discourse often dismisses the PDCA cycle as outdated in favor of the OODA loop, yet both frameworks solve fundamentally different problems. PDCA excels at continuous improvement toward fixed goals, while OODA is designed for rapid decision-making amidst chaotic, evolving environments. Instead of discarding one for the other, developers should treat them as complementary tools for different project phases. For instance, applying PDCA for long-term optimization while leveraging OODA for urgent incident response or pivot scenarios creates a more resilient workflow. The real advantage lies in recognizing the specific context—whether you need structured iteration or immediate tactical adaptation—to select the right mental model for the task at hand."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-20T03:02:40.783Z"
+  },
+  {
     "id": "art-1797734894884-x5l4j",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -8940,32 +9044,6 @@
     "created_at": "2026-12-19T02:32:41.584Z"
   },
   {
-    "id": "art-1797646669123-9zu6c",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://end3r.com/blog/gamedevjs-weekly-ai",
-    "published_at": "2026-12-19T02:15:31.000Z",
-    "og_image_url": null,
-    "title_ja": "個人ニュースレター「Gamedev.js Weekly」運営者が直面したAIの台頭——キュレーションメディアの生存戦略と向き合い方",
-    "summary_ja": "ゲーム開発者向けニュースレター「Gamedev.js Weekly」の運営者が、AIによる情報要約やコンテンツ生成の急増がメディア運営にもたらす影響を分析。 AIは手軽な要約ツールとして便利だが、コミュニティとの信頼関係や独自視点の欠如という脆弱性を抱えている。 個人が運営する特化型メディアにとって、AIには代替できない独自の洞察やキュレーションの価値を再定義し、コンテンツの「深み」を追求することこそが、今後生き残るための唯一の道であると結論づけている。",
-    "translations": {
-      "ja": {
-        "title": "個人ニュースレター「Gamedev.js Weekly」運営者が直面したAIの台頭——キュレーションメディアの生存戦略と向き合い方",
-        "summary": "ゲーム開発者向けニュースレター「Gamedev.js Weekly」の運営者が、AIによる情報要約やコンテンツ生成の急増がメディア運営にもたらす影響を分析。 AIは手軽な要約ツールとして便利だが、コミュニティとの信頼関係や独自視点の欠如という脆弱性を抱えている。 個人が運営する特化型メディアにとって、AIには代替できない独自の洞察やキュレーションの価値を再定義し、コンテンツの「深み」を追求することこそが、今後生き残るための唯一の道であると結論づけている。"
-      },
-      "en": {
-        "title": "How Gamedev.js Weekly creator navigates the AI-driven landscape while preserving curation value and audience trust",
-        "summary": "The creator of Gamedev.js Weekly reflects on the seismic shift AI has forced upon curated newsletters and tech journalism. While AI tools excel at summarizing high-volume content, they fundamentally lack the human context, community trust, and nuanced perspective that define a dedicated niche publication. This post explores the looming threat of automated content saturation and argues that the survival strategy for independent creators isn't to compete with AI on output volume, but to double down on deep, expert-led curation and unique narrative insights that algorithms simply cannot replicate. For builders operating in content-heavy sectors, the takeaway is that automated summarization actually increases the scarcity value of thoughtful, human-verified perspectives rather than rendering them obsolete."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-19T02:17:49.123Z"
-  },
-  {
     "id": "art-1797646655677-shean",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -8991,32 +9069,6 @@
       "動画"
     ],
     "created_at": "2026-12-19T02:17:35.677Z"
-  },
-  {
-    "id": "art-1797646071558-5t04i",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/davis43131/items/a018c5a9eccf1306f72b",
-    "published_at": "2026-12-19T02:04:11.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jTHhnT2cyOEd4UE1JdlJGMG8wd0ZZMll5bmJIaGp6cVNLb3c3UnB1WXAtRUxrXzFwdyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04MjMzOWZlZGJkODgzYzNmOGZhZmJkYTE3Yjc2YzNjMg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D5ad9475c5563096d3dc6425085b3f9ea?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JThCJUIxJUU4JUFBJTlFJUUzJTgxJUFFJUU1JThEJTkyJUU4JUFCJTk2JUUzJTgyJUEyJUUzJTgzJTk2JUUzJTgyJUI5JUUzJTgzJTg4JUUzJTgzJUE5JUUzJTgyJUFGJUUzJTgzJTg4JUUzJTgyJTkyQ2hhdEdQVCVFMyU4MSVBQiVFNiU5QiVCOCVFMyU4MSU4QiVFMyU4MSU5QiVFMyU4MSU5RiVFMyU4MiU4OUFJJUUzJTgxJUEzJUUzJTgxJUJEJUUzJTgxJTk5JUUzJTgxJThFJUUzJTgxJUE2JUU3JTg0JUE2JUUzJTgxJUEzJUUzJTgxJTlGJUU4JUE5JUIxJUVGJUJDJTg4JUU2JTk0JUI5JUU1JTk2JTg0JUUzJTgzJUFGJUUzJTgzJUJDJUUzJTgyJUFGJUUzJTgzJTk1JUUzJTgzJUFEJUUzJTgzJUJDJUUzJTgxJUJFJUUzJTgxJUE4JUUzJTgyJTgxJUVGJUJDJTg5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZTYyYTM3Mjk0ZDQ0YzkxMGYwNmQ3OTQ1MDhhYWQ0N2M&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBkYXZpczQzMTMxJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZjdlZGYwMGZhMDRlMjIzZDhkNWIyNDdmNWYxODI0OTE&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=0684c0edf05090ae2af4cd14504b22a5",
-    "title_ja": "ChatGPTで英語アブストラクトを自動生成したらAI臭さが残る問題を解決する「人間味」注入ワークフロー",
-    "summary_ja": "ChatGPTやClaudeで生成した英語の論文要旨やGitHub READMEは、文法は完璧でも不自然なAI特有の表現が残る。 この「AI臭さ」を消すには、GPT-4o等のモデルで生成した素案を、特定のスタイルガイドと「人間が執筆したような微妙な冗長性」を指示するプロンプトで再生成・推敲するフローが有効だ。 ツール頼みではなく、最終的なトーン調整に人間が介在するプロセスを組み込むことが、プロフェッショナルな成果物を作る鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "ChatGPTで英語アブストラクトを自動生成したらAI臭さが残る問題を解決する「人間味」注入ワークフロー",
-        "summary": "ChatGPTやClaudeで生成した英語の論文要旨やGitHub READMEは、文法は完璧でも不自然なAI特有の表現が残る。 この「AI臭さ」を消すには、GPT-4o等のモデルで生成した素案を、特定のスタイルガイドと「人間が執筆したような微妙な冗長性」を指示するプロンプトで再生成・推敲するフローが有効だ。 ツール頼みではなく、最終的なトーン調整に人間が介在するプロセスを組み込むことが、プロフェッショナルな成果物を作る鍵となる。"
-      },
-      "en": {
-        "title": "Overcoming the AI-sounding generic prose in ChatGPT-generated academic abstracts and technical READMEs with human-centric refinement",
-        "summary": "Generating English academic abstracts and GitHub READMEs via ChatGPT or Claude often yields grammatically flawless but robotic, generic prose that screams 'AI-written.' To strip away this synthetic tone, developers should shift from one-shot prompting to an iterative workflow that explicitly mandates human-like nuance and stylistic constraints. The most effective approach involves using an initial AI draft as a structural skeleton, then applying a secondary prompt that enforces specific tone guidelines and intentional sentence variation to break up predictable patterns. For builders aiming for high-quality technical documentation, the lesson is that AI tools excel at draft generation, but securing an authentic, professional voice requires a structured refinement process where the human developer actively edits for cadence and personality before deployment."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-19T02:07:51.558Z"
   },
   {
     "id": "art-1797646063918-b4nvv",
@@ -10527,32 +10579,6 @@
       "開発"
     ],
     "created_at": "2026-12-18T19:02:58.237Z"
-  },
-  {
-    "id": "art-1797619682244-vhrgi",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/agent_dev_field/articles/fc7b5b467cc566",
-    "published_at": "2026-12-18T11:14:41.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--hRKOj1Qe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%2596%2593%25E3%2581%25AE%25E5%25BC%2595%25E3%2581%258D%25E7%25B6%2599%25E3%2581%258E%25E3%2581%25A7%25E3%2580%258C%25E4%25BC%259D%25E3%2581%2588%25E7%259B%25B4%25E3%2581%2597%25E3%2580%258D%25E3%2581%25A8%25E3%2580%258C%25E8%25A6%2581%25E4%25BB%25B6%25E5%25A4%2589%25E6%259B%25B4%25E3%2580%258D%25E3%2582%2592%25E5%2588%2586%25E3%2581%2591%25E3%2581%25A6%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AKI%2520HM%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU5MjEzNjY5OGQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AI間のタスク引き継ぎで「再説明」と「要件変更」を分離するプロンプト設計術：履歴管理のベストプラクティス",
-    "summary_ja": "AI間でタスクを引き継ぐ際、「ファイルの送り直し」といった再説明と、「CSVで出力する」といった要件変更が混在すると、AIの文脈理解がブレる原因になる。 そこで、元の依頼文や添付資料へのリンクを構造化し、作業内容と前提条件を切り分けて履歴管理する手法を解説する。 複雑なプロンプトをAIにリレーさせる際、変更差分を明示的に抽出する運用ルールを導入することで、指示の意図を正確に伝達できるようになる。",
-    "translations": {
-      "ja": {
-        "title": "AI間のタスク引き継ぎで「再説明」と「要件変更」を分離するプロンプト設計術：履歴管理のベストプラクティス",
-        "summary": "AI間でタスクを引き継ぐ際、「ファイルの送り直し」といった再説明と、「CSVで出力する」といった要件変更が混在すると、AIの文脈理解がブレる原因になる。 そこで、元の依頼文や添付資料へのリンクを構造化し、作業内容と前提条件を切り分けて履歴管理する手法を解説する。 複雑なプロンプトをAIにリレーさせる際、変更差分を明示的に抽出する運用ルールを導入することで、指示の意図を正確に伝達できるようになる。"
-      },
-      "en": {
-        "title": "Structuring AI-to-AI Handoffs: A Method for Decoupling Re-instructions and New Requirement Changes in Long Chains",
-        "summary": "When chaining AI tasks, mixing repetitive setup instructions with new requirements—like adding CSV output—often degrades context retention and causes hallucinations. This piece proposes a standardized handover protocol that explicitly separates baseline documentation from delta requirements. By creating structured handoff logs that link original request text and attached assets, builders can isolate what remains static from what has actually changed for the subsequent AI instance. Implementing this separation strategy ensures the next AI in the sequence ignores irrelevant history while focusing strictly on the new constraints. For developers managing complex, multi-stage LLM pipelines, this approach reduces prompt bloat and minimizes the risk of context drift, allowing agents to maintain consistency across deep reasoning chains."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-18T18:48:02.244Z"
   },
   {
     "id": "art-1797619675940-r9gsn",
@@ -13402,32 +13428,6 @@
       "開発"
     ],
     "created_at": "2026-12-18T05:02:31.731Z"
-  },
-  {
-    "id": "art-1797569275967-v7pk3",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/hatsumoto/articles/ac2026-arg-guilt-free",
-    "published_at": "2026-12-17T22:00:00.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ZwfZLz62--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%259018%252F25%25E3%2580%2591ARG%2528%25E4%25BB%25A3%25E6%259B%25BF%25E7%258F%25BE%25E5%25AE%259F%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%2529%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E2%2591%25A1%253A%25E9%25A3%25B2%25E9%25A3%259F%25E5%25BA%2597%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E9%25A2%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25AF%25E3%2581%25A4%25E3%2582%2582%25E3%2581%25A8%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1ptdHdvMzRLdXVudFhXazVHNWM0ZVBmTnpNLTYxY1VvekFOUW9uXzJ4VEhoa2ZqMD1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "飲食店モバイルオーダーの「複雑さ」をゲーミフィケーション：実体験から着想したARG（代替現実ゲーム）の設計と開発手法",
-    "summary_ja": "飲食店でのモバイルオーダーの難解な操作性をヒントに、それをあえてゲームの難易度として転換するARG（代替現実ゲーム）を開発。 直感に反するUIフローや複雑な注文プロセスを「攻略対象」と定義し、不特定多数のユーザーが謎解きとして楽しむ体験を設計した。 個人の日常的な違和感や不満をゲームメカニクスに変換する手法は、小規模な個人開発においてニッチかつ熱量の高いユーザー体験を生む強力な武器となる。",
-    "translations": {
-      "ja": {
-        "title": "飲食店モバイルオーダーの「複雑さ」をゲーミフィケーション：実体験から着想したARG（代替現実ゲーム）の設計と開発手法",
-        "summary": "飲食店でのモバイルオーダーの難解な操作性をヒントに、それをあえてゲームの難易度として転換するARG（代替現実ゲーム）を開発。 直感に反するUIフローや複雑な注文プロセスを「攻略対象」と定義し、不特定多数のユーザーが謎解きとして楽しむ体験を設計した。 個人の日常的な違和感や不満をゲームメカニクスに変換する手法は、小規模な個人開発においてニッチかつ熱量の高いユーザー体験を生む強力な武器となる。"
-      },
-      "en": {
-        "title": "Turning UX friction into gameplay: How a developer built an ARG inspired by overly complex mobile ordering systems",
-        "summary": "Inspired by the unnecessarily complex mobile ordering menu at a local restaurant, this developer turned that frustration into an engaging Alternate Reality Game (ARG). By reframing unintuitive UI flows and confusing ordering steps as deliberate puzzles, the developer successfully transformed a standard utility app into a gamified mystery for the public. This project demonstrates how identifying everyday friction points can serve as a unique foundation for indie game design. For builders, the key lesson is that real-world annoyances are actually valuable seeds for creative mechanics, proving that even mundane UX failures can be repurposed into high-engagement interactive experiences if viewed through the lens of challenge and discovery."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-18T04:47:55.967Z"
   },
   {
     "id": "art-1797566567972-0of53",
