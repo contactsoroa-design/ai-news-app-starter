@@ -1,5 +1,84 @@
 [
   {
+    "id": "art-1797801473365-gwb5m",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/niningashi/articles/flow-layer-decomposition",
+    "published_at": "2026-12-20T08:59:29.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--V2qN7Tor--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:1%25E6%259E%259A%25E3%2581%25AE%25E7%25B5%25B5%25E3%2582%2592%25E3%2583%2591%25E3%2583%25BC%25E3%2583%2584%25E5%2588%2586%25E8%25A7%25A3%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E9%25A1%2594%25E3%2581%25A0%25E3%2581%2591%25E5%2588%25A5%25E4%25BA%25BA%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%25A6%25E8%25BF%2594%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258D%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNlYWQxZDRhYTcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Google Flowで1枚絵をパーツ分解してアニメーション素材化する実験：顔だけ別人になってしまう生成AIの境界値問題",
+    "summary_ja": "アニメ調の1枚イラストをパーツごとに分解し、動的素材として再構成するワークフローをGoogle Flowで検証した。 髪や体などのパーツは高精度に抽出できたが、顔だけを切り出して再生成を試みると、元のキャラクターとは異なる別人として出力される現象が確認された。 単一の画像から要素を分離する際は、AIがコンテキストを保持しきれず、局所的な再生成時に生成AI特有の「属性変化」が生じやすい。",
+    "translations": {
+      "ja": {
+        "title": "Google Flowで1枚絵をパーツ分解してアニメーション素材化する実験：顔だけ別人になってしまう生成AIの境界値問題",
+        "summary": "アニメ調の1枚イラストをパーツごとに分解し、動的素材として再構成するワークフローをGoogle Flowで検証した。 髪や体などのパーツは高精度に抽出できたが、顔だけを切り出して再生成を試みると、元のキャラクターとは異なる別人として出力される現象が確認された。 単一の画像から要素を分離する際は、AIがコンテキストを保持しきれず、局所的な再生成時に生成AI特有の「属性変化」が生じやすい。"
+      },
+      "en": {
+        "title": "Google Flow segmentation experiment: Why separating facial parts often breaks character identity in AI image assets",
+        "summary": "We tested using Google Flow to segment a single anime-style illustration into distinct animation-ready parts like hair and body. While larger segments extracted cleanly, isolating the face for re-generation consistently caused the model to output an entirely different character, highlighting the fragility of identity consistency in local edits. Even when hair and clothing segments were preserved perfectly, the AI’s generative process struggled to retain the character’s base features once constrained to a facial crop. This experiment demonstrates the critical challenge for creators building assets from single images: local re-generation often disrupts holistic identity markers. For developers relying on AI to segment and re-render visual assets, establishing seed consistency or employing strict reference control is essential to avoid these identity drift issues."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "画像生成"
+    ],
+    "created_at": "2026-12-20T21:17:53.365Z"
+  },
+  {
+    "id": "art-1797801467005-c1yd9",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/trannel/n/nfad599fc98bc",
+    "published_at": "2026-12-20T20:43:47.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/352991397/rectangle_large_type_2_9be1cd1c596c056dd8c9ba8eca5a4964.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "プログラミング未経験からAI活用でゲーム用リアルタイム翻訳アプリを開発・販売へ、非エンジニアが直面した開発ロードマップを公開",
+    "summary_ja": "プログラミング未経験の個人開発者が、AIを駆使してゲーム用リアルタイム翻訳アプリを開発し、市場で販売するまでの軌跡を公開。 既存のコードベース理解やバグ修正をAIに頼り切ることで、非エンジニアでも複雑な実装を突破できる実例を示した。 技術的な障壁に阻まれている層に対し、AIを「ペアプログラマー」として活用する開発スタイルの有効性を提言している。",
+    "translations": {
+      "ja": {
+        "title": "プログラミング未経験からAI活用でゲーム用リアルタイム翻訳アプリを開発・販売へ、非エンジニアが直面した開発ロードマップを公開",
+        "summary": "プログラミング未経験の個人開発者が、AIを駆使してゲーム用リアルタイム翻訳アプリを開発し、市場で販売するまでの軌跡を公開。 既存のコードベース理解やバグ修正をAIに頼り切ることで、非エンジニアでも複雑な実装を突破できる実例を示した。 技術的な障壁に阻まれている層に対し、AIを「ペアプログラマー」として活用する開発スタイルの有効性を提言している。"
+      },
+      "en": {
+        "title": "How a non-technical founder used AI to build and launch a real-time game translation app from scratch",
+        "summary": "A non-technical developer details the journey of building and launching a real-time game translation application solely by leveraging AI-powered development tools. The author explains how they bypassed the traditional learning curve by using AI to handle code comprehension and debugging, essentially treating the model as an active, on-demand partner. This case study demonstrates that technical barriers are no longer an excuse for non-engineers; by integrating AI into every stage of the workflow, one can manage complex software implementation without prior experience. The report serves as a practical roadmap for aspiring builders to ship functional software products using AI as a force multiplier, proving that execution and product vision now outweigh pure syntax knowledge in the current development landscape."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-20T21:17:47.005Z"
+  },
+  {
+    "id": "art-1797801460861-2dl1q",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/nanogenomic/NERFAudit",
+    "published_at": "2026-12-20T21:04:50.000Z",
+    "og_image_url": null,
+    "title_ja": "AIモデルの「ナーフィング」や拒否応答を検知するフォレンジックツール「NERFAudit」公開、セッションごとの挙動劣化を定量評価",
+    "summary_ja": "GitHubで公開された「NERFAudit」は、AIモデルが意図的に性能を落とす「ナーフィング」や、過度な拒否応答、特定のセッションで継続的に挙動が悪化する「スティッキー・ダウングレード」を特定するためのフォレンジックツールだ。 LLM開発において、ユーザー体験の微妙な低下を定量的に追跡することは困難だったが、本ツールはモデルの振る舞いを多角的に検証し、ブラックボックス化しやすい商用APIの品質維持を支援する。",
+    "translations": {
+      "ja": {
+        "title": "AIモデルの「ナーフィング」や拒否応答を検知するフォレンジックツール「NERFAudit」公開、セッションごとの挙動劣化を定量評価",
+        "summary": "GitHubで公開された「NERFAudit」は、AIモデルが意図的に性能を落とす「ナーフィング」や、過度な拒否応答、特定のセッションで継続的に挙動が悪化する「スティッキー・ダウングレード」を特定するためのフォレンジックツールだ。 LLM開発において、ユーザー体験の微妙な低下を定量的に追跡することは困難だったが、本ツールはモデルの振る舞いを多角的に検証し、ブラックボックス化しやすい商用APIの品質維持を支援する。"
+      },
+      "en": {
+        "title": "NERFAudit launches as a forensic toolkit for detecting AI model nerfing, excessive refusals, and session-specific behavioral downgrades",
+        "summary": "NERFAudit is a new forensic evaluation framework designed to surface silent AI degradation, specifically targeting model nerfing, unexplained refusals, and sticky session-based downgrades. As commercial LLM providers frequently update their models, maintaining consistent output quality has become notoriously difficult for developers who rely on black-box APIs. This toolkit provides the necessary instrumentation to quantitatively track these shifts, allowing builders to verify whether a model’s performance has actually regressed over time or within specific user sessions. For those shipping production AI apps, this tool offers a crucial layer of observability to detect and audit quality decay before it impacts the end-user experience, moving beyond subjective feedback toward data-driven validation of LLM reliability."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-20T21:17:40.861Z"
+  },
+  {
     "id": "art-1797800584367-rwivf",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -6587,33 +6666,6 @@
     "created_at": "2026-12-20T04:17:52.651Z"
   },
   {
-    "id": "art-1797740259678-exxx9",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/rosy_drake9003/n/n363e422f9b95",
-    "published_at": "2026-12-20T04:17:00.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/352587912/rectangle_large_type_2_58107679836291366a09779e68c0d5ed.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "スマホでダウンロードできないとユーザーは離脱する：小さな商品ページでCV率を改善するために修正すべき3つの重要ポイント",
-    "summary_ja": "デジタル商品販売において、スマホでのダウンロード失敗は機会損失の最大要因です。 小説やゲーム、3Dアセットなどの小規模な制作物を扱う個人開発者が、商品ページで修正すべきは「ダウンロード導線の簡略化」「プレビュー環境の最適化」「プラットフォーム依存の排除」の3点です。 ユーザーは興味があっても即座にダウンロードできなければ即座に離脱します。 体験版の配布プロセスを摩擦ゼロに設計し直すことが、購入への転換率を高める最短ルートとなります。",
-    "translations": {
-      "ja": {
-        "title": "スマホでダウンロードできないとユーザーは離脱する：小さな商品ページでCV率を改善するために修正すべき3つの重要ポイント",
-        "summary": "デジタル商品販売において、スマホでのダウンロード失敗は機会損失の最大要因です。 小説やゲーム、3Dアセットなどの小規模な制作物を扱う個人開発者が、商品ページで修正すべきは「ダウンロード導線の簡略化」「プレビュー環境の最適化」「プラットフォーム依存の排除」の3点です。 ユーザーは興味があっても即座にダウンロードできなければ即座に離脱します。 体験版の配布プロセスを摩擦ゼロに設計し直すことが、購入への転換率を高める最短ルートとなります。"
-      },
-      "en": {
-        "title": "Mobile download friction kills conversions: 3 landing page optimizations to prevent users from abandoning your digital products instantly",
-        "summary": "For indie creators selling digital assets like novels, games, or 3D models, an inability to download on mobile is the fastest way to kill a sale. Users rarely return once they encounter friction; if they cannot secure your file immediately, they move on. To fix this, you must prioritize three key areas: simplifying download pathways, optimizing preview environments for mobile browsers, and eliminating platform-specific dependencies that block access. The goal is to make your trial versions or digital goods accessible with zero technical hurdles. By removing these barriers, you drastically improve conversion rates and stop losing potential customers at the final hurdle. For builders, a frictionless mobile experience is not just a feature—it is the primary gateway to sustaining revenue."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "マーケ・集客・ASO",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-20T04:17:39.678Z"
-  },
-  {
     "id": "art-1797739392013-yo7ri",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9037,32 +9089,6 @@
     "created_at": "2026-12-19T18:03:06.007Z"
   },
   {
-    "id": "art-1797702497398-eyvum",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-    "published_at": "2026-12-19T17:41:33.000Z",
-    "og_image_url": "https://cdn.sanity.io/images/phwxcc13/production/112649ce4a14c679eaa55bc0e24c37988373124a-2496x1664.png?rect=0,177,2496,1310&w=1200&h=630&auto=format",
-    "title_ja": "セキュリティ企業Manifold、AI自動攻撃を検知・防御するオープンソースのウェブデコイ「Chicane」を公開",
-    "summary_ja": "Manifoldは、AIによる自動化された悪意あるアクセスを検知・防御するためのオープンソースのウェブデコイ「Chicane」を公開した。 本ツールは、攻撃者がボットを使って自動的に脆弱性をスキャンする際、本物のAPIエンドポイントに見せかけた罠を設置することで、実サーバーへの攻撃を未然に防ぎ攻撃者の挙動を追跡する。",
-    "translations": {
-      "ja": {
-        "title": "セキュリティ企業Manifold、AI自動攻撃を検知・防御するオープンソースのウェブデコイ「Chicane」を公開",
-        "summary": "Manifoldは、AIによる自動化された悪意あるアクセスを検知・防御するためのオープンソースのウェブデコイ「Chicane」を公開した。 本ツールは、攻撃者がボットを使って自動的に脆弱性をスキャンする際、本物のAPIエンドポイントに見せかけた罠を設置することで、実サーバーへの攻撃を未然に防ぎ攻撃者の挙動を追跡する。"
-      },
-      "en": {
-        "title": "Manifold open-sources Chicane, a new web decoy system designed to detect and deflect AI-powered automated attacks",
-        "summary": "Security firm Manifold has released Chicane, an open-source web decoy framework built to detect and mitigate the risks posed by automated, AI-driven attacks. By deploying convincing, fake API endpoints that masquerade as genuine infrastructure, the tool forces automated scanners and malicious bots to reveal their intent against traps rather than actual services. This allows developers to actively monitor adversary tactics and identify attack patterns before they hit real production systems. As AI agents increasingly automate vulnerability discovery and exploitation, Chicane provides a crucial proactive defense layer for builders. It offers a practical way to gather intelligence on attacker behavior while safeguarding critical infrastructure without needing to rely solely on perimeter defenses or traditional rate-limiting strategies."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "開発"
-    ],
-    "created_at": "2026-12-19T17:48:17.398Z"
-  },
-  {
     "id": "art-1797702491386-soqp3",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -10194,32 +10220,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-19T10:02:41.361Z"
-  },
-  {
-    "id": "art-1797673654335-x0dvc",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/forlornhope1021/articles/1325fb6590b4a8",
-    "published_at": "2026-12-19T09:15:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--rwhdefxd--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:LLM%25E3%2581%25A8%25E3%2581%2584%25E3%2581%2586%25E5%25B7%25A8%25E5%25A4%25A7%25E3%2581%25AA%25E9%258F%25A1%25E2%2580%2595%25E2%2580%2595%25E4%25B8%2596%25E7%2595%258C%25E3%2581%25AE%25E5%25AE%2597%25E6%2595%2599%25E3%2583%25BB%25E6%2580%259D%25E6%2583%25B3OS%25E3%2581%258B%25E3%2582%2589%25E8%25AA%25AD%25E3%2581%25BF%25E8%25A7%25A3%25E3%2581%258FAI%25E5%258F%2597%25E5%25AE%25B9%25E3%2581%25AE%25E5%25A4%259A%25E6%25A7%2598%25E6%2580%25A7%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BE%25E3%2581%2595%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvZi5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "LLMは巨大な鏡である：世界の宗教・思想OSから読み解く、地域ごとに異なるAI受容の多様性とパラダイム",
-    "summary_ja": "AIをめぐる議論では「人類の救済」か「滅亡」かという極端な二元論が目立つが、実際には世界各地でAIの捉え方は大きく異なる。 AIを神のような超越的存在と見る文化圏もあれば、労働効率化のための単なるツールや、国家戦略上の重要インフラとして冷徹に捉える地域もある。 LLMは特定の真理を示すものではなく、各地域の宗教や思想的なOSを映し出す「巨大な鏡」として機能しているのだ。",
-    "translations": {
-      "ja": {
-        "title": "LLMは巨大な鏡である：世界の宗教・思想OSから読み解く、地域ごとに異なるAI受容の多様性とパラダイム",
-        "summary": "AIをめぐる議論では「人類の救済」か「滅亡」かという極端な二元論が目立つが、実際には世界各地でAIの捉え方は大きく異なる。 AIを神のような超越的存在と見る文化圏もあれば、労働効率化のための単なるツールや、国家戦略上の重要インフラとして冷徹に捉える地域もある。 LLMは特定の真理を示すものではなく、各地域の宗教や思想的なOSを映し出す「巨大な鏡」として機能しているのだ。"
-      },
-      "en": {
-        "title": "The LLM as a Giant Mirror: Decoding Global Diversity in AI Adoption Through Cultural and Religious OS Frameworks",
-        "summary": "Current discourse surrounding AI often falls into extreme binary traps, framing the technology as either a divine savior or an existential threat to humanity. However, this perspective ignores that regional attitudes toward AI are deeply fragmented. Across the globe, some cultures perceive AI through religious lenses as a transcendent entity, while others view it strictly as a utility for labor optimization or a critical pillar of national infrastructure. LLMs do not represent a singular truth; rather, they act as massive mirrors reflecting local cultural operating systems and underlying ideologies. For developers building at scale, recognizing that your AI product will be interpreted through distinct local frameworks is essential for navigating the complexities of global adoption and long-term user trust."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-19T09:47:34.335Z"
   },
   {
     "id": "art-1797672745534-05i3b",
