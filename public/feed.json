@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1797786198662-c6zkv",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/pricegate/articles/19d5b860b78f68",
+    "published_at": "2026-12-20T04:54:08.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--muKDJHmc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2581%25A9%25E6%25A0%25BC%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8T%25E7%2595%25AA%25E5%258F%25B7%25EF%25BC%2588%25E3%2583%25A2%25E3%2582%25B8%25E3%2583%25A5%25E3%2583%25A9%25E3%2582%25B99%25EF%25BC%2589%25E3%2581%25A88%2525%252F10%2525%25E7%25AB%25AF%25E6%2595%25B0%25E3%2582%25BA%25E3%2583%25AC%25E3%2583%25BBPeppol%2520PINT-JP%25E3%2582%25922ms%25E3%2581%25A7%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:PriceGate%2520%257C%2520Ray%2520Jesse%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0UxTHJXNXNtMC13NjczYXhRb2k1ckVMRHZVWU1ZcF9ycUpzSjVmLWlTQkU2MnlRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "日本の適格請求書制度対応：T番号検証と税率別端数処理の罠を2msで解決する実装手法",
+    "summary_ja": "日本のインボイス制度で請求機能を実装する際、正規表現だけでは防げないT番号入力ミスや、軽減税率・標準税率の端数処理ズレが本番環境で多発する。 解決の鍵は、モジュラス9を用いたT番号チェックと、明細行単位ではなく税率ごとに丸め処理を行う法的ルールの遵守だ。 Peppol PINT-JP検証にも対応したこれらバリデーションを高速に実装することで、請求書発行後のERPエラーや再発行コストを劇的に削減できる。",
+    "translations": {
+      "ja": {
+        "title": "日本の適格請求書制度対応：T番号検証と税率別端数処理の罠を2msで解決する実装手法",
+        "summary": "日本のインボイス制度で請求機能を実装する際、正規表現だけでは防げないT番号入力ミスや、軽減税率・標準税率の端数処理ズレが本番環境で多発する。 解決の鍵は、モジュラス9を用いたT番号チェックと、明細行単位ではなく税率ごとに丸め処理を行う法的ルールの遵守だ。 Peppol PINT-JP検証にも対応したこれらバリデーションを高速に実装することで、請求書発行後のERPエラーや再発行コストを劇的に削減できる。"
+      },
+      "en": {
+        "title": "Solving Japanese Invoice System Traps: Implementing 2ms T-Number Validation and Legal Tax Rounding Logic for SaaS",
+        "summary": "Building compliant Japanese invoicing systems requires navigating complex traps like T-number input errors, which regex checks fail to prevent, and tax rounding discrepancies between reduced (8%) and standard (10%) rates. The solution involves applying Modulus 9 algorithms for T-number validation and ensuring rounding occurs per tax rate rather than per line item to satisfy legal standards. By implementing these checks—which are critical for Peppol PINT-JP compliance—developers can catch errors in under 2ms. This proactive validation strategy prevents downstream ERP rejections and costly invoice re-issuance, turning a complex regulatory requirement into a robust, automated backend feature. For engineers building SaaS billing modules, handling these tax math nuances early is essential to maintaining system reliability."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "課金・ペイウォール"
+    ],
+    "created_at": "2026-12-20T17:03:18.662Z"
+  },
+  {
+    "id": "art-1797786192068-ht00s",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/NekoByte/items/115f3483a51f5d6480c4",
+    "published_at": "2026-12-20T17:01:47.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MzczMDExJTJGOTdkNmNmMzEyNjQwYzA4OWIyMTMyNWRlMTY0MmJjYmMyZWY5NzdiMSUyRnhfbGFyZ2UucG5nJTNGMTc3MjY2ODQzNT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YjNjNjgyMzUzMjBmMzE1YmEzZWM4OTIxNDQ1MmQ0ZDM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3bb7e973b57428a25ecfdfccab81cc24?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU5JUE3JTg2JUUzJTgxJTkxJUU1JTg3JUJBJUUzJTgxJTk3JUUzJTgxJUFFJUUzJTgxJTg2JUUzJTgxJUExJUUzJTgxJThCJUUzJTgyJTg5JTIwQUklMjAlRTMlODMlODQlRTMlODMlQkMlRTMlODMlQUIlRTMlODIlOTIlRTYlQjQlQkIlRTclOTQlQTglRTMlODElOTklRTMlODIlOEIlRTMlODMlQTElRTMlODMlQUElRTMlODMlODMlRTMlODMlODglRTMlODElQTglRTMlODAlODElRTklQTAlQkMlRTMlODIlOEElRTMlODElOTklRTMlODElOEUlRTMlODElQUElRTMlODElODQlRTMlODMlOTAlRTMlODMlQTklRTMlODMlQjMlRTMlODIlQjkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yZTRmOGIzMzcyOTQxY2Y1MTdmZWVmNTA2NWRlNzU3Zg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBOZWtvQnl0ZSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTA1MjQ5NzRmYWZmNGMyMzMyZDQ2MDgxYWY2M2ZjYzAz&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=3af2f587e9f9af45edc7c3562809d7d7",
+    "title_ja": "駆け出しエンジニアがAIツールを活用する際のベストバランス：コーディング依存のリスクと技術的成長を両立させる心構え",
+    "summary_ja": "駆け出しエンジニアがAIツールに頼りすぎることへの不安は共通の悩みだが、重要なのは「AIをコード生成機ではなくペアプログラミングのパートナー」として捉えることだ。 AIに答えを出させる前に自力で論理を組み立て、生成されたコードの妥当性を自ら検証するプロセスを徹底すべきである。 ブラックボックス化を避け、基礎学習とAI活用を分離させることで、技術的成長を止めることなく効率的に開発を進める最適なバランスが構築できる。",
+    "translations": {
+      "ja": {
+        "title": "駆け出しエンジニアがAIツールを活用する際のベストバランス：コーディング依存のリスクと技術的成長を両立させる心構え",
+        "summary": "駆け出しエンジニアがAIツールに頼りすぎることへの不安は共通の悩みだが、重要なのは「AIをコード生成機ではなくペアプログラミングのパートナー」として捉えることだ。 AIに答えを出させる前に自力で論理を組み立て、生成されたコードの妥当性を自ら検証するプロセスを徹底すべきである。 ブラックボックス化を避け、基礎学習とAI活用を分離させることで、技術的成長を止めることなく効率的に開発を進める最適なバランスが構築できる。"
+      },
+      "en": {
+        "title": "Navigating AI Reliance for Junior Developers: Balancing Efficient Tooling with Fundamentals to Ensure Authentic Skill Growth and Technical Competency",
+        "summary": "Many junior developers fear that using AI for coding signals a lack of competence, but the risk lies in using it as a crutch rather than an assistant. The optimal approach is treating LLMs as a tireless pair-programming partner rather than an automated code generator. Before prompting, you must mentally map out the logic independently; once the code is generated, verifying its validity remains non-negotiable. By actively preventing the black-box effect and intentionally separating baseline learning from AI-assisted workflows, developers can accelerate productivity without eroding their fundamental problem-solving skills. Mastering this balance ensures you build authentic technical expertise while leveraging modern tooling to speed up your learning curve effectively."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-20T17:03:12.068Z"
+  },
+  {
+    "id": "art-1797786181602-v8akq",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/parakeetai",
+    "published_at": "2026-12-19T15:07:46+00:00",
+    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/cck2wlllubc2bprqhzsdty5mo959",
+    "title_ja": "個人開発の「Parakeetai」が収益化までの軌跡を公開、特定のニッチ市場に向けたAIツールで安定したサブスク収益を築くまでの戦略",
+    "summary_ja": "個人開発者の「Parakeetai」は、特定のニッチ市場における課題を解決するAIツールを構築し、持続可能なサブスクリプションモデルで収益化に成功した。 大手汎用ツールにはない「特定のワークフローへの深い最適化」を追求したことが、ユーザーの課金継続率を高める要因となった。 プロダクトの立ち上げ初期から特定の顧客層に絞り込み、彼らが毎日直面するペインポイントを解決し続けることで、個人開発でも安定したMRRを積み上げることが可能であると証明した。",
+    "translations": {
+      "ja": {
+        "title": "個人開発の「Parakeetai」が収益化までの軌跡を公開、特定のニッチ市場に向けたAIツールで安定したサブスク収益を築くまでの戦略",
+        "summary": "個人開発者の「Parakeetai」は、特定のニッチ市場における課題を解決するAIツールを構築し、持続可能なサブスクリプションモデルで収益化に成功した。 大手汎用ツールにはない「特定のワークフローへの深い最適化」を追求したことが、ユーザーの課金継続率を高める要因となった。 プロダクトの立ち上げ初期から特定の顧客層に絞り込み、彼らが毎日直面するペインポイントを解決し続けることで、個人開発でも安定したMRRを積み上げることが可能であると証明した。"
+      },
+      "en": {
+        "title": "Solo developer shares the journey of building Parakeetai, a niche AI tool reaching profitability through a focused subscription model",
+        "summary": "The solo developer behind Parakeetai details how they achieved consistent profitability by building an AI tool tailored specifically to a narrow, underserved niche market. Instead of competing with general-purpose AI, the product focuses on deep optimization for specific professional workflows, which has proven essential for maintaining high retention and subscriber loyalty. By narrowing their focus from day one, the creator solved daily pain points for a dedicated user base, validating that even small-scale tools can generate sustainable, recurring revenue without massive funding. The key takeaway for indie makers is that identifying a granular problem and delivering a precise, reliable solution is more effective for long-term growth than targeting mass-market utility with generic features."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-20T17:03:01.602Z"
+  },
+  {
     "id": "art-1797785290308-uskis",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7204,32 +7282,6 @@
     "created_at": "2026-12-19T21:18:27.619Z"
   },
   {
-    "id": "art-1797715093595-ht3vg",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/mhamadajp/items/b3628cdd036558047270",
-    "published_at": "2026-12-19T21:09:59.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY4NDY5NyUyRmIyMDIyNDVjNDc1OTU0NmJmNjc2MDQ2MDllNmU4ODlmYTFlYmMyYjElMkZ4X2xhcmdlLnBuZyUzRjE3NjgxNzIxMjI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWUwZmZkZjAwYWJlMWY3NTExMDQ0YjMxMjIyNWI3NGU3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df81f879edc77740d21ef653d55dd30e5?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JTg1JUFDJUU5JTk2JThCJUUzJTgxJThCJUUzJTgyJTg5JUU2JTk0JUJCJUU2JTkyJTgzJUU4JUE2JUIzJUU2JUI4JUFDJUUzJTgxJUJFJUUzJTgxJUE3JUUzJTgwJTgxJUU0JUI4JUFEJUU1JUE0JUFFJUU1JTgwJUE0JUUzJTgxJUFGMzUlRTYlOTclQTUlRTMlODAlODIzNSVFNiU5NyVBNSVFMyU4MiU5MiVFOCU4NyVBQSVFNyVBNCVCRSVFMyU4MSVBRSVFNSVBRiVCRSVFNSVCRiU5QyVFNiU5QyU5RiVFOSU5OSU5MCVFMyU4MSVBQiVFMyU4MSU5NyVFMyU4MSVBQSVFMyU4MSU4NCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWY0ZDdlZGNlZjg5NDZlOTIxZDE4NTIyZjllZTc3YTM0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtaGFtYWRhanAmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05ZWYyNTRiMzMyODM0Mzc0OTIxZWM4OGY3YTg1MDU1ZQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=5811d6f8272aac98b8fa64b768c12d6e",
-    "title_ja": "脆弱性公開から攻撃発生までの期間は中央値35日――セキュリティ担当者が陥りがちな「公開即パッチ」の認識と現実的な対応期限の設計",
-    "summary_ja": "横浜国立大学の研究グループの調査により、脆弱性情報が公開されてから実際に攻撃が観測されるまでの期間は、中央値でわずか35日であることが明らかになった。 社内システムの調査や修正計画、テストという手作業のプロセスを重ねると、多くの企業で修正完了までに数週間を要し、攻撃者に先回りされるリスクが高い。",
-    "translations": {
-      "ja": {
-        "title": "脆弱性公開から攻撃発生までの期間は中央値35日――セキュリティ担当者が陥りがちな「公開即パッチ」の認識と現実的な対応期限の設計",
-        "summary": "横浜国立大学の研究グループの調査により、脆弱性情報が公開されてから実際に攻撃が観測されるまでの期間は、中央値でわずか35日であることが明らかになった。 社内システムの調査や修正計画、テストという手作業のプロセスを重ねると、多くの企業で修正完了までに数週間を要し、攻撃者に先回りされるリスクが高い。"
-      },
-      "en": {
-        "title": "Vulnerability to exploit window is just 35 days; why your manual patching process is a massive security risk",
-        "summary": "Research from Yokohama National University indicates a median window of just 35 days between the public disclosure of a software vulnerability and the first observed exploitation in the wild. When security teams rely on manual workflows—checking impact, planning fixes, testing, and verifying in production—this process can easily span several weeks, leaving systems wide open long before a patch is ever deployed. Security engineers must stop viewing public disclosure as the start of a relaxed timeline and instead integrate automated patch management directly into CI/CD pipelines. The takeaway for builders is to treat vulnerability remediation as an automated operational requirement rather than a manual task, otherwise, attackers will continue to outpace your internal development cycles every single time."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "開発"
-    ],
-    "created_at": "2026-12-19T21:18:13.595Z"
-  },
-  {
     "id": "art-1797715080216-dsp5e",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -10459,33 +10511,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-19T01:02:46.900Z"
-  },
-  {
-    "id": "art-1797642160994-2mou5",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/sokusaku/articles/f75f43e98a24ac",
-    "published_at": "2026-12-18T17:08:31.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Yb8zERg4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2584%25A1%25E6%2596%2599%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2581%25AE%25E6%25A4%259C%25E7%25B4%25A2%25E6%25B5%2581%25E5%2585%25A5%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2593%25E3%2581%258B%25E3%2582%2589%25E6%259D%25A5%25E3%2582%258B%25EF%25BC%259F%25E5%2585%25AC%25E9%2596%258B%25E7%259B%25B4%25E5%25BE%258C%25E3%2581%25AE%25E6%2595%25B0%25E5%25AD%2597%25E3%2581%25A8%25E3%2580%2581%25E3%2582%2584%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%25E5%2585%25A8%25E9%2583%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BD%25E3%2582%25AF%25E3%2582%25B5%25E3%2582%25AF%25E9%2581%258B%25E5%2596%25B6%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "無料ツールサイト「ソクサク」公開直後の検索流入データ公開：546ページの戦略と順位向上のための実戦的SEO対策",
-    "summary_ja": "546個の無料ツールを集めたWebサイト「ソクサク」を公開した際、Search Console登録直後の検索流入は表示236回・クリック2回と極めて低調だった。 単にページ数を増やすだけでは検索上位には食い込めず、初期段階での順位向上には地道なインデックス促進と検索意図に沿ったメタデータ改善が不可欠だ。 本稿では、個人開発者が検索流入をゼロから立ち上げるために実施した、具体的なアクセス向上の施策と公開直後の現実的な数値をすべて公開する。",
-    "translations": {
-      "ja": {
-        "title": "無料ツールサイト「ソクサク」公開直後の検索流入データ公開：546ページの戦略と順位向上のための実戦的SEO対策",
-        "summary": "546個の無料ツールを集めたWebサイト「ソクサク」を公開した際、Search Console登録直後の検索流入は表示236回・クリック2回と極めて低調だった。 単にページ数を増やすだけでは検索上位には食い込めず、初期段階での順位向上には地道なインデックス促進と検索意図に沿ったメタデータ改善が不可欠だ。 本稿では、個人開発者が検索流入をゼロから立ち上げるために実施した、具体的なアクセス向上の施策と公開直後の現実的な数値をすべて公開する。"
-      },
-      "en": {
-        "title": "How a 546-tool site grew from zero search traffic: Early SEO data and practical growth tactics for indie devs",
-        "summary": "When launching \"Sokusaku,\" a directory of 546 free tools, the initial search performance was sobering: only 236 impressions and 2 clicks in the first 28 days. The data proved that simply publishing hundreds of pages is insufficient to rank; instead, the site sat deep in the SERPs without any organic traffic. This deep dive details the exact steps taken to climb out of that hole, including rigorous indexing management, technical SEO tuning, and metadata refinement. For indie builders, the takeaway is clear: volume alone doesn't trigger ranking algorithms. Success requires a tactical transition from \"content generation\" to active search optimization once your site is live to actually convert those impressions into clicks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "マーケ・集客・ASO",
-      "開発"
-    ],
-    "created_at": "2026-12-19T01:02:40.994Z"
   },
   {
     "id": "art-1797641290233-6bk3h",
@@ -54406,33 +54431,5 @@
       "研究"
     ],
     "created_at": "2026-11-20T17:31:39.543Z"
-  },
-  {
-    "id": "art-1795194154904-v3wze",
-    "source_id": "source-context-dev",
-    "source_name": "Context.dev Blog",
-    "url": "https://www.context.dev/blog/api-monitor-web-new-results-topic",
-    "published_at": "2026-11-20",
-    "og_image_url": "https://www.context.dev/api/og?variant=post&title=How+to+Monitor+the+Web+for+New+Results+on+a+Topic+with+Context.dev+Search+Monitors&highlight=with+Context.dev+Search+Monitors&collection=blog&minutes=18",
-    "title_ja": "Context.devがAPIモニタリング機能を刷新、ドキュメントの変更や新トピックをWeb画面上で即時トラッキング可能に",
-    "summary_ja": "Context.devは、開発ドキュメントやAPI変更を追跡する「API Monitor」をアップデートし、Webコンソール上で最新の変更点や関連トピックを即時確認できる新機能をリリースした。 従来のような通知待ちではなく、Webダッシュボード上でキーワードベースの監視とフィルタリングが可能になったため、依存するAPIの仕様変更を開発者が能動的にキャッチアップしやすくなる。",
-    "translations": {
-      "ja": {
-        "title": "Context.devがAPIモニタリング機能を刷新、ドキュメントの変更や新トピックをWeb画面上で即時トラッキング可能に",
-        "summary": "Context.devは、開発ドキュメントやAPI変更を追跡する「API Monitor」をアップデートし、Webコンソール上で最新の変更点や関連トピックを即時確認できる新機能をリリースした。 従来のような通知待ちではなく、Webダッシュボード上でキーワードベースの監視とフィルタリングが可能になったため、依存するAPIの仕様変更を開発者が能動的にキャッチアップしやすくなる。"
-      },
-      "en": {
-        "title": "Context.dev Enhances API Monitor with Web-Based Tracking for Real-Time Updates and Relevant New Documentation Topics",
-        "summary": "Context.dev has released a major update to its \"API Monitor\" service, enabling developers to track documentation changes and new relevant topics directly via the web console. By moving beyond simple notification alerts, this update introduces a dedicated dashboard for keyword-based monitoring and refined filtering, allowing developers to proactively catch breaking API spec changes or additions before they impact production code. For teams relying on third-party libraries or external services, the ability to surface high-signal documentation updates within a centralized web interface significantly reduces the overhead of manual tracking. This shift to proactive, dashboard-driven monitoring ensures that critical dependency shifts are captured early, keeping development cycles uninterrupted and reducing the risk of integration drift in modern stacks."
-      }
-    },
-    "tool_tags": [
-      "Context.dev"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-20T17:02:34.904Z"
   }
 ]
