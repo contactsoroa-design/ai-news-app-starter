@@ -1,5 +1,114 @@
 [
   {
+    "id": "art-1797891502427-64jdk",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/arumi_works/articles/saved-but-not-on-disk",
+    "published_at": "2026-12-21T15:09:22.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--9yaKwTJp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E4%25BF%259D%25E5%25AD%2598%25E6%25B8%2588%25E3%2581%25BF%25E3%2580%258D%25E3%2581%25AF%25E5%2598%2598%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25E3%2580%2582%25E7%2594%259F%25E6%2588%2590AI%25E3%2581%258C%25E6%259B%25B8%25E3%2581%258D%25E3%2580%2581%25E5%2588%25A5%25E3%2581%25AEAI%25202%25E3%2581%25A4%25E3%2581%258C%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E8%25A6%258B%25E9%2580%2583%25E3%2581%2597%25E3%2581%259F%25E3%2580%258C%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%258C%25E6%25B6%2588%25E3%2581%2588%25E3%2582%258B%25E3%2580%258DIndexedDB%25E3%2581%25AE...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A2%25E3%2583%25AB%25E3%2583%259F%25EF%25BD%259Csono%2520project%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWNNSk9TTmNFVnp1ZnYwLURFMzRBZk9BdUlPSjJqNlJVdEFRYnpNVXhjQTFYNURRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "「保存済み」の罠：生成AI頼みの個人開発で見落としがちなIndexedDBのトランザクション完了とデータ消失のリスク",
+    "summary_ja": "ブラウザアプリでIndexedDBを使用する際、「保存済み」と表示されても実際にはディスクへの書き込みが未完了であるという落とし穴がある。 生成AIが書いたコードを鵜呑みにし、readwriteトランザクションのコミット完了を待たずにUI更新を行っていたことが原因で、予期せぬブラウザ終了時にデータ消失が発生する。 個人開発でデータを扱う際は、トランザクションのイベント処理を正確に制御し、永続化が完了した確証を得てからユーザーに完了通知を出す実装が必須である。",
+    "translations": {
+      "ja": {
+        "title": "「保存済み」の罠：生成AI頼みの個人開発で見落としがちなIndexedDBのトランザクション完了とデータ消失のリスク",
+        "summary": "ブラウザアプリでIndexedDBを使用する際、「保存済み」と表示されても実際にはディスクへの書き込みが未完了であるという落とし穴がある。 生成AIが書いたコードを鵜呑みにし、readwriteトランザクションのコミット完了を待たずにUI更新を行っていたことが原因で、予期せぬブラウザ終了時にデータ消失が発生する。 個人開発でデータを扱う際は、トランザクションのイベント処理を正確に制御し、永続化が完了した確証を得てからユーザーに完了通知を出す実装が必須である。"
+      },
+      "en": {
+        "title": "The 'Saved' Status Trap: Understanding IndexedDB Commit Cycles to Prevent Data Loss in AI-Generated Code",
+        "summary": "When building browser-based apps, relying on AI-generated code for IndexedDB often introduces a silent failure: UI components display 'Saved' long before the readwrite transaction has actually committed to the disk. As highlighted by the 'sono Desktop' development case, if a browser closes immediately after that premature notification, the unsaved data vanishes permanently. The core issue lies in failing to wait for the oncomplete event of the transaction before updating user-facing states. For builders relying on LLMs for boilerplate database logic, the critical lesson is to verify that your persistence layer has finished its disk write cycles before signalling success, or you risk losing user input during crashes or power interruptions."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-21T22:18:22.427Z"
+  },
+  {
+    "id": "art-1797891495616-djyvz",
+    "source_id": "source-github-copilot",
+    "source_name": "GitHub Copilot Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+    "published_at": "2026-12-21T22:00:36.000Z",
+    "og_image_url": "https://blog.github.com/media/changelog/claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/header.png",
+    "title_ja": "GitHub CopilotがAnthropic「Claude 3.5 Opus」「3.5 Sonnet」に正式対応、最新LLMの選択肢が拡充",
+    "summary_ja": "GitHub CopilotがAnthropicの最新モデル「Claude 3.5 Opus」および「3.5 Sonnet」を正式にサポートした。 ユーザーはチャットパネルから好みのモデルを選択可能となり、コーディングタスクに合わせて最適な推論能力や推論速度を切り替えることができる。",
+    "translations": {
+      "ja": {
+        "title": "GitHub CopilotがAnthropic「Claude 3.5 Opus」「3.5 Sonnet」に正式対応、最新LLMの選択肢が拡充",
+        "summary": "GitHub CopilotがAnthropicの最新モデル「Claude 3.5 Opus」および「3.5 Sonnet」を正式にサポートした。 ユーザーはチャットパネルから好みのモデルを選択可能となり、コーディングタスクに合わせて最適な推論能力や推論速度を切り替えることができる。"
+      },
+      "en": {
+        "title": "GitHub Copilot adds support for Anthropic's Claude 3.5 Opus and Sonnet models for expanded coding flexibility",
+        "summary": "GitHub Copilot has officially integrated Anthropic's latest models, Claude 3.5 Opus and Claude 3.5 Sonnet, providing developers with broader access to state-of-the-art AI reasoning capabilities. Users can now toggle between these advanced models directly within the Copilot chat interface, allowing them to balance complex code generation needs with performance requirements. By enabling developers to swap between leading LLMs within their existing IDE workflows, GitHub is effectively reducing the friction of model benchmarking for specific engineering tasks. For builders, this update signifies a move toward model-agnostic tooling, where the ability to select the right model for a specific coding challenge—rather than relying on a single provider—has become a core productivity advantage in modern development."
+      }
+    },
+    "tool_tags": [
+      "GitHub Copilot"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-21T22:18:15.616Z"
+  },
+  {
+    "id": "art-1797891474878-qr4yq",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/Hiroki-Nagao/items/ca1170927b6d465cc23e",
+    "published_at": "2026-12-21T22:15:02.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMTc3Nzc0MyUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc5NzgyNjUxMD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZWQ5MWYwMWMzYTRkZThkNTFiYzEzYjY2ZjViNzM5MGI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D80515a10e6f61f3e28bb1877939e0fb7?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJThDJUUzJTgxJUJGJUUzJTgyJTkzJUUzJTgxJUFBQUklRTMlODIlOTIlRTQlQkQlQkYlRTMlODElQTMlRTMlODElQTYlRTMlODElODQlRTMlODIlOEIlRTMlODAlOEQlRTYlOTklODIlRTQlQkIlQTMlRTMlODElQUIyMDAlRTQlQkIlQjYlRTQlQkIlQTUlRTQlQjglOEElRTMlODIlOTIlRTMlODMlOUMlRTMlODMlODQlRTMlODElQUIlRTMlODElOTclRTMlODElQTYlRTglQTYlOEIlRTMlODElODglRTMlODElOUYlRTMlODAlODElRTUlOEIlOUQlRTMlODElQTYlRTMlODElQUElRTMlODElODQlRTUlQTAlQjQlRTYlODklODAlRTMlODElQTglRTYlODglQTYlRTMlODElODglRTMlODIlOEIlRTUlQTAlQjQlRTYlODklODAmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz02ZTNhYWQ3OTJhZDkyZDU1NWVhZmQ0YzRlMzYzZGNmNQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBIaXJva2ktTmFnYW8mdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02MDA3ZTE5Y2E1MzdkNGU4YjQ5YWE3ZDM0NDcwNGU1Yw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f11ce841307d5ef26c5b222b904123bc",
+    "title_ja": "200件のボツから導き出した「AI個人開発」の勝ち筋：レッドオーシャンを避け、ニッチなトレード領域で戦う戦略的思考",
+    "summary_ja": "仮想通貨トレードbot運用の実務家が、200件以上のAIプロダクト案を検証・破棄した末に辿り着いた「個人の戦い方」を解説。 ClaudeやGPTが普及した現在、汎用ツールや単なるラッパー開発では勝てないとし、特定の専門領域や深いデータセットを持つニッチな市場への集中が重要だと説く。 単なる技術的実装ではなく、実務的な課題解決と独自のデータソースに価値を見出すことが、個人開発者が大手AI企業の競合を避け生存する唯一の道である。",
+    "translations": {
+      "ja": {
+        "title": "200件のボツから導き出した「AI個人開発」の勝ち筋：レッドオーシャンを避け、ニッチなトレード領域で戦う戦略的思考",
+        "summary": "仮想通貨トレードbot運用の実務家が、200件以上のAIプロダクト案を検証・破棄した末に辿り着いた「個人の戦い方」を解説。 ClaudeやGPTが普及した現在、汎用ツールや単なるラッパー開発では勝てないとし、特定の専門領域や深いデータセットを持つニッチな市場への集中が重要だと説く。 単なる技術的実装ではなく、実務的な課題解決と独自のデータソースに価値を見出すことが、個人開発者が大手AI企業の競合を避け生存する唯一の道である。"
+      },
+      "en": {
+        "title": "Learning from 200 failed AI product concepts: Why niche crypto trading domains are the only path to winning",
+        "summary": "A professional crypto trading bot operator details the harsh reality of indie AI development after discarding over 200 product concepts. As foundational models like Claude and GPT commoditize general-purpose AI wrappers, the author argues that competing in broad markets is a losing game. The piece outlines a strategy focused on deep domain expertise and proprietary datasets, asserting that developers must pivot toward hyper-niche, problem-specific solutions that big tech cannot easily capture. By shifting from simple model wrappers to solving concrete, data-heavy workflows in trading, individual builders can create moats that protect them from the rapid pace of model evolution. The key takeaway for indie developers is to treat 'AI' as a secondary tool rather than the product itself."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-21T22:17:54.878Z"
+  },
+  {
+    "id": "art-1797891468503-cq75g",
+    "source_id": "source-perplexity",
+    "source_name": "Perplexity Hub Blog",
+    "url": "https://www.perplexity.ai/hub/blog/give-the-executive-assistant-teammate-the-holiday-shift",
+    "published_at": "2026-12-21T12:00:00.000Z",
+    "og_image_url": "https://cdn.sanity.io/images/aqo64vfr/production/0bdc74644528440c484680f678b2684f926b0eef-1456x816.png?rect=0,26,1456,764&w=1200&h=630&fm=jpg&q=80&fit=crop",
+    "title_ja": "Perplexityが年末年始のタスクを自動化する「エグゼクティブ・アシスタント」機能を強化、複雑なリサーチと計画作成を効率化",
+    "summary_ja": "Perplexityが提供する「エグゼクティブ・アシスタント」機能は、AIが年末年始の複雑な旅行計画やギフト選び、ビジネス上のリサーチを代行し、多忙な個人の生産性を高める。 ユーザーはクエリを投げるだけで、関連情報の収集から構造的な計画作成までを自動化でき、手作業にかかる時間を大幅に削減可能だ。 AIを単なる検索エンジンではなく、能動的なパートナーとして活用することで、ホリデーシーズン特有の煩雑な事務作業から解放され、より重要な業務に集中できる環境を構築できる。",
+    "translations": {
+      "ja": {
+        "title": "Perplexityが年末年始のタスクを自動化する「エグゼクティブ・アシスタント」機能を強化、複雑なリサーチと計画作成を効率化",
+        "summary": "Perplexityが提供する「エグゼクティブ・アシスタント」機能は、AIが年末年始の複雑な旅行計画やギフト選び、ビジネス上のリサーチを代行し、多忙な個人の生産性を高める。 ユーザーはクエリを投げるだけで、関連情報の収集から構造的な計画作成までを自動化でき、手作業にかかる時間を大幅に削減可能だ。 AIを単なる検索エンジンではなく、能動的なパートナーとして活用することで、ホリデーシーズン特有の煩雑な事務作業から解放され、より重要な業務に集中できる環境を構築できる。"
+      },
+      "en": {
+        "title": "Perplexity upgrades its Executive Assistant agent to automate holiday planning, research, and complex task scheduling for busy professionals",
+        "summary": "Perplexity is pushing its \"Executive Assistant\" agent capabilities to help users offload the logistical burdens of the holiday season, from deep-dive research for gift giving to complex travel itinerary planning. By shifting these time-consuming administrative tasks to the AI, professionals can effectively automate the research and synthesis process that typically clutters their schedules during end-of-year sprints. Instead of treating AI merely as a search tool, users can treat this as an active teammate that structures plans and identifies priorities, allowing for a genuine reduction in manual overhead. The builder takeaway here is that agentic workflows—moving beyond simple chat-based queries into task-oriented execution—are the next frontier for productivity tools aiming to save users actual hours."
+      }
+    },
+    "tool_tags": [
+      "Perplexity"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-21T22:17:48.503Z"
+  },
+  {
     "id": "art-1797890750487-mcf6j",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -8832,32 +8941,6 @@
     "created_at": "2026-12-20T22:02:35.753Z"
   },
   {
-    "id": "art-1797803273042-6zokz",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/r3dtuxedo/items/80a524fd64bebb35ab75",
-    "published_at": "2026-12-20T21:36:37.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSWs3dDBWaEY0WUxQTnl2RmZ6V1hBajM4VndrX2Z2SXlqM0JxVkhIZDVpS1RVSUpnJTNEczk2LWM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWQ5MTMyYTBhZGQ3MzJmMzQ1ODU0YzE3OGNjN2I2MTQ1%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D620dcbc94dd6a69b85b1be1442cd9ff2?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklMjAlRTMlODElQUYlRTglQUElQjAlRTMlODElOEMlRTMlODMlQUMlRTMlODMlOTMlRTMlODMlQTUlRTMlODMlQkMlRTMlODElOTklRTMlODIlOEIlRTMlODElQUUlRTMlODElOEIlM0YlMjAlRTglODclQUElRTUlOEIlOTUlRTMlODIlQjMlRTMlODMlQkMlRTMlODMlODklRTMlODMlQUMlRTMlODMlOTMlRTMlODMlQTUlRTMlODMlQkMlRTMlODAlOEMlRTclQjIlQkUlRTUlQkElQTY5NCUyNSVFMyU4MCU4RCVFMyU4MSVBRSVFNyVCRCVBMCVFMyU4MSVBOCVFNSVBRSU5RiVFOSU4MSU4QiVFNyU5NCVBOCVFOCVBOCVBRCVFOCVBOCU4OCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTZhYTJmNzA2OGMxYTI0Y2U2MjkyNTZlNjg1YmU2YWU0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDByM2R0dXhlZG8mdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xNjJlNmU5NGFmOWZkMjlkMzkwMzFkZDU0N2RjODFhNA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=7108715e2f251170b090aea71d7494da",
-    "title_ja": "AIコードレビューの罠：94%の精度が示す「偽りの安心感」と実運用で破綻しないための設計指針",
-    "summary_ja": "AIによる自動コードレビューは一見便利だが、謳い文句の「94%の精度」には大きな落とし穴がある。 多くの開発者は指標の数字に踊らされ、文脈理解やビジネスロジックの意図が欠落するリスクを見落としがちだ。 実運用ではAIを単なる判定ツールとせず、人間のレビュープロセスを補完する「ガイド役」として位置づけ、あえて判断を人間に委ねるワークフローを構築することが品質維持の鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "AIコードレビューの罠：94%の精度が示す「偽りの安心感」と実運用で破綻しないための設計指針",
-        "summary": "AIによる自動コードレビューは一見便利だが、謳い文句の「94%の精度」には大きな落とし穴がある。 多くの開発者は指標の数字に踊らされ、文脈理解やビジネスロジックの意図が欠落するリスクを見落としがちだ。 実運用ではAIを単なる判定ツールとせず、人間のレビュープロセスを補完する「ガイド役」として位置づけ、あえて判断を人間に委ねるワークフローを構築することが品質維持の鍵となる。"
-      },
-      "en": {
-        "title": "The 94% Accuracy Trap: Why Automated AI Code Reviews Fail Without Human-in-the-Loop Oversight",
-        "summary": "Automated AI code review tools often market a 94% accuracy rate, yet this figure creates a deceptive sense of security for engineering teams. The true danger lies in ignoring that while AI can spot syntax errors, it frequently fails to grasp nuanced business requirements or subtle logical design flaws. Relying solely on these metrics can degrade codebase quality over time, as developers inadvertently trust flawed suggestions. To actually ship stable code, builders must shift their mindset: treat AI as a lightweight guide for initial checks rather than an oracle of truth. The real operational value comes from designing workflows where the AI flags complexity for human expert review, ensuring developers retain final authority over critical system architecture."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-20T21:47:53.042Z"
-  },
-  {
     "id": "art-1797803266706-qysjp",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -12173,32 +12256,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-20T03:47:52.513Z"
-  },
-  {
-    "id": "art-1797738460015-cop6u",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/wat_builds/articles/claude-code-visual-cockpit",
-    "published_at": "2026-12-20T03:30:10.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--NLb3p7zj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E8%25BF%2594%25E4%25BA%258B%25E3%2581%258C%25E6%2596%2587%25E7%25AB%25A0%25E3%2581%25B0%25E3%2581%258B%25E3%2582%258A%25E3%2581%25A7%25E7%2596%25B2%25E3%2582%258C%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25A7%25E3%2580%2581%25E8%2587%25AA%25E5%2588%2586%25E7%2594%25A8%25E3%2581%25AE%25E7%2594%25BB%25E9%259D%25A2%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Wat%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI0N2Y5NTNlMDIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeの「テキストのみ」という制約を突破—タスク整理と優先順位付けを可視化する自作UI開発の知見",
-    "summary_ja": "Claude Codeはタスクの整理や段取り作成に優れているが、返事がテキストのみであるため、複数の案件を抱える開発者にとっては全体像の把握が困難になりがちだ。 そこで著者は、AIが提案するタスクリストをより直感的に操作・管理できるよう、自分専用のタスク管理画面を自作した。 AIの論理的な推論能力を最大限に活かしつつ、視覚的なユーザーインターフェースを組み合わせることで、情報過多による思考の停滞を防ぎ、日々の優先順位付けを効率化する実用的なアプローチを提案する。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeの「テキストのみ」という制約を突破—タスク整理と優先順位付けを可視化する自作UI開発の知見",
-        "summary": "Claude Codeはタスクの整理や段取り作成に優れているが、返事がテキストのみであるため、複数の案件を抱える開発者にとっては全体像の把握が困難になりがちだ。 そこで著者は、AIが提案するタスクリストをより直感的に操作・管理できるよう、自分専用のタスク管理画面を自作した。 AIの論理的な推論能力を最大限に活かしつつ、視覚的なユーザーインターフェースを組み合わせることで、情報過多による思考の停滞を防ぎ、日々の優先順位付けを効率化する実用的なアプローチを提案する。"
-      },
-      "en": {
-        "title": "Overcoming Claude Code’s text-only interface: Building a custom UI to visualize AI-driven task management",
-        "summary": "Claude Code is highly effective at organizing workloads and drafting daily schedules, but its text-only output often leaves developers struggling to grasp the big picture when managing multiple complex projects. Recognizing that list-based chat responses lead to cognitive fatigue and planning paralysis, the author built a custom UI to visualize and manipulate the AI's suggestions. By layering a visual interface over Claude’s logical inference capabilities, this solution transforms rigid text outputs into an actionable dashboard that prevents information overload and streamlines daily prioritization. For builders, this project underscores that while AI is an excellent backend engine for reasoning, adding a tailored frontend is crucial for converting LLM suggestions into truly frictionless, productive project management workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-20T03:47:40.015Z"
   },
   {
     "id": "art-1797736642062-zng5m",
@@ -43573,34 +43630,6 @@
     "created_at": "2026-12-04T01:14:47.990Z"
   },
   {
-    "id": "art-1796345595164-vyj85",
-    "source_id": "source-github-copilot",
-    "source_name": "GitHub Copilot Changelog",
-    "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
-    "published_at": "2026-12-04T00:30:02.000Z",
-    "og_image_url": "https://blog.github.com/changelog-social/improvements.jpg",
-    "title_ja": "GitHub、プルリクエスト概要ページを刷新──ブランチ更新・マージキュー管理・レビュー確認を効率化",
-    "summary_ja": "GitHubはプルリクエスト（PR）の概要ページをアップデートし、ブランチ更新、マージキューの管理、そしてコメントやレビューの確認機能を強化した。 レビュー内容を俯瞰して管理する手間が削減され、開発者がPRの進捗把握や承認プロセスへスムーズに移行できる設計になっている。 チーム開発におけるコードレビューの停滞を防ぎ、CI/CDパイプラインへのマージ効率を向上させるための実用的な改善だ。",
-    "translations": {
-      "ja": {
-        "title": "GitHub、プルリクエスト概要ページを刷新──ブランチ更新・マージキュー管理・レビュー確認を効率化",
-        "summary": "GitHubはプルリクエスト（PR）の概要ページをアップデートし、ブランチ更新、マージキューの管理、そしてコメントやレビューの確認機能を強化した。 レビュー内容を俯瞰して管理する手間が削減され、開発者がPRの進捗把握や承認プロセスへスムーズに移行できる設計になっている。 チーム開発におけるコードレビューの停滞を防ぎ、CI/CDパイプラインへのマージ効率を向上させるための実用的な改善だ。"
-      },
-      "en": {
-        "title": "GitHub Enhances Pull Request Overview with Streamlined Branch Management, Merge Queue Controls, and Better Review Visibility",
-        "summary": "GitHub has shipped a significant update to the Pull Request Overview page, aiming to reduce friction for developers managing complex code reviews. The update introduces centralized controls for updating branches, managing merge queues directly within the interface, and gaining better visibility into pending comments and reviews. This redesign effectively solves the context-switching fatigue developers often face when navigating between disparate PR metadata and code diffs. By surface-level integration of these critical management tools, GitHub is helping teams accelerate the merge process and ensure that feedback loops remain tight. For engineering teams, this shift highlights the importance of minimizing navigation overhead during high-volume code review cycles to maintain consistent deployment velocity and developer morale."
-      }
-    },
-    "tool_tags": [
-      "GitHub Copilot"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-04T00:53:15.164Z"
-  },
-  {
     "id": "art-1796345578458-9hf0x",
     "source_id": "source-openrouter",
     "source_name": "OpenRouter Announcements",
@@ -54430,34 +54459,5 @@
       "音声"
     ],
     "created_at": "2026-11-22T00:31:49.157Z"
-  },
-  {
-    "id": "art-1795299412023-f9m5a",
-    "source_id": "source-claude-platform",
-    "source_name": "Claude Platform Release Notes",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#encryption-key-webhook-events",
-    "published_at": "2026-11-16T00:00:00.000Z",
-    "og_image_url": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
-    "title_ja": "Claude API更新：組織向けWebhookに「外部鍵失敗・復旧」の通知イベントが追加",
-    "summary_ja": "Claude Platformの組織向けWebhook機能が拡充され、ベータ版として「external_key.failed」と「external_key.recovered」の2つのイベントが追加された。 顧客管理暗号化キー（CMEK）がキー管理サービスから拒否された際や、復旧した際に即時通知が飛ぶようになる。",
-    "translations": {
-      "ja": {
-        "title": "Claude API更新：組織向けWebhookに「外部鍵失敗・復旧」の通知イベントが追加",
-        "summary": "Claude Platformの組織向けWebhook機能が拡充され、ベータ版として「external_key.failed」と「external_key.recovered」の2つのイベントが追加された。 顧客管理暗号化キー（CMEK）がキー管理サービスから拒否された際や、復旧した際に即時通知が飛ぶようになる。"
-      },
-      "en": {
-        "title": "Claude Platform adds webhook events for tracking external key failures and recovery in beta",
-        "summary": "Anthropic has expanded its Claude Platform organization webhooks by introducing two new event types currently in beta: external_key.failed and external_key.recovered. These hooks specifically track the status of customer-managed encryption keys, triggering when your key management service refuses an access request or when the connection successfully recovers. By integrating these webhooks, developers can now build automated safety nets to alert their teams or trigger circuit breakers the moment an encryption key issue disrupts Claude API operations. This provides a necessary observability layer for enterprise builders who must maintain uptime even when dealing with strict, external key infrastructure. Incorporating these events into your webhook listener logic is essential for proactively managing security-related service interruptions and minimizing downtime."
-      }
-    },
-    "tool_tags": [
-      "Claude"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-21T22:16:52.023Z"
   }
 ]
