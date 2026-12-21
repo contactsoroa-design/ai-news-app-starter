@@ -1,5 +1,115 @@
 [
   {
+    "id": "art-1797884371815-5evz4",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/papapan/articles/26ec968fb503f4",
+    "published_at": "2026-12-21T15:31:32.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--cmou64GH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25BE%2593%25E9%2587%258F%25E8%25AA%25B2%25E9%2587%2591%25E3%2581%258C%25E3%2581%2593%25E3%2582%258F%25E3%2581%2584%25E3%2581%25AE%25E3%2581%25A7%25E3%2580%2581%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AEAI%25E6%25A9%259F%25E8%2583%25BD%25E3%2581%25AB%25E5%2588%25A9%25E7%2594%25A8%25E5%2588%25B6%25E9%2599%2590%25E3%2582%2592%25E3%2581%25A4%25E3%2581%2591%25E3%2581%259F%25EF%25BC%2588Upstash%2520Redis%25E3%2583%25BB%25E5%2586%258D%25E7%2599%25BB%25E9%258C%25B2%25E5%25AF%25BE%25E7%25AD%2596%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%2591%25E3%2583%2591%25E3%2583%2591%25E3%2583%25B3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VmOTg0NmY4ZWIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "個人開発アプリで従量課金APIを賢く守る：Upstash Redisを活用したAI利用制限の実装と不正な再登録への対策",
+    "summary_ja": "生成AIの従量課金リスクを回避するため、個人開発アプリにてUpstash Redisを活用した高度な利用制限を実装した。 ユーザーごとの1日あたりの回数制限に加え、全体予算超過時の遮断や、アカウント削除・再登録による制限回避を防ぐための識別子管理を徹底。 APIコストを制御しつつ持続可能なサービス運営を行うための必須戦略を共有する。",
+    "translations": {
+      "ja": {
+        "title": "個人開発アプリで従量課金APIを賢く守る：Upstash Redisを活用したAI利用制限の実装と不正な再登録への対策",
+        "summary": "生成AIの従量課金リスクを回避するため、個人開発アプリにてUpstash Redisを活用した高度な利用制限を実装した。 ユーザーごとの1日あたりの回数制限に加え、全体予算超過時の遮断や、アカウント削除・再登録による制限回避を防ぐための識別子管理を徹底。 APIコストを制御しつつ持続可能なサービス運営を行うための必須戦略を共有する。"
+      },
+      "en": {
+        "title": "Protecting Indie AI Apps from Billing Spikes: Implementing Rate Limits with Upstash Redis and Preventing Abuse via Account Re-creation",
+        "summary": "To mitigate the risk of runaway costs from pay-as-you-go AI APIs, this developer implemented robust rate limiting in an indie journaling app using Upstash Redis. The system enforces strict per-user daily quotas and incorporates global budget thresholds to halt usage immediately if limits are breached. Critically, the implementation also addresses potential abuse by preventing users from bypassing rate limits through rapid account deletion and re-registration, ensuring that persistent identifiers block malicious actors. For indie developers, this architectural pattern is essential for balancing feature-rich AI functionality with financial stability. By treating API costs as a hard constraint and building defensive layers directly into the backend logic, solo builders can confidently scale their applications without fearing unpredictable and potentially devastating monthly billing invoices."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "コスト・API料金",
+      "開発"
+    ],
+    "created_at": "2026-12-21T20:19:31.815Z"
+  },
+  {
+    "id": "art-1797884364578-p2uhn",
+    "source_id": "source-vercel",
+    "source_name": "Vercel / v0 Blog",
+    "url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+    "published_at": "2026-12-21T07:00:00.000Z",
+    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6RG27wBbk6f6KOkLnroRMx/3669855608c6255f291cfd550a8e4bfd/vercel_httpsat.png",
+    "title_ja": "Vercel CLIが新機能「httpstat」を公開：デプロイ済み環境のDNS解決から接続完了までのレイテンシをコマンドラインで詳細計測可能に",
+    "summary_ja": "Vercel CLI（v69.5.0以降）に新機能「httpstat」が追加され、ターミナルから直接デプロイ済み環境のレスポンス速度を詳細計測できるようになった。 DNS解決、接続、TLSハンドシェイク、初動までの待機時間（TTFB）などを秒単位で可視化し、外部ツールなしでボトルネックを特定可能だ。 httpstatが未インストールでもcurl経由で動作するため、本番環境のネットワークパフォーマンスを即座に検証・改善する開発フローが大幅に効率化される。",
+    "translations": {
+      "ja": {
+        "title": "Vercel CLIが新機能「httpstat」を公開：デプロイ済み環境のDNS解決から接続完了までのレイテンシをコマンドラインで詳細計測可能に",
+        "summary": "Vercel CLI（v69.5.0以降）に新機能「httpstat」が追加され、ターミナルから直接デプロイ済み環境のレスポンス速度を詳細計測できるようになった。 DNS解決、接続、TLSハンドシェイク、初動までの待機時間（TTFB）などを秒単位で可視化し、外部ツールなしでボトルネックを特定可能だ。 httpstatが未インストールでもcurl経由で動作するため、本番環境のネットワークパフォーマンスを即座に検証・改善する開発フローが大幅に効率化される。"
+      },
+      "en": {
+        "title": "Vercel CLI adds httpstat command to measure granular deployment latency directly from your terminal for performance debugging",
+        "summary": "The latest Vercel CLI (v69.5.0+) introduces the httpstat utility, allowing developers to measure granular request latency directly from their terminal. By running a simple command against a linked project, engineers can visualize the exact breakdown of DNS lookup, connection establishment, TLS handshake duration, time-to-first-byte (TTFB), and total completion time. If the standalone binary is missing, the CLI automatically falls back to curl to maintain functionality. This streamlines performance debugging by providing immediate visibility into network bottlenecks without relying on third-party analytical tools. For builders constantly tuning serverless performance, this native integration simplifies the process of auditing production response times and verifying optimization efforts during the deployment lifecycle."
+      }
+    },
+    "tool_tags": [
+      "Vercel"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-21T20:19:24.578Z"
+  },
+  {
+    "id": "art-1797884353485-o1ukh",
+    "source_id": "source-claude-platform",
+    "source_name": "Claude Platform Release Notes",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-anthropic-managed",
+    "published_at": "2026-12-21T00:00:00.000Z",
+    "og_image_url": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+    "title_ja": "Anthropic、Google Cloud版Claude Opus 5.6で高速出力モードを提供開始――「speed: fast」設定でレスポンスを向上",
+    "summary_ja": "Anthropicは、Google Cloud上で提供するマネージドサービス版「Claude Opus 5.6」において、高速出力モードの提供を開始した。 APIリクエスト時に「speed: \"fast\"」パラメーターを指定することで、従来の標準モデルよりも迅速なレスポンスが得られる一方、利用料金はプレミアム価格設定となる。",
+    "translations": {
+      "ja": {
+        "title": "Anthropic、Google Cloud版Claude Opus 5.6で高速出力モードを提供開始――「speed: fast」設定でレスポンスを向上",
+        "summary": "Anthropicは、Google Cloud上で提供するマネージドサービス版「Claude Opus 5.6」において、高速出力モードの提供を開始した。 APIリクエスト時に「speed: \"fast\"」パラメーターを指定することで、従来の標準モデルよりも迅速なレスポンスが得られる一方、利用料金はプレミアム価格設定となる。"
+      },
+      "en": {
+        "title": "Anthropic launches fast mode for Claude Opus 5.6 on Google Cloud, prioritizing speed over base pricing",
+        "summary": "Anthropic has officially introduced a \"fast mode\" for Claude Opus 5.6 specifically for its Google Cloud managed platform, allowing developers to optimize for lower latency at a premium cost. By simply setting the speed parameter to \"fast\" within their API requests, users can significantly accelerate output generation compared to the standard model throughput. This addition provides a strategic lever for developers building real-time AI agents or interactive interfaces where latency is a critical performance metric. While this feature introduces higher pricing tiers, it grants builders necessary control over the tradeoff between inference speed and operational budget. For production applications, this allows fine-tuned balancing between expensive, high-quality reasoning and the immediate response times required for competitive, user-facing AI products."
+      }
+    },
+    "tool_tags": [
+      "Claude"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-21T20:19:13.485Z"
+  },
+  {
+    "id": "art-1797884347054-j3cut",
+    "source_id": "source-aws-ml",
+    "source_name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+    "published_at": "2026-12-21T19:48:44.000Z",
+    "og_image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/18/ML-22297-featured-image-1121x630.png",
+    "title_ja": "SnapLogic、Amazon Bedrock AgentCore活用でETL移行コストを最大80%削減する「SLIM」を開発・発表",
+    "summary_ja": "SnapLogicが発表した「SLIM」は、Amazon Bedrock AgentCoreを活用したAI駆動のETL・レガシーシステム移行ツールだ。 移行ライフサイクルの全5フェーズを自動化することで、独自のエージェント基盤を構築することなく、移行コストを最大80%削減することに成功した。",
+    "translations": {
+      "ja": {
+        "title": "SnapLogic、Amazon Bedrock AgentCore活用でETL移行コストを最大80%削減する「SLIM」を開発・発表",
+        "summary": "SnapLogicが発表した「SLIM」は、Amazon Bedrock AgentCoreを活用したAI駆動のETL・レガシーシステム移行ツールだ。 移行ライフサイクルの全5フェーズを自動化することで、独自のエージェント基盤を構築することなく、移行コストを最大80%削減することに成功した。"
+      },
+      "en": {
+        "title": "SnapLogic unveils SLIM, an AI-powered ETL migration tool cutting legacy system costs by up to 80% via Bedrock AgentCore",
+        "summary": "SnapLogic has introduced SLIM (SnapLogic Intelligent Modernizer), an AI-powered engine built on Amazon Bedrock AgentCore that automates the entire five-phase lifecycle of legacy ETL migrations. By leveraging a managed agent runtime rather than building its own proprietary agent infrastructure from scratch, the team successfully reduced overall migration costs by up to 80%. This architectural decision highlights how developers can accelerate time-to-production for complex enterprise workflows without getting bogged down in the maintenance of agent backends. For engineers and architects tasked with technical debt reduction, this case study underscores the significant efficiency gains available when prioritizing managed agent orchestration frameworks over custom-built AI tooling, allowing teams to focus on core migration logic rather than underlying orchestration plumbing."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-21T20:19:07.054Z"
+  },
+  {
     "id": "art-1797883415753-n3j03",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -11867,32 +11977,6 @@
     "created_at": "2026-12-20T01:03:14.719Z"
   },
   {
-    "id": "art-1797728588329-hwdhn",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/sdb_blog/articles/007-ikukyu-ai-game",
-    "published_at": "2026-12-19T22:00:08.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0uAkl6hF--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2582%25B2%25E4%25BC%2591%25E4%25B8%25AD%25E3%2581%25AB%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2581%258B%25E3%2582%2589AI%25E3%2581%25AB%25E9%25A0%25BC%25E3%2582%2593%25E3%2581%25A7%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Asahi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyODFjNDczOTguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BD%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A3%25E3%2583%25AB%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q5Nzk4MmI5YmEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "育休中のエンジニアがスマホとAIのみで開発した60人対戦のバトルロワイヤルゲーム：PCなしの環境で実現したプロセス",
-    "summary_ja": "エンジニアが2ヶ月間の育休中に、PCを使わずスマホとAIのみを活用して60人同時対戦のバトルロワイヤルゲームを開発した事例。 育児で両手が塞がる制約下で、AIによるコーディング支援を駆使し、スマホからの指示出しだけでゲームロジックと実装を完遂した。 WebエンジニアがWeb以外の領域へ越境し、開発環境が制約される状況でもプロダクトを作り切るための実践的なAI活用術として非常に示唆に富む内容だ。",
-    "translations": {
-      "ja": {
-        "title": "育休中のエンジニアがスマホとAIのみで開発した60人対戦のバトルロワイヤルゲーム：PCなしの環境で実現したプロセス",
-        "summary": "エンジニアが2ヶ月間の育休中に、PCを使わずスマホとAIのみを活用して60人同時対戦のバトルロワイヤルゲームを開発した事例。 育児で両手が塞がる制約下で、AIによるコーディング支援を駆使し、スマホからの指示出しだけでゲームロジックと実装を完遂した。 WebエンジニアがWeb以外の領域へ越境し、開発環境が制約される状況でもプロダクトを作り切るための実践的なAI活用術として非常に示唆に富む内容だ。"
-      },
-      "en": {
-        "title": "How an engineer developed a 60-player battle royale game entirely on a smartphone using AI during parental leave",
-        "summary": "A software engineer successfully built a 60-player battle royale robot game during a two-month parental leave, despite having no access to a PC. With both hands tied by childcare duties, the developer relied solely on their smartphone and LLMs to handle all coding, logic, and asset generation tasks. This experiment demonstrates that Web engineers can effectively cross into new domains like game development even under severe environmental constraints, provided they leverage AI as a primary driver. The author details the specific workflows and prompts that allowed them to ship a functioning multiplayer game without ever opening an IDE, serving as a compelling case study on the new frontier of mobile-first development productivity."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-20T01:03:08.329Z"
-  },
-  {
     "id": "art-1797726758549-pplhl",
     "source_id": "source-simonwillison",
     "source_name": "Simon Willison's Weblog",
@@ -12056,32 +12140,6 @@
     "created_at": "2026-12-19T22:17:34.974Z"
   },
   {
-    "id": "art-1797717794273-nvjr9",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/agapovms/articles/7b411963b35c51",
-    "published_at": "2026-12-19T15:05:35.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--phJBERhL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25B4%25844%25E4%25B8%2587%25E4%25BB%25B6%25E3%2581%25AE%25E5%2586%2599%25E7%259C%259F%25E3%2583%25BB%25E5%258B%2595%25E7%2594%25BB%25E3%2582%2592%25E6%2589%25B1%25E3%2581%2586iOS%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25A7%25E3%2580%2581%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2581%258C%25E3%2581%2582%25E3%2582%258B%25E3%2581%25AE%25E3%2581%25AB%25E3%2582%25B5%25E3%2583%25A0%25E3%2583%258D%25E3%2582%25A4%25E3%2583%25AB%25E3%2581%258C%25E9%2581%2585%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E7%2590%2586%25E7%2594%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Mikhail%2520Agapov%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzdNb0U0MG9wNkFRTDh1a0ZjX1NMTG5kZEdxdmF4WWhTMVdrRWJTLVdueU8zeTJ3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "約4万件のメディアを扱うiOSアプリ、キャッシュがあるのにサムネイル表示が遅延する問題の正体とは（画像読み込みキューの詰まりを解消）",
-    "summary_ja": "約4万件、合計400GBのメディアを扱うiOSアプリで、キャッシュがあるにもかかわらずサムネイル表示が遅延する問題が発生した。 原因はキャッシュの欠落ではなく、高速スクロール中に過去の表示用リクエストがキューに溜まり、現在必要な処理を阻害する「行列の詰まり」だった。 開発者はキャッシュの有無だけでなく、画像読み込みの優先度管理や不要なリクエストのキャンセル機構を実装することが、メディア多用アプリのUXを維持する鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "約4万件のメディアを扱うiOSアプリ、キャッシュがあるのにサムネイル表示が遅延する問題の正体とは（画像読み込みキューの詰まりを解消）",
-        "summary": "約4万件、合計400GBのメディアを扱うiOSアプリで、キャッシュがあるにもかかわらずサムネイル表示が遅延する問題が発生した。 原因はキャッシュの欠落ではなく、高速スクロール中に過去の表示用リクエストがキューに溜まり、現在必要な処理を阻害する「行列の詰まり」だった。 開発者はキャッシュの有無だけでなく、画像読み込みの優先度管理や不要なリクエストのキャンセル機構を実装することが、メディア多用アプリのUXを維持する鍵となる。"
-      },
-      "en": {
-        "title": "Why your iOS app thumbnails stay slow despite disk caching: solving the request queue bottleneck for high-volume media apps",
-        "summary": "An iOS developer managing a library of 40,000 items, totaling 400GB of media, faced a frustrating performance issue: thumbnails loaded slowly despite having valid on-disk caches. The bottleneck wasn't the cache itself, but a queueing error where requests for images the user had already scrolled past blocked the loading of images currently in view. This \"clogged pipe\" scenario creates artificial latency for the visible UI. The key takeaway for mobile developers is that managing image throughput requires more than just caching files; you must implement intelligent request prioritization and cancel pending loading tasks as users navigate away. Ensuring that current requests jump to the head of the queue is essential for keeping high-volume media apps snappy."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-19T22:03:14.273Z"
-  },
-  {
     "id": "art-1797717776444-xfd25",
     "source_id": "source-simonwillison",
     "source_name": "Simon Willison's Weblog",
@@ -12107,33 +12165,6 @@
       "研究"
     ],
     "created_at": "2026-12-19T22:02:56.444Z"
-  },
-  {
-    "id": "art-1797716883581-ff7nj",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/yicode/articles/kosoku-ryokin-api",
-    "published_at": "2026-12-19T17:30:46.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--pO2vE8IZ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%259C%258826%252C000%25E5%2586%2586%25E3%2581%25AE%25E9%25AB%2598%25E9%2580%259F%25E6%2596%2599%25E9%2587%2591API%25E3%2581%258C%25E9%2581%258E%25E5%2589%25B0%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25A7%25E3%2580%2581%25E6%259C%2588980%25E5%2586%2586%25E3%2581%25A7%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yicode%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg1MDc4ZmM3YWIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "月額2.6万円の高速料金APIは高すぎた：個人開発で「月980円・15万回」の特化型APIを自作し、ニッチな市場の隙間を突く戦略",
-    "summary_ja": "既存の高速料金APIは月額26,000円で5,000回までという高価格設定がネックであったため、著者は料金計算に特化した月額980円で15万回利用可能なAPIを個人開発で構築した。 NAVITIME等の多機能APIとは異なり、「高速料金を知る」という単一機能へ絞り込むことで圧倒的なコスト優位性を実現した。 巨大な総合サービスが提供する機能のなかに、過剰スペックと高コストの隙間を見つけることが、個人開発者が収益化可能なニッチサービスを創出する最短ルートとなる。",
-    "translations": {
-      "ja": {
-        "title": "月額2.6万円の高速料金APIは高すぎた：個人開発で「月980円・15万回」の特化型APIを自作し、ニッチな市場の隙間を突く戦略",
-        "summary": "既存の高速料金APIは月額26,000円で5,000回までという高価格設定がネックであったため、著者は料金計算に特化した月額980円で15万回利用可能なAPIを個人開発で構築した。 NAVITIME等の多機能APIとは異なり、「高速料金を知る」という単一機能へ絞り込むことで圧倒的なコスト優位性を実現した。 巨大な総合サービスが提供する機能のなかに、過剰スペックと高コストの隙間を見つけることが、個人開発者が収益化可能なニッチサービスを創出する最短ルートとなる。"
-      },
-      "en": {
-        "title": "Developer replaces $26,000/month enterprise toll API with custom $980/month microservice, exposing a massive gap for specialized, function-specific APIs",
-        "summary": "Faced with enterprise toll-road APIs costing $26,000 per month for just 5,000 calls, a solo developer built a specialized alternative for $980 monthly that supports 150,000 requests. While comprehensive providers like NAVITIME offer integrated mapping and traffic data, this lightweight API strips away the bloat to focus solely on pricing calculations. By isolating a single high-value function rather than attempting to replicate expensive, multi-feature platforms, the developer created a cost-effective solution for users who only need specific data. The practical takeaway for builders is clear: large incumbents often leave profitable gaps in their product suites by forcing enterprise pricing on simple use cases; targeting those specific, over-served features allows for viable, lean SaaS products."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-19T21:48:03.581Z"
   },
   {
     "id": "art-1797702483866-1su8d",
@@ -42369,34 +42400,6 @@
       "開発"
     ],
     "created_at": "2026-12-05T04:48:19.764Z"
-  },
-  {
-    "id": "art-1796442464566-tjddi",
-    "source_id": "source-vercel",
-    "source_name": "Vercel / v0 Blog",
-    "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
-    "published_at": "2026-12-04T00:00:00.000Z",
-    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1Ygbqr9EKoBdNiN7QtWGoQ/a3384397e0eaf5b6e222cf39d37afe19/image__1_.png",
-    "title_ja": "Vercelがコーディング特化の軽量モデル「Tinsel Alpha」をAI Gatewayで公開、エージェントのサブタスク処理に最適化",
-    "summary_ja": "Vercelは、AI Gateway向けに軽量モデル「Tinsel Alpha」のステルスプレビュー版を無料公開した。 本モデルは複雑な推論を担う上位モデルと併用し、コーディングの反復作業やツール呼び出し、ドキュメント要約といった特定タスクを肩代わりする設計だ。 Zero Data Retention（データ保持なし）には非対応である点に注意が必要だが、AIエージェントのワークフロー構築において、大規模モデルのコストを抑えつつ高速に動作させるための最適解となる。",
-    "translations": {
-      "ja": {
-        "title": "Vercelがコーディング特化の軽量モデル「Tinsel Alpha」をAI Gatewayで公開、エージェントのサブタスク処理に最適化",
-        "summary": "Vercelは、AI Gateway向けに軽量モデル「Tinsel Alpha」のステルスプレビュー版を無料公開した。 本モデルは複雑な推論を担う上位モデルと併用し、コーディングの反復作業やツール呼び出し、ドキュメント要約といった特定タスクを肩代わりする設計だ。 Zero Data Retention（データ保持なし）には非対応である点に注意が必要だが、AIエージェントのワークフロー構築において、大規模モデルのコストを抑えつつ高速に動作させるための最適解となる。"
-      },
-      "en": {
-        "title": "Vercel Launches Tinsel Alpha on AI Gateway, a Lightweight Model Optimized for Coding Subtasks and Agent Tool Calling",
-        "summary": "Vercel has quietly launched Tinsel Alpha, a lightweight coding-focused model, now available as a free preview on its AI Gateway. Designed specifically for repeatable agentic workflows, it excels at focused coding subtasks, tool calling, and document extraction, effectively serving as an offload engine for larger, more expensive reasoning models. By pairing Tinsel Alpha with powerful LLMs, developers can streamline complex orchestrations while cutting latency and costs. Notably, the model does not support Zero Data Retention policies, so developers should manage data privacy accordingly. It is accessible via the AI SDK or OpenAI and Anthropic-compatible APIs, making it a drop-in replacement for specific coding operations within existing agentic pipelines."
-      }
-    },
-    "tool_tags": [
-      "Vercel"
-    ],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-05T03:47:44.566Z"
   },
   {
     "id": "art-1796428946969-w1f5b",
