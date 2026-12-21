@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1797833887791-z3kti",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/tohoku_kogoto/n/ne9809d71ef72",
+    "published_at": "2026-12-21T05:44:42.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/353091350/rectangle_large_type_2_35e9551a5359cf9a9c7d295d51397e9f.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "自動化システムの「二重投稿」を防ぐための教訓：API設計で必須となる「冪等性（べきとうせい）」の重要性について",
+    "summary_ja": "自動化ツールを利用してSNS投稿を効率化する際、エラーによるリトライ処理が「二重投稿」を引き起こすリスクがある。 これを根本的に解決するには、同じリクエストを何度送っても結果が変わらない「冪等性」を設計段階で担保することが不可欠だ。 開発者は、外部APIとの通信を行う前に、リクエストIDの生成やデータベースへの状態保存を徹底し、異常終了時でも一貫性を維持できる堅牢なパイプラインを構築する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "自動化システムの「二重投稿」を防ぐための教訓：API設計で必須となる「冪等性（べきとうせい）」の重要性について",
+        "summary": "自動化ツールを利用してSNS投稿を効率化する際、エラーによるリトライ処理が「二重投稿」を引き起こすリスクがある。 これを根本的に解決するには、同じリクエストを何度送っても結果が変わらない「冪等性」を設計段階で担保することが不可欠だ。 開発者は、外部APIとの通信を行う前に、リクエストIDの生成やデータベースへの状態保存を徹底し、異常終了時でも一貫性を維持できる堅牢なパイプラインを構築する必要がある。"
+      },
+      "en": {
+        "title": "Learning the hard way: How to prevent duplicate automation posts by implementing idempotency in your API design",
+        "summary": "Automating workflows with APIs brings efficiency, but failures often trigger retries that inadvertently cause duplicate posts or payments. The critical safeguard against this is implementing idempotency, ensuring that submitting the same request multiple times has no additional effect beyond the initial success. For builders, relying on simple execution scripts isn't enough; you must explicitly handle request uniqueness through idempotency keys and state tracking in your database. Without these guardrails, transient network errors become production incidents. Whether you are building posting bots or transaction engines, the lesson is clear: treating state persistence as a core architectural requirement, rather than an afterthought, is the only way to build truly reliable automation systems that withstand unexpected failures."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-21T06:18:07.791Z"
+  },
+  {
+    "id": "art-1797833880498-hp8co",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
+    "published_at": "2026-12-21T05:53:08.000Z",
+    "og_image_url": "https://images.theconversation.com/files/778593/original/file-20261215-62-fc7rrz.jpg?ixlib=rb-4.1.1&rect=0%2C521%2C6247%2C3123&q=45&auto=format&w=1356&h=668&fit=crop",
+    "title_ja": "AIエージェントによる自動ショッピングの台頭とセキュリティ上の懸念：実運用におけるリスクと対策の現在地",
+    "summary_ja": "AIエージェントがクリスマスプレゼントの選定から購入までを代行する時代が到来したが、プライバシーや詐欺のリスクが新たな課題となっている。 ユーザーの認証情報や支払い権限をエージェントに委ねる際、適切なセキュリティガードレールや利用権限の制限が不可欠だ。 開発者は、利便性と引き換えに増大する攻撃対象領域を理解し、エージェントの実装において厳格なアクセス制御を設計することが求められる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントによる自動ショッピングの台頭とセキュリティ上の懸念：実運用におけるリスクと対策の現在地",
+        "summary": "AIエージェントがクリスマスプレゼントの選定から購入までを代行する時代が到来したが、プライバシーや詐欺のリスクが新たな課題となっている。 ユーザーの認証情報や支払い権限をエージェントに委ねる際、適切なセキュリティガードレールや利用権限の制限が不可欠だ。 開発者は、利便性と引き換えに増大する攻撃対象領域を理解し、エージェントの実装において厳格なアクセス制御を設計することが求められる。"
+      },
+      "en": {
+        "title": "The rise of autonomous AI shopping agents and the emerging security challenges for consumer trust and safety",
+        "summary": "As AI agents evolve to handle complex consumer tasks like holiday shopping, from product discovery to actual payment, they bring critical security vulnerabilities to the forefront of e-commerce. Handing over authentication credentials and payment authorization to autonomous systems creates significant attack vectors for phishing or unauthorized spending. The core tension lies in balancing the convenience of agent-driven automation with the risks of implicit trust in automated decision-making. For developers building or integrating these agents, implementing robust security guardrails and granular permission controls is not optional—it is a functional requirement. Builders must architect systems that strictly limit agent scope and verify intent to prevent systemic exploitation, ensuring that the next wave of AI utility does not become a widespread liability."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-21T06:18:00.498Z"
+  },
+  {
+    "id": "art-1797833874499-zqkvo",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/niwa_manaho/items/a786e4d72ba7c9d935f6",
+    "published_at": "2026-12-21T06:16:01.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzMDAzNjQ5JTJGMmRmZDlkZDM3Y2UzNzY3YTMzMzQ5NmU0NjRmYWUxODBjY2FlM2Y0ZCUyRmxhcmdlLnBuZyUzRjE2NzA1NzM5MDk_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWQzOWRlMjU4NzQyNmQ3M2ExZTk1NTJkNGQxODYxZTQ2%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY4YTMwMDIzOGRmNzg0YzlmYzRlMDY4M2JjMjE0MWIzYzhjNWI3YjU4JTJGb3JpZ2luYWwuanBnJTNGMTYzODI4NjQ3Mz9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz04OTA0NmRlOWFjOTQ5ZWJiZjA3OWQ3NjEyZDJiZWQ3ZA%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dc466327c27f39509903320a9be7ea51e?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU5JTlEJTlFJUUzJTgyJUE4JUUzJTgzJUIzJUUzJTgyJUI4JUUzJTgzJThCJUUzJTgyJUEyJUUzJTgxJThDTWV0YSVFMyU4MSVBRSVFMyU4MCU4Q011c2UlRTMlODAlOEQlRTMlODElQTdHbWFpbCVFMyU4MSVBRSVFNSVBRSU5QSVFNiU5QyU5RiVFMyU4MyU4MSVFMyU4MiVBNyVFMyU4MyU4MyVFMyU4MiVBRiVFMyU4MiU5MiVFOCU4NyVBQSVFNSU4QiU5NSVFNSU4QyU5NiVFMyU4MSU5NyVFMyU4MSVBNiVFMyU4MSVCRiVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWE0ODBmZjU5MDM4NmJlNTUxMDY1ODRmZTI0MWExZGU5&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBuaXdhX21hbmFobyZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTE1ODkyZmI0NzBlMzNjYmI5MmMxMDVhNDdhNjIwNzY5&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=UWlpdGHmoKrlvI_kvJrnpL4&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=64fcd4099599db64ac6e0ccd71049b5d",
+    "title_ja": "非エンジニアがMetaの「Muse」を活用、Gmailの定時自動チェック環境をノーコードで構築した実録",
+    "summary_ja": "非エンジニアがMetaのAIツール「Muse」を駆使し、Gmailの受信トレイを自動巡回するワークフローを構築した事例を紹介する。 プログラムコードを一行も書かずに、特定の件名や送信者を検知して特定アクションを起こす仕組みを実装。 技術的な障壁を感じていた層にとって、ノーコードAIツールは業務効率化の強力な武器となる。 AIを活用すればエンジニアリングの知識がなくても、日常的なPC作業のルーチンを自ら自動化できるという実例だ。",
+    "translations": {
+      "ja": {
+        "title": "非エンジニアがMetaの「Muse」を活用、Gmailの定時自動チェック環境をノーコードで構築した実録",
+        "summary": "非エンジニアがMetaのAIツール「Muse」を駆使し、Gmailの受信トレイを自動巡回するワークフローを構築した事例を紹介する。 プログラムコードを一行も書かずに、特定の件名や送信者を検知して特定アクションを起こす仕組みを実装。 技術的な障壁を感じていた層にとって、ノーコードAIツールは業務効率化の強力な武器となる。 AIを活用すればエンジニアリングの知識がなくても、日常的なPC作業のルーチンを自ら自動化できるという実例だ。"
+      },
+      "en": {
+        "title": "How a non-engineer automated routine Gmail checks using Meta's AI-powered 'Muse' workflow builder",
+        "summary": "This case study details how a non-technical user successfully automated daily Gmail inbox management by leveraging Meta's 'Muse' platform. Without writing a single line of traditional code, the creator built a custom workflow that detects incoming emails with specific subjects or senders to trigger immediate actions. This project demonstrates that modern AI-powered no-code tools are becoming vital assets for business productivity, effectively lowering the technical barrier to entry for workflow automation. It serves as a practical blueprint for non-engineers proving that you no longer need software development expertise to reclaim time by automating repetitive daily digital tasks. Ultimately, the piece highlights how generative AI is shifting control over personal computing efficiency back to the end user."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-21T06:17:54.499Z"
+  },
+  {
+    "id": "art-1797833866815-mluca",
+    "source_id": "source-arxiv",
+    "source_name": "arXiv (cs.AI / cs.CL)",
+    "url": "https://arxiv.org/abs/2612.29654",
+    "published_at": "2026-12-21T05:00:00.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "数式処理アルゴリズムにブレイクスルー：Lean 4検証済みの除算フリー終結式計算で、3次終結式Res3,3を12回の積で計算可能に",
+    "summary_ja": "最新の研究により、シンボリック計算における「除算フリー終結式」の計算効率が飛躍的に向上した。 Lean 4.37.0で検証された手法を用いることで、3次終結式Res3,3の計算を従来のシルベスター行列式の65回やベズー行列式の15回から、わずか12回の乗算にまで圧縮することに成功した。 この成果は、楕円曲線上の代数的特異性やサブセット和問題の解法における計算資源の大幅な削減を示唆しており、将来的な暗号解析や高度な数式処理エンジンの最適化における重要な指標となる。",
+    "translations": {
+      "ja": {
+        "title": "数式処理アルゴリズムにブレイクスルー：Lean 4検証済みの除算フリー終結式計算で、3次終結式Res3,3を12回の積で計算可能に",
+        "summary": "最新の研究により、シンボリック計算における「除算フリー終結式」の計算効率が飛躍的に向上した。 Lean 4.37.0で検証された手法を用いることで、3次終結式Res3,3の計算を従来のシルベスター行列式の65回やベズー行列式の15回から、わずか12回の乗算にまで圧縮することに成功した。 この成果は、楕円曲線上の代数的特異性やサブセット和問題の解法における計算資源の大幅な削減を示唆しており、将来的な暗号解析や高度な数式処理エンジンの最適化における重要な指標となる。"
+      },
+      "en": {
+        "title": "Breakthrough in symbolic computation: Lean 4 verification enables division-free Res3,3 cubic resultant calculation using only 12 multiplications",
+        "summary": "Researchers have achieved a massive optimization in symbolic computation by minimizing the multiplication complexity of division-free resultants. Leveraging Lean 4.37.0 to verify 2,032 machine-checked theorems, the team successfully reduced the calculation of the monic cubic resultant Res3,3 to just 12 generic multiplications. This is a significant improvement over previous benchmarks, which required 15 operations via Bezoutian expansion or 65 via Sylvester determinants. Beyond the cubic case, the study establishes new efficiency bounds for Res3,2 and Res4,3 across commutative rings. For developers building high-performance algebra engines or cryptographic libraries, these results provide a concrete blueprint for replacing heavy determinant-based computations with optimized straight-line programs, directly lowering the computational overhead required for elliptic-curve summation ideals and integer-based subset-sum algorithms."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-21T06:17:46.815Z"
+  },
+  {
     "id": "art-1797832989084-b80op",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -7369,32 +7474,6 @@
     "created_at": "2026-12-20T11:03:05.918Z"
   },
   {
-    "id": "art-1797764579900-obnig",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/4413ysfactory/n/ne0c117c5d28e",
-    "published_at": "2026-12-20T11:00:15.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/352782092/rectangle_large_type_2_d61483d45ef5ee0667daa2c8c5f4843e.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "個人開発3作目で陥る「完璧主義」の罠：なぜ「少なく早く出す」と誓ったはずなのに、機能を作り込みすぎて疲弊してしまうのか",
-    "summary_ja": "3本目の個人開発プロジェクトにおいて、当初の目標であった「少なく早く出す」という原則を破り、機能を作り込みすぎて飽きてしまう現象についての考察。 リリース前の過剰な機能実装は、開発者のモチベーションを削ぎ、プロダクトを死蔵させる最大のリスク要因となる。 このジレンマを回避するためには、MVP（実用最小限の製品）の定義を厳格に守り、初期検証に必要な最低限のコア機能以外は「後回しリスト」へ回す勇気を持つべきだという教訓を再確認する。",
-    "translations": {
-      "ja": {
-        "title": "個人開発3作目で陥る「完璧主義」の罠：なぜ「少なく早く出す」と誓ったはずなのに、機能を作り込みすぎて疲弊してしまうのか",
-        "summary": "3本目の個人開発プロジェクトにおいて、当初の目標であった「少なく早く出す」という原則を破り、機能を作り込みすぎて飽きてしまう現象についての考察。 リリース前の過剰な機能実装は、開発者のモチベーションを削ぎ、プロダクトを死蔵させる最大のリスク要因となる。 このジレンマを回避するためには、MVP（実用最小限の製品）の定義を厳格に守り、初期検証に必要な最低限のコア機能以外は「後回しリスト」へ回す勇気を持つべきだという教訓を再確認する。"
-      },
-      "en": {
-        "title": "The Trap of Over-Engineering Your Third Side Project: Why Developers Abandon Simple Shipping Goals for Bloated Feature Sets",
-        "summary": "Developers building their third side project often fall victim to the 'perfect product' trap, violating their own principles of shipping fast and small by over-engineering features. This tendency to polish unnecessary components destroys personal momentum and poses a lethal risk to the project's survival, as developers grow weary before even launching. To overcome this dilemma, one must enforce a stricter definition of the MVP (Minimum Viable Product) and muster the courage to push non-essential ideas to a backlog until after the initial validation. Ultimately, the lesson is that speed is the only metric that matters at the start, and adding polish early is simply premature optimization disguised as progress."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-20T11:02:59.900Z"
-  },
-  {
     "id": "art-1797764573596-2qhiy",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -7524,32 +7603,6 @@
       "研究"
     ],
     "created_at": "2026-12-20T10:33:18.339Z"
-  },
-  {
-    "id": "art-1797762789900-4133e",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/fmradio63/items/f394a20a0f0c2a2551fd",
-    "published_at": "2026-12-20T10:18:36.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkZmODI2YjhkMGRkN2Q5NjNjYzg2MDNhNWQ3YjE1NjU4Mz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZDU4YWFhODdkODAwZTg0OTJjMjYxOTllY2IxMTc5MzA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D5c0ec33ee600069664a8aa574b01ffcd?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2hhdEdQVCVFMyU4MSVBQiVFMyU4MCU4RSVFMyU4MSU4NCVFMyU4MSU4NCVFNiU4NCU5RiVFMyU4MSU5OCVFMyU4MSVBQiVFMyU4MSVCRSVFMyU4MSVBOCVFMyU4MiU4MSVFMyU4MSVBNiVFMyU4MCU4RiVFMyU4MSVBOCVFOSVBMCVCQyVFMyU4MiU4MCVFMyU4MSVBOCVFNSVBNCVCMSVFNiU5NSU5NyVFMyU4MSU5OSVFMyU4MiU4QiVFNyU5MCU4NiVFNyU5NCVCMSVFMyU4MCU4MiVFNyU5QiVCNCVFMyU4MSU5NyVFNiU5NiVCOTMlRTQlQkUlOEImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0xNzllN2E1YzNiNjI5Yzk4ZDA2YjBmOWEzNzM0MTBlYw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmbXJhZGlvNjMmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xNzMxMDZkYjJkNTVjZmRjNWQ4MTQ3Njc3YWIyZjQ4OA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f6cafc557a4f7b62e999cb8350081632",
-    "title_ja": "「いい感じにまとめて」はなぜ失敗するのか？ChatGPTへの指示精度を高める4つの判断軸とプロンプト改善術",
-    "summary_ja": "ChatGPTへ「いい感じにまとめて」と曖昧に依頼すると出力がブレる原因は、指示に判断材料が欠如していることにある。 AIは誰向けで、何が目的で、どんな出力形式か、守るべき条件は何かという「4つの軸」が提示されない限り、無難で抽象的な回答しか生成できない。 プロンプトエンジニアリングにおいて、ターゲット層の定義や目的の具体化は、指示の解釈齟齬を防ぎ、意図したクオリティを確実に引き出すための必須条件である。",
-    "translations": {
-      "ja": {
-        "title": "「いい感じにまとめて」はなぜ失敗するのか？ChatGPTへの指示精度を高める4つの判断軸とプロンプト改善術",
-        "summary": "ChatGPTへ「いい感じにまとめて」と曖昧に依頼すると出力がブレる原因は、指示に判断材料が欠如していることにある。 AIは誰向けで、何が目的で、どんな出力形式か、守るべき条件は何かという「4つの軸」が提示されない限り、無難で抽象的な回答しか生成できない。 プロンプトエンジニアリングにおいて、ターゲット層の定義や目的の具体化は、指示の解釈齟齬を防ぎ、意図したクオリティを確実に引き出すための必須条件である。"
-      },
-      "en": {
-        "title": "Why 'summarize this nicely' fails with ChatGPT and how 4 specific prompt parameters fix output quality",
-        "summary": "Asking ChatGPT to summarize things 'nicely' consistently leads to poor results because the model lacks the necessary context to make judgment calls. Without explicitly defining four core pillars—the target audience, the specific goal, the required output format, and constraints to follow—the model defaults to generic, average responses that often miss the mark. Effective prompt engineering requires moving beyond vague intent; providing these explicit constraints prevents misinterpretation and forces the AI to align with your desired outcome. For developers and power users, the practical lesson is that output quality depends entirely on how much decision-making structure you provide in your initial prompt rather than relying on the model to guess your preferences."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-20T10:33:09.900Z"
   },
   {
     "id": "art-1797762780461-6pnml",
@@ -8865,33 +8918,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-20T03:32:27.075Z"
-  },
-  {
-    "id": "art-1797736664618-3dsh2",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471",
-    "published_at": "2026-12-20T00:20:09.000Z",
-    "og_image_url": null,
-    "title_ja": "中国、AIで下水処理施設を最適化：エネルギー消費を20%削減するインダストリアルAIの導入事例",
-    "summary_ja": "中国の環境インフラ企業が、AIを活用して下水処理のプロセス制御を自動化する事例が増加している。 機械学習モデルがリアルタイムで水位や汚濁負荷を解析し、薬品投入量や送風量を自動調整することで、エネルギー消費を20%以上削減することに成功した。 AI活用はLLMのような消費者向け領域だけでなく、物理的なインフラ管理やプロセス最適化において極めて高い投資対効果を生む。 ハードウェアとソフトウェアを統合したインダストリアルAIの可能性に、エンジニアは注目すべきだ。",
-    "translations": {
-      "ja": {
-        "title": "中国、AIで下水処理施設を最適化：エネルギー消費を20%削減するインダストリアルAIの導入事例",
-        "summary": "中国の環境インフラ企業が、AIを活用して下水処理のプロセス制御を自動化する事例が増加している。 機械学習モデルがリアルタイムで水位や汚濁負荷を解析し、薬品投入量や送風量を自動調整することで、エネルギー消費を20%以上削減することに成功した。 AI活用はLLMのような消費者向け領域だけでなく、物理的なインフラ管理やプロセス最適化において極めて高い投資対効果を生む。 ハードウェアとソフトウェアを統合したインダストリアルAIの可能性に、エンジニアは注目すべきだ。"
-      },
-      "en": {
-        "title": "China Accelerates Industrial AI Deployment, Using Machine Learning to Cut Sewage Treatment Energy Consumption by Over 20 Percent",
-        "summary": "China is rapidly scaling the deployment of AI-driven control systems within its vast network of sewage treatment facilities, moving well beyond simple automation into real-time optimization. By utilizing machine learning models to continuously analyze influent water quality and flow, these systems autonomously tune chemical dosing and aeration patterns. The results are significant: facilities have reported energy consumption reductions exceeding 20 percent while maintaining strict environmental compliance. For builders and engineers, this represents a crucial pivot point: AI value is not merely in text generation or chat interfaces, but in deep industrial optimization. The success of this infrastructure upgrade underscores that the highest ROI for AI development often resides in traditional, resource-intensive physical operations."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-20T03:17:44.618Z"
   },
   {
     "id": "art-1797736656204-9tfj5",
@@ -10472,33 +10498,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-19T16:48:04.086Z"
-  },
-  {
-    "id": "art-1797697980977-6xmfn",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/tsuginoteworks/articles/4c03fa6617eb38",
-    "published_at": "2026-12-19T11:41:26.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--5yL6Jlcc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:G%25E6%25A4%259C%25E5%25AE%259A2027%25E5%25B9%25B4%25E7%25AC%25AC1%25E5%259B%259E%25E3%2581%25AE%25E7%2594%25B3%25E8%25BE%25BC%25E7%25B7%25A0%25E5%2588%2587%25E3%2581%25AF%25E3%2581%2584%25E3%2581%25A4%25EF%25BC%259F%25E5%258F%2597%25E9%25A8%2593%25E6%2596%2599%25E3%2583%25BB%25E7%2594%25B3%25E8%25BE%25BC%25E6%2596%25B9%25E6%25B3%2595%25E3%2581%25A8%25E9%2596%2593%25E9%2581%2595%25E3%2581%2588%25E3%2582%2584%25E3%2581%2599%25E3%2581%25843%25E3%2581%25A4%25E3%2581%25AE%25E7%2582%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%2584%25E3%2582%25AE%25E3%2583%258E%25E3%2583%2586%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2582%25B9%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvdC5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "G検定2027年第1回試験の申込締切が判明、個人は2027年1月8日まで――受験料や団体申込時の注意点を総まとめ",
-    "summary_ja": "2027年第1回G検定の個人申込締切は2027年1月8日、団体申込は2026年12月25日までとなる。 受験料は一般13,200円、学生5,500円に設定され、オンライン試験日は1月16日に実施される予定だ。 特に会社経由の団体申込は期限が迫っているため、受験を検討している場合は学習状況を待たずに早めの手続きが推奨される。 JDLA公式の情報を元に、申し込み時の見落としがちなポイントと、試験概要を整理して解説する。",
-    "translations": {
-      "ja": {
-        "title": "G検定2027年第1回試験の申込締切が判明、個人は2027年1月8日まで――受験料や団体申込時の注意点を総まとめ",
-        "summary": "2027年第1回G検定の個人申込締切は2027年1月8日、団体申込は2026年12月25日までとなる。 受験料は一般13,200円、学生5,500円に設定され、オンライン試験日は1月16日に実施される予定だ。 特に会社経由の団体申込は期限が迫っているため、受験を検討している場合は学習状況を待たずに早めの手続きが推奨される。 JDLA公式の情報を元に、申し込み時の見落としがちなポイントと、試験概要を整理して解説する。"
-      },
-      "en": {
-        "title": "JDLA releases key deadlines for G-Kentei 2027 Spring exam: Personal registration closes January 8, corporate applications due December 25",
-        "summary": "The Japan Deep Learning Association (JDLA) has announced the schedule for the first G-Kentei certification exam of 2027, with personal online registration closing on January 8, 2027. Corporate or group applicants face an earlier deadline of December 25, 2026, making immediate action critical for those leveraging company sponsorship. The exam fee is set at 13,200 yen for general participants and 5,500 yen for students, with the primary online examination date falling on January 16. Builders and AI professionals waiting for their study progress to peak before registering often miss these rigid cutoffs. This overview clarifies the critical registration windows and common pitfalls to ensure candidates don't lock themselves out of the certification cycle by delaying the application process."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-19T16:33:00.977Z"
   },
   {
     "id": "art-1797697958394-sdigo",
