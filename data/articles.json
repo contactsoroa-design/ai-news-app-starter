@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797915797450-2v5ze",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/th00masml/agent-reliability-guards",
+    "published_at": "2026-12-22T04:28:01.000Z",
+    "og_image_url": null,
+    "title_ja": "LLMエージェントによる「古いデータの上書き」を防ぐガード設計：読み取りと書き込みの整合性を保つ技術的アプローチを公開",
+    "summary_ja": "LLMエージェントが推論中に状態が更新されると、古いデータで最新の情報を上書きしてしまう競合問題が発生する。 このGitHubプロジェクトでは、エージェントが状態を更新する際に「読み取り時のバージョン」を検証するガード機構を実装し、整合性を保つ手法を提案している。 複数の非同期エージェントやユーザーが混在するシステムを開発する際、データベースの楽観的ロックのような保護層を設計に組み込むことは、不整合を防ぐための必須要件である。",
+    "translations": {
+      "ja": {
+        "title": "LLMエージェントによる「古いデータの上書き」を防ぐガード設計：読み取りと書き込みの整合性を保つ技術的アプローチを公開",
+        "summary": "LLMエージェントが推論中に状態が更新されると、古いデータで最新の情報を上書きしてしまう競合問題が発生する。 このGitHubプロジェクトでは、エージェントが状態を更新する際に「読み取り時のバージョン」を検証するガード機構を実装し、整合性を保つ手法を提案している。 複数の非同期エージェントやユーザーが混在するシステムを開発する際、データベースの楽観的ロックのような保護層を設計に組み込むことは、不整合を防ぐための必須要件である。"
+      },
+      "en": {
+        "title": "Implementing state guards to stop LLM agents from overwriting fresh data with stale reads during concurrent execution",
+        "summary": "When LLM agents operate asynchronously, they often experience a race condition where they read state, process it, and then write back based on stale information, inadvertently overwriting newer updates. This project introduces a specific guard pattern to prevent such data corruption, ensuring that any write operation validates the state version against the initial read. By forcing agents to verify state integrity before committing changes, developers can avoid the silent failure of lost updates in autonomous workflows. For builders architecting complex agentic systems, implementing these versioning guards is as critical as handling API latency; without them, concurrent agents will inevitably collapse your state consistency, rendering complex automation unreliable and error-prone during scaled operations."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-22T05:03:17.450Z"
+  },
+  {
+    "id": "art-1797915788982-a5qf1",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/RYOITABASHI/items/255eae8c0f0f333b9aaf",
+    "published_at": "2026-12-22T04:59:09.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDM5NzA4MyUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc3NTMwMzI1OD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZjJlMTAxZmNjYjI5ZjUzZDkxMGRkY2IzZjA5YTUyYjM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D6bc90b6cef3d4199f33e33938e273d49?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xvc2VQYXclRTMlODElQUUlRTUlQUUlOUYlRTglQTElOEMlRTclQjUlODIlRTQlQkElODYlRTMlODElQTglRTQlQkIlQUUlRTYlODMlQjMlRTMlODMlODclRTMlODIlQTMlRTMlODIlQjklRTMlODMlOTclRTMlODMlQUMlRTMlODIlQTQlRTMlODIlQkYlRTMlODIlQjklRTMlODIlQUYlRTMlODElQUUlRTUlODklOEElRTklOTklQTQmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz03YWZkN2ZmNTFlNDcyODczYWUwZDJkM2IyMzA2ZjExNQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBSWU9JVEFCQVNISSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPThiMzc3MWRiYjkwNjBlZjU4NGI1OGFmYmY5ZmY0Zjll&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=54a19932b83de7f22c8fa7041921afbc",
+    "title_ja": "仮想ウィンドウ制御ツール「ClosePaw」、実行終了時に仮想ディスプレイタスクを確実に削除する仕組みを実装（Build 295で検証済み）",
+    "summary_ja": "ClosePawは、PR 91の更新により、プロセスの実行終了時に登録済みの仮想ディスプレイタスクを自動削除するクリーンアップ機能を実装した。 この修正は単なる設計変更に留まらず、本番環境のBuild 295上で実機テストをパスしており、リソースの残骸を残さない確実な終了処理を実現している。 開発者は、自動化ツールにおけるリソース管理を設計段階だけでなく、本番環境でのライフサイクルテストを通じて検証することの重要性を改めて再認識すべきだ。",
+    "translations": {
+      "ja": {
+        "title": "仮想ウィンドウ制御ツール「ClosePaw」、実行終了時に仮想ディスプレイタスクを確実に削除する仕組みを実装（Build 295で検証済み）",
+        "summary": "ClosePawは、PR 91の更新により、プロセスの実行終了時に登録済みの仮想ディスプレイタスクを自動削除するクリーンアップ機能を実装した。 この修正は単なる設計変更に留まらず、本番環境のBuild 295上で実機テストをパスしており、リソースの残骸を残さない確実な終了処理を実現している。 開発者は、自動化ツールにおけるリソース管理を設計段階だけでなく、本番環境でのライフサイクルテストを通じて検証することの重要性を改めて再認識すべきだ。"
+      },
+      "en": {
+        "title": "ClosePaw virtual window tool update ensures cleanup of virtual display tasks upon process termination in Build 295",
+        "summary": "The ClosePaw project recently implemented a critical update via PR 91, which ensures that all registered virtual display tasks are properly cleaned up and deleted immediately upon process termination. This change goes beyond a theoretical design fix; the developers validated the cleanup logic on production build 295 using actual hardware testing to confirm that no orphaned display resources remain. For developers building similar automation or utility tools, this highlights the necessity of rigorous lifecycle testing in production-ready builds rather than relying solely on abstract design plans. The takeaway is clear: robust resource management and garbage collection must be verified on live target devices to prevent cumulative system clutter during long-term operational use."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-22T05:03:08.982Z"
+  },
+  {
+    "id": "art-1797915782300-n25e7",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/_bobtabo_/n/n51ca11c957b1",
+    "published_at": "2026-12-22T05:01:51.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/353520971/rectangle_large_type_2_4f32dea4bbdbabc5f4844550d1cb707d.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "AI活用によるマルチテナント・マルチプロダクト開発の最適解：設計フェーズ第6弾で学ぶアプリ基盤の構築手法",
+    "summary_ja": "AI開発におけるマルチテナントかつマルチプロダクトな基盤設計の重要性を解説する連載の第6弾。 UI設計後の具体的なシステム統合プロセスに焦点を当て、単一のバックエンドで複数のサービスを展開する際のデータ分離と効率的なリソース共有手法を掘り下げる。 拡張性を維持しつつ保守コストを最小化するためには、初期設計段階からの厳密なDBスキーマ分離とコンポーネントの再利用性が、将来的な機能拡張や新規プロダクト追加の成否を分ける鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "AI活用によるマルチテナント・マルチプロダクト開発の最適解：設計フェーズ第6弾で学ぶアプリ基盤の構築手法",
+        "summary": "AI開発におけるマルチテナントかつマルチプロダクトな基盤設計の重要性を解説する連載の第6弾。 UI設計後の具体的なシステム統合プロセスに焦点を当て、単一のバックエンドで複数のサービスを展開する際のデータ分離と効率的なリソース共有手法を掘り下げる。 拡張性を維持しつつ保守コストを最小化するためには、初期設計段階からの厳密なDBスキーマ分離とコンポーネントの再利用性が、将来的な機能拡張や新規プロダクト追加の成否を分ける鍵となる。"
+      },
+      "en": {
+        "title": "Architecting Multi-tenant, Multi-product Systems with AI: Lessons from the 6th Design Phase of Rapid Application Scalability",
+        "summary": "This sixth installment in the series on building multi-tenant, multi-product architectures dives into the critical backend integration strategies that follow initial UI design. It explores how to balance shared resources with strict data isolation when running multiple service streams from a single backend. The article details why rigorous database schema separation and modular component reuse are non-negotiable for developers aiming to minimize technical debt. By prioritizing extensibility early in the design cycle, builders can drastically lower maintenance overhead when scaling across different products. For those managing complex AI-driven SaaS ecosystems, the practical takeaway is to treat architecture as a foundational enabler for future feature velocity rather than just a storage concern."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-22T05:03:02.300Z"
+  },
+  {
+    "id": "art-1797915774518-ubwq9",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/76hata/articles/tmp-20261222044133",
+    "published_at": "2026-12-21T20:44:41.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--B6ghNBgo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Knowledge%2520Assistant%25E6%25A6%2582%25E8%25A6%2581%2520%25E2%2580%2590%2520RAG%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25E3%2582%259210%25E3%2583%25B6%25E6%259C%2588%25E9%2581%258B%25E7%2594%25A8%25E3%2581%2597%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25A7%25E8%2589%25B2%25E3%2580%2585%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:CodeBond%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc4NmEwODk4OTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Agentic RAG運用10ヶ月の知見：資料の履歴や議事録をAIで横断検索できる知識基盤「Knowledge Assistant」の全貌を解説",
+    "summary_ja": "Agentic RAGシステム「Knowledge Assistant（KA）」を実務で10ヶ月運用した知見が公開された。 仕様変更の背景にある過去の議事録や設計資料をAIが横断的に検索し、なぜその決定に至ったかを追跡できる知識ベースとして構築されている。 ドキュメントの「意味」を理解させるRAGの構築は、属人化を防ぎ、開発チームの意思決定プロセスを透明化するための強力な武器となる。 長期運用で見えてきたシステム構成の勘所を共有する。",
+    "translations": {
+      "ja": {
+        "title": "Agentic RAG運用10ヶ月の知見：資料の履歴や議事録をAIで横断検索できる知識基盤「Knowledge Assistant」の全貌を解説",
+        "summary": "Agentic RAGシステム「Knowledge Assistant（KA）」を実務で10ヶ月運用した知見が公開された。 仕様変更の背景にある過去の議事録や設計資料をAIが横断的に検索し、なぜその決定に至ったかを追跡できる知識ベースとして構築されている。 ドキュメントの「意味」を理解させるRAGの構築は、属人化を防ぎ、開発チームの意思決定プロセスを透明化するための強力な武器となる。 長期運用で見えてきたシステム構成の勘所を共有する。"
+      },
+      "en": {
+        "title": "Lessons from 10 months of production Agentic RAG: Building a 'Knowledge Assistant' to query design history and meeting minutes",
+        "summary": "After ten months of running an Agentic RAG system in production, the author shares insights into building 'Knowledge Assistant' (KA), a centralized knowledge base. The system allows AI agents to cross-reference technical documentation, historical meeting minutes, and architectural decisions, helping developers understand the 'why' behind specific requirement changes rather than just seeing the current specs. By enabling AI to query the context of past decisions, teams can effectively mitigate knowledge silos and clarify complex decision-making processes. For developers building RAG pipelines, this underscores that the real value lies in connecting disparate document types—like minutes and old specifications—rather than just implementing vector search. This retrospective offers a blueprint for creating robust, high-context AI knowledge bases."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-22T05:02:54.518Z"
+  },
+  {
     "id": "art-1797914870298-506xu",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9992,32 +10096,6 @@
     "created_at": "2026-12-21T02:02:24.551Z"
   },
   {
-    "id": "art-1797817682557-n4m5r",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/mikaka/items/1aff37289ca94aac7f62",
-    "published_at": "2026-12-21T01:35:40.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY3NmZjNDQ3OGQ5ODljMWZjODBkM2FiYTA1NjM3YTY2Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MDZiYjI2Mzg4MzRjODYyMTllZTU0MTNlYWRmOTJmNDk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd1e62eac88e63352ce138141dc473e8e?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JTlDJUFBJUUzJTgzJUFEJUUzJTgyJUIwJUUzJTgyJUE0JUUzJTgzJUIzJUUzJTgxJUE3R2VtaW5pJUUzJTgxJUFFJUUzJTgzJTgxJUUzJTgzJUEzJUUzJTgzJTgzJUUzJTgzJTg4JUUzJTgyJUJGJUUzJTgyJUE0JUUzJTgzJTg4JUUzJTgzJUFCJUUzJTgxJThDJUUzJTgzJUFBJUUzJTgyJUEyJUUzJTgzJUFCJUUzJTgyJUJGJUUzJTgyJUE0JUUzJTgzJUEwJUU2JUI1JTgxJUU1JTg3JUJBJUVGJUJDJTlGJUU1JUEwJUIxJUU5JTg1JUFDMzElMkMzMzclRTMlODMlODklRTMlODMlQUIlRTMlODElQUUlRTMlODMlOTAlRTMlODIlQjAlRTMlODElOEIlRTMlODIlODklRTUlQUQlQTYlRTMlODElQjYlRTglQTglQUQlRTglQTglODglRTMlODElQUUlRTclQkQlQTAmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz00MTBjNjM2ODE4NGQ5Y2YwNjJjZGM0OTkxNjI1Njc4Yw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtaWtha2EmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1lN2JiN2RiNDdkYjVmYTdkYmNjYjY0ZjA5ZjI4YTFmNw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=bdcfad5384572a1d338622bde44ecc89",
-    "title_ja": "Google「Gemini」に未ログイン状態で全ユーザーのチャットタイトルが流出する重大な脆弱性、報奨金3万1337ドルで修正完了",
-    "summary_ja": "GoogleのAIチャット「Gemini」において、未認証の第三者が全ユーザーのチャットタイトルをリアルタイムで取得できてしまう重大な脆弱性が報告された。 原因はリアルタイム通信設計における不適切な認証実装であり、Googleは直ちに修正を行い、報告者に3万1337ドルの報奨金を支払った。 個人開発者にとって、リアルタイム機能の実装時こそアクセス権限のスコープ設定を厳格化し、エンドポイントごとの認証チェックを二重化することが、データ漏洩を防ぐための必須要件である。",
-    "translations": {
-      "ja": {
-        "title": "Google「Gemini」に未ログイン状態で全ユーザーのチャットタイトルが流出する重大な脆弱性、報奨金3万1337ドルで修正完了",
-        "summary": "GoogleのAIチャット「Gemini」において、未認証の第三者が全ユーザーのチャットタイトルをリアルタイムで取得できてしまう重大な脆弱性が報告された。 原因はリアルタイム通信設計における不適切な認証実装であり、Googleは直ちに修正を行い、報告者に3万1337ドルの報奨金を支払った。 個人開発者にとって、リアルタイム機能の実装時こそアクセス権限のスコープ設定を厳格化し、エンドポイントごとの認証チェックを二重化することが、データ漏洩を防ぐための必須要件である。"
-      },
-      "en": {
-        "title": "Google patches severe Gemini vulnerability that allowed unauthenticated users to scrape real-time chat titles for a $31,337 bug bounty reward",
-        "summary": "Google has patched a critical vulnerability in Gemini that allowed unauthenticated users to intercept the chat titles of other users in real-time. The issue stemmed from a flaw in the real-time communication architecture where authorization checks were bypassed, resulting in a prestigious $31,337 payout via Google’s Vulnerability Reward Program. For developers building real-time applications, this case highlights the immense danger of treating websocket-based data streams as separate from standard API authentication protocols. The key takeaway is that every real-time data pipe requires strict, granular scoping and endpoint-level authentication checks; relying on implicit client-side security while the backend broadcasts sensitive streams is a recipe for catastrophic data leakage."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "開発"
-    ],
-    "created_at": "2026-12-21T01:48:02.557Z"
-  },
-  {
     "id": "art-1797817673979-quwdh",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -10814,32 +10892,6 @@
     "created_at": "2026-12-20T23:17:41.838Z"
   },
   {
-    "id": "art-1797807795532-n2a9i",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/nagi_makes/n/nc217957d472a",
-    "published_at": "2026-12-20T23:02:05.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/352944839/rectangle_large_type_2_90a64d6b29a68562391b646b2e76294f.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "App Store審査で却下された個人開発アプリを立て直した全工程、具体的な修正対応と再審査通過のポイントを解説",
-    "summary_ja": "日本向けゲームアプリがApp Storeの審査で一度却下された際、どのような観点で再検討し修正を加えたのか、そのプロセスを公開する。 Appleのガイドラインへの抵触を冷静に分析し、ユーザー体験を損なわずに要件を満たす実装へ落とし込むことで、無事に再審査を通過できた。 厳しい審査を乗り越えるための具体的な修正アプローチと、開発者が直面しやすい落とし穴への対策をまとめる。",
-    "translations": {
-      "ja": {
-        "title": "App Store審査で却下された個人開発アプリを立て直した全工程、具体的な修正対応と再審査通過のポイントを解説",
-        "summary": "日本向けゲームアプリがApp Storeの審査で一度却下された際、どのような観点で再検討し修正を加えたのか、そのプロセスを公開する。 Appleのガイドラインへの抵触を冷静に分析し、ユーザー体験を損なわずに要件を満たす実装へ落とし込むことで、無事に再審査を通過できた。 厳しい審査を乗り越えるための具体的な修正アプローチと、開発者が直面しやすい落とし穴への対策をまとめる。"
-      },
-      "en": {
-        "title": "Surviving App Store Rejection: A Step-by-Step Breakdown of Fixing Compliance Issues to Get Your App Approved",
-        "summary": "When a Japanese-focused game app hit an App Store rejection wall, the developer had to pivot from frustration to a tactical cleanup process. This breakdown details how to objectively analyze Apple’s vague rejection feedback, translate policy requirements into specific code changes, and ultimately clear review without sacrificing the core user experience. By reframing the rejection not as a permanent failure but as a technical debt exercise, the developer successfully navigated resubmission. This guide offers actionable advice for solo builders facing similar scrutiny, emphasizing that keeping a cool head, documenting your fixes against specific guidelines, and iterating on the app's metadata or implementation details is exactly how you turn a 'rejected' status into a live, downloadable product."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-20T23:03:15.532Z"
-  },
-  {
     "id": "art-1797807787772-orgw0",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -11206,33 +11258,6 @@
       "画像生成"
     ],
     "created_at": "2026-12-20T21:17:53.365Z"
-  },
-  {
-    "id": "art-1797801460861-2dl1q",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://github.com/nanogenomic/NERFAudit",
-    "published_at": "2026-12-20T21:04:50.000Z",
-    "og_image_url": null,
-    "title_ja": "AIモデルの「ナーフィング」や拒否応答を検知するフォレンジックツール「NERFAudit」公開、セッションごとの挙動劣化を定量評価",
-    "summary_ja": "GitHubで公開された「NERFAudit」は、AIモデルが意図的に性能を落とす「ナーフィング」や、過度な拒否応答、特定のセッションで継続的に挙動が悪化する「スティッキー・ダウングレード」を特定するためのフォレンジックツールだ。 LLM開発において、ユーザー体験の微妙な低下を定量的に追跡することは困難だったが、本ツールはモデルの振る舞いを多角的に検証し、ブラックボックス化しやすい商用APIの品質維持を支援する。",
-    "translations": {
-      "ja": {
-        "title": "AIモデルの「ナーフィング」や拒否応答を検知するフォレンジックツール「NERFAudit」公開、セッションごとの挙動劣化を定量評価",
-        "summary": "GitHubで公開された「NERFAudit」は、AIモデルが意図的に性能を落とす「ナーフィング」や、過度な拒否応答、特定のセッションで継続的に挙動が悪化する「スティッキー・ダウングレード」を特定するためのフォレンジックツールだ。 LLM開発において、ユーザー体験の微妙な低下を定量的に追跡することは困難だったが、本ツールはモデルの振る舞いを多角的に検証し、ブラックボックス化しやすい商用APIの品質維持を支援する。"
-      },
-      "en": {
-        "title": "NERFAudit launches as a forensic toolkit for detecting AI model nerfing, excessive refusals, and session-specific behavioral downgrades",
-        "summary": "NERFAudit is a new forensic evaluation framework designed to surface silent AI degradation, specifically targeting model nerfing, unexplained refusals, and sticky session-based downgrades. As commercial LLM providers frequently update their models, maintaining consistent output quality has become notoriously difficult for developers who rely on black-box APIs. This toolkit provides the necessary instrumentation to quantitatively track these shifts, allowing builders to verify whether a model’s performance has actually regressed over time or within specific user sessions. For those shipping production AI apps, this tool offers a crucial layer of observability to detect and audit quality decay before it impacts the end-user experience, moving beyond subjective feedback toward data-driven validation of LLM reliability."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-20T21:17:40.861Z"
   },
   {
     "id": "art-1797800584367-rwivf",
@@ -13180,32 +13205,6 @@
       "研究"
     ],
     "created_at": "2026-12-20T06:17:43.144Z"
-  },
-  {
-    "id": "art-1797743872077-c5w4i",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/aws_japan/articles/sdpm-practice-10",
-    "published_at": "2026-12-19T23:00:00.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--icOBdR-q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2581%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2588%25E3%2581%25AE%25E7%2594%25BB%25E9%259D%25A2%25E3%2581%25AE%25E4%25B8%25AD%25E3%2581%25A7%25E3%2582%25B9%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2589%25E3%2582%2592%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%2520%257C%2520Spec-Driven%2520Presentation%2520Maker%2520%2528SDP...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Shintaro%2520Okamoto%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmZTY2NGI3N2IuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%259E%25E3%2582%25BE%25E3%2583%25B3%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%2520%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%2591%25E3%2583%25B3%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBiZWZkNDI0ZWIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "オープンソース「Spec-Driven Presentation Maker」活用術：AIによる仕様駆動型スライド生成とチャット画面内でのリアルタイム確認手法",
-    "summary_ja": "「何を伝えるか」という仕様を先に定義し、スライド構築をAIに委ねるオープンソースツール「Spec-Driven Presentation Maker（SDPM）」の活用法を解説する。 第10回目となる本記事では、チャットインターフェース内でスライド生成の結果を即座に確認・調整するワークフローに焦点を当てた。 設計と生成を分離する仕様駆動アプローチは、AIプレゼン生成における品質の一貫性と生産性向上に貢献する。",
-    "translations": {
-      "ja": {
-        "title": "オープンソース「Spec-Driven Presentation Maker」活用術：AIによる仕様駆動型スライド生成とチャット画面内でのリアルタイム確認手法",
-        "summary": "「何を伝えるか」という仕様を先に定義し、スライド構築をAIに委ねるオープンソースツール「Spec-Driven Presentation Maker（SDPM）」の活用法を解説する。 第10回目となる本記事では、チャットインターフェース内でスライド生成の結果を即座に確認・調整するワークフローに焦点を当てた。 設計と生成を分離する仕様駆動アプローチは、AIプレゼン生成における品質の一貫性と生産性向上に貢献する。"
-      },
-      "en": {
-        "title": "Deep dive into Spec-Driven Presentation Maker: Using AI for spec-first slide generation and real-time previewing within chat interfaces",
-        "summary": "This post explores the Spec-Driven Presentation Maker (SDPM), an open-source tool that prioritizes defining core content specifications before delegating slide generation to AI. In this tenth installment of the SDPM series, the focus is on the workflow for reviewing and refining generated slides directly within the chat interface, streamlining the iterative design process. By decoupling specifications from visual generation, this spec-driven approach ensures greater consistency and higher quality in automated presentations. For developers looking to integrate AI into their content workflows, SDPM demonstrates how to maintain structural integrity while accelerating the creation cycle. Adopting this method allows builders to transform raw requirements into professional slide decks with minimal manual friction, effectively bridging the gap between planning and final output."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-20T05:17:52.077Z"
   },
   {
     "id": "art-1797739375517-qunbc",
