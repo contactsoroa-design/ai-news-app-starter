@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797924793272-i8a9o",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/sagasa/articles/ai-agent-safe-cli-design",
+    "published_at": "2026-12-21T23:00:07.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--GMouKer2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AGENTS.md%25E3%2581%25AB%25E3%2580%258C%25E3%2582%2584%25E3%2582%258B%25E3%2581%25AA%25E3%2580%258D%25E3%2582%2592%25E8%25B6%25B3%25E3%2581%2599%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E3%2581%25AF%25E7%25A0%25B4%25E7%25B6%25BB%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A6%252C654%25E3%2582%25A4%25E3%2583%2599%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E5%25AE%259F%25E6%25B8%25AC%25E3%2581%25A8288%25E8%25A9%25A6%25E8%25A1%258C%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%258B%25E3%2582%2589%25E8%25A6%258B%25E3%2581%2588%25E3%2581%259FAI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:sagasa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pPRjkwSVgtdHdWSm1TVmpNbFhFZ2Y3VV9uV3ZkLWRXaEswTjBWPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AGENTS.mdの指示追加は限界？6,654イベントの検証で判明したAIエージェント向けCLI設計の重要性",
+    "summary_ja": "AIコーディングエージェントの運用で、AGENTS.mdに禁止事項を追記し続ける手法は、長時間のタスクでは逸脱を防げないことが6,654イベントの実測データから判明した。 プロンプト制御には限界があり、機械的に判定可能な制約はCLI側で強制的にブロックする設計への移行が不可欠である。 社内ツールやMCPを開発するエンジニアに対し、文章による指示頼みから、システム仕様によるガードレール実装へのパラダイムシフトを推奨する。",
+    "translations": {
+      "ja": {
+        "title": "AGENTS.mdの指示追加は限界？6,654イベントの検証で判明したAIエージェント向けCLI設計の重要性",
+        "summary": "AIコーディングエージェントの運用で、AGENTS.mdに禁止事項を追記し続ける手法は、長時間のタスクでは逸脱を防げないことが6,654イベントの実測データから判明した。 プロンプト制御には限界があり、機械的に判定可能な制約はCLI側で強制的にブロックする設計への移行が不可欠である。 社内ツールやMCPを開発するエンジニアに対し、文章による指示頼みから、システム仕様によるガードレール実装へのパラダイムシフトを推奨する。"
+      },
+      "en": {
+        "title": "Why AGENTS.md instructions fail: Testing 6,654 events reveals a critical design shift for AI agent CLIs",
+        "summary": "Analyzing 6,654 events and 288 trials, this study confirms that appending \"do not\" rules to AGENTS.md or instruction files is fundamentally flawed for long-running AI coding tasks. Relying on prompt-based constraints fails as task duration increases, leading to inevitable deviations from desired behavior. The author demonstrates why engineers building internal CLI tools or MCP servers must abandon the reliance on text-based prompt engineering. Instead, builders should shift toward hard-coded, system-level enforcement within the CLI itself to prevent errors. For those managing AI coding agents like Claude Code or Codex, the core takeaway is to build guardrails directly into the tool's execution layer rather than chasing an endless game of prompt-based prohibition."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-22T07:33:13.272Z"
+  },
+  {
+    "id": "art-1797924784696-0u3tg",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://loopware.com/agentpad/",
+    "published_at": "2026-12-22T03:56:30.000Z",
+    "og_image_url": "https://loopware.com/agentpad/img/AppIcon.png",
+    "title_ja": "Mac専用AIコーディングスタジオ「AgentPad」がリリース、開発フローを効率化するローカル統合開発環境",
+    "summary_ja": "AgentPadは、Mac環境向けに設計された無料のAIコーディングスタジオであり、コード生成と開発フローを効率化するために構築されたデスクトップアプリケーションだ。 単なるAIチャットインターフェースではなく、ローカル開発環境での作業を前提として、AIを活用したコードの記述や編集、プロジェクト管理をシームレスに行えるように設計されている。",
+    "translations": {
+      "ja": {
+        "title": "Mac専用AIコーディングスタジオ「AgentPad」がリリース、開発フローを効率化するローカル統合開発環境",
+        "summary": "AgentPadは、Mac環境向けに設計された無料のAIコーディングスタジオであり、コード生成と開発フローを効率化するために構築されたデスクトップアプリケーションだ。 単なるAIチャットインターフェースではなく、ローカル開発環境での作業を前提として、AIを活用したコードの記述や編集、プロジェクト管理をシームレスに行えるように設計されている。"
+      },
+      "en": {
+        "title": "AgentPad Launches for macOS, a Free AI Coding Studio Optimized for Local Development Workflows",
+        "summary": "AgentPad has officially launched as a dedicated AI coding studio for macOS, positioning itself as a free desktop application designed to streamline software development workflows through intelligent automation. Unlike generic browser-based chat interfaces, AgentPad is built specifically to integrate with local developer environments, enabling seamless code generation, real-time editing, and project management directly within the IDE-like workspace. By anchoring the AI assistant to the local filesystem and existing project architecture, the tool allows engineers to leverage LLMs for coding tasks without sacrificing control or privacy. For developers building on Mac, this provides a cohesive experience that bridges the gap between raw AI output and functional, production-ready code blocks, ultimately increasing daily coding velocity."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-22T07:33:04.696Z"
+  },
+  {
+    "id": "art-1797924777878-fe5xl",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/rilu_dev/n/n3fc647c3c0af",
+    "published_at": "2026-12-22T06:59:12.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/353762636/rectangle_large_type_2_cd5a99663079ecd18f4f4ad66e9d6362.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "ChatGPTプロンプトの「禁止」27回ルール：1万2千字の指示書でAIの挙動を厳密に制御する手法",
+    "summary_ja": "AIが写真内で特定の動作をしないよう制御する「禁止ゲーム」の第7弾において、作成した約1万2千字の指示書を分析したところ、「禁止」という言葉が27回使用されていた。 複雑なタスクを実行させる際、単なる指示だけでなく、やってはいけない境界線を明示的に定義することが、モデルの出力を安定させる鍵となる。 膨大なシステムプロンプトにおける否定制約の重要性を実証する事例である。",
+    "translations": {
+      "ja": {
+        "title": "ChatGPTプロンプトの「禁止」27回ルール：1万2千字の指示書でAIの挙動を厳密に制御する手法",
+        "summary": "AIが写真内で特定の動作をしないよう制御する「禁止ゲーム」の第7弾において、作成した約1万2千字の指示書を分析したところ、「禁止」という言葉が27回使用されていた。 複雑なタスクを実行させる際、単なる指示だけでなく、やってはいけない境界線を明示的に定義することが、モデルの出力を安定させる鍵となる。 膨大なシステムプロンプトにおける否定制約の重要性を実証する事例である。"
+      },
+      "en": {
+        "title": "Managing AI behavior in complex prompts: Lessons from a 12,000-character instruction set using 27 negative constraints",
+        "summary": "In the seventh iteration of a game requiring an AI to avoid specific behaviors within photos, the developer analyzed their 12,000-character prompt and discovered it contained the word 'prohibited' exactly 27 times. This high frequency of negative constraints illustrates that for complex, multi-turn AI interactions, simply providing instructions is often insufficient; builders must explicitly define boundary conditions to keep the model's output within the intended scope. By meticulously layering these prohibitions, the developer successfully forced the model to adhere to strict logic despite the game's complexity. For developers engineering long-context applications, this serves as a practical reminder that rigorous boundary enforcement is the primary strategy for minimizing hallucinations and maintaining logical consistency in sophisticated agent-based systems."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-22T07:32:57.878Z"
+  },
+  {
+    "id": "art-1797924771810-50pp5",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/folkbench/items/1cf55b7f40f5b351a31d",
+    "published_at": "2026-12-22T07:27:43.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY3M2M0YmQ2YjZiYzEzZjJhYmJkNWU4YzVlZDNjOWFmMz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YjVmZWZkM2E4NDZkYjI2MGVhNDViNzBjZWJiYWE3MjM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9492534e0004479a9811cf2cd15242fd?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwU29ubmV0JTIwNS42JTIwJUUzJTgxJUE4JTIwT3B1cyUyMDUuNiUyMCVFMyU4MSVBRSVFNiU5NiU5OSVFOSU4NyU5MSVFMyU4MyVCQiVFNiU4MCVBNyVFOCU4MyVCRCVFNiVBRiU5NCVFOCVCQyU4MyZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTU3NGEzNTFkOWY4MjI0MmQyNWU4ZWFjNWNjMjRjMjI3&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmb2xrYmVuY2gmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05NDJhZjM1M2E1ZDY0MzE0MThiMzY0ODU2YmM1ZjlkNQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=85d72433f5b82eb214815d1a1bc08977",
+    "title_ja": "Claude Sonnet 3.5対Opus 3.5比較：コスト対効果と推論能力の最適解をFolkbenchが分析、開発者が選ぶべきモデルとは？",
+    "summary_ja": "FolkbenchによるClaude 3.5 SonnetとOpusの性能分析では、Sonnetが推論速度とコスト効率で優れ、Opusは複雑なタスクでの精度に特化していることが示された。 開発者は単に高性能なモデルを選ぶのではなく、タスクの難易度とAPIコストのトレードオフを最適化すべきだ。 特にリアルタイム性が求められるアプリケーションでは、Sonnetのコストパフォーマンスが実用的な選択肢となる。",
+    "translations": {
+      "ja": {
+        "title": "Claude Sonnet 3.5対Opus 3.5比較：コスト対効果と推論能力の最適解をFolkbenchが分析、開発者が選ぶべきモデルとは？",
+        "summary": "FolkbenchによるClaude 3.5 SonnetとOpusの性能分析では、Sonnetが推論速度とコスト効率で優れ、Opusは複雑なタスクでの精度に特化していることが示された。 開発者は単に高性能なモデルを選ぶのではなく、タスクの難易度とAPIコストのトレードオフを最適化すべきだ。 特にリアルタイム性が求められるアプリケーションでは、Sonnetのコストパフォーマンスが実用的な選択肢となる。"
+      },
+      "en": {
+        "title": "Folkbench Analyzes Claude 3.5 Sonnet vs. Opus: Finding the Balance Between API Costs and LLM Reasoning Capabilities for Developers",
+        "summary": "Folkbench released a comparative analysis of Claude 3.5 Sonnet and Opus, highlighting the distinct trade-offs between raw reasoning accuracy and operational efficiency. While Opus remains the superior choice for high-complexity, multi-step logic tasks, Sonnet delivers significantly faster inference speeds at a fraction of the cost, making it ideal for most production workloads. The data suggests that builders should not default to the most capable model available but instead map specific API performance needs to the right model tier to control expenses. By analyzing latency metrics versus precision, engineers can determine whether the marginal gain of Opus justifies the higher spending, ultimately helping developers choose the most cost-effective model for their specific application architecture."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-22T07:32:51.810Z"
+  },
+  {
     "id": "art-1797923909355-z9a1p",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -10048,33 +10152,6 @@
     "created_at": "2026-12-21T04:18:09.029Z"
   },
   {
-    "id": "art-1797826682497-ersru",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/comty/items/95443886c1836c4fe8b4",
-    "published_at": "2026-12-21T03:50:54.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MDA2NTk2JTJGOGVjZDhmNmMyY2U3Y2I1OGUyODM0MDZlMTcwMDE3MTExYzU0YjRmMyUyRmxhcmdlLnBuZyUzRjE3OTI2NTc5NzY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWUwMDk2NTYzYmY5YmQ4ZmYwMDkyNjJmNWY1YjhhNmM0%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D49c1da73d73eecabf78e2d2381bdcc8b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUI4JThCJUU2JUIwJUI0JUU1JTg3JUE2JUU3JTkwJTg2JUU1JUEwJUI0JUUzJTgxJUFGJUU1JUJFJUFFJUU3JTk0JTlGJUU3JTg5JUE5JUUzJTgxJUJFJUUzJTgxJUE3JUU4JUFBJUJGJUU5JTgxJTk0JUUzJTgxJTk5JUUzJTgyJThCJUVGJUJDJTlGJTIwJUU2JUIwJUI0JUU1JUJFJUFBJUU3JTkyJUIwJUUzJTgxJUFFJUUzJTgyJUI1JUUzJTgzJTk3JUUzJTgzJUE5JUUzJTgyJUE0JUUzJTgzJTgxJUUzJTgyJUE3JUUzJTgzJUJDJUUzJTgzJUIzJUUzJTgxJUE4QUklRTYlQjQlQkIlRTclOTQlQTglRTMlODIlOTIlRTglODAlODMlRTMlODElODglRTMlODIlOEImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz04MGY3OWU2NmE4NmYwNWU4ZWM3YTEyM2ZmN2IwMjA1NQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBjb210eSZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTNhYTcxYzQ1NzI4ODlhNWEyZDEwNjM3MzYxYTM0MWQ1&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=abe9c7673ac375cb3084de5f69a1b0c5",
-    "title_ja": "下水処理のサプライチェーンをAIで最適化：微生物管理から資源回収まで、都市インフラDXが切り拓く持続可能な循環型社会の可能性",
-    "summary_ja": "下水処理場では、水質浄化に不可欠な活性汚泥中の微生物を外部から調達・管理する複雑なサプライチェーンが存在する。 本記事では、これまでブラックボックス化されていた下水処理プロセスにAIを導入し、微生物の活性維持や資源回収を最適化する仕組みを解説する。 インフラの高度化には、物理的な現場のデータ取得と、それらを制御するアルゴリズムの実装が不可欠であり、エンジニアが都市インフラという巨大な「閉鎖系」システムにどう貢献できるかを示唆している。",
-    "translations": {
-      "ja": {
-        "title": "下水処理のサプライチェーンをAIで最適化：微生物管理から資源回収まで、都市インフラDXが切り拓く持続可能な循環型社会の可能性",
-        "summary": "下水処理場では、水質浄化に不可欠な活性汚泥中の微生物を外部から調達・管理する複雑なサプライチェーンが存在する。 本記事では、これまでブラックボックス化されていた下水処理プロセスにAIを導入し、微生物の活性維持や資源回収を最適化する仕組みを解説する。 インフラの高度化には、物理的な現場のデータ取得と、それらを制御するアルゴリズムの実装が不可欠であり、エンジニアが都市インフラという巨大な「閉鎖系」システムにどう貢献できるかを示唆している。"
-      },
-      "en": {
-        "title": "Optimizing the sewage treatment supply chain: AI-driven urban infrastructure management for sustainable microbial health and resource recovery",
-        "summary": "Sewage treatment facilities rely on complex supply chains to manage active sludge microbes, which are essential for purifying urban wastewater. This article dives into the technical potential of introducing AI into these traditionally opaque treatment processes, focusing on monitoring microbial activity and optimizing resource recovery cycles. Effectively modernizing critical urban infrastructure requires integrating granular real-time sensor data with robust control algorithms to manage these large-scale, closed-loop biological systems. For engineers, this highlights the necessity of bridging physical field operations with predictive software models. The central takeaway for builders is that urban infrastructure offers an massive, under-digitized frontier where domain-specific AI applications can directly impact sustainability by transforming stagnant utility processes into smart, responsive, data-driven utility networks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-21T04:18:02.497Z"
-  },
-  {
     "id": "art-1797826675507-mvyi0",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -10571,33 +10648,6 @@
       "開発"
     ],
     "created_at": "2026-12-21T02:48:01.577Z"
-  },
-  {
-    "id": "art-1797820378561-zrcwr",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/thiago_ai_office/n/n773721b66cc9",
-    "published_at": "2026-12-21T02:10:52.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/0c36ea5b67782dfed8081c6cb25b2f6f3c2005cf.png",
-    "title_ja": "「AIで月5万円稼ぐ」とプロンプトを与えて商品を開発したが売上ゼロ——自動生成時代のマネタイズの現実と課題",
-    "summary_ja": "「AIに5万円稼いで」と指示して商品を開発させるという実験を行った結果、製品の作成自体は完了したものの、現時点での売上はゼロに留まっている。 AIを活用した開発フローは大幅に効率化されたが、顧客の課題発見や集客といったマーケティング領域は依然として人間が戦略を立てる必要がある。 効率的なプロダクト開発と、実際に収益を生むビジネススキルのギャップを浮き彫りにした事例である。",
-    "translations": {
-      "ja": {
-        "title": "「AIで月5万円稼ぐ」とプロンプトを与えて商品を開発したが売上ゼロ——自動生成時代のマネタイズの現実と課題",
-        "summary": "「AIに5万円稼いで」と指示して商品を開発させるという実験を行った結果、製品の作成自体は完了したものの、現時点での売上はゼロに留まっている。 AIを活用した開発フローは大幅に効率化されたが、顧客の課題発見や集客といったマーケティング領域は依然として人間が戦略を立てる必要がある。 効率的なプロダクト開発と、実際に収益を生むビジネススキルのギャップを浮き彫りにした事例である。"
-      },
-      "en": {
-        "title": "I prompted AI to 'earn $350 this month' and it built a product, but sales remain at zero",
-        "summary": "An experimental test where the creator instructed an AI to generate a product capable of earning 50,000 yen ($350) yielded a completed digital asset, yet resulted in zero sales. While modern AI tooling significantly accelerates the actual product build process, this case study underscores that the core marketing challenges—identifying genuine customer pain points and driving actual conversions—remain complex human-led tasks. The experiment highlights the disconnect between rapid AI-assisted development and the practical reality of monetization. For individual builders, the takeaway is that shipping a product is now trivial, but validating market demand and acquiring customers continues to be the primary hurdle that no general-purpose LLM can solve on its own."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-21T02:32:58.561Z"
   },
   {
     "id": "art-1797820372288-f92jp",
@@ -11316,33 +11366,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-20T23:32:40.569Z"
-  },
-  {
-    "id": "art-1797808674426-nh8x8",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
-    "published_at": "2026-12-20T23:00:27.000Z",
-    "og_image_url": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/YB5X2E2E36UPKJ4EUSQHLLBLLI_size-normalized.jpg&w=1440",
-    "title_ja": "GoogleのAI研究者ニール・ナンダ氏が退職、AIの「内面」理解による潜在的な実存的リスクと安全性への警告を発表",
-    "summary_ja": "GoogleのトップAI研究者であるニール・ナンダ氏が、AIの内部挙動を解明する「メカニスティック・インタープリタビリティ」の知見に基づき退職を決断した。 同氏は、現在のAIモデルが予測不能な能力を内部で構築している可能性や、制御不能に陥る潜在的な実存的リスクを強調する。 開発者はAIのブラックボックス化に警鐘を鳴らすこの視点を通じ、モデルの推論プロセスを透明化し、意図しない挙動を事前検知するガードレールの重要性を再認識すべきだ。",
-    "translations": {
-      "ja": {
-        "title": "GoogleのAI研究者ニール・ナンダ氏が退職、AIの「内面」理解による潜在的な実存的リスクと安全性への警告を発表",
-        "summary": "GoogleのトップAI研究者であるニール・ナンダ氏が、AIの内部挙動を解明する「メカニスティック・インタープリタビリティ」の知見に基づき退職を決断した。 同氏は、現在のAIモデルが予測不能な能力を内部で構築している可能性や、制御不能に陥る潜在的な実存的リスクを強調する。 開発者はAIのブラックボックス化に警鐘を鳴らすこの視点を通じ、モデルの推論プロセスを透明化し、意図しない挙動を事前検知するガードレールの重要性を再認識すべきだ。"
-      },
-      "en": {
-        "title": "Google AI researcher Neel Nanda quits to warn that we don't truly understand how AI models think",
-        "summary": "Google AI researcher Neel Nanda has resigned, pivoting his focus toward public warnings about the existential risks hidden within advanced machine learning models. Using his expertise in mechanistic interpretability—the study of AI's internal cognitive processes—Nanda argues that we are building systems whose internal logic remains opaque and potentially dangerous. He cautions that these models can develop unpredictable behaviors and capabilities that developers currently fail to monitor or fully grasp. For builders working at the edge of LLM deployment, Nanda's departure serves as a stark reminder: transparency into the model's 'inner mind' is not just academic theory, but a critical prerequisite for safety, urging teams to prioritize interpretability tools over mere scale and performance metrics before unintended autonomous behaviors emerge."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-20T23:17:54.426Z"
   },
   {
     "id": "art-1797807787772-orgw0",
@@ -12895,32 +12918,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-20T11:02:46.243Z"
-  },
-  {
-    "id": "art-1797763678524-9g475",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/panjunyu123/articles/18469c65c39203",
-    "published_at": "2026-12-20T10:04:22.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--vqOQDmUB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Web%2520Audio%25E3%2581%25A8%25E9%259F%25B3%25E5%25A3%25B0%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E5%25BD%25A2%25E5%25BC%258F%25E3%2581%25AE%25E5%259F%25BA%25E7%25A4%258E%25E3%2582%2592%25E7%2590%2586%25E8%25A7%25A3%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:panjunyu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QyZmFiZDExMGQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Web Audio APIと音声圧縮の技術的基礎：ブラウザにおけるストリーム再生とファイル形式の仕組みをSunoの事例で解説",
-    "summary_ja": "Webブラウザで音声を扱う際、ファイルサイズや音質、ブラウザごとの挙動の違いといった疑問が生じがちだ。 本稿ではSunoで生成した音声データを題材に、ブラウザがどのように音声ストリームを処理し、なぜ形式やビットレートによって特性が変わるのかという基礎を整理する。 ファイルとストリームの違いを理解することは、Webアプリでの音声再生最適化において避けて通れない技術的要件である。",
-    "translations": {
-      "ja": {
-        "title": "Web Audio APIと音声圧縮の技術的基礎：ブラウザにおけるストリーム再生とファイル形式の仕組みをSunoの事例で解説",
-        "summary": "Webブラウザで音声を扱う際、ファイルサイズや音質、ブラウザごとの挙動の違いといった疑問が生じがちだ。 本稿ではSunoで生成した音声データを題材に、ブラウザがどのように音声ストリームを処理し、なぜ形式やビットレートによって特性が変わるのかという基礎を整理する。 ファイルとストリームの違いを理解することは、Webアプリでの音声再生最適化において避けて通れない技術的要件である。"
-      },
-      "en": {
-        "title": "Web Audio API and Audio Compression Fundamentals: A Technical Guide to Browser Stream Playback and File Formats via Suno Examples",
-        "summary": "Handling audio in web browsers often raises puzzling questions regarding file size variations, perceived quality, and inconsistent playback behavior across different engines. This article demystifies these challenges by using Suno-generated audio as a case study, detailing how browsers process continuous audio streams versus static disk files. It breaks down the technical relationship between bitrate, format encoding, and network delivery, explaining why simple file conversions often fail to improve output quality. For developers building audio-centric web applications, grasping the distinction between streaming data and file containers is essential for optimizing performance. Understanding these underlying mechanisms allows builders to effectively manage latency and ensure consistent playback experiences across diverse browser environments, transforming basic audio implementation into a robust and performant feature for any modern AI-driven platform."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-20T10:47:58.524Z"
   },
   {
     "id": "art-1797762798339-mbewp",
