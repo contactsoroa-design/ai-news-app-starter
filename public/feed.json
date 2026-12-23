@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1798035484085-meev1",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/selllous/articles/diy_llm_kernel2",
+    "published_at": "2026-12-23T09:05:46.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--vYGdeurO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:LLM%25E3%2581%25AECUDA%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%258D%25E3%2583%25AB%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%2597%25E3%2582%2588%25E3%2581%2586%25212%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:celery%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZlYzAyMzM5ZDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "LLMの推論効率を極限まで高める：PyTorchのCUDAカーネルを自作しVRAM最適化に挑む実践的な手法",
+    "summary_ja": "LLM・LLM活用アドベントカレンダーの記事として、PyTorchの内部処理を解明し、独自のCUDAカーネルを実装する手法を詳解する。 GPT-2モデルを題材に、既存のPyTorchライブラリと自作カーネルのVRAM使用量や処理効率を比較検証し、なぜ自作した関数が標準ライブラリに比べてメモリ効率で劣るケースがあるのか、そのボトルネックを解説する。",
+    "translations": {
+      "ja": {
+        "title": "LLMの推論効率を極限まで高める：PyTorchのCUDAカーネルを自作しVRAM最適化に挑む実践的な手法",
+        "summary": "LLM・LLM活用アドベントカレンダーの記事として、PyTorchの内部処理を解明し、独自のCUDAカーネルを実装する手法を詳解する。 GPT-2モデルを題材に、既存のPyTorchライブラリと自作カーネルのVRAM使用量や処理効率を比較検証し、なぜ自作した関数が標準ライブラリに比べてメモリ効率で劣るケースがあるのか、そのボトルネックを解説する。"
+      },
+      "en": {
+        "title": "Deep Dive: Building Custom CUDA Kernels to Optimize LLM Inference Efficiency and VRAM Usage",
+        "summary": "As part of an LLM utilization series, this article explores the low-level implementation of custom CUDA kernels to bypass standard PyTorch bottlenecks. By using a GPT-2 model as a reference, the author compares the VRAM footprint and execution efficiency of custom-written kernels against PyTorch's highly optimized, industry-standard implementations. The piece dissects why hand-rolled kernels often struggle to match the memory efficiency of official PyTorch functions, pinpointing specific architectural trade-offs in GPU memory management. For developers pushing the boundaries of LLM serving, this guide provides essential insights into how tensor operations are scheduled on hardware. Understanding these low-level primitives is crucial for anyone looking to optimize heavy AI workloads beyond the default capabilities of mainstream deep learning frameworks."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-23T14:18:04.085Z"
+  },
+  {
+    "id": "art-1798035477500-u2jsc",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://x.com/CanopyWave_AI",
+    "published_at": "2026-12-23T14:12:14.000Z",
+    "og_image_url": null,
+    "title_ja": "開発者がAIモデルに望む「優先機能リスト」とは？推論効率とローカル実行の柔軟性に関する技術的議論",
+    "summary_ja": "Hacker News上で開発者が議論している「AIモデルに求める機能リスト」では、特定のモデル性能以上に、推論時の効率的なリソース消費とローカル環境での柔軟な実行可能性が重要視されている。 特にエッジコンピューティングや小規模なプロダクト開発において、モデルの重さを抑えつつ推論速度を最適化する手法が、今後のAI開発の主流となるだろう。 開発者は単なる高精度モデルではなく、実用的な実装負荷を低減できるアーキテクチャの提供を求めている。",
+    "translations": {
+      "ja": {
+        "title": "開発者がAIモデルに望む「優先機能リスト」とは？推論効率とローカル実行の柔軟性に関する技術的議論",
+        "summary": "Hacker News上で開発者が議論している「AIモデルに求める機能リスト」では、特定のモデル性能以上に、推論時の効率的なリソース消費とローカル環境での柔軟な実行可能性が重要視されている。 特にエッジコンピューティングや小規模なプロダクト開発において、モデルの重さを抑えつつ推論速度を最適化する手法が、今後のAI開発の主流となるだろう。 開発者は単なる高精度モデルではなく、実用的な実装負荷を低減できるアーキテクチャの提供を求めている。"
+      },
+      "en": {
+        "title": "Developers define their AI model wishlist, prioritizing inference efficiency and local execution flexibility over raw capability",
+        "summary": "A new discussion on Hacker News outlines an essential 'wishlist' from developers regarding AI models, emphasizing that raw performance is increasingly secondary to inference efficiency and local execution flexibility. The consensus highlights that for edge computing and indie product development, the ability to minimize resource consumption while maintaining acceptable inference speeds is critical. Developers are signaling a shift away from massive models, seeking architectures that reduce implementation overhead and deployment friction rather than just chasing marginal accuracy gains. This serves as a clear signal for model creators: building for the real-world constraints of production environments is now as valuable as top-tier benchmark scores for developers shipping actual applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-23T14:17:57.500Z"
+  },
+  {
+    "id": "art-1798035470509-4z0wr",
+    "source_id": "source-langchain",
+    "source_name": "LangChain / LangGraph Blog",
+    "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+    "published_at": "2026-12-23T14:04:36.000Z",
+    "og_image_url": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2b54650551b1bf1ccdba18_Classic%20ML%20Evals.png",
+    "title_ja": "LangChainが提唱する「評価スコアを機械学習で解析する」手法、LangSmithの評価データからAIエージェントの改善点を自動特定する新アプローチ",
+    "summary_ja": "LangChainは、LangSmithの評価スコアをターゲットにクラシックな機械学習モデルを学習させ、どの要素が評価を左右しているかを解明する手法を公開した。 このアプローチでは、AIエージェントの性能に影響を与える具体的な特徴量を特定し、評価者間の認識のズレや改善すべきテストケースを可視化できる。",
+    "translations": {
+      "ja": {
+        "title": "LangChainが提唱する「評価スコアを機械学習で解析する」手法、LangSmithの評価データからAIエージェントの改善点を自動特定する新アプローチ",
+        "summary": "LangChainは、LangSmithの評価スコアをターゲットにクラシックな機械学習モデルを学習させ、どの要素が評価を左右しているかを解明する手法を公開した。 このアプローチでは、AIエージェントの性能に影響を与える具体的な特徴量を特定し、評価者間の認識のズレや改善すべきテストケースを可視化できる。"
+      },
+      "en": {
+        "title": "LangChain introduces using classic ML on LangSmith evaluation scores to automatically pinpoint critical factors for AI agent performance improvement",
+        "summary": "LangChain released a new strategy for auditing AI agent performance by training classic machine learning models directly on existing LangSmith evaluation scores. This technique helps developers uncover exactly which input features drive specific evaluation outcomes, effectively revealing the latent reasons behind high or low scores. By analyzing these surrogate models, teams can identify where human evaluators lack consistency and pinpoint which specific agent components require immediate architectural changes. For builders struggling with vague evaluation metrics, this approach shifts the debugging workflow from manual inspection to automated, data-driven diagnostic cycles. It turns opaque feedback loops into actionable insights, ensuring that future testing efforts are focused solely on the variables that genuinely move the needle for your agent's overall quality."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-23T14:17:50.509Z"
+  },
+  {
     "id": "art-1798034607579-k5oie",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -10444,32 +10522,6 @@
     "created_at": "2026-12-22T10:02:57.187Z"
   },
   {
-    "id": "art-1797933771040-ben34",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.archyde.com/teenager-faces-prosecution-ai-run-darknet-drug-marketplace-prime-market/",
-    "published_at": "2026-12-22T09:42:38.000Z",
-    "og_image_url": null,
-    "title_ja": "AI活用でダークネット麻薬市場を運営した10代の少年を起訴：AI悪用の法的責任とセキュリティ監視の限界が問われる",
-    "summary_ja": "生成AIを活用してダークネット上の麻薬取引市場「Prime Market」を運営していた10代の少年が当局に起訴された。 この事件は、AIツールがサイバー犯罪の参入障壁を劇的に下げている現状を浮き彫りにした。 セキュリティ担当者は、AIが自動生成する不正プラットフォームの監視だけでなく、AIの悪用を防ぐためのガードレール実装が喫緊の課題であることを再認識する必要がある。",
-    "translations": {
-      "ja": {
-        "title": "AI活用でダークネット麻薬市場を運営した10代の少年を起訴：AI悪用の法的責任とセキュリティ監視の限界が問われる",
-        "summary": "生成AIを活用してダークネット上の麻薬取引市場「Prime Market」を運営していた10代の少年が当局に起訴された。 この事件は、AIツールがサイバー犯罪の参入障壁を劇的に下げている現状を浮き彫りにした。 セキュリティ担当者は、AIが自動生成する不正プラットフォームの監視だけでなく、AIの悪用を防ぐためのガードレール実装が喫緊の課題であることを再認識する必要がある。"
-      },
-      "en": {
-        "title": "Teenager prosecuted for operating AI-powered darknet drug marketplace, exposing new risks in automated illicit platform creation",
-        "summary": "A teenager is currently facing prosecution for managing 'Prime Market,' a darknet marketplace that utilized AI to facilitate illegal drug transactions. This case marks a troubling milestone in cybercrime, demonstrating how generative AI tools are lowering the technical barrier for launching illicit operations. By automating marketplace infrastructure and operational workflows, the suspect showcased the speed at which AI can accelerate criminal enterprise. For those building safety and security frameworks, this event underscores a critical reality: AI-assisted automation is not just a developer productivity booster but a powerful accelerant for threat actors. Engineering teams must treat the misuse of LLMs as a first-class security threat, prioritizing guardrails and abuse detection mechanisms to prevent automated systems from becoming vehicles for criminal activities."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "研究"
-    ],
-    "created_at": "2026-12-22T10:02:51.040Z"
-  },
-  {
     "id": "art-1797933758990-irk6q",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -13990,33 +14042,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-21T19:17:58.082Z"
-  },
-  {
-    "id": "art-1797879792579-akkr9",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/oha_note/articles/8d002eb4adb758",
-    "published_at": "2026-12-21T09:29:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--seyCUcli--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E8%25B2%25AC%25E4%25BB%25BB%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2593%25E3%2581%25AB%25E6%25AE%258B%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%2520%25E2%2594%2580%25E2%2594%2580%2520%25E3%2583%2587%25E3%2582%25B8%25E3%2582%25BF%25E3%2583%25AB%25E5%25BA%2581%25E3%2581%25AE%2520AI%2520%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%2592%25E8%25AA%25AD%25E3%2582%2580%25E2%2591%25A0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:OHA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvby5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "デジタル庁が公開した「AI駆動開発実践ガイドブック」を紐解く──AI利用の責任所在と、政府が進める開発プロセス改革の全貌",
-    "summary_ja": "デジタル庁は、政府機関のAI導入を促進する全96ページの「AI駆動開発実践ガイドブック（DS-930）」を公開しました。 AIを活用したシステム開発における責任分界点の明確化や、政府特有の開発プロセスをどう変革するかが中心テーマです。 エンジニアやPMは、AIの効率性と人間による品質担保・責任範囲のバランスをどう設計すべきかという、政府主導のベストプラクティスから学ぶべき点が多いでしょう。",
-    "translations": {
-      "ja": {
-        "title": "デジタル庁が公開した「AI駆動開発実践ガイドブック」を紐解く──AI利用の責任所在と、政府が進める開発プロセス改革の全貌",
-        "summary": "デジタル庁は、政府機関のAI導入を促進する全96ページの「AI駆動開発実践ガイドブック（DS-930）」を公開しました。 AIを活用したシステム開発における責任分界点の明確化や、政府特有の開発プロセスをどう変革するかが中心テーマです。 エンジニアやPMは、AIの効率性と人間による品質担保・責任範囲のバランスをどう設計すべきかという、政府主導のベストプラクティスから学ぶべき点が多いでしょう。"
-      },
-      "en": {
-        "title": "Japan's Digital Agency Releases 96-Page AI-Driven Development Guidebook: Defining Developer Accountability and Modernizing Government Tech Workflows",
-        "summary": "Japan's Digital Agency has released its comprehensive 96-page 'AI-Driven Development Practice Guidebook' (DS-930), outlining frameworks for integrating AI into government-wide software delivery. The core of the document focuses on defining the murky lines of accountability when systems are built with AI assistance, alongside specific processes to modernize rigid public sector development workflows. For builders and product managers operating in high-stakes environments, the guidebook offers a valuable case study on balancing AI-driven efficiency gains against necessary human-in-the-loop quality assurance. It underscores the critical need for explicit governance structures, teaching developers that while AI can automate code generation, the ultimate responsibility for system architecture and security remains firmly in the hands of the human lead."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-21T19:03:12.579Z"
   },
   {
     "id": "art-1797879776181-2kjxn",
@@ -54480,31 +54505,5 @@
       "開発"
     ],
     "created_at": "2026-11-23T17:18:38.152Z"
-  },
-  {
-    "id": "art-1795442628420-4a1zk",
-    "source_id": "source-hf",
-    "source_name": "Hugging Face Blog / Papers",
-    "url": "https://huggingface.co/blog/agentic-evals",
-    "published_at": "2026-11-23T00:00:00.000Z",
-    "og_image_url": "https://huggingface.co/blog/assets/agentic-evals/thumbnail.png",
-    "title_ja": "Hugging Faceが解説、エージェント評価システムの構築と維持のベストプラクティス。信頼できるAIシステム開発に必要な検証パイプラインの設計手法とは",
-    "summary_ja": "Hugging Faceは、非決定的な挙動を持つAIエージェントの精度を担保するための評価システム構築手法を公開した。 評価の自動化には、タスク固有のメトリクス定義、再利用可能なテストデータセットの管理、そして継続的なイテレーションループが不可欠である。 単なる出力の比較に留まらず、推論過程を検証するフレームワークを組み込むことが、開発現場における信頼性の高いエージェント開発の鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "Hugging Faceが解説、エージェント評価システムの構築と維持のベストプラクティス。信頼できるAIシステム開発に必要な検証パイプラインの設計手法とは",
-        "summary": "Hugging Faceは、非決定的な挙動を持つAIエージェントの精度を担保するための評価システム構築手法を公開した。 評価の自動化には、タスク固有のメトリクス定義、再利用可能なテストデータセットの管理、そして継続的なイテレーションループが不可欠である。 単なる出力の比較に留まらず、推論過程を検証するフレームワークを組み込むことが、開発現場における信頼性の高いエージェント開発の鍵となる。"
-      },
-      "en": {
-        "title": "Hugging Face deep-dives into building and maintaining reliable agentic evaluation pipelines for non-deterministic AI agents and autonomous workflows",
-        "summary": "Hugging Face released a comprehensive guide on architecting and maintaining evaluation pipelines for AI agents, specifically addressing the challenges of non-deterministic, multi-step agentic workflows. The approach emphasizes decoupling task-specific metrics from the core model logic, establishing immutable test datasets, and implementing continuous feedback loops to catch regressions early. Moving beyond simple output string matching, developers must now integrate process-based evaluation—validating the reasoning steps taken by the agent rather than just the final answer. For teams deploying autonomous systems, the crucial takeaway is that treating evaluation as a first-class engineering discipline, rather than an afterthought, is the only way to ensure reliability and trust in production environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-23T14:03:48.420Z"
   }
 ]
