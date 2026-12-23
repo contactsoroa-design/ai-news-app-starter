@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1798062506823-ywlxq",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/matsushima_a/articles/day-084-nanbeige-looped-transformer-cpu",
+    "published_at": "2026-12-23T14:09:41.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--NblcrWZ5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:3B%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25B9%25E6%259C%2580%25E5%25BC%25B7%25E3%2582%2592%25E8%25AC%25B3%25E3%2581%2586%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2597%25E5%259E%258BTransformer%25E3%2580%258CNanbeige4.3-3B%25E3%2580%258D%25E3%2582%2592CPU%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E5%258B%2595%25E3%2581%258B%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:matsu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVkY2YwMTZjYWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "3Bクラス最強を謳うオープンモデル「Nanbeige4.3-3B」を検証、GPUなしのCPU環境で推論動作を徹底チェック",
+    "summary_ja": "「3Bクラス最強」を掲げるループ型Transformerモデル「Nanbeige4.3-3B」を、GPUを搭載しない標準的なCPU環境で動作検証した。 本来はMistral AIのCLIエージェントを検証予定だったが、APIキー不要のオープンモデルへ切り替え、ローカル環境でのLLM動作の可能性を探った。 リソース制限がある開発環境においても、軽量かつ高性能なモデル選定はAIアプリ開発の選択肢を広げる重要な鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "3Bクラス最強を謳うオープンモデル「Nanbeige4.3-3B」を検証、GPUなしのCPU環境で推論動作を徹底チェック",
+        "summary": "「3Bクラス最強」を掲げるループ型Transformerモデル「Nanbeige4.3-3B」を、GPUを搭載しない標準的なCPU環境で動作検証した。 本来はMistral AIのCLIエージェントを検証予定だったが、APIキー不要のオープンモデルへ切り替え、ローカル環境でのLLM動作の可能性を探った。 リソース制限がある開発環境においても、軽量かつ高性能なモデル選定はAIアプリ開発の選択肢を広げる重要な鍵となる。"
+      },
+      "en": {
+        "title": "Testing Nanbeige4.3-3B: Can this 'best-in-class' 3B recurrent Transformer really run smoothly on local CPU hardware?",
+        "summary": "I put the 'Nanbeige4.3-3B' model, which claims to be the strongest in the 3B parameter class due to its recurrent Transformer architecture, to the test on a standard CPU-only environment without any GPU acceleration. Originally, the plan was to test the new Mistral AI CLI coding agent, but I pivoted to this open-weight model to avoid the requirement for paid API keys, adhering to a local-only testing philosophy. Exploring how these highly efficient, lightweight models perform on everyday hardware reveals that high-end AI capabilities are increasingly accessible to developers without heavy infrastructure. For builders looking to integrate LLMs into local tools or edge devices, prioritizing these parameter-efficient models is becoming a critical strategy for performance and cost control."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-23T21:48:26.823Z"
+  },
+  {
+    "id": "art-1798062497287-2d5b6",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/tomoya785/articles/my-apps-mcp-autonomous-agent",
+    "published_at": "2026-12-23T14:31:46.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Z1dy9rRq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E6%2594%25BE%25E7%25BD%25AE%25E7%258A%25B6%25E6%2585%258B%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25E8%2587%25AA%25E4%25BD%259C%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2580%2581%25E6%2595%2591%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258F%25E3%2582%258C%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25AFMuse%25E3%2581%25A7%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A4%25E3%2582%258B%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTE5JX3c4QlZnZ203Mng2QXdKb3FSeURlbTgzUzIwRFUzLXYybldNUVpVWXFydEtsWHU9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "放置していた個人開発アプリを復活させる新アプローチ：MCPサーバー導入でAIエージェントによる自動運用を実現",
+    "summary_ja": "個人開発アプリをリリースしても使われず放置してしまう課題に対し、アプリにMCPサーバーを組み込み、MuseやClaude等の自律型エージェントへ登録する手法が注目されている。 エージェントが自律的にアプリを操作・活用することで、開発者の手を介さずにアプリが能動的に動く環境が整う。 多機能化するAIツールの中で、エージェントにアプリの「操作権」を与えることは、個人開発者がプロジェクトを継続・活用するための新たな鍵となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "放置していた個人開発アプリを復活させる新アプローチ：MCPサーバー導入でAIエージェントによる自動運用を実現",
+        "summary": "個人開発アプリをリリースしても使われず放置してしまう課題に対し、アプリにMCPサーバーを組み込み、MuseやClaude等の自律型エージェントへ登録する手法が注目されている。 エージェントが自律的にアプリを操作・活用することで、開発者の手を介さずにアプリが能動的に動く環境が整う。 多機能化するAIツールの中で、エージェントにアプリの「操作権」を与えることは、個人開発者がプロジェクトを継続・活用するための新たな鍵となるだろう。"
+      },
+      "en": {
+        "title": "Reviving abandoned side projects: Building MCP servers to enable autonomous AI agent operation of your personal apps",
+        "summary": "Many solo developers struggle with abandoned apps that collect digital dust after launch, but a new approach involves building MCP servers to register these apps directly with autonomous agents like Muse or Claude. By granting agents direct operational access through Model Context Protocol, your applications can function and update autonomously, effectively removing the barrier of manual user effort. As the ecosystem of AI tools grows increasingly complex, shifting from building static software to creating agent-ready interfaces allows your code to run itself. For individual builders, this represents a fundamental shift in utility: rather than building features for human users who may churn, you are building tools for agents that reliably execute tasks, turning dormant projects into active, living systems."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-23T21:48:17.287Z"
+  },
+  {
+    "id": "art-1798062491041-ajkne",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/taka_sas_1979/n/nc3a1ba091629",
+    "published_at": "2026-12-23T21:17:26.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/354014019/rectangle_large_type_2_0cc87e49491ba7a1e99b26d8e18292cd.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "「バイブコーディング」の陥穽──AIに丸投げする開発スタイルの限界と、今改めてエンジニアが問われるコード理解の重要性",
+    "summary_ja": "「バイブコーディング」としてAIに指示するだけでアプリ構築を行う手法が注目されているが、丸投げでは本質的な問題解決や保守が不可能だと筆者は警鐘を鳴らす。 AIが生成したコードを理解し、修正や設計を行うスキルが欠如していれば、複雑な実装やトラブル対応で立ち往生する。 AIを魔法の杖ではなく「優秀な助手」として位置づけ、自身の技術的基盤を固めることこそが、開発効率を最大化する道である。",
+    "translations": {
+      "ja": {
+        "title": "「バイブコーディング」の陥穽──AIに丸投げする開発スタイルの限界と、今改めてエンジニアが問われるコード理解の重要性",
+        "summary": "「バイブコーディング」としてAIに指示するだけでアプリ構築を行う手法が注目されているが、丸投げでは本質的な問題解決や保守が不可能だと筆者は警鐘を鳴らす。 AIが生成したコードを理解し、修正や設計を行うスキルが欠如していれば、複雑な実装やトラブル対応で立ち往生する。 AIを魔法の杖ではなく「優秀な助手」として位置づけ、自身の技術的基盤を固めることこそが、開発効率を最大化する道である。"
+      },
+      "en": {
+        "title": "The Pitfalls of Vibe Coding: Why Relying Solely on AI Generation Fails Without Fundamental Programming Knowledge",
+        "summary": "Vibe coding, the act of instructing AI to build entire applications, has become a trending workflow, but the author argues that offloading development entirely is a dangerous shortcut. Relying solely on AI generation without understanding the underlying architecture makes debugging, refactoring, and maintaining complex applications nearly impossible when the AI inevitably trips up. If you cannot read the code, you cannot truly ship or scale it effectively. Instead of treating AI as a magic wand that eliminates the need for skill, developers must view it as an intelligent partner that requires technical oversight. The path to long-term efficiency is not avoiding code, but mastering the fundamentals to guide your AI assistant toward reliable, high-quality results."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-23T21:48:11.041Z"
+  },
+  {
+    "id": "art-1798062482330-rpnl9",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://arxiv.org/abs/2612.37726",
+    "published_at": "2026-12-23T21:37:04.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "AI研究論文の信頼性に警鐘、ICLR投稿で急増する「Holm補正」の乱用と不適切な多重比較検定の影響を分析",
+    "summary_ja": "最新のarXiv論文が、AI研究の査読付き国際会議であるICLRの投稿において、統計的な「Holm補正」の適用が急増し、不適切な使用が目立っていると指摘した。 多くの研究者が多重比較による偽陽性の制御を誤解し、本来不要な場面で適用することで結果を歪めている現状がある。 AIコミュニティにとって、統計的手法を盲目的に適用するのではなく、研究目的に応じた適切な検定手法の選択と、その根拠を明示することが、科学的再現性を担保する上で極めて重要となる。",
+    "translations": {
+      "ja": {
+        "title": "AI研究論文の信頼性に警鐘、ICLR投稿で急増する「Holm補正」の乱用と不適切な多重比較検定の影響を分析",
+        "summary": "最新のarXiv論文が、AI研究の査読付き国際会議であるICLRの投稿において、統計的な「Holm補正」の適用が急増し、不適切な使用が目立っていると指摘した。 多くの研究者が多重比較による偽陽性の制御を誤解し、本来不要な場面で適用することで結果を歪めている現状がある。 AIコミュニティにとって、統計的手法を盲目的に適用するのではなく、研究目的に応じた適切な検定手法の選択と、その根拠を明示することが、科学的再現性を担保する上で極めて重要となる。"
+      },
+      "en": {
+        "title": "Researchers warn of the ‘Holm Correction’ epidemic in ICLR submissions and improper statistical methodology in AI research",
+        "summary": "A recent analysis of ICLR submissions has exposed a troubling surge in the misuse of the 'Holm Correction' within AI research papers. The authors argue that many researchers are blindly applying these multiple comparison procedures without a fundamental understanding of the underlying statistics, often triggering false positives or obscuring significant results. The paper serves as a critical wake-up call for the ML community: statistical rigor cannot be automated or copy-pasted from prior work. For builders and researchers alike, the lesson is that adopting standard statistical tools without validating their applicability to specific datasets leads to fragile conclusions. Rigorous science requires justifying every test, rather than applying trendy corrections to satisfy peer-review checklists."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-23T21:48:02.330Z"
+  },
+  {
     "id": "art-1798061599502-aa1od",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -8894,32 +8998,6 @@
     "created_at": "2026-12-22T22:48:06.171Z"
   },
   {
-    "id": "art-1797978801886-wlryy",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://news.ycombinator.com/item?id=51014802",
-    "published_at": "2026-12-22T22:23:32.000Z",
-    "og_image_url": null,
-    "title_ja": "AI活用時代の開発スタイル：従来のアプリを作り続けるべきか、それともAIネイティブな新しい体験を創出すべきか？",
-    "summary_ja": "AIコーディング支援ツールの普及により、開発者はこれまでのWebアプリケーションの焼き直しを作るべきか、あるいはAIを中核に据えた全く新しいユーザー体験や用途を開拓すべきかという問いに直面している。 単なる業務効率化を超え、AI自体を機能として統合することで、これまでにない価値を生み出すプロダクト開発への転換が求められている。 生成AI時代の開発者は、既存の型にとらわれず、AIがもたらす新しいインタラクションのデザインに集中することが競争優位性への道となる。",
-    "translations": {
-      "ja": {
-        "title": "AI活用時代の開発スタイル：従来のアプリを作り続けるべきか、それともAIネイティブな新しい体験を創出すべきか？",
-        "summary": "AIコーディング支援ツールの普及により、開発者はこれまでのWebアプリケーションの焼き直しを作るべきか、あるいはAIを中核に据えた全く新しいユーザー体験や用途を開拓すべきかという問いに直面している。 単なる業務効率化を超え、AI自体を機能として統合することで、これまでにない価値を生み出すプロダクト開発への転換が求められている。 生成AI時代の開発者は、既存の型にとらわれず、AIがもたらす新しいインタラクションのデザインに集中することが競争優位性への道となる。"
-      },
-      "en": {
-        "title": "Are AI coding assistants shifting your focus from traditional software to building AI-native applications and new user experiences?",
-        "summary": "The rise of AI coding assistants is forcing developers to reconsider their roadmap: are we simply building the same legacy web applications faster, or should we be inventing entirely new use cases and user experiences? This discussion explores whether the real value of AI lies in optimizing standard software lifecycles or fundamentally changing how users interact with technology. For modern builders, the challenge is shifting from mere code generation speed to designing interfaces that utilize AI as a core capability rather than an add-on. The takeaway is that sticking to traditional software patterns ignores the paradigm shift; instead, developers should prioritize exploring how LLMs can solve problems that were previously unsolvable, creating truly AI-native products that define the next generation of software."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-22T22:33:21.886Z"
-  },
-  {
     "id": "art-1797978795771-kjepi",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -11412,32 +11490,6 @@
     "created_at": "2026-12-22T14:17:39.067Z"
   },
   {
-    "id": "art-1797948195196-q7fai",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/shinsei99/n/n4bea112f59da",
-    "published_at": "2026-12-22T14:00:22.000Z",
-    "og_image_url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/312008c9be5681d980b8e002894b74fb8466c455.png",
-    "title_ja": "「ローカルでは動くのに配布版でクラッシュする」問題の正体——新機能追加時に見落としがちな依存関係とファイルパッケージングの盲点",
-    "summary_ja": "不動産管理AIアプリの開発において、新機能追加後に「開発環境では動作するが配布用パッケージでは起動しない」というトラブルが発生した。 原因は、配布時のビルドプロセスにおいて新規作成した設定ファイルやリソースがパッケージング対象から漏れていたことにある。 単にコードを書くだけでなく、依存ファイルの取り込み確認や配布構成の自動検証フローをCIに組み込むことが、予期せぬリリース停止を防ぐための不可欠な防衛策となる。",
-    "translations": {
-      "ja": {
-        "title": "「ローカルでは動くのに配布版でクラッシュする」問題の正体——新機能追加時に見落としがちな依存関係とファイルパッケージングの盲点",
-        "summary": "不動産管理AIアプリの開発において、新機能追加後に「開発環境では動作するが配布用パッケージでは起動しない」というトラブルが発生した。 原因は、配布時のビルドプロセスにおいて新規作成した設定ファイルやリソースがパッケージング対象から漏れていたことにある。 単にコードを書くだけでなく、依存ファイルの取り込み確認や配布構成の自動検証フローをCIに組み込むことが、予期せぬリリース停止を防ぐための不可欠な防衛策となる。"
-      },
-      "en": {
-        "title": "Debugging the 'Works on My Machine' syndrome: Why new features break only in production distribution builds",
-        "summary": "When developing an AI-driven real estate desktop application, the team encountered a frustrating issue: a new feature worked flawlessly in development but consistently crashed in the distributed package sent to clients. The root cause was a simple oversight in the build pipeline where newly added configuration files and assets were excluded from the final installer package, leaving the application unable to locate required dependencies at runtime. This highlights the critical need to automate the verification of distribution manifests alongside code changes. For builders, the takeaway is clear: never assume your build process automatically detects new file dependencies. Integrating automated integrity checks within your CI/CD pipeline is the only way to prevent silent release failures before they reach your customers."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-22T14:03:15.196Z"
-  },
-  {
     "id": "art-1797948186320-quecv",
     "source_id": "source-vercel",
     "source_name": "Vercel / v0 Blog",
@@ -13562,31 +13614,6 @@
     "created_at": "2026-12-22T02:17:59.324Z"
   },
   {
-    "id": "art-1797904984223-qpf6s",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/hitomi_mep/articles/ac-selection-ai-review-python",
-    "published_at": "2026-12-22T00:28:43.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--pYpiCG7Z--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25A9%25BA%25E8%25AA%25BF%25E3%2581%25AE%25E6%25A9%259F%25E5%2599%25A8%25E9%2581%25B8%25E5%25AE%259A%25E3%2582%2592AI%25E3%2581%25AB%25E6%2589%258B%25E4%25BC%259D%25E3%2582%258F%25E3%2581%259B%25E3%2582%258B%25E3%2581%25AA%25E3%2582%2589%25E3%2580%2581%25E3%2581%25A9%25E3%2581%2593%25E3%2581%25BE%25E3%2581%25A7%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:h.suzuki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EwNzhhNDEyNTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "建築設備のAI活用：空調機器選定で計算をPythonに固定し、AIを「条件整理・結果検証」に特化させるパイプライン構築",
-    "summary_ja": "建築設備の設計現場で空調機器選定を行う際、AIに計算を任せると再現性が低くリスクがある。 本稿では、計算そのものはPythonスクリプトで固定し、AIには「設計条件の整理」と「選定結果の検証」という判断プロセスのみを任せる手法を提案する。 ゾーンごとの冷房負荷算出から選定結果のJSON化までの一連のパイプラインを構築することで、AIの創造性を活かしつつ、設計の信頼性を担保する実用的なワークフローを解説する。",
-    "translations": {
-      "ja": {
-        "title": "建築設備のAI活用：空調機器選定で計算をPythonに固定し、AIを「条件整理・結果検証」に特化させるパイプライン構築",
-        "summary": "建築設備の設計現場で空調機器選定を行う際、AIに計算を任せると再現性が低くリスクがある。 本稿では、計算そのものはPythonスクリプトで固定し、AIには「設計条件の整理」と「選定結果の検証」という判断プロセスのみを任せる手法を提案する。 ゾーンごとの冷房負荷算出から選定結果のJSON化までの一連のパイプラインを構築することで、AIの創造性を活かしつつ、設計の信頼性を担保する実用的なワークフローを解説する。"
-      },
-      "en": {
-        "title": "Building HVAC Design: Keeping Calculations in Python While Using AI for Logic and Verification",
-        "summary": "In architectural HVAC design, delegating equipment selection entirely to LLMs introduces significant risk due to inconsistent calculations and hallucination. This technical approach decouples the process: deterministic HVAC load calculations are locked into Python scripts to ensure absolute numerical accuracy, while the AI is tasked strictly with organizing input conditions and verifying the resulting selection against technical specs. By partitioning the workflow—where the AI serves as an intelligent reviewer rather than a calculator—designers can build a robust pipeline that converts load data into valid equipment selections via structured JSON. This separation of concerns ensures that the AI's natural language capabilities improve the drafting speed without compromising the safety and reliability required in professional engineering documentation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-22T02:03:04.223Z"
-  },
-  {
     "id": "art-1797904975669-52nza",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -14755,32 +14782,6 @@
       "開発"
     ],
     "created_at": "2026-12-21T20:33:15.156Z"
-  },
-  {
-    "id": "art-1797885187014-8n49a",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/ziggy_gold/articles/e481cacbc39f33",
-    "published_at": "2026-12-21T17:00:57.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--uxASOs0s--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%25AA%25E3%2581%259CXAUUSD%25EF%25BC%2588%25E3%2582%25B4%25E3%2583%25BC%25E3%2583%25AB%25E3%2583%2589%25EF%25BC%2589%25E3%2582%2592%25E5%25AE%258C%25E5%2585%25A8%25E8%2587%25AA%25E5%258B%2595%25E5%25A3%25B2%25E8%25B2%25B7EA%25E3%2581%25AB%25E3%2581%259B%25E3%2581%259A%25E3%2580%258C%25E6%2596%25B9%25E5%2590%2591%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25EF%25BC%258B%25E6%2590%258D%25E5%2588%2587%25E3%2582%258A%25E7%259B%25AE%25E5%25AE%2589%25EF%25BC%258B%25E3%2583%25AC%25E3%2583%25B3%25E3%2582%25B8%25E6%25A7%2598%25E5%25AD%2590%25E8%25A6%258B%25E3%2580%258D%25E3%2581%25AE%25E5%258D%258A%25E8%25A3%2581%25E9%2587%258F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%25E3%2581%25AE%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ziggy%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk5NWNkYzI5YzYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "ゴールド自動売買EA運用で敗北した個人開発者が、リスク管理を徹底する「半裁量型モニター環境」への転換に至った全記録",
-    "summary_ja": "ゴールド（XAUUSD）の完全自動売買EAは、バックテストでは右肩上がりでも実運用ではレンジ相場の往復ビンタでカーブ崩壊を招く。 著者は完全自動化を諦め、AIで方向性や損切り目安を可視化する「半裁量型」へと設計を改めた。 自動発注を排除し、判断を人間が介在させる環境こそが、相場環境の変化に耐えうる個人トレーダーの生存戦略である。",
-    "translations": {
-      "ja": {
-        "title": "ゴールド自動売買EA運用で敗北した個人開発者が、リスク管理を徹底する「半裁量型モニター環境」への転換に至った全記録",
-        "summary": "ゴールド（XAUUSD）の完全自動売買EAは、バックテストでは右肩上がりでも実運用ではレンジ相場の往復ビンタでカーブ崩壊を招く。 著者は完全自動化を諦め、AIで方向性や損切り目安を可視化する「半裁量型」へと設計を改めた。 自動発注を排除し、判断を人間が介在させる環境こそが、相場環境の変化に耐えうる個人トレーダーの生存戦略である。"
-      },
-      "en": {
-        "title": "Why one developer abandoned fully automated gold trading bots for a semi-discretionary risk monitoring setup after losing money",
-        "summary": "Fully automated XAUUSD trading bots often look perfect in backtests, only to collapse in live markets due to losses from chop during range-bound sessions. After experiencing these failures firsthand, the author pivoted away from fully automated execution toward a semi-discretionary system that uses AI solely for directional guidance and setting risk boundaries. By eliminating automated order execution and keeping human intervention in the loop, this system allows the trader to avoid the trap of blind automated responses during chaotic market hours. For individual developers, the takeaway is clear: automated indicators are powerful tools for monitoring, but relying on them for absolute execution in volatile gold markets often creates unnecessary risks that human judgment can mitigate."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-21T20:33:07.014Z"
   },
   {
     "id": "art-1797885180590-z4bmb",
