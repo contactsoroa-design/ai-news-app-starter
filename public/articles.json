@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1798046330427-ek2px",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers/blob/main/docs/benchmarks/2026-12-21-stream-stress/report.md",
+    "published_at": "2026-12-23T16:58:12.000Z",
+    "og_image_url": null,
+    "title_ja": "LLMのストリーミングデータ22万件を検証：SSEパーサーの脆弱性を発見・修正したストレステストの全記録",
+    "summary_ja": "開発者が22万7,187件の損傷したLLMストリーミングデータを自作のSSEパーサーに入力するストレステストを実施し、致命的なバグを特定・修正した。 LLM応答のストリーム通信はデータ欠損や不完全なチャンクが発生しやすく、パーサーがこれらを適切に処理できないとクラッシュやメモリリークを招くリスクがある。 堅牢なAIアプリケーションを構築するには、正常系だけでなく、壊れたストリームを前提としたエラーハンドリング設計が不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "LLMのストリーミングデータ22万件を検証：SSEパーサーの脆弱性を発見・修正したストレステストの全記録",
+        "summary": "開発者が22万7,187件の損傷したLLMストリーミングデータを自作のSSEパーサーに入力するストレステストを実施し、致命的なバグを特定・修正した。 LLM応答のストリーム通信はデータ欠損や不完全なチャンクが発生しやすく、パーサーがこれらを適切に処理できないとクラッシュやメモリリークを招くリスクがある。 堅牢なAIアプリケーションを構築するには、正常系だけでなく、壊れたストリームを前提としたエラーハンドリング設計が不可欠だ。"
+      },
+      "en": {
+        "title": "I parsed 227,187 damaged LLM streams to stress-test my SSE parser and fixed a critical bug",
+        "summary": "To validate the robustness of a custom Server-Sent Events (SSE) parser, a developer pushed 227,187 damaged and malformed LLM data streams through the implementation, successfully identifying and patching a critical parsing bug. LLM streaming APIs are notorious for delivering truncated chunks, partial payloads, or corrupted sequence headers, which can easily crash naive parsers or trigger silent data corruption in downstream applications. This stress test underscores that when building production-grade AI wrappers, assuming perfect network transmission is a mistake. Builders must architect their stream handlers to anticipate edge-case garbage data, ensuring the parser gracefully recovers instead of failing entirely when LLM providers inevitably output malformed streams during high-load scenarios."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-23T17:18:50.427Z"
+  },
+  {
+    "id": "art-1798046324114-7x9pv",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/nifty_sheep7386/n/n6f5a611767a1",
+    "published_at": "2026-12-23T17:03:22.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/354572510/rectangle_large_type_2_70d81615df238a53c4fd37a0160302ed.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "noteの固定記事不足を解決する個人向け3D展示スペース公開。SNSの投稿やポートフォリオを立体的に「飾る」Web空間の可能性",
+    "summary_ja": "noteは記事の固定機能が1件に限られ、ポートフォリオや推奨コンテンツの訴求に限界がある。 この課題に対し、自身のSNS投稿や過去記事を立体的に展示できる「3Dの家」を個人開発。 Web上で自由に投稿を配置し、ユーザーが空間を歩き回ってコンテンツを発見する体験をデザインすることで、従来のSNSフィードとは異なる、新しいプロフィール表現の形を提案している。",
+    "translations": {
+      "ja": {
+        "title": "noteの固定記事不足を解決する個人向け3D展示スペース公開。SNSの投稿やポートフォリオを立体的に「飾る」Web空間の可能性",
+        "summary": "noteは記事の固定機能が1件に限られ、ポートフォリオや推奨コンテンツの訴求に限界がある。 この課題に対し、自身のSNS投稿や過去記事を立体的に展示できる「3Dの家」を個人開発。 Web上で自由に投稿を配置し、ユーザーが空間を歩き回ってコンテンツを発見する体験をデザインすることで、従来のSNSフィードとは異なる、新しいプロフィール表現の形を提案している。"
+      },
+      "en": {
+        "title": "New 3D exhibition space project allows creators to showcase multiple pinned posts and portfolios beyond platform limitations",
+        "summary": "Standard platforms like note only permit a single pinned post, which severely restricts how creators highlight their portfolios or best-performing content. To bypass this, a new project introduces a 3D 'home' environment where creators can curate and display their SNS posts and articles in a spatial, interactive format. By allowing users to walk through the virtual space and discover content, this approach reimagines profile expression, moving beyond the linear feed of traditional social media. For builders, this experiment highlights a growing interest in spatial web experiences to solve platform-enforced UI limitations. It demonstrates how building a custom layer over existing content hubs can help creators take control of their personal branding and discovery narratives in a more engaging, multi-dimensional way."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-23T17:18:44.114Z"
+  },
+  {
+    "id": "art-1798046316410-7cc45",
+    "source_id": "source-openai",
+    "source_name": "OpenAI 公式",
+    "url": "https://openai.com/index/animating-worlds",
+    "published_at": "2026-12-23T00:00:00.000Z",
+    "og_image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+    "title_ja": "OpenAIが動画生成の新領域へ。「Animating worlds」で実現するAIによる完全編集可能なアニメーション生成の舞台裏を公開",
+    "summary_ja": "OpenAIは、アーティストがAIを用いて完全かつ編集可能なアニメーションを生成・調整するための新たな手法「Animating worlds」を発表した。 単なる生成に留まらず、シーン内の要素を個別に操作できる柔軟性が最大の特徴だ。 生成AIをクリエイティブなワークフローに統合し、複雑な演出を制御したい開発者や制作サイドにとって、今後の動画制作の標準を書き換える重要な技術基盤となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "OpenAIが動画生成の新領域へ。「Animating worlds」で実現するAIによる完全編集可能なアニメーション生成の舞台裏を公開",
+        "summary": "OpenAIは、アーティストがAIを用いて完全かつ編集可能なアニメーションを生成・調整するための新たな手法「Animating worlds」を発表した。 単なる生成に留まらず、シーン内の要素を個別に操作できる柔軟性が最大の特徴だ。 生成AIをクリエイティブなワークフローに統合し、複雑な演出を制御したい開発者や制作サイドにとって、今後の動画制作の標準を書き換える重要な技術基盤となるだろう。"
+      },
+      "en": {
+        "title": "OpenAI unveils 'Animating worlds,' a new framework enabling artists to create and refine fully editable AI-generated animations",
+        "summary": "OpenAI has introduced 'Animating worlds,' a sophisticated capability that moves beyond static video generation by allowing artists to create and fine-tune fully editable animations. This framework provides granular control, enabling creators to manipulate specific scene elements rather than relying on black-box generation. By integrating these controls into broader creative workflows, OpenAI aims to solve the problem of unpredictable AI outputs in high-end animation. For builders and creative technologists, this signals a shift toward controllable AI media pipelines where precision and editing capabilities are prioritized over mere novelty. Mastering these new tools will be essential for those developing the next generation of professional video production software that requires structured, iterative, and high-fidelity motion control."
+      }
+    },
+    "tool_tags": [
+      "ChatGPT"
+    ],
+    "genre_tags": [
+      "動画",
+      "開発"
+    ],
+    "created_at": "2026-12-23T17:18:36.410Z"
+  },
+  {
+    "id": "art-1798046275869-hffz7",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/yadaphone",
+    "published_at": "2026-12-22T22:58:59+00:00",
+    "og_image_url": null,
+    "title_ja": "個人開発の電話番号販売プラットフォーム「Yadaphone」：特化型ニッチ需要を捉え、開始から短期間で月間収益を最大化する構築術",
+    "summary_ja": "Yadaphoneは、特定のプライバシー需要を抱える層に向けた電話番号販売プラットフォームとして開発された。 汎用的なサービスがカバーしきれないニッチなペインポイントに焦点を当て、自動化された番号プロビジョニングとシンプルな決済導線を構築することで、個人開発ながらも迅速にマネタイズを達成した。 広範なツールを作るのではなく、特定のユーザーの明確な悩みを解決するニッチ特化型の製品開発が、収益性の高いマイクロSaaSを生み出す最短ルートであることを示している。",
+    "translations": {
+      "ja": {
+        "title": "個人開発の電話番号販売プラットフォーム「Yadaphone」：特化型ニッチ需要を捉え、開始から短期間で月間収益を最大化する構築術",
+        "summary": "Yadaphoneは、特定のプライバシー需要を抱える層に向けた電話番号販売プラットフォームとして開発された。 汎用的なサービスがカバーしきれないニッチなペインポイントに焦点を当て、自動化された番号プロビジョニングとシンプルな決済導線を構築することで、個人開発ながらも迅速にマネタイズを達成した。 広範なツールを作るのではなく、特定のユーザーの明確な悩みを解決するニッチ特化型の製品開発が、収益性の高いマイクロSaaSを生み出す最短ルートであることを示している。"
+      },
+      "en": {
+        "title": "How Yadaphone leveraged niche privacy needs to build a profitable, automated phone number marketplace as a solo developer",
+        "summary": "Yadaphone emerged as a specialized marketplace serving users with specific privacy needs for secondary phone numbers, proving that identifying underserved niches is more lucrative than building generic tools. By prioritizing automated number provisioning and streamlining a simple, reliable checkout flow, the solo founder successfully monetized the product almost immediately after launch. The project demonstrates how focusing entirely on one specific, persistent user pain point allows indie developers to bypass heavy competition and achieve profitability faster. For builders, the key takeaway is that you do not need to scale a massive platform to see real revenue; instead, owning a small, high-intent corner of the market is often the most efficient path to a sustainable, independent business."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-23T17:17:55.869Z"
+  },
+  {
     "id": "art-1798045385615-f2pnn",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -10180,32 +10286,6 @@
     "created_at": "2026-12-22T14:17:39.067Z"
   },
   {
-    "id": "art-1797948201665-8nuy3",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
-    "published_at": "2026-12-22T13:54:00.000Z",
-    "og_image_url": "https://image.theregister.com/5239850.jpg?imageId=5239850&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "title_ja": "AI導入による雇用削減が英国の財政を直撃、納税額減少で公共サービス維持が困難に陥る可能性を専門家が警鐘",
-    "summary_ja": "AI導入に伴う労働力削減が英国の経済構造を変容させ、将来的な税収不足によって公共サービスの財政維持が困難になる可能性が指摘されている。 AIによる自動化で高所得層の仕事が奪われると、政府の税収モデルが崩壊し、社会インフラの維持に必要な資金が枯渇するという予測だ。 開発者や経営者は、自動化ツールを導入する際、単なる効率化だけでなく、雇用流出に伴うマクロ経済への副作用と、それが巡り巡って自社の市場環境を悪化させるリスクを考慮すべきである。",
-    "translations": {
-      "ja": {
-        "title": "AI導入による雇用削減が英国の財政を直撃、納税額減少で公共サービス維持が困難に陥る可能性を専門家が警鐘",
-        "summary": "AI導入に伴う労働力削減が英国の経済構造を変容させ、将来的な税収不足によって公共サービスの財政維持が困難になる可能性が指摘されている。 AIによる自動化で高所得層の仕事が奪われると、政府の税収モデルが崩壊し、社会インフラの維持に必要な資金が枯渇するという予測だ。 開発者や経営者は、自動化ツールを導入する際、単なる効率化だけでなく、雇用流出に伴うマクロ経済への副作用と、それが巡り巡って自社の市場環境を悪化させるリスクを考慮すべきである。"
-      },
-      "en": {
-        "title": "UK tax revenues face crisis as widespread AI adoption threatens to displace core employment and shrink public funds",
-        "summary": "Recent analysis warns that aggressive AI adoption could trigger mass layoffs in the UK, creating a systemic tax revenue shortfall that threatens to undermine public service financing. The core issue is that automation targeting high-income knowledge roles erodes the primary tax base, potentially leaving the government unable to fund essential infrastructure. As AI continues to replace human roles, the decline in personal income tax and corporate revenue contributions creates a difficult economic paradox. Builders and startup leaders must recognize that widespread automation is not just a technological shift but a macroeconomic threat. When designing agentic workflows, consider how your efficiency gains might eventually ripple back to erode the very consumer demand and regulatory environments your business relies upon for growth."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-22T14:03:21.665Z"
-  },
-  {
     "id": "art-1797948195196-q7fai",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -11177,32 +11257,6 @@
       "開発"
     ],
     "created_at": "2026-12-22T10:19:32.474Z"
-  },
-  {
-    "id": "art-1797934765632-qmdta",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/sleeping86_ailab/n/n5d4713f34053",
-    "published_at": "2026-12-22T09:46:31.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/353436844/rectangle_large_type_2_95691bb74ae9a9cf0961fb9d33b285e9.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "外部素材ゼロのブラウザドリフト『SKYLINE 69』v0.3開発記：ただの3D空間を「0.001秒を削る」競技ゲームへと昇華させた技術的工夫",
-    "summary_ja": "外部3Dモデルや音声ファイルを一切使用せず、ブラウザだけで完結する夜の峠ドリフトゲーム『SKYLINE 69』がv0.3へアップデート。 コードベースで生成する環境とユーロビート合成エンジンを統合し、単なる走行空間から0.001秒を競うタイムアタックゲームへと進化させた。 アセットレスな開発手法はロード時間を極限まで排除し、即座に体験へ没入させる最適化として機能している。 個人開発において、制約こそが独自の世界観と競技性を生む強力な武器となる好例だ。",
-    "translations": {
-      "ja": {
-        "title": "外部素材ゼロのブラウザドリフト『SKYLINE 69』v0.3開発記：ただの3D空間を「0.001秒を削る」競技ゲームへと昇華させた技術的工夫",
-        "summary": "外部3Dモデルや音声ファイルを一切使用せず、ブラウザだけで完結する夜の峠ドリフトゲーム『SKYLINE 69』がv0.3へアップデート。 コードベースで生成する環境とユーロビート合成エンジンを統合し、単なる走行空間から0.001秒を競うタイムアタックゲームへと進化させた。 アセットレスな開発手法はロード時間を極限まで排除し、即座に体験へ没入させる最適化として機能している。 個人開発において、制約こそが独自の世界観と競技性を生む強力な武器となる好例だ。"
-      },
-      "en": {
-        "title": "Building SKYLINE 69: How a Zero-Asset Browser Drifting Game Evolved from a Simple 3D Space into a Competitive Time-Attack Experience",
-        "summary": "The browser-based drift game SKYLINE 69 has reached version 0.3, transforming from a simple nighttime driving sandbox into a competitive time-attack racer where every millisecond counts. Remarkably, the project uses zero external 3D models or pre-recorded audio files; everything is synthesized or generated via code, allowing the game to launch instantly without loading assets. By integrating procedural environment generation with a real-time eurobeat synthesis engine, the developer proves that strict constraints can actually heighten immersion and performance. For builders, this project serves as a compelling case study on how limiting external dependencies forces deeper technical creativity, resulting in an ultra-lightweight game loop that feels responsive on both mobile and desktop platforms."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-22T10:19:25.632Z"
   },
   {
     "id": "art-1797933777187-5psjz",
@@ -53416,34 +53470,6 @@
     "created_at": "2026-11-24T20:47:13.465Z"
   },
   {
-    "id": "art-1795552352502-yvb5y",
-    "source_id": "source-openai",
-    "source_name": "OpenAI 公式",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "published_at": "2026-11-24T00:00:00.000Z",
-    "og_image_url": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill",
-    "title_ja": "OpenAIが紹介するIntentfulのAIエージェント「dot Aria」、Web調査や提案書作成を自動化し業務効率を最大化する実用例を公開",
-    "summary_ja": "OpenAIが紹介したIntentfulのAIエージェント「dot Aria」は、Web調査から提案書の骨子作成、メッセージ対応までを自動化し、業務時間を大幅に短縮している。 単なる情報検索を超え、重要事項の検知や課題解決を自律的に行う点が特徴だ。 開発者にとって、この事例はチャットボットを「回答エンジン」から「業務代行エージェント」へと進化させる重要性を示している。",
-    "translations": {
-      "ja": {
-        "title": "OpenAIが紹介するIntentfulのAIエージェント「dot Aria」、Web調査や提案書作成を自動化し業務効率を最大化する実用例を公開",
-        "summary": "OpenAIが紹介したIntentfulのAIエージェント「dot Aria」は、Web調査から提案書の骨子作成、メッセージ対応までを自動化し、業務時間を大幅に短縮している。 単なる情報検索を超え、重要事項の検知や課題解決を自律的に行う点が特徴だ。 開発者にとって、この事例はチャットボットを「回答エンジン」から「業務代行エージェント」へと進化させる重要性を示している。"
-      },
-      "en": {
-        "title": "OpenAI highlights how Intentful’s dot Aria agent automates complex web research and proposal generation to accelerate business growth",
-        "summary": "OpenAI recently profiled Intentful, showcasing how their AI agent 'dot Aria' offloads repetitive heavy lifting like web research, proposal drafting, and inbox management. Unlike standard chatbots that simply react to queries, dot Aria proactively identifies critical communication threads and resolves operational blockers, freeing up human team members for high-value strategic growth. For builders, this represents a crucial shift in AI application architecture: moving away from passive information retrieval toward autonomous task execution. By integrating agents that handle complex, multi-step workflows, startups can achieve significant leverage without expanding headcount. This illustrates that the true value of modern AI agents lies in their ability to act as operational force multipliers rather than just digital assistants."
-      }
-    },
-    "tool_tags": [
-      "ChatGPT"
-    ],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-24T20:32:32.502Z"
-  },
-  {
     "id": "art-1795552326371-sryv2",
     "source_id": "source-pytorch",
     "source_name": "PyTorch Blog",
@@ -53471,34 +53497,6 @@
       "研究"
     ],
     "created_at": "2026-11-24T20:32:06.371Z"
-  },
-  {
-    "id": "art-1795551443048-4fadm",
-    "source_id": "source-openai",
-    "source_name": "OpenAI 公式",
-    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "published_at": "2026-11-24T11:00:00.000Z",
-    "og_image_url": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill",
-    "title_ja": "OpenAIのモデル「Astra」を活用した天体観測、アマチュア天文学者がNASAの膨大な観測データから未知の太陽系外惑星を発見",
-    "summary_ja": "アマチュア天文学者がOpenAIのコード生成モデル「Codex」と「Astra」を駆使し、NASAのケプラーおよびTESS宇宙望遠鏡による膨大な公開データから、未知の太陽系外惑星の候補を特定した。 AIを活用して解析の自動化とパターン認識を加速させることで、専門機関の手が回らない膨大なビッグデータからでも、個人が科学的なブレイクスルーを生み出せる時代が到来している。 AIツールを特定の専門領域に深く応用することで、従来の解析手法では見過ごされていた価値を抽出できる好例だ。",
-    "translations": {
-      "ja": {
-        "title": "OpenAIのモデル「Astra」を活用した天体観測、アマチュア天文学者がNASAの膨大な観測データから未知の太陽系外惑星を発見",
-        "summary": "アマチュア天文学者がOpenAIのコード生成モデル「Codex」と「Astra」を駆使し、NASAのケプラーおよびTESS宇宙望遠鏡による膨大な公開データから、未知の太陽系外惑星の候補を特定した。 AIを活用して解析の自動化とパターン認識を加速させることで、専門機関の手が回らない膨大なビッグデータからでも、個人が科学的なブレイクスルーを生み出せる時代が到来している。 AIツールを特定の専門領域に深く応用することで、従来の解析手法では見過ごされていた価値を抽出できる好例だ。"
-      },
-      "en": {
-        "title": "Amateur astronomers use OpenAI’s Astra to identify new exoplanet candidates within massive NASA Kepler and TESS datasets",
-        "summary": "Two amateur astronomers successfully leveraged OpenAI’s Codex and Astra models to automate the discovery of potential exoplanets hidden inside NASA’s public Kepler and TESS space telescope archives. By deploying AI to handle the heavy lifting of pattern recognition across massive datasets that would otherwise remain dormant, these researchers proved that specialized AI tooling empowers individuals to achieve significant scientific breakthroughs on par with professional institutions. This project demonstrates the tangible impact of applying LLMs to domain-specific big data analysis. For builders and developers, the key takeaway is that when AI is integrated into niche workflows, it transforms overwhelming public datasets from static storage into active playgrounds for discovery and high-value research insights."
-      }
-    },
-    "tool_tags": [
-      "ChatGPT"
-    ],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-24T20:17:23.048Z"
   },
   {
     "id": "art-1795548766257-gziso",
@@ -54552,33 +54550,5 @@
       "コスト・API料金"
     ],
     "created_at": "2026-11-23T18:17:07.752Z"
-  },
-  {
-    "id": "art-1795454318152-5ervk",
-    "source_id": "source-deepmind",
-    "source_name": "Google DeepMind / Gemini",
-    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "published_at": "2026-11-23T16:59:40.000Z",
-    "og_image_url": null,
-    "title_ja": "Google DeepMind、AIエージェントと形式検証を用いた量子アルゴリズム最適化の新手法を公開。核融合や化学研究の効率を飛躍的に向上",
-    "summary_ja": "Google DeepMindは、AIエージェントのチームと形式検証を組み合わせ、量子アルゴリズムを自動的に改善する新手法を開発した。 エージェントがアルゴリズムの提案と最適化を行い、形式検証ツールがその正しさを数学的に保証する仕組みにより、特に核融合や複雑な化学シミュレーションにおける計算効率が向上する。 単なる生成AIによるコード作成を超え、検証済みの科学的アルゴリズムを導き出すアプローチは、将来的な量子コンピューティングの実用化を加速させる重要な基盤となる。",
-    "translations": {
-      "ja": {
-        "title": "Google DeepMind、AIエージェントと形式検証を用いた量子アルゴリズム最適化の新手法を公開。核融合や化学研究の効率を飛躍的に向上",
-        "summary": "Google DeepMindは、AIエージェントのチームと形式検証を組み合わせ、量子アルゴリズムを自動的に改善する新手法を開発した。 エージェントがアルゴリズムの提案と最適化を行い、形式検証ツールがその正しさを数学的に保証する仕組みにより、特に核融合や複雑な化学シミュレーションにおける計算効率が向上する。 単なる生成AIによるコード作成を超え、検証済みの科学的アルゴリズムを導き出すアプローチは、将来的な量子コンピューティングの実用化を加速させる重要な基盤となる。"
-      },
-      "en": {
-        "title": "Google DeepMind uses AI agent teams and formal verification to discover faster quantum algorithms for chemistry and fusion research",
-        "summary": "Google DeepMind has introduced a novel methodology that leverages teams of AI agents paired with formal verification to automatically discover and optimize quantum algorithms. By assigning agents the task of drafting and refining algorithmic structures, while employing formal verification tools to mathematically guarantee their correctness, the researchers have achieved significant efficiency gains in fields like nuclear fusion and molecular chemistry. This methodology transcends standard LLM code generation by ensuring mathematical soundness in scientific computing. For researchers and builders, the shift represents a maturing of agentic workflows from simple automation to rigorous scientific discovery, proving that AI-driven formal verification is a critical pathway toward unlocking the practical, real-world utility of quantum computing hardware."
-      }
-    },
-    "tool_tags": [
-      "Gemini"
-    ],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-11-23T17:18:38.152Z"
   }
 ]
