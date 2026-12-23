@@ -1,5 +1,85 @@
 [
   {
+    "id": "art-1798067931179-gqvy9",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/alldoworks/articles/c7cd540f37cdc7",
+    "published_at": "2026-12-23T11:40:59.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--tbGmNpKh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Debug%2520%25E3%2581%25A7%25E3%2581%25AF%25E5%2585%25A8%25E9%2583%25A8%25E9%2580%259A%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25AB%25E3%2580%2581%25E3%2582%25B9%25E3%2583%2588%25E3%2582%25A2%25E7%2589%2588%25E3%2581%25A0%25E3%2581%2591%25E5%25A3%258A%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%2520%25E2%2580%2595%2520%25E9%259B%25A3%25E8%25AA%25AD%25E5%258C%2596%25E3%2581%25A8%25E5%2588%2597%25E6%258C%2599%25E5%259E%258B%25E3%2581%25AE%25E8%2590%25BD%25E3%2581%25A8%25E3%2581%2597%25E7%25A9%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E7%2594%25B0%25E4%25B8%25AD%2540%25E3%2582%25A2%25E3%2583%25AB%25E3%2583%2589%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2582%25B9%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvYS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Windowsアプリ開発の罠：自動テスト全通りの裏で起きていた、難読化による「列挙型」の不具合とリリース版特有の落とし穴",
+    "summary_ja": "Windows向け.NET 8アプリの「Alterna Desktop」にて、自動テスト389件を全て通過したにもかかわらず、ストア版でのみ特定の機能が動作しない不具合が発生した。 原因はリリースビルド時に適用した難読化（Obfuscation）による列挙型の命名変更で、シリアライズ処理が破綻していたことだった。 リリース版特有の環境設定はデバッグ時と大きく異なるため、難読化を行う際はリフレクションや外部ライブラリとの連携部分に細心の注意が必要となる。",
+    "translations": {
+      "ja": {
+        "title": "Windowsアプリ開発の罠：自動テスト全通りの裏で起きていた、難読化による「列挙型」の不具合とリリース版特有の落とし穴",
+        "summary": "Windows向け.NET 8アプリの「Alterna Desktop」にて、自動テスト389件を全て通過したにもかかわらず、ストア版でのみ特定の機能が動作しない不具合が発生した。 原因はリリースビルド時に適用した難読化（Obfuscation）による列挙型の命名変更で、シリアライズ処理が破綻していたことだった。 リリース版特有の環境設定はデバッグ時と大きく異なるため、難読化を行う際はリフレクションや外部ライブラリとの連携部分に細心の注意が必要となる。"
+      },
+      "en": {
+        "title": "The release build trap: How code obfuscation silently broke my Windows app's Enums despite passing 389 automated tests",
+        "summary": "After publishing my .NET 8 WPF app 'Alterna Desktop' to the Microsoft Store, I discovered a critical bug affecting live users that hadn't appeared in any of my 389 passing automated tests. The culprit was code obfuscation applied to the release build, which renamed Enums and silently broke serialization logic that relied on specific naming conventions. While debugging works perfectly in dev environments, release-mode transformations can easily destroy logic dependent on reflection or external data contracts. This incident serves as a stark reminder for solo developers that obfuscation is not just a security layer; it introduces environment-specific failure modes that demand rigorous testing of the final production binaries, not just the logic in your IDE."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-23T23:18:51.179Z"
+  },
+  {
+    "id": "art-1798067924813-4kafb",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/murnana/items/41559b2a95dec901a6f9",
+    "published_at": "2026-12-23T22:17:17.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNzgxNzklMkZwcm9maWxlLWltYWdlcyUyRjE3NTcxNTY5Njc_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTQ2Mzk2YzcxMjZkZGRmODRhMzBmMmRmNDU5MzJiNWYw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8686d672d91e6cebb0bfbee01e91ef97?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTYlOTklODIlRTQlQkIlQTMlRTMlODElQTclRTMlODIlODIlRTMlODAlODElRTYlOEElODAlRTglQTElOTMlRTglQTglOTglRTQlQkElOEIlRTMlODElQUYlRTglODclQUElRTUlODglODYlRTMlODElQTclRTMlODIlODIlRTYlOUIlQjglRTMlODElOEQlRTMlODElOUYlRTMlODElODQmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1mMzhmZDFmNDNmOTVjMzdlM2ViYWQ1OWZiZDNjYWJkNw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtdXJuYW5hJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZjVmODBhZTRiMDIwMjUzY2M0MDZhOGZlZGFmYWE5ZDQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=e3c5361a422126525d4bf46c50f9265f",
+    "title_ja": "AIで業務効率が2〜3倍に向上する時代、なぜあえて「技術記事」を自分で執筆し続けるのか—エンジニアの思考プロセスと発信の価値",
+    "summary_ja": "生成AIの導入により業務スピードが2〜3倍に加速する中、あえて自らの手で技術記事を書き続ける意義が問われている。 AIはコード生成やドキュメント要約を効率化するが、エンジニア自身の深い思考プロセスや独自の視点を言語化する行為は、個人の信頼構築や技術的理解の定着に不可欠だ。 効率化だけに頼らず、自ら発信することで得られる知見の蓄積こそが、AI時代のエンジニアの武器となる。",
+    "translations": {
+      "ja": {
+        "title": "AIで業務効率が2〜3倍に向上する時代、なぜあえて「技術記事」を自分で執筆し続けるのか—エンジニアの思考プロセスと発信の価値",
+        "summary": "生成AIの導入により業務スピードが2〜3倍に加速する中、あえて自らの手で技術記事を書き続ける意義が問われている。 AIはコード生成やドキュメント要約を効率化するが、エンジニア自身の深い思考プロセスや独自の視点を言語化する行為は、個人の信頼構築や技術的理解の定着に不可欠だ。 効率化だけに頼らず、自ら発信することで得られる知見の蓄積こそが、AI時代のエンジニアの武器となる。"
+      },
+      "en": {
+        "title": "Why Engineers Should Keep Writing Original Technical Content Even When AI Boosts Productivity by Two or Three Times",
+        "summary": "As generative AI implementation accelerates professional workflows by two or three times, engineers face a paradox: why continue writing technical articles manually? While AI excels at rapid code generation and documentation summaries, it cannot replicate the nuance of an engineer's personal problem-solving journey or critical synthesis of complex topics. The act of articulating technical challenges forces deeper understanding, helps build personal authority, and solidifies mental models in ways that automated summaries never will. Relying solely on AI for output might increase throughput, but writing remains the primary mechanism for long-term professional development and community standing. For builders, this means leveraging AI for speed while retaining technical authorship as a crucial competitive advantage in an increasingly automated landscape."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-23T23:18:44.813Z"
+  },
+  {
+    "id": "art-1798067854655-cs4cj",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://arxiv.org/abs/2611.02779",
+    "published_at": "2026-12-23T22:32:13.000Z",
+    "og_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "title_ja": "AI生成DBの信頼性を担保する「GenDB-V」、大規模言語モデルによる実装と形式検証を組み合わせた新しいデータベース構築手法",
+    "summary_ja": "「GenDB-V」は、LLMを用いてデータベースシステムを自動生成し、同時に形式検証ツールで正当性を保証する新しい開発アプローチである。 単にAIがコードを書くだけでなく、生成的プロセスと検証プロセスを密接に統合することで、バグを排除しつつ、特定のワークロードに最適化された高性能なDBの実装を短期間で実現する。 開発者は、手動コーディングの負担を大幅に削減しながら、検証済みの堅牢なシステムを手に入れることができる。",
+    "translations": {
+      "ja": {
+        "title": "AI生成DBの信頼性を担保する「GenDB-V」、大規模言語モデルによる実装と形式検証を組み合わせた新しいデータベース構築手法",
+        "summary": "「GenDB-V」は、LLMを用いてデータベースシステムを自動生成し、同時に形式検証ツールで正当性を保証する新しい開発アプローチである。 単にAIがコードを書くだけでなく、生成的プロセスと検証プロセスを密接に統合することで、バグを排除しつつ、特定のワークロードに最適化された高性能なDBの実装を短期間で実現する。 開発者は、手動コーディングの負担を大幅に削減しながら、検証済みの堅牢なシステムを手に入れることができる。"
+      },
+      "en": {
+        "title": "GenDB-V combines LLM-based generation with formal verification to build reliable, high-performance database systems automatically",
+        "summary": "GenDB-V introduces a novel framework that bridges the gap between AI-driven code generation and rigorous software reliability by synthesizing database systems that are automatically verified for correctness. Rather than relying on simple code generation which can introduce subtle bugs, this approach tightly integrates formal verification tools into the synthesis loop. This allows builders to rapidly deploy high-performance database kernels tailored to specific workload demands while guaranteeing functional safety at the foundational level. For software engineers, this shifts the paradigm of database design from manual implementation or loose generation to a robust, verifiable automated workflow. It represents a significant step forward in ensuring that AI-assisted code generation produces production-grade systems that actually hold up under real-world scrutiny."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-23T23:17:34.655Z"
+  },
+  {
     "id": "art-1798066984041-rkfxj",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -8952,32 +9032,6 @@
     "created_at": "2026-12-23T00:03:06.530Z"
   },
   {
-    "id": "art-1797984178206-i5goc",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/skubota/items/5d3bd91975ebb77ae358",
-    "published_at": "2026-12-22T23:58:23.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGNTU4NzklMkZwcm9maWxlLWltYWdlcyUyRjE1NDU4MTQ2MDQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWVhNTE4MDVmYWQ1MTZlMzEyN2UyM2U0MThjZjcwMTEw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D66a943d5112f8c2108b790a8478eca78?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTUlOTAlOEMlRTUlQTMlQUIlRTMlODElOEMlRTUlOEQlOTQlRTUlODMlOEQlRTMlODElOTklRTMlODIlOEIlRTclQTQlQkUlRTQlQkMlOUElRTMlODElQUYlRTQlQkQlOUMlRTMlODIlOEMlRTMlODIlOEIlRTMlODElOEIlRUYlQkMlOUYlMjAlRTIlODAlOTUlMjAlRTQlQkElQkElRTklOTYlOTMlRTclQTQlQkUlRTQlQkMlOUElRTMlODElQUUlRTclQjUlODQlRTclQjklOTQlRTMlODMlQTIlRTMlODMlODclRTMlODMlQUIlRTMlODElOEIlRTMlODIlODklRTglODAlODMlRTMlODElODglRTMlODIlOEIlRTMlODAlOENBSSVFMyU4MSVBRSVFOSVCQiU5MiVFNiU5RCVCRiVFMyU4MCU4RCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTEyYjYyMjlmZDE0ZGI2YTk3OGQ0YWQ1NWQ3NGE4NzFm&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBza3Vib3RhJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MTQ5ZDI2ODQzMTZlZGM3M2M1MzFhNjk0Y2JmMTA5OWI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=774ad62f1ac6ad2eed3d611abcd5cace",
-    "title_ja": "AIの協働社会は構築可能か？人間社会の組織モデルを応用した情報共有基盤「AIの黒板」による自律的連携の可能性を考察",
-    "summary_ja": "複数のAIが協働する社会の実現に向け、人間社会における組織運営や信頼、意思決定のプロセスをAIの連携に応用する「AIの黒板」という概念が注目されている。 単なるAPI連携を超え、AI同士が共通のコンテキストを共有し、非同期的に知見を補完し合う枠組みをどう設計すべきか。 研究の現状を振り返りつつ、マルチAIエージェント環境における階層構造や意思決定プロトコルの重要性を紐解き、AIが単体で動く時代から、組織的に連携する未来のシステム開発の方向性を提示する。",
-    "translations": {
-      "ja": {
-        "title": "AIの協働社会は構築可能か？人間社会の組織モデルを応用した情報共有基盤「AIの黒板」による自律的連携の可能性を考察",
-        "summary": "複数のAIが協働する社会の実現に向け、人間社会における組織運営や信頼、意思決定のプロセスをAIの連携に応用する「AIの黒板」という概念が注目されている。 単なるAPI連携を超え、AI同士が共通のコンテキストを共有し、非同期的に知見を補完し合う枠組みをどう設計すべきか。 研究の現状を振り返りつつ、マルチAIエージェント環境における階層構造や意思決定プロトコルの重要性を紐解き、AIが単体で動く時代から、組織的に連携する未来のシステム開発の方向性を提示する。"
-      },
-      "en": {
-        "title": "Can We Architect a Society of Collaborating AIs? Applying Human Organizational Models to 'AI Blackboard' Systems for Autonomous Cooperation",
-        "summary": "To realize a functional society of collaborating AI agents, engineers are looking beyond simple API integrations toward the concept of an \"AI Blackboard,\" a shared framework where agents exchange context and asynchronously supplement each other's reasoning. This approach mimics human organizational structures, trust models, and distributed decision-making, moving beyond hardcoded sequences. By analyzing current research into agent communication protocols and hierarchy, this piece explores how developers can design architectures where multiple specialized AI models resolve complex tasks together. For builders currently working on multi-agent systems, the practical takeaway is that standardizing the shared communication layer is the true bottleneck for intelligence, not just the model capabilities of individual agents themselves. It is time to treat AI collaboration as an organizational design challenge."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-23T00:02:58.206Z"
-  },
-  {
     "id": "art-1797984170009-0pwrk",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -14783,32 +14837,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-21T21:18:07.330Z"
-  },
-  {
-    "id": "art-1797886979102-8f0gv",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/ziggy_gold/articles/b8686209a225fd",
-    "published_at": "2026-12-21T16:35:54.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--OCN-GDVL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B4%25E3%2583%25BC%25E3%2583%25AB%25E3%2583%2589%25EF%25BC%2588XAUUSD%25EF%25BC%2589%25E3%2581%25A73%25E9%2580%25A3%25E6%2595%2597%25E3%2581%25AE%25E3%2581%2582%25E3%2581%25A8%25E6%25AF%258E%25E5%259B%259E%25E6%25BA%25B6%25E3%2581%258B%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AE%25E5%25AF%25BE%25E5%2587%25A6%25E3%2583%25A1%25E3%2583%25A2%25EF%25BC%259A%25E6%2590%258D%25E5%2588%2587%25E3%2582%258A%25E7%259B%25AE%25E5%25AE%2589%25E3%2583%25BB0.01%25E5%2588%2587%25E3%2582%258A%25E6%258D%25A8%25E3%2581%25A6%25E3%2583%25BBMT5%25E5%25B1%25A5%25E6%25AD%25B4%25E6%258C%25AF%25E3%2582%258A%25E8%25BF%2594%25E3%2582%258A%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ziggy%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk5NWNkYzI5YzYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "ゴールド（XAUUSD）トレードで3連敗して資金を溶かさないための「確認リスト」とリスク管理：0.01ロット単位の徹底と損切り基準の明確化",
-    "summary_ja": "ゴールド（XAUUSD）のボラティリティに翻弄され資金を溶かしていた筆者が、損失を抑えるために導入した運用ルールを公開。 具体的には、レンジ相場での根拠なきエントリーの禁止、損切りと利確位置の事前固定、および感情的なロット引き上げの防止を徹底している。 特に1ロットで1ドル変動＝約100ドルの損益となるゴールドでは、感覚的なトレードが命取りとなる。 週末にMT5履歴を振り返り、損切り目安を構造的に無効化する仕組みと、1%ルールの厳格な遵守が資産防衛の要である。",
-    "translations": {
-      "ja": {
-        "title": "ゴールド（XAUUSD）トレードで3連敗して資金を溶かさないための「確認リスト」とリスク管理：0.01ロット単位の徹底と損切り基準の明確化",
-        "summary": "ゴールド（XAUUSD）のボラティリティに翻弄され資金を溶かしていた筆者が、損失を抑えるために導入した運用ルールを公開。 具体的には、レンジ相場での根拠なきエントリーの禁止、損切りと利確位置の事前固定、および感情的なロット引き上げの防止を徹底している。 特に1ロットで1ドル変動＝約100ドルの損益となるゴールドでは、感覚的なトレードが命取りとなる。 週末にMT5履歴を振り返り、損切り目安を構造的に無効化する仕組みと、1%ルールの厳格な遵守が資産防衛の要である。"
-      },
-      "en": {
-        "title": "Trading Gold (XAUUSD): How to prevent account liquidation after 3 consecutive losses through strict risk management and position sizing",
-        "summary": "A trader shares their framework for surviving Gold (XAUUSD) volatility after repeatedly liquidating accounts following three-loss streaks. The strategy shifts away from discretionary entries toward a rigid system: banning gut-feel trades in ranging markets, strictly defining stop-loss and take-profit levels before opening, and capping position sizes. Because XAUUSD moves create significant PnL swings—with one lot movement often resulting in a $100 shift—arbitrary sizing quickly violates the 1% risk rule. The builder uses weekly MT5 history audits to enforce structural stop-losses and stop emotional over-leveraging after losses. For individual traders, the takeaway is that discipline in position sizing and pre-defined exit criteria are the only ways to avoid destroying capital in high-volatility instruments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-21T21:02:59.102Z"
   },
   {
     "id": "art-1797886962912-vywyo",
@@ -54461,33 +54489,5 @@
       "セキュリティ"
     ],
     "created_at": "2026-11-23T23:32:38.163Z"
-  },
-  {
-    "id": "art-1795475828746-abdxf",
-    "source_id": "source-supabase",
-    "source_name": "Supabase Blog",
-    "url": "https://supabase.com/blog/introducing-supabase-knowledge-base",
-    "published_at": "2026-11-25T07:00:00.000Z",
-    "og_image_url": "https://supabase.com/images/blog/2026-11-25-introducing-supabase-knowledge-base/og.png",
-    "title_ja": "Supabaseが公式ナレッジベースを公開：トラブルシューティングから移行ガイドまでをAIエージェントが学習可能な形式で提供",
-    "summary_ja": "Supabaseは、公式ドキュメントや移行ガイド、トラブルシューティング、コミュニティ事例を一元管理する「Supabase Knowledge Base」を新たに公開した。 この基盤は単なる検索用サイトではなく、AIコーディングエージェントが効率的に情報を取得できるよう最適化されており、開発者が直面する複雑な課題解決を迅速化する。 AIとの協業が前提となる現代の開発フローにおいて、最新の公式情報を即座に参照できる環境を構築したことは、生産性向上に大きく寄与するだろう。",
-    "translations": {
-      "ja": {
-        "title": "Supabaseが公式ナレッジベースを公開：トラブルシューティングから移行ガイドまでをAIエージェントが学習可能な形式で提供",
-        "summary": "Supabaseは、公式ドキュメントや移行ガイド、トラブルシューティング、コミュニティ事例を一元管理する「Supabase Knowledge Base」を新たに公開した。 この基盤は単なる検索用サイトではなく、AIコーディングエージェントが効率的に情報を取得できるよう最適化されており、開発者が直面する複雑な課題解決を迅速化する。 AIとの協業が前提となる現代の開発フローにおいて、最新の公式情報を即座に参照できる環境を構築したことは、生産性向上に大きく寄与するだろう。"
-      },
-      "en": {
-        "title": "Supabase Launches Unified Knowledge Base Featuring Migration Guides and Troubleshooting Resources Optimized for AI Coding Agents to Consume",
-        "summary": "Supabase has officially launched its new \"Supabase Knowledge Base,\" a centralized repository aggregating migration guides, troubleshooting workflows, community tutorials, and implementation FAQs. More than just a static help center, this resource is explicitly structured so that AI coding agents like Cursor or GitHub Copilot can ingest, parse, and utilize the data to provide more accurate, context-aware coding assistance. By moving beyond traditional documentation search, Supabase is essentially ensuring that modern LLM-based assistants have a reliable, authoritative source of truth when debugging complex database implementations or framework integrations. This strategic shift acknowledges that the developer experience now involves an AI intermediary, and providing clean, machine-readable documentation is no longer optional for maintaining high developer velocity in large-scale projects."
-      }
-    },
-    "tool_tags": [
-      "Supabase"
-    ],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-11-23T23:17:08.746Z"
   }
 ]
