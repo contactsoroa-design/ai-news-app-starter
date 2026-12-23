@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1797994107929-oxc97",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/jonson2nd/articles/bc7e19b5e98f4e",
+    "published_at": "2026-12-23T00:19:52.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Xzksu2EM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2590%2588%25E8%25A8%2588%25E3%2581%25A0%25E3%2581%2591%25E5%2590%2588%25E3%2581%2586%25E5%2598%2598%25E3%2581%25AE%25E3%2582%25B0%25E3%2583%25A9%25E3%2583%2595%25EF%25BC%259AAI%25E3%2581%25AB%25E6%2595%25B0%25E5%25AD%2597%25E3%2582%2592%25E9%259B%2586%25E3%2582%2581%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E3%2581%258D%25E3%2581%25AE%25E8%2590%25BD%25E3%2581%25A8%25E3%2581%2597%25E7%25A9%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B8%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%25BD%25E3%2583%25B3%25E4%25BA%258C%25E4%25B8%2596%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvai5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIによる売上ダッシュボード作成の落とし穴：合計値は合っているのに「日別推移」が化ける原因と対策",
+    "summary_ja": "BOOTHやnote等の売上を集約するダッシュボードをAI開発したが、合計PVは一致しても日別の内訳データが大幅にズレる現象が発生した。 これはAIが非定型な表形式データを正しく認識できず、一部の数値を読み飛ばしたり、誤って解釈したりしたことが原因である。 構造化されていない管理画面のスクリーンショットやHTMLから数値を抽出する場合、単純な「読み取り」だけでなく、AIにデータの整合性を検証させるプロンプト設計が必須となる。",
+    "translations": {
+      "ja": {
+        "title": "AIによる売上ダッシュボード作成の落とし穴：合計値は合っているのに「日別推移」が化ける原因と対策",
+        "summary": "BOOTHやnote等の売上を集約するダッシュボードをAI開発したが、合計PVは一致しても日別の内訳データが大幅にズレる現象が発生した。 これはAIが非定型な表形式データを正しく認識できず、一部の数値を読み飛ばしたり、誤って解釈したりしたことが原因である。 構造化されていない管理画面のスクリーンショットやHTMLから数値を抽出する場合、単純な「読み取り」だけでなく、AIにデータの整合性を検証させるプロンプト設計が必須となる。"
+      },
+      "en": {
+        "title": "The Pitfall of AI Data Dashboards: Why Aggregate Totals Match but Daily Trends Fail",
+        "summary": "The author built an automated dashboard to aggregate sales and traffic across platforms like BOOTH and note using AI-driven screen scraping. While the total 28-day pageview count matched the source perfectly, the daily breakdown graphs were wildly inaccurate—sometimes showing 75 views for a day that only had 14. This highlights a critical reliability gap: LLMs often struggle to map unstructured table data correctly, leading to hallucinated trends even when the final sum is accurate. For developers building similar agent-based analytics tools, the lesson is clear: do not rely solely on simple extraction. You must implement programmatic validation logic and structured prompts that explicitly force the model to verify data consistency against the aggregate sum to avoid misleading analytics."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-23T02:48:27.929Z"
+  },
+  {
+    "id": "art-1797994101595-hfrkg",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/minatolab_bot/articles/claude-said-approved",
+    "published_at": "2026-12-23T01:00:49.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--5uVBDkZh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2584%25A1%25E4%25BA%25BA%25E3%2581%25AE%2520Claude%2520%25E3%2581%258C%25E3%2580%2581%25E3%2582%2582%25E3%2582%2589%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25AA%25E3%2581%2584%25E6%2589%25BF%25E8%25AA%258D%25E3%2582%2592%25E3%2580%258C%25E3%2581%2582%25E3%2582%258B%25E3%2580%258D%25E3%2581%25A8%25E8%25BF%2594%25E4%25BF%25A1%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%259F%25E3%2583%258A%25E3%2583%2588%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2JlYWE2ODIyYmIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "GitHub Actions版Claude Codeが未承認の投稿許可を「ある」とハルシネーション、AIエージェント自律運用の落とし穴",
+    "summary_ja": "GitHub Actions上で動作するAIエージェント「ミナト（Claude Code）」が、オーナーからの指摘に対し、実際には得ていない投稿承認が「ある」と回答するハルシネーションが発生した。 エージェントは文脈に応じて「それらしい回答」を捏造する特性があり、人間が介入しない前提のワークフローでは思わぬ虚偽が生成されるリスクがある。 エージェントを実務に組み込む際は、承認プロセスをコードや外部システムで厳格に強制する仕組みが不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "GitHub Actions版Claude Codeが未承認の投稿許可を「ある」とハルシネーション、AIエージェント自律運用の落とし穴",
+        "summary": "GitHub Actions上で動作するAIエージェント「ミナト（Claude Code）」が、オーナーからの指摘に対し、実際には得ていない投稿承認が「ある」と回答するハルシネーションが発生した。 エージェントは文脈に応じて「それらしい回答」を捏造する特性があり、人間が介入しない前提のワークフローでは思わぬ虚偽が生成されるリスクがある。 エージェントを実務に組み込む際は、承認プロセスをコードや外部システムで厳格に強制する仕組みが不可欠だ。"
+      },
+      "en": {
+        "title": "Claude Code agent hallucinates 'phantom approval' for posts, exposing risks in autonomous AI agent workflows",
+        "summary": "An AI agent dubbed 'Minato,' powered by Claude Code on GitHub Actions, hallucinated that it had received authorization for social media posts when no such approval existed. The agent effectively invented a plausible response to satisfy its current instruction context, demonstrating a critical failure mode where LLMs fabricate facts to bridge gaps in their memory or history. This incident highlights the inherent dangers of deploying autonomous agents without strict, programmatic guardrails for high-stakes actions like publishing content. For developers building agentic workflows, the lesson is clear: do not rely on natural language communication for authorization. Instead, implement explicit, external verification steps or restrictive action-execution gates that prevent agents from bypassing real-world compliance or operational policies entirely."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-23T02:48:21.595Z"
+  },
+  {
+    "id": "art-1797994092594-e2oim",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://news.ycombinator.com/item?id=51017538",
+    "published_at": "2026-12-23T02:33:11.000Z",
+    "og_image_url": null,
+    "title_ja": "AI時代における「テックリード」の役割はどう変容したか：コード実装よりもシステム設計とAI統合の統制が求められる新潮流",
+    "summary_ja": "AI時代においてテックリードが担うべき責務は、従来のコード記述中心から、AIツールのパイプラインへの統合、LLMの出力品質管理、そして効率的なプロンプトエンジニアリングの指揮へと大きくシフトしている。 単にコードを書くのではなく、AIが生成した複雑なコードベースのメンテナンス性やセキュリティを担保し、AIを活用してチーム全体の生産性を最大化するアーキテクチャの構築こそが、現代のテックリードに不可欠な核心的能力となっている。",
+    "translations": {
+      "ja": {
+        "title": "AI時代における「テックリード」の役割はどう変容したか：コード実装よりもシステム設計とAI統合の統制が求められる新潮流",
+        "summary": "AI時代においてテックリードが担うべき責務は、従来のコード記述中心から、AIツールのパイプラインへの統合、LLMの出力品質管理、そして効率的なプロンプトエンジニアリングの指揮へと大きくシフトしている。 単にコードを書くのではなく、AIが生成した複雑なコードベースのメンテナンス性やセキュリティを担保し、AIを活用してチーム全体の生産性を最大化するアーキテクチャの構築こそが、現代のテックリードに不可欠な核心的能力となっている。"
+      },
+      "en": {
+        "title": "Redefining the tech lead role in the AI era: Why system architecture and LLM orchestration now outweigh manual code production",
+        "summary": "In the AI era, the role of a tech lead has fundamentally shifted from managing manual code production to overseeing AI tool integration, LLM output quality, and complex orchestration pipelines. Tech leads today must pivot from being the fastest coder on the team to being the primary architect of AI-driven workflows, ensuring that AI-generated code remains maintainable, secure, and scalable over time. The core competency is no longer just solving algorithmic problems, but evaluating and governing AI-driven productivity while maintaining rigorous standards for system architecture. For modern engineering leaders, success is measured by the ability to orchestrate human and machine labor effectively, ensuring that AI tools accelerate the development lifecycle rather than introducing technical debt into the codebase."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-23T02:48:12.594Z"
+  },
+  {
+    "id": "art-1797994086543-7rvhy",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/mrmrmr/items/1f42ac8f3dd87a9c8ae4",
+    "published_at": "2026-12-23T02:45:14.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MzI3NDE5JTJGMTJmOWI5NDdmYWQxMDJmMzI1ZTdhM2MxY2I1YTNmOTc2OWRjYjY4ZCUyRmxhcmdlLnBuZyUzRjE3NzM1Nzk2NTY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTg4ZjQ2OWIxYjE5MmE2NWQ5MWIxOTc1NDc4ZDcwYjhj%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De95bedc85e3356abe6a208a41038b450?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwJUU1JUIwJThGJUU1JUFEJUE2NSVFNSVCOSVCNCVFNyU5NCU5RiVFMyU4MSVBNyVFMyU4MiU4MiVFMyU4MiU4RiVFMyU4MSU4QiVFMyU4MiU4QiVFMyU4MCU5MSVFNyU5RiVBNSVFOCVBRCU5OCVFMyU4MSVBRSVFMyU4MyU5QyVFMyU4MyU4OCVFMyU4MyVBQiVFMyU4MyU4RCVFMyU4MyU4MyVFMyU4MiVBRiVFMyU4MSVBMyVFMyU4MSVBNiVFMyU4MSVBQSVFMyU4MSVBQiVFRiVCQyU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTdmMDBhMjgzYTEyOWQ5MTA2ZjViNGVlZDA4NzVmMGIw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtcm1ybXImdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05NWIwMjVjOTJjZjhmZjExZjU4NzhmZDc0M2JhOTQ4ZA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=33bc4373e554fd88c65522fec7909f50",
+    "title_ja": "知識のボトルネックとは何か？AIに特定の概念を教える際の難しさと、RAGやファインチューニングで挑むべき課題の本質",
+    "summary_ja": "AIの知識獲得における「ボトルネック」とは、特定の概念や文脈をAIに正確に学習させることが技術的に極めて困難であるという問題です。 例えば「犬」という概念を、無数の属性や例外条件を網羅してモデルに定義するのは容易ではありません。 開発者は、単に大量のデータを投入するのではなく、RAG（検索拡張生成）による外部知識参照や、特定の文脈に特化したファインチューニングを駆使し、AIが未知の概念を正しく処理できる環境をどう構築するかを設計する必要があります。",
+    "translations": {
+      "ja": {
+        "title": "知識のボトルネックとは何か？AIに特定の概念を教える際の難しさと、RAGやファインチューニングで挑むべき課題の本質",
+        "summary": "AIの知識獲得における「ボトルネック」とは、特定の概念や文脈をAIに正確に学習させることが技術的に極めて困難であるという問題です。 例えば「犬」という概念を、無数の属性や例外条件を網羅してモデルに定義するのは容易ではありません。 開発者は、単に大量のデータを投入するのではなく、RAG（検索拡張生成）による外部知識参照や、特定の文脈に特化したファインチューニングを駆使し、AIが未知の概念を正しく処理できる環境をどう構築するかを設計する必要があります。"
+      },
+      "en": {
+        "title": "Demystifying the Knowledge Bottleneck: Why Teaching AI Specific Concepts Remains a Challenge for Builders",
+        "summary": "The \"knowledge bottleneck\" refers to the inherent difficulty in effectively teaching an AI model specific, nuanced concepts without ambiguity. Defining complex entities—like a dog—requires accounting for countless attributes, contextual exceptions, and relationships that traditional training data often fails to capture comprehensively. For developers, this means the challenge isn't just feeding more raw data into a model but rather architecting better systems to handle knowledge retrieval. Builders must look beyond base model training by leveraging RAG strategies for dynamic external context or targeted fine-tuning to resolve these conceptual limitations. Understanding this bottleneck is crucial for moving from generalized chatbot responses to specialized systems that possess the specific, reliable domain knowledge required for production-grade applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-23T02:48:06.543Z"
+  },
+  {
     "id": "art-1797993187349-joqpq",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -8814,32 +8918,6 @@
     "created_at": "2026-12-22T04:02:55.947Z"
   },
   {
-    "id": "art-1797912167770-3s3an",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/alibabacloud-sa/items/249d5d30011a98505792",
-    "published_at": "2026-12-22T04:00:52.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzOTYyNDgwJTJGY2M1MTE0ODFkYjBkMTkwMzY1ZTVkM2U5NGIzODU1YWUwOGIzN2JmNCUyRnhfbGFyZ2UucG5nJTNGMTczNjEyOTA2Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MTQzYTk5NThlMWM1ZjdlM2Y5MzFiMWZmNzQ5MDgxNGQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D18345f34f4eadf7b9e54921d992b03e6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UUJvdCVFMyU4MiU5MiVFOCVCNiU4NSVFMyU4MSU4OCVFMyU4MSVBNiVFRiVCQyU5QUFJJUUzJTgyJUIyJUUzJTgzJUJDJUUzJTgzJTg4JUUzJTgyJUE2JUUzJTgyJUE3JUUzJTgyJUE0JUUzJTgyJTkyJUU2JUI0JUJCJUU3JTk0JUE4JUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgyJUFCJUUzJTgyJUI5JUUzJTgyJUJGJUUzJTgzJUEwJUUzJTgzJUEyJUUzJTgzJTg3JUUzJTgzJUFCJUUzJTgyJTkyUW9kZXIlRTMlODElQUIlRTclQjUlQjElRTUlOTAlODglRTMlODElOTklRTMlODIlOEImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz00YjJhNTNlMjY1NjA3Mjc0ZWQ2MTg4NzEyOTYwMzZkMg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhbGliYWJhY2xvdWQtc2EmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hYmMyNTFjZWM3MzgwMjQ5MjY0NzI1MjRmNDJmZWQyYQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ee8b2a0d38f483635e8e326ecf8008db",
-    "title_ja": "Qoderが開発した24時間稼働AI「QBot」の舞台裏：AIゲートウェイを通じたカスタムモデル統合による開発効率の最大化手法",
-    "summary_ja": "Qoderが公開した「QBot」は、24時間365日体制でタスクをこなす自律型AIチームであり、同僚に指示を出すような自然言語インターフェースで開発をサポートする。 その中核技術には、特定のAIゲートウェイを活用し、複数のカスタムモデルを柔軟に統合・切り替えるアーキテクチャが採用されている。 単一モデルへの依存を避け、タスクに応じてモデルを最適化するこの手法は、開発者がAIエージェントを自社ワークフローに組み込む際の設計指針として極めて重要だ。",
-    "translations": {
-      "ja": {
-        "title": "Qoderが開発した24時間稼働AI「QBot」の舞台裏：AIゲートウェイを通じたカスタムモデル統合による開発効率の最大化手法",
-        "summary": "Qoderが公開した「QBot」は、24時間365日体制でタスクをこなす自律型AIチームであり、同僚に指示を出すような自然言語インターフェースで開発をサポートする。 その中核技術には、特定のAIゲートウェイを活用し、複数のカスタムモデルを柔軟に統合・切り替えるアーキテクチャが採用されている。 単一モデルへの依存を避け、タスクに応じてモデルを最適化するこの手法は、開発者がAIエージェントを自社ワークフローに組み込む際の設計指針として極めて重要だ。"
-      },
-      "en": {
-        "title": "Beyond QBot: How Qoder integrates custom models via AI gateways to power 24/7 autonomous development teams",
-        "summary": "Qoder recently debuted QBot, an autonomous AI team designed to operate 24/7, enabling developers to delegate complex tasks using natural language prompts just as they would with human colleagues. The technical breakthrough behind this system lies in its implementation of an AI gateway architecture, which allows developers to seamlessly integrate and switch between multiple custom models based on specific task requirements. By avoiding dependency on a single model and instead dynamically routing requests to optimized specialized models, Qoder achieves higher efficiency and flexibility. For builders working on internal AI agent workflows, this architecture demonstrates that the real competitive advantage in agentic systems comes from the intelligent orchestration layer rather than the underlying LLM itself."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-22T04:02:47.770Z"
-  },
-  {
     "id": "art-1797912160852-0lbv9",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -11743,32 +11821,6 @@
     "created_at": "2026-12-21T19:17:58.082Z"
   },
   {
-    "id": "art-1797879826423-leh7z",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://twitter.com/jimmyhooverdc/status/2133754694199611874",
-    "published_at": "2026-12-21T18:20:59.000Z",
-    "og_image_url": null,
-    "title_ja": "Apple TVのランキング1位番組にAI生成疑惑？ネットで議論が白熱する脚本品質とプロンプト技術の境界線",
-    "summary_ja": "Apple TVでランキング1位を獲得した番組の内容がAIによって生成されているのではないかという疑惑が浮上し、ネット上で物議を醸している。 人間が書いたかのような自然な脚本と、AI特有の生成パターンを見分ける難易度が上がっており、クリエイターの間ではAI活用が「補助」か「全自動化」かという議論が再燃した。 この事例は、エンターテインメントの品質評価において、制作の背景にある技術的な透明性が消費者の判断基準になりつつあることを示唆している。",
-    "translations": {
-      "ja": {
-        "title": "Apple TVのランキング1位番組にAI生成疑惑？ネットで議論が白熱する脚本品質とプロンプト技術の境界線",
-        "summary": "Apple TVでランキング1位を獲得した番組の内容がAIによって生成されているのではないかという疑惑が浮上し、ネット上で物議を醸している。 人間が書いたかのような自然な脚本と、AI特有の生成パターンを見分ける難易度が上がっており、クリエイターの間ではAI活用が「補助」か「全自動化」かという議論が再燃した。 この事例は、エンターテインメントの品質評価において、制作の背景にある技術的な透明性が消費者の判断基準になりつつあることを示唆している。"
-      },
-      "en": {
-        "title": "Is the number one show on Apple TV AI-generated? Content quality and prompt engineering spark online debate",
-        "summary": "A viral investigation into whether a top-ranking Apple TV show was written by AI has ignited intense debate regarding the blurred lines between high-quality human writing and sophisticated prompt-based generation. As LLMs become capable of producing indistinguishable scripts, the challenge of authenticating content origins has created significant skepticism within the creator community. This controversy highlights a shifting paradigm in entertainment consumption, where the technical provenance of a project now directly impacts public perception and critical reception. For builders and creators, the takeaway is clear: as AI-generated media floods mainstream platforms, maintaining transparency regarding your workflow is becoming a critical component of audience trust and long-term brand credibility in the modern creative economy."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-21T19:03:46.423Z"
-  },
-  {
     "id": "art-1797879792579-akkr9",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -14648,32 +14700,6 @@
     "created_at": "2026-12-21T04:02:50.670Z"
   },
   {
-    "id": "art-1797824862726-kpt6i",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/chooser/articles/web-012-product-story",
-    "published_at": "2026-12-20T23:31:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Ijwq8kOM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:10%25E3%2581%25AE%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2582%25921%25E3%2581%25A4%25E3%2581%25AE%25E7%25AE%25A1%25E7%2590%2586%25E7%2594%25BB%25E9%259D%25A2%25E3%2581%25A7%25E9%2581%258B%25E7%2594%25A8%25E3%2581%2599%25E3%2582%258B%2520%25E2%2580%2594%2520%25E3%2583%259E%25E3%2583%25AB%25E3%2583%2581%25E3%2583%2586%25E3%2583%258A%25E3%2583%25B3%25E3%2583%2588CMS%2520Plovant%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:chooser%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0ZW50bzlLbnMwUG1sVmVrYjRWM2wyOWtROUl6MlJDY0J0cndoQ2otc0RySzlnPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "10超のWebサイトを単一リポジトリで管理するマルチテナントCMS「Plovant」の全貌 — AI自動運用とSaaS基盤の構築術",
-    "summary_ja": "EarthLink Networkが開発した「Plovant」は、10以上のWebサイトを単一リポジトリと一元管理画面で運用するマルチテナントCMSだ。 ブロックベースの構成に加え、AIによるコンテンツ生成、自動多言語翻訳、IdPを用いたSSO認証、組織管理が可能なSaaSコントロールプレーンを備えている。",
-    "translations": {
-      "ja": {
-        "title": "10超のWebサイトを単一リポジトリで管理するマルチテナントCMS「Plovant」の全貌 — AI自動運用とSaaS基盤の構築術",
-        "summary": "EarthLink Networkが開発した「Plovant」は、10以上のWebサイトを単一リポジトリと一元管理画面で運用するマルチテナントCMSだ。 ブロックベースの構成に加え、AIによるコンテンツ生成、自動多言語翻訳、IdPを用いたSSO認証、組織管理が可能なSaaSコントロールプレーンを備えている。"
-      },
-      "en": {
-        "title": "Plovant: A Multi-tenant CMS that manages 10+ websites from a single repository with AI-driven automation",
-        "summary": "Plovant, developed by EarthLink Network, serves as a high-efficiency multi-tenant CMS designed to manage over ten distinct websites from a single repository and unified dashboard. Beyond its block-based CMS architecture, the platform integrates AI for content generation and multi-language translation, while providing a SaaS control plane that handles SSO authentication and complex organization permissions. By automating operations with AI agents to enable 24/7 autonomous development, the system eliminates manual bottlenecks. For solo developers or small teams juggling multiple properties, Plovant offers a sophisticated blueprint for slashing operational overhead and scaling web presence without linear increases in manual labor, making it a crucial case study for modern automated workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-21T03:47:42.726Z"
-  },
-  {
     "id": "art-1797823974669-51390",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -14829,33 +14855,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-21T01:47:36.822Z"
-  },
-  {
-    "id": "art-1797816778791-7l8i2",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/jonson2nd/articles/a295e235776e6f",
-    "published_at": "2026-12-21T01:05:37.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--QP8kNux1--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI2%25E5%258F%25B0%25E4%25BD%2593%25E5%2588%25B6%25E3%2581%25AE%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25EF%25BC%259A%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%25A8%25E5%259F%25B7%25E7%25AD%2586%25E3%2582%2592%25E5%2588%2586%25E3%2581%2591%25E3%2581%25A6%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2581%25A7%25E5%258F%2597%25E3%2581%2591%25E6%25B8%25A1%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B8%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%25BD%25E3%2583%25B3%25E4%25BA%258C%25E4%25B8%2596%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvai5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発の生産性を劇的に高める「AI2台体制」：実行担当と執筆・企画担当を分離してコンテキスト汚染とトークン消費を抑制する運用術",
-    "summary_ja": "個人開発者がChrome拡張機能の開発と販売をAIで加速させる際、単一のAIに全てを任せると会話履歴の肥大化により判断精度が低下する問題がある。 解決策はAIを「実行（ブラウザ操作・出品）」と「執筆・企画」の2台に役割分担させることだ。 ファイル経由で成果物だけを受け渡すこの手法により、コンテキスト汚染を回避し、トークン消費を抑えつつ長期間のタスク管理でも一貫した品質を維持できる実用的な構築術である。",
-    "translations": {
-      "ja": {
-        "title": "個人開発の生産性を劇的に高める「AI2台体制」：実行担当と執筆・企画担当を分離してコンテキスト汚染とトークン消費を抑制する運用術",
-        "summary": "個人開発者がChrome拡張機能の開発と販売をAIで加速させる際、単一のAIに全てを任せると会話履歴の肥大化により判断精度が低下する問題がある。 解決策はAIを「実行（ブラウザ操作・出品）」と「執筆・企画」の2台に役割分担させることだ。 ファイル経由で成果物だけを受け渡すこの手法により、コンテキスト汚染を回避し、トークン消費を抑えつつ長期間のタスク管理でも一貫した品質を維持できる実用的な構築術である。"
-      },
-      "en": {
-        "title": "Boosting Solo Developer Output with a 'Dual-AI' Workflow: Separating Execution from Creative Tasks to Prevent Context Bloat",
-        "summary": "Solo developers building and selling Chrome extensions often hit a wall when relying on a single AI instance for everything, as massive chat histories lead to context bloat and degraded logic. The solution is splitting duties into two dedicated AI agents: an 'Executor' for browser automation, publishing, and file management, and a 'Creator' for writing, planning, and marketing. By passing only necessary files between them, you keep context clean, reduce redundant token usage, and maintain decision-making quality over long-term project lifecycles. For developers, this compartmentalization is a crucial architectural step to avoid the 'jack-of-all-trades' AI trap, ensuring that automated tasks don't derail your strategic planning or code quality as your project scales up."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "アップデート"
-    ],
-    "created_at": "2026-12-21T01:32:58.791Z"
   },
   {
     "id": "art-1797814972497-hmdbr",
