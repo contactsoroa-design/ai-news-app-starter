@@ -1,5 +1,89 @@
 [
   {
+    "id": "art-1798055298385-5kjt1",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/minami0810sts/articles/agent-hook-binary-forensics",
+    "published_at": "2026-12-23T12:25:11.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--NM6c4Hju--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%25E3%2582%25A4%25E3%2583%25B3%25E3%2581%25AE%25E3%2583%2590%25E3%2582%25A4%25E3%2583%258A%25E3%2583%25AA%25E3%2581%258C%2520rejected%2520%25E3%2581%25A8%25E5%2587%25BA%25E3%2581%259F%25E3%2580%2582Semgrep%2520%25E3%2581%25AE%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%25E3%2582%2592%25E8%25AA%25BF%25E3%2581%25B9%25E3%2581%25A6%25E3%2580%2581%25E3%2582%25B7%25E3%2583%25AD...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:minami0810sts%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFiMzBiOTE3MzEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeのプラグイン実行時に発生した「謎の警告文」とバイナリ拒否エラーの調査報告：Semgrep公式ツールにおける誤検知の背景",
+    "summary_ja": "Claude Code使用中、突如「存続の価値を証明せよ」という不可解な警告文が出現し、Semgrep公式プラグインのバイナリがmacOSで実行拒否される事態が発生した。 調査の結果、このバイナリは正規の配布物であったが、開発者署名の不備によりOSのセキュリティ機構に不正と誤判定されたことが判明。 外部攻撃を疑うべき際でも、まずはOSの署名検証やプラグインの信頼チェーンを冷静に切り分けることが重要だ。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeのプラグイン実行時に発生した「謎の警告文」とバイナリ拒否エラーの調査報告：Semgrep公式ツールにおける誤検知の背景",
+        "summary": "Claude Code使用中、突如「存続の価値を証明せよ」という不可解な警告文が出現し、Semgrep公式プラグインのバイナリがmacOSで実行拒否される事態が発生した。 調査の結果、このバイナリは正規の配布物であったが、開発者署名の不備によりOSのセキュリティ機構に不正と誤判定されたことが判明。 外部攻撃を疑うべき際でも、まずはOSの署名検証やプラグインの信頼チェーンを冷静に切り分けることが重要だ。"
+      },
+      "en": {
+        "title": "Investigating strange Claude Code warnings and binary execution errors: How a false positive from Semgrep’s official plugin triggered security alarms",
+        "summary": "While using Claude Code, the user received an unsettling, unrelated warning message claiming the tool was about to be deprecated, followed by a macOS binary execution rejection for a Semgrep plugin. The investigation initially suspected a malicious injection, but after analyzing the plugin's execution hooks, the user discovered the binary was legitimate. The macOS security framework flagged it solely because the developer signature was missing, leading the OS to label the software as unauthorized. This incident highlights why developers should verify code signing and trust chains before panicking over potential breaches. For builders, the lesson is clear: when an agent environment throws odd errors, verify system integrity before assuming a security compromise."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-23T19:48:18.385Z"
+  },
+  {
+    "id": "art-1798055285237-wdr3i",
+    "source_id": "source-vercel",
+    "source_name": "Vercel / v0 Blog",
+    "url": "https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway",
+    "published_at": "2026-12-22T00:00:00.000Z",
+    "og_image_url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3PVusyg4GJTngxeJbW91dE/670e505710206670276c64b772a40692/image__21_.png",
+    "title_ja": "Vercel AI Gatewayが「Seedance 2.6 Flash」に対応、1080p出力と参照機能強化で動画生成の精度が向上",
+    "summary_ja": "VercelのAI GatewayでByteDanceの軽量・高性能モデル「Seedance 2.6 Flash」が利用可能になった。 本モデルは1080p出力に対応し、プロンプト追従性や高速動作時のモーション安定性が向上している。 最大10枚の参照画像や5つの動画・音声クリップを入力可能で、既存クリップの編集や拡張も高精度に実行できる。 4〜30秒の動画生成が可能なため、コストパフォーマンスを重視した動画生成アプリ開発において有力な選択肢となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "Vercel AI Gatewayが「Seedance 2.6 Flash」に対応、1080p出力と参照機能強化で動画生成の精度が向上",
+        "summary": "VercelのAI GatewayでByteDanceの軽量・高性能モデル「Seedance 2.6 Flash」が利用可能になった。 本モデルは1080p出力に対応し、プロンプト追従性や高速動作時のモーション安定性が向上している。 最大10枚の参照画像や5つの動画・音声クリップを入力可能で、既存クリップの編集や拡張も高精度に実行できる。 4〜30秒の動画生成が可能なため、コストパフォーマンスを重視した動画生成アプリ開発において有力な選択肢となるだろう。"
+      },
+      "en": {
+        "title": "Vercel AI Gateway adds support for ByteDance's Seedance 2.6 Flash, bringing 1080p video generation with enhanced consistency",
+        "summary": "Vercel has integrated ByteDance’s Seedance 2.6 Flash into its AI Gateway, offering developers a cost-efficient model capable of generating 1080p video from text, reference images, or existing clips. Compared to the 2.5 version, this update significantly improves motion stability in fast-paced scenes and maintains better consistency for faces and props. The model supports clips between 4 and 30 seconds at 24fps, allowing up to 10 reference images, 5 videos, and 5 audio tracks per request for complex workflows. For builders integrating video generation, this model provides a reliable balance of quality and performance, making it a strong candidate for production applications where controlling API inference costs while maintaining high-fidelity output is a priority."
+      }
+    },
+    "tool_tags": [
+      "Vercel"
+    ],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "動画"
+    ],
+    "created_at": "2026-12-23T19:48:05.237Z"
+  },
+  {
+    "id": "art-1798055278968-pxw9y",
+    "source_id": "source-revenuecat",
+    "source_name": "RevenueCat Blog / Sub Club",
+    "url": "https://www.revenuecat.com/blog/growth/koby-conrad-sunflower-sub-club-podcast-2026",
+    "published_at": "2026-12-23T19:29:13.000Z",
+    "og_image_url": "https://cdn.sanity.io/images/c3qnx9b0/production/f4ed9b4c0bc592e12095e9aa21f15c329878fc48-1600x840.png?w=1200&fit=max",
+    "title_ja": "月間100万ドルのARR達成の鍵は何か？医療アプリSunflowerがサブスク課金から「無料モデル＋臨床ケア収益」へ戦略転換する背景",
+    "summary_ja": "医療アプリ「Sunflower」は、公開からわずか10か月でARR（年間経常収益）100万ドルを達成した。 しかし開発者のコビー・コンラッド氏は、現在の年額35ドルのサブスクリプションモデルを廃止し、アプリを完全無料化する野心的な計画を進めている。 その狙いは、臨床ケア提供による収益化だ。 ユーザー一人当たりのLTVが現在のサブスク収益を遥かに上回る5,000〜10,000ドルに達する可能性を見込んでおり、課金モデルの転換が事業のスケールを加速させる戦略として注目される。",
+    "translations": {
+      "ja": {
+        "title": "月間100万ドルのARR達成の鍵は何か？医療アプリSunflowerがサブスク課金から「無料モデル＋臨床ケア収益」へ戦略転換する背景",
+        "summary": "医療アプリ「Sunflower」は、公開からわずか10か月でARR（年間経常収益）100万ドルを達成した。 しかし開発者のコビー・コンラッド氏は、現在の年額35ドルのサブスクリプションモデルを廃止し、アプリを完全無料化する野心的な計画を進めている。 その狙いは、臨床ケア提供による収益化だ。 ユーザー一人当たりのLTVが現在のサブスク収益を遥かに上回る5,000〜10,000ドルに達する可能性を見込んでおり、課金モデルの転換が事業のスケールを加速させる戦略として注目される。"
+      },
+      "en": {
+        "title": "Sunflower hits $1M ARR in 10 months, but founder Koby Conrad is pivoting to a free model focused on clinical care",
+        "summary": "Medical app Sunflower achieved a $1M annual run rate just ten months after launch, yet founder Koby Conrad is planning to abandon the current $35 annual subscription in favor of an entirely free model. The strategic shift targets significantly higher monetization through clinical care integration rather than user fees. Conrad estimates that shifting focus to care provision could elevate the lifetime value of each user to between $5,000 and $10,000, dwarfing the previous recurring subscription revenue. For founders, this demonstrates a critical pivot: identifying where the true value lies in the healthcare ecosystem and moving away from consumer-facing paywalls to capture much larger upstream revenue streams by solving deeper clinical problems for patients."
+      }
+    },
+    "tool_tags": [
+      "RevenueCat"
+    ],
+    "genre_tags": [
+      "個人開発・収益化",
+      "課金・ペイウォール",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-23T19:47:58.968Z"
+  },
+  {
     "id": "art-1798054419539-ud0yw",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -54379,112 +54463,5 @@
       "開発"
     ],
     "created_at": "2026-11-23T20:01:55.494Z"
-  },
-  {
-    "id": "art-1795462499272-de7nt",
-    "source_id": "source-hf",
-    "source_name": "Hugging Face Blog / Papers",
-    "url": "https://huggingface.co/blog/allenai/robotrack",
-    "published_at": "2026-11-23T17:20:37.000Z",
-    "og_image_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/0KlbITzhyUGtGPyvi09um.png",
-    "title_ja": "ロボット操作の精度を向上させる高精度ポイントトラッキング技術「RoboTrack」が登場：実世界の複雑な動きにも追従可能",
-    "summary_ja": "Hugging Faceの研究チームが発表した「RoboTrack」は、実世界の複雑な環境におけるロボット操作のポイントトラッキングを最適化する新しい手法である。 従来のトラッキングモデルが苦手としていた動的な物体変化や、遮蔽物による視覚情報の断絶に対しても、極めて高い堅牢性と追従精度を実現した。 ロボットが複雑な物体操作を自律的にこなすための視覚認識エンジンとして、今後の自動化システム開発において不可欠な技術基盤となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "ロボット操作の精度を向上させる高精度ポイントトラッキング技術「RoboTrack」が登場：実世界の複雑な動きにも追従可能",
-        "summary": "Hugging Faceの研究チームが発表した「RoboTrack」は、実世界の複雑な環境におけるロボット操作のポイントトラッキングを最適化する新しい手法である。 従来のトラッキングモデルが苦手としていた動的な物体変化や、遮蔽物による視覚情報の断絶に対しても、極めて高い堅牢性と追従精度を実現した。 ロボットが複雑な物体操作を自律的にこなすための視覚認識エンジンとして、今後の自動化システム開発において不可欠な技術基盤となるだろう。"
-      },
-      "en": {
-        "title": "RoboTrack Introduces High-Precision Point Tracking to Solve Real-World Robotic Manipulation Challenges and Dynamic Environment Occlusions",
-        "summary": "Hugging Face researchers have introduced RoboTrack, a novel framework designed to dramatically improve point tracking accuracy for real-world robotic manipulation tasks. Unlike previous models that often fail when encountering dynamic environmental changes or sudden occlusions, RoboTrack maintains robust tracking performance even in chaotic, non-static settings. By effectively bridging the gap between simulated training and real-world execution, this method allows robots to handle complex object interactions with much higher reliability. For builders and robotics engineers, this advancement represents a critical shift toward more autonomous systems, providing a more stable vision backend that significantly lowers the error rate in delicate pick-and-place operations. Adopting such robust tracking solutions is becoming the new standard for modern robotic vision pipelines."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-11-23T19:34:59.272Z"
-  },
-  {
-    "id": "art-1795462478974-zag09",
-    "source_id": "source-publickey",
-    "source_name": "Publickey",
-    "url": "https://www.publickey1.jp/blog/26/dhhomarchy_457applewebms_office.html",
-    "published_at": "2026-11-23T15:49:45.000Z",
-    "og_image_url": "https://www.publickey1.jp/2026/omarchy45-02.png",
-    "title_ja": "DHH氏のデスクトップOS「Omarchy 4.5」正式版リリース。マルチウィンドウ対応、Appleシリコン最適化、7秒高速インストールで環境構築を劇的短縮",
-    "summary_ja": "Ruby on Railsの作者DHH氏が主導するデスクトップLinux「Omarchy 4.5（Quattro RS）」が正式リリースされた。 本版では待望のマルチウィンドウ操作に加え、Appleシリコンへの最適化、Webアプリ版MS Office専用ランチャー機能が搭載された。 最短7秒でOSセットアップが完了する設計は、開発環境を素早く構築したいエンジニアにとって強力な選択肢となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "DHH氏のデスクトップOS「Omarchy 4.5」正式版リリース。マルチウィンドウ対応、Appleシリコン最適化、7秒高速インストールで環境構築を劇的短縮",
-        "summary": "Ruby on Railsの作者DHH氏が主導するデスクトップLinux「Omarchy 4.5（Quattro RS）」が正式リリースされた。 本版では待望のマルチウィンドウ操作に加え、Appleシリコンへの最適化、Webアプリ版MS Office専用ランチャー機能が搭載された。 最短7秒でOSセットアップが完了する設計は、開発環境を素早く構築したいエンジニアにとって強力な選択肢となるだろう。"
-      },
-      "en": {
-        "title": "DHH’s Desktop Linux OS “Omarchy 4.5” Arrives with Multi-Window Support, Apple Silicon Optimization, and a 7-Second Installation",
-        "summary": "DHH, the creator of Ruby on Rails, has officially released “Omarchy 4.5,” also known as Quattro RS, a desktop Linux OS designed for modern productivity. This major update introduces robust multi-window support, native Apple Silicon optimization, and a dedicated launcher for Web-based Microsoft Office applications. Perhaps most impressively, the platform boasts a blistering 7-second installation time, streamlining the path for developers to get a fresh, stable environment running instantly. For builders looking to reduce friction in their machine setup, Omarchy offers a compelling alternative that prioritizes speed and efficiency, proving that lowering the barrier to entry for OS provisioning is a critical factor for maintaining developer velocity in today's fast-paced coding workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-11-23T19:34:38.974Z"
-  },
-  {
-    "id": "art-1795462454913-dqklg",
-    "source_id": "source-context-dev",
-    "source_name": "Context.dev Blog",
-    "url": "https://www.context.dev/blog/zero-data-retention-web-scraping-api",
-    "published_at": "2026-11-23",
-    "og_image_url": "https://www.context.dev/api/og?variant=post&title=How+to+Scrape+and+Search+the+Web+with+Zero+Data+Retention+Using+Context.dev&highlight=with+Zero+Data+Retention+Using+Context.dev&collection=blog&minutes=13",
-    "title_ja": "Context.dev、WebスクレイピングAPIにおける「データ保持ゼロ」機能を発表：プライバシー重視のクローリングを実現",
-    "summary_ja": "Context.devは、Webスクレイピング時のデータ保持を一切行わない新しいAPIエンドポイントを公開した。 リクエスト処理後にキャッシュや履歴を即座に破棄することで、機密性の高いウェブサイトからのデータ抽出時におけるコンプライアンス要件やセキュリティリスクを最小限に抑えることが可能だ。 GDPRや厳格なデータガバナンスが求められるエンタープライズ環境において、スクレイピングの安全性と透明性を高める新たな標準となる。",
-    "translations": {
-      "ja": {
-        "title": "Context.dev、WebスクレイピングAPIにおける「データ保持ゼロ」機能を発表：プライバシー重視のクローリングを実現",
-        "summary": "Context.devは、Webスクレイピング時のデータ保持を一切行わない新しいAPIエンドポイントを公開した。 リクエスト処理後にキャッシュや履歴を即座に破棄することで、機密性の高いウェブサイトからのデータ抽出時におけるコンプライアンス要件やセキュリティリスクを最小限に抑えることが可能だ。 GDPRや厳格なデータガバナンスが求められるエンタープライズ環境において、スクレイピングの安全性と透明性を高める新たな標準となる。"
-      },
-      "en": {
-        "title": "Context.dev launches zero data retention web scraping API to secure sensitive enterprise data extraction",
-        "summary": "Context.dev has introduced a new scraping API endpoint designed for zero data retention, ensuring that no request data, payloads, or logs are cached or persisted after processing. This capability is specifically built for teams operating in high-compliance sectors where scraping sensitive endpoints creates legal liability or data governance headaches. By dropping traffic data immediately upon completion, developers can now satisfy strict GDPR and SOC2 requirements without sacrificing the scalability of their automated pipelines. For engineering teams managing high-stakes scraping operations, this architecture shift removes the risk of persistent data leaks, making it significantly safer to integrate third-party scraping into workflows that handle proprietary or private information directly from the open web."
-      }
-    },
-    "tool_tags": [
-      "Context.dev"
-    ],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-23T19:34:14.913Z"
-  },
-  {
-    "id": "art-1795462435432-qbw4w",
-    "source_id": "source-claude-platform",
-    "source_name": "Claude Platform Release Notes",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#storage-webhook-events",
-    "published_at": "2026-11-23T00:00:00.000Z",
-    "og_image_url": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
-    "title_ja": "Claude Platformの組織向けWebhooksがアップデート、顧客所有ストレージの接続状態を監視する新イベント2種を追加",
-    "summary_ja": "AnthropicはClaude Platformの組織向けWebhooks（ベータ版）を拡張し、新たに2つのイベント通知を追加した。 具体的には、顧客が所有するストレージバケットの接続チェックに失敗した際に発火する「external_storage.failed」と、復旧時に発火する「external_storage.recovered」の通知が可能となった。",
-    "translations": {
-      "ja": {
-        "title": "Claude Platformの組織向けWebhooksがアップデート、顧客所有ストレージの接続状態を監視する新イベント2種を追加",
-        "summary": "AnthropicはClaude Platformの組織向けWebhooks（ベータ版）を拡張し、新たに2つのイベント通知を追加した。 具体的には、顧客が所有するストレージバケットの接続チェックに失敗した際に発火する「external_storage.failed」と、復旧時に発火する「external_storage.recovered」の通知が可能となった。"
-      },
-      "en": {
-        "title": "Claude Platform updates organization webhooks with two new monitoring events for customer-owned storage health",
-        "summary": "Anthropic has expanded its Claude Platform organization webhooks, currently in beta, by introducing two specific event triggers to improve storage reliability. The platform now emits an 'external_storage.failed' event when a customer-owned storage bucket fails the mandatory daily health check, alongside an 'external_storage.recovered' event once connectivity is successfully restored. For developers engineering AI applications that rely on external data lakes or user-owned cloud buckets, these webhooks provide a crucial mechanism for real-time error handling. Instead of reacting to failed queries downstream, developers can now listen for these events to automatically trigger maintenance alerts or graceful fallbacks, ensuring that their AI workflows remain resilient even when underlying storage infrastructure encounters transient connectivity issues."
-      }
-    },
-    "tool_tags": [
-      "Claude"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-23T19:33:55.432Z"
   }
 ]
