@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1798054419539-ud0yw",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/honeycomb/articles/mekiki-cli-windows-trial-pitfalls",
+    "published_at": "2026-12-23T12:27:23.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--nR9_iSCb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E5%2590%2591%25E3%2581%2591%25E6%25A4%259C%25E6%259F%25BBCLI%25E3%2580%258Cmekiki%25E3%2580%258D%25E3%2582%2592Windows%25E3%2581%25A7%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%25E8%25A6%258B%25E3%2581%25A4%25E3%2581%2591%25E3%2581%259F3%25E3%2581%25A4%25E3%2581%25AE%25E7%25BD%25A0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Hanikamu%2520%25EF%25BD%259C%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%2588%25E3%2583%2583%25E3%2583%2597%25E5%25B8%25B8%25E9%25A7%2590...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M5NjBhOGI1YmIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの外部パッケージを安全に検証するCLI「mekiki」：Windows環境導入で直面した3つの落とし穴と回避策",
+    "summary_ja": "AIエージェントに導入する外部パッケージやスキルの安全性を検証するCLIツール「mekiki」（v2026.12.9）を、Windows環境で実際に試用した際の知見を共有する。 MCP登録やフック常駐といった大掛かりな連携を行う前に、一時フォルダでの単体実行を通じて、環境固有の依存関係や権限まわりで発生しやすい3つの罠を特定した。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの外部パッケージを安全に検証するCLI「mekiki」：Windows環境導入で直面した3つの落とし穴と回避策",
+        "summary": "AIエージェントに導入する外部パッケージやスキルの安全性を検証するCLIツール「mekiki」（v2026.12.9）を、Windows環境で実際に試用した際の知見を共有する。 MCP登録やフック常駐といった大掛かりな連携を行う前に、一時フォルダでの単体実行を通じて、環境固有の依存関係や権限まわりで発生しやすい3つの罠を特定した。"
+      },
+      "en": {
+        "title": "Auditing AI Agent Packages with 'mekiki': 3 Hidden Pitfalls Encountered When Implementing This Inspection CLI on Windows",
+        "summary": "As AI agents increasingly rely on external packages, developers face the risk of malicious code masquerading as useful skills. This post examines 'mekiki' (v2026.12.9), a read-only CLI tool designed to inspect AI agent capabilities before execution. While testing the tool in an isolated Windows temporary folder—avoiding deep integrations like MCP registration or persistent hooks—the author identified three specific environmental pitfalls that frequently trigger errors during standard deployment. For builders implementing security layers, this experiment serves as a critical reminder: tools intended to be the gatekeeper of trust must themselves be rigorously stress-tested in sandboxed environments. Always verify inspection tool behaviors locally before granting them system-level visibility to ensure you aren't introducing new attack vectors into your agent pipeline."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-23T19:33:39.539Z"
+  },
+  {
+    "id": "art-1798054413350-1ht8v",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/osusogura/n/n5a4c7576f8a4",
+    "published_at": "2026-12-23T19:07:13.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/354591724/rectangle_large_type_2_846ec40d86e71b55769a437100479853.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "防災備蓄アプリ「おすそぐら」開発記：iPhoneでのバーコード登録と賞味期限管理で無理なく続けられる管理システムを構築",
+    "summary_ja": "2026年、本業の傍らで開発した防災備蓄管理iPhoneアプリ「おすそぐら」は、期限切れによる廃棄を防ぐための仕組みを追求した。 アプリにはバーコード登録機能、賞味期限の視覚的な色分け表示、買い物リスト同期、そしてウィジェット対応を実装し、備蓄をルーチン化させるUXに注力している。 個人開発において、ユーザーの生活動線に自然と溶け込む機能を磨き上げることで、継続率を高める重要性が改めて実証された。",
+    "translations": {
+      "ja": {
+        "title": "防災備蓄アプリ「おすそぐら」開発記：iPhoneでのバーコード登録と賞味期限管理で無理なく続けられる管理システムを構築",
+        "summary": "2026年、本業の傍らで開発した防災備蓄管理iPhoneアプリ「おすそぐら」は、期限切れによる廃棄を防ぐための仕組みを追求した。 アプリにはバーコード登録機能、賞味期限の視覚的な色分け表示、買い物リスト同期、そしてウィジェット対応を実装し、備蓄をルーチン化させるUXに注力している。 個人開発において、ユーザーの生活動線に自然と溶け込む機能を磨き上げることで、継続率を高める重要性が改めて実証された。"
+      },
+      "en": {
+        "title": "Building 'Osusogura': A Disaster Stockpile Management App Featuring Barcode Integration and Shelf-Life Tracking for iPhone",
+        "summary": "Developed in 2026 alongside a full-time career, the iPhone app 'Osusogura' optimizes disaster stockpile management by eliminating the common struggle of expiration-based waste. The app simplifies complex inventory needs through intuitive features: barcode scanning for fast intake, color-coded visual alerts for expiring items, automated shopping lists, and dedicated home screen widgets for easy access. By focusing on user experience, the developer transformed a tedious chore into a seamless routine. The project highlights a key takeaway for solo builders: success in utility apps often depends on minimizing user friction by integrating natively into daily habits rather than forcing complex workflows onto a user base that wants simple, reliable solutions."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-23T19:33:33.350Z"
+  },
+  {
+    "id": "art-1798054407351-u1bcd",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/mrmrmr/items/f5ded40d9f19f249eec7",
+    "published_at": "2026-12-23T19:12:21.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MzI3NDE5JTJGMTJmOWI5NDdmYWQxMDJmMzI1ZTdhM2MxY2I1YTNmOTc2OWRjYjY4ZCUyRmxhcmdlLnBuZyUzRjE3NzM1Nzk2NTY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTg4ZjQ2OWIxYjE5MmE2NWQ5MWIxOTc1NDc4ZDcwYjhj%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De95bedc85e3356abe6a208a41038b450?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JTlGJUE1JUU4JUFEJTk4JUUzJTgyJUIwJUUzJTgzJUE5JUUzJTgzJTk1JUUzJTgxJUE4JUUzJTgxJUFGJUVGJUJDJTlGJUU2JUE3JThCJUU5JTgwJUEwJUU1JThDJTk2JUUzJTgxJTk1JUUzJTgyJThDJUUzJTgxJTlGJUU3JTlGJUE1JUU4JUFEJTk4JUUzJTgzJThEJUUzJTgzJTgzJUUzJTgzJTg4JUUzJTgzJUFGJUUzJTgzJUJDJUUzJTgyJUFGJUUzJTgyJTkyJUUzJTgyJThGJUUzJTgxJThCJUUzJTgyJThBJUUzJTgyJTg0JUUzJTgxJTk5JUUzJTgxJThGJUU4JUE3JUEzJUU4JUFBJUFDJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MjZkYjVlYmMwYjExZWY5Y2JmOGUxNjU0YTZlY2M2ODE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtcm1ybXImdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05NWIwMjVjOTJjZjhmZjExZjU4NzhmZDc0M2JhOTQ4ZA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=4cc0431b41c8de76a67414a8dea6f267",
+    "title_ja": "知識グラフ（Knowledge Graph）徹底解説：エンティティと関係性をつなぐデータ構造でAI推論や検索システムを最適化する仕組み",
+    "summary_ja": "知識グラフとは、概念や対象物である「エンティティ」とそれらの相互関係を有向グラフとして構造化する知識表現技術である。 Googleが検索エンジンに導入したことで一躍注目を集めたこの技術は、現在ではAIの推論精度向上や高精度な推奨システム構築の基盤として欠かせない存在となっている。 単なるデータの羅列ではなく、意味的なつながりを定義することで、LLMや検索アルゴリズムが文脈を深く理解し、推論コストを最適化する土台を作る重要なエンジニアリング知識だ。",
+    "translations": {
+      "ja": {
+        "title": "知識グラフ（Knowledge Graph）徹底解説：エンティティと関係性をつなぐデータ構造でAI推論や検索システムを最適化する仕組み",
+        "summary": "知識グラフとは、概念や対象物である「エンティティ」とそれらの相互関係を有向グラフとして構造化する知識表現技術である。 Googleが検索エンジンに導入したことで一躍注目を集めたこの技術は、現在ではAIの推論精度向上や高精度な推奨システム構築の基盤として欠かせない存在となっている。 単なるデータの羅列ではなく、意味的なつながりを定義することで、LLMや検索アルゴリズムが文脈を深く理解し、推論コストを最適化する土台を作る重要なエンジニアリング知識だ。"
+      },
+      "en": {
+        "title": "Deep dive into Knowledge Graphs: How structured entity relationships optimize AI reasoning, semantic search, and modern recommendation systems",
+        "summary": "A Knowledge Graph is a powerful data representation technique that organizes entities—concepts or physical objects—and their mutual relationships into a directed graph structure. First popularized when Google integrated it into their search engine in 2012, this framework has since become a critical backbone for enhancing AI reasoning accuracy and building precision recommendation engines. By moving beyond flat data storage to defining semantic links, developers can help Large Language Models and search algorithms grasp complex context far more effectively. For builders working on RAG pipelines or intelligent applications, mastering knowledge graphs is no longer optional; it is a foundational skill for reducing hallucination risks and creating systems that truly understand user intent."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-23T19:33:27.351Z"
+  },
+  {
+    "id": "art-1798054372504-rehe1",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://goodstartlabs.com/benchmarks/good-game-skills",
+    "published_at": "2026-12-23T19:21:42.000Z",
+    "og_image_url": "https://goodstartlabs.com/images/social-preview.png",
+    "title_ja": "ゲームAIの性能を多角的に評価する「Good Game Skills」公開、複雑な意思決定能力を可視化する新ベンチマーク",
+    "summary_ja": "「Good Game Skills」は、LLMやエージェントモデルのゲームプレイ能力を評価するための新たなベンチマークです。 従来の単一タスク評価とは異なり、複雑な戦略の立案、適応力、長期的な目標達成能力を多次元的に数値化します。 AIの論理的推論やプランニング性能を実戦環境で測りたい開発者にとって、モデルの汎用的な知能レベルを判定するための重要な指標となるでしょう。",
+    "translations": {
+      "ja": {
+        "title": "ゲームAIの性能を多角的に評価する「Good Game Skills」公開、複雑な意思決定能力を可視化する新ベンチマーク",
+        "summary": "「Good Game Skills」は、LLMやエージェントモデルのゲームプレイ能力を評価するための新たなベンチマークです。 従来の単一タスク評価とは異なり、複雑な戦略の立案、適応力、長期的な目標達成能力を多次元的に数値化します。 AIの論理的推論やプランニング性能を実戦環境で測りたい開発者にとって、モデルの汎用的な知能レベルを判定するための重要な指標となるでしょう。"
+      },
+      "en": {
+        "title": "Good Game Skills launches a specialized AI benchmark to rigorously evaluate complex decision-making and strategic planning capabilities within gaming environments",
+        "summary": "Good Game Skills has launched as a novel benchmark designed to evaluate how effectively AI models and agents handle gaming environments. Unlike static tests, this framework focuses on multi-dimensional performance metrics, specifically testing strategic planning, environmental adaptability, and long-term goal execution within complex scenarios. For builders and researchers integrating AI agents, this offers a practical way to move beyond general language understanding scores and actually quantify a model's operational intelligence in unpredictable, rule-based settings. By measuring how agents respond to dynamic, high-stakes game states, the platform provides a critical diagnostic tool for those developing AI that requires robust reasoning capabilities rather than just pattern matching. This is an essential step forward for validating the true reliability of agentic workflows."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-23T19:32:52.504Z"
+  },
+  {
     "id": "art-1798053557097-7yh7v",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -14082,33 +14186,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-21T21:47:52.999Z"
-  },
-  {
-    "id": "art-1797889665942-cswti",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/edittextimage/articles/bb46b461b2a2e8",
-    "published_at": "2026-12-21T11:38:47.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--zLW648_F--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Meta%2520Muse%2520Video%25202%2520API%2520%25E6%2596%2599%25E9%2587%2591%25E3%2583%25BB%25E4%25BB%2595%25E6%25A7%2598%25E6%25AF%2594%25E8%25BC%2583%25EF%25BC%259AAPIMODELS%2520vs%2520EvoLink%25E3%2580%2581%25E5%2585%25A5%25E5%258A%259B%25E5%258B%2595%25E7%2594%25BB%25E8%25AA%25B2%25E9%2587%2591...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:EditTextImage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3JQdWpmQkFCbklHaS05b0lmZHFjUVhFWmZITmhlRTVwRm5WWWdhNEQ4Nlc3SVpYRT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Meta「Muse Video 2」API徹底解剖：APIMODELSとEvoLinkの仕様比較と、実運用でハマる「入力動画秒数課金」の落とし穴",
-    "summary_ja": "Metaの動画生成モデル「Muse Video 2」は、4〜30秒の生成や参照動画連結に対応した。 APIプロバイダー選定では単価だけでなく、参照動画自体にも生成枠と同様の課金が発生する仕様を考慮する必要がある。 APIのコスト計算を最適化するには、動画の延長や連結時の秒数課金ルールを事前に把握し、モデルごとの従量課金体系を理解しておくことが不可欠だ。",
-    "translations": {
-      "ja": {
-        "title": "Meta「Muse Video 2」API徹底解剖：APIMODELSとEvoLinkの仕様比較と、実運用でハマる「入力動画秒数課金」の落とし穴",
-        "summary": "Metaの動画生成モデル「Muse Video 2」は、4〜30秒の生成や参照動画連結に対応した。 APIプロバイダー選定では単価だけでなく、参照動画自体にも生成枠と同様の課金が発生する仕様を考慮する必要がある。 APIのコスト計算を最適化するには、動画の延長や連結時の秒数課金ルールを事前に把握し、モデルごとの従量課金体系を理解しておくことが不可欠だ。"
-      },
-      "en": {
-        "title": "Meta Muse Video 2 API deep dive: Comparing APIMODELS vs EvoLink and the hidden cost trap of input video billing",
-        "summary": "Meta's Muse Video 2 model now supports 4-30 second generation, flexible 720p aspect ratios, and reference video concatenation. When integrating this via API, developers must look beyond the base per-second price to analyze how providers handle input video billing, as many services charge for reference video duration just like generated footage. Calculating true operational costs requires auditing whether your provider charges for source video frames or only for model output. For production pipelines relying on video extension or editing workflows, failing to account for this input-video overhead leads to unexpected API bills. Builders should verify provider documentation carefully to optimize their spend before scaling automated video generation workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "コスト・API料金",
-      "動画",
-      "開発"
-    ],
-    "created_at": "2026-12-21T21:47:45.942Z"
   },
   {
     "id": "art-1797888786443-fefli",
@@ -54409,90 +54486,5 @@
       "開発"
     ],
     "created_at": "2026-11-23T19:33:55.432Z"
-  },
-  {
-    "id": "art-1795461680440-ua733",
-    "source_id": "source-revenuecat",
-    "source_name": "RevenueCat Blog / Sub Club",
-    "url": "https://www.revenuecat.com/blog/growth/4-tips-for-designing-a-black-friday-paywall-that-converts",
-    "published_at": "2026-11-23T17:00:27.000Z",
-    "og_image_url": "https://cdn.sanity.io/images/c3qnx9b0/production/b6aa2bc180fd75cf90f8ca9a23b4a3209e07594e-2400x1260.png?w=1200&fit=max",
-    "title_ja": "RevenueCatが明かす「ブラックフライデー向けペイウォール」設計の4つの鉄則：コンバージョン最大化のためのホリデー施策ガイド",
-    "summary_ja": "RevenueCatが過去のホリデーシーズンのデータを分析し、ブラックフライデー期間中のサブスクリプション売上を最大化するためのペイウォール最適化戦略を公開。 オファーの視認性向上から、割引率の心理的効果、そしてユーザーの離脱を防ぐためのデザイン調整まで、具体的なベンチマークに基づいた改善策を提案している。 セール直前のUI修正は、単なるデザイン変更以上の収益インパクトをもたらすため、検証済みのベストプラクティスを即座に導入することが推奨される。",
-    "translations": {
-      "ja": {
-        "title": "RevenueCatが明かす「ブラックフライデー向けペイウォール」設計の4つの鉄則：コンバージョン最大化のためのホリデー施策ガイド",
-        "summary": "RevenueCatが過去のホリデーシーズンのデータを分析し、ブラックフライデー期間中のサブスクリプション売上を最大化するためのペイウォール最適化戦略を公開。 オファーの視認性向上から、割引率の心理的効果、そしてユーザーの離脱を防ぐためのデザイン調整まで、具体的なベンチマークに基づいた改善策を提案している。 セール直前のUI修正は、単なるデザイン変更以上の収益インパクトをもたらすため、検証済みのベストプラクティスを即座に導入することが推奨される。"
-      },
-      "en": {
-        "title": "RevenueCat reveals 4 data-backed strategies to optimize your Black Friday paywall for maximum conversion",
-        "summary": "RevenueCat analyzed extensive holiday sales data to distill four critical design adjustments that significantly boost subscription conversions during Black Friday. The guide highlights that small tweaks—such as clarifying the offer value proposition, optimizing the discount framing, and minimizing friction points—yield measurable lifts in revenue. By benchmarking performance against typical holiday traffic behavior, they argue that failing to adapt your paywall UI for the sale period leaves money on the table. For developers and indie hackers, the primary takeaway is that the paywall is the most critical conversion bottleneck; prioritizing these specific, high-intent design changes before your traffic spikes is essential for capturing holiday demand effectively. Do not treat your paywall as static during seasonal peaks."
-      }
-    },
-    "tool_tags": [
-      "RevenueCat"
-    ],
-    "genre_tags": [
-      "個人開発・収益化",
-      "課金・ペイウォール",
-      "マーケ・集客・ASO"
-    ],
-    "created_at": "2026-11-23T19:21:20.440Z"
-  },
-  {
-    "id": "art-1795461604751-v90z5",
-    "source_id": "source-n8n",
-    "source_name": "n8n Blog (AI Automation)",
-    "url": "https://blog.n8n.io/the-monday-morning-incident-your-lead-routing-workflow-stopped-routing/",
-    "published_at": "2026-11-23T14:02:02.000Z",
-    "og_image_url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/size/w1200/2026/11/blog-header-monday-morning-incident.png",
-    "title_ja": "n8nが解説する「リード送客ワークフロー」停止事故から学ぶ、権限管理とセキュリティ対策による予防策の重要性",
-    "summary_ja": "n8nの公式ブログは、ある月曜の朝に発生した「リード送客ワークフロー」の停止事故を題材に、システムダウンや誤操作を防ぐための権限管理の重要性を説いている。 プロジェクト・ロール管理、SSO（シングルサインオン）、2要素認証（2FA）の強制といったアクセス制御機能を適切に組み合わせることで、意図しないワークフロー変更や不正アクセスによる被害を未然に防げる。 単なる自動化だけでなく、運用を支えるガバナンス設計こそがエンタープライズ環境での開発を成功させる鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "n8nが解説する「リード送客ワークフロー」停止事故から学ぶ、権限管理とセキュリティ対策による予防策の重要性",
-        "summary": "n8nの公式ブログは、ある月曜の朝に発生した「リード送客ワークフロー」の停止事故を題材に、システムダウンや誤操作を防ぐための権限管理の重要性を説いている。 プロジェクト・ロール管理、SSO（シングルサインオン）、2要素認証（2FA）の強制といったアクセス制御機能を適切に組み合わせることで、意図しないワークフロー変更や不正アクセスによる被害を未然に防げる。 単なる自動化だけでなく、運用を支えるガバナンス設計こそがエンタープライズ環境での開発を成功させる鍵となる。"
-      },
-      "en": {
-        "title": "n8n details a critical lead routing workflow incident and how access controls prevent operational failure",
-        "summary": "The n8n team recently analyzed a critical Monday morning incident where a vital lead routing workflow failed, serving as a case study for why robust access control is non-negotiable for automation platforms. For builders, the durable takeaway is to treat n8n as leverage for faster iteration and controlled cost—not a one-off demo—so the same architectural choice keeps paying off as traffic and feature scope grow. Ship the boring reliability pieces (caching, tenancy, budgets, verification) alongside the model call, or the demo quality will not survive real usage. In practice that means measuring latency and unit economics on day one, writing a clear failure mode for when the model is wrong, and keeping a human review path for high-impact actions so the product stays trustworthy as volume scales."
-      }
-    },
-    "tool_tags": [
-      "n8n"
-    ],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-23T19:20:04.751Z"
-  },
-  {
-    "id": "art-1795461590181-kb8sm",
-    "source_id": "source-claude-platform",
-    "source_name": "Claude Platform Release Notes",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-4-5-deprecation",
-    "published_at": "2026-11-23T00:00:00.000Z",
-    "og_image_url": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
-    "title_ja": "Anthropic、Claude Opus 4.5を2027年1月22日に廃止へ――Claude 5.5への移行を推奨",
-    "summary_ja": "Anthropicは、モデル「Claude Opus 4.5」（claude-opus-4-5-20251101およびclaude-opus-4-5）の廃止を決定し、2027年1月22日をもってClaude APIから完全に削除する。 現在同モデルを利用中の開発者は、後継の「Claude Opus 5.5」へ速やかに移行する必要がある。 APIの稼働停止を防ぐため、モデル更新の通知を定期的に確認し、廃止予定日に先んじてデプロイ済みのコードを更新しておくことが重要だ。",
-    "translations": {
-      "ja": {
-        "title": "Anthropic、Claude Opus 4.5を2027年1月22日に廃止へ――Claude 5.5への移行を推奨",
-        "summary": "Anthropicは、モデル「Claude Opus 4.5」（claude-opus-4-5-20251101およびclaude-opus-4-5）の廃止を決定し、2027年1月22日をもってClaude APIから完全に削除する。 現在同モデルを利用中の開発者は、後継の「Claude Opus 5.5」へ速やかに移行する必要がある。 APIの稼働停止を防ぐため、モデル更新の通知を定期的に確認し、廃止予定日に先んじてデプロイ済みのコードを更新しておくことが重要だ。"
-      },
-      "en": {
-        "title": "Anthropic to sunset Claude Opus 4.5 on January 22, 2027; migration to Claude 5.5 now recommended",
-        "summary": "Anthropic has officially announced the deprecation of the Claude Opus 4.5 model family, specifically versions claude-opus-4-5-20251101 and claude-opus-4-5. The company has set a firm retirement date of January 22, 2027, at which point these models will be removed from the Claude API platform entirely. Developers currently relying on these specific model versions must prioritize migrating their production workflows to the newer Claude Opus 5.5 to prevent service disruptions. This transition is part of maintaining stable API performance. Building robust LLM applications requires a proactive strategy for tracking model lifecycle notices and updating inference configurations well before hard sunset dates occur, ensuring your stack remains compliant with current infrastructure standards."
-      }
-    },
-    "tool_tags": [
-      "Claude"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-23T19:19:50.181Z"
   }
 ]
