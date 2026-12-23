@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1798069679165-9d8aj",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/da39nbv3/articles/kariokishelf-drag-drop-formats",
+    "published_at": "2026-12-23T11:30:03.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--HDdIiWfc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2590%258C%25E3%2581%2598%25E3%2583%2589%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B0%25EF%25BC%2586%25E3%2583%2589%25E3%2583%25AD%25E3%2583%2583%25E3%2583%2597%25E3%2581%25AA%25E3%2581%25AE%25E3%2581%25AB%25E3%2580%2581Explorer%25E3%2583%25BB%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2583%25BB%25E3%2583%259A%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A7%25E6%258C%2599%25E5%258B%2595%25E3%2581%258C%25E9%2581%2595%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%25E3%2580%2590C%2523%2520%252F%2520WinUI%25203%25E3%2580%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:nori3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSnBLTlRlS3QwaU41Tl93d0UtV3ZFOEtfYnpnVmV5MzhLajZLUldmZDlyQmJ5aHNTST1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Windows開発でハマるドラッグ＆ドロップの闇、アプリごとに挙動が異なる仕様と「KariokiShelf」開発で得た実装の教訓",
+    "summary_ja": "Windowsデスクトップアプリのドラッグ＆ドロップ実装は、相手側のアプリ（Explorerやブラウザ等）によって仕様や挙動が異なり、統一的なインターフェースを実現するのが極めて困難だ。 特に「KariokiShelf」という一時保管アプリを開発する中で、データ形式の互換性やドロップターゲットの要求仕様がアプリごとに全く違うことが分かった。",
+    "translations": {
+      "ja": {
+        "title": "Windows開発でハマるドラッグ＆ドロップの闇、アプリごとに挙動が異なる仕様と「KariokiShelf」開発で得た実装の教訓",
+        "summary": "Windowsデスクトップアプリのドラッグ＆ドロップ実装は、相手側のアプリ（Explorerやブラウザ等）によって仕様や挙動が異なり、統一的なインターフェースを実現するのが極めて困難だ。 特に「KariokiShelf」という一時保管アプリを開発する中で、データ形式の互換性やドロップターゲットの要求仕様がアプリごとに全く違うことが分かった。"
+      },
+      "en": {
+        "title": "Why Windows Drag-and-Drop Isn't Universal: Lessons Learned from Building a File Staging Utility with WinUI 3",
+        "summary": "Building a reliable drag-and-drop experience on Windows is deceptively complex because target applications—like File Explorer, web browsers, or MS Paint—handle data transfers through inconsistent, non-standardized implementations. While developing 'KariokiShelf,' a utility designed to temporarily hold files and text snippets, it became clear that simply utilizing native Windows APIs does not guarantee uniform behavior. Each receiving application enforces unique constraints on data formats and drop target acceptance protocols, creating a fragmented landscape for developers. For those building drag-and-drop tools, the core takeaway is that a functional UI requires building robust compatibility layers to normalize these disparate behaviors across the Windows ecosystem, rather than assuming OS-level support is universal and predictable."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-23T23:47:59.165Z"
+  },
+  {
+    "id": "art-1798069672547-cvytu",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/laiken/articles/20261224-learning-watch",
+    "published_at": "2026-12-23T23:27:24.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--u7STc2Sp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Learning%2520Watch%25202026-12-24%253A%2520%25E7%25AD%2594%25E3%2581%2588%25E3%2582%2592%25E6%25B8%25A1%25E3%2581%2599%25E5%2589%258D%25E3%2581%25AB%25E7%25B7%25B4%25E7%25BF%2592%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2589%25E3%2581%2584%25E3%2581%2591%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI3YmM4M2VhNTYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "職場の対話訓練AI「Prelude」の実証：AIによる「準備」と「模擬対話」が個人の意思決定能力に与える影響",
+    "summary_ja": "「Prelude」は、職場での困難な対話に備えるためのAIシステムで、ユーザーとの模擬対話を通じてコミュニケーションの練習を支援する。 単にAIに文章を書かせるのではなく、AIが観察と解釈を区別するようにユーザーへ問いかけを繰り返す設計が特徴だ。 これにより、AIに丸投げするのではなく、ユーザー自身が自分の言葉で考え判断するプロセスを強化できる。 AIを「答えを出させるツール」ではなく「思考のガイド」として活用することで、スキル習得の質が向上することが期待される。",
+    "translations": {
+      "ja": {
+        "title": "職場の対話訓練AI「Prelude」の実証：AIによる「準備」と「模擬対話」が個人の意思決定能力に与える影響",
+        "summary": "「Prelude」は、職場での困難な対話に備えるためのAIシステムで、ユーザーとの模擬対話を通じてコミュニケーションの練習を支援する。 単にAIに文章を書かせるのではなく、AIが観察と解釈を区別するようにユーザーへ問いかけを繰り返す設計が特徴だ。 これにより、AIに丸投げするのではなく、ユーザー自身が自分の言葉で考え判断するプロセスを強化できる。 AIを「答えを出させるツール」ではなく「思考のガイド」として活用することで、スキル習得の質が向上することが期待される。"
+      },
+      "en": {
+        "title": "Prelude AI Study: Improving High-Stakes Workplace Conversations Through Guided Simulations Rather Than Automated Scripting",
+        "summary": "Prelude is an AI-driven platform designed to help professionals practice high-stakes workplace conversations by providing interactive preparation and simulated voice dialogues. Rather than simply generating scripts for users to recite, the system employs a scaffolding technique where the AI asks probing questions that force users to separate observation from interpretation. By structuring practice this way, the tool ensures that users remain the primary decision-makers, actively thinking through their responses rather than passively accepting AI output. The research suggests that using LLMs as cognitive guides—forcing the human to do the heavy intellectual lifting—is far more effective for long-term skill acquisition than relying on automation to solve complex communication challenges for you."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-23T23:47:52.547Z"
+  },
+  {
+    "id": "art-1798069666133-wh3xm",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/mikaka/items/0069cbbee07e1102548c",
+    "published_at": "2026-12-23T23:46:33.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY3NmZjNDQ3OGQ5ODljMWZjODBkM2FiYTA1NjM3YTY2Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MDZiYjI2Mzg4MzRjODYyMTllZTU0MTNlYWRmOTJmNDk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd1e62eac88e63352ce138141dc473e8e?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9S2ltaSUyMEszLjIlMjBGbGFzaCVFMyU4MSVBRiVFNSU4NyVCQSVFNSU4QSU5QiVFNSU4RCU5OCVFNCVCRSVBMTg4JTI1JUU2JUI4JTlCJUUzJTgxJUE3JUUzJTgyJTgyJUU1JTg3JUJBJUU1JThBJTlCMy40JUU1JTgwJThEJUVGJUJDJTlGJUU1JUFFJTlGJUUzJTgyJUIzJUUzJTgyJUI5JUUzJTgzJTg4JUUzJTgxJUE4JUU2JUI1JUI3JUU1JUE0JTk2JUUzJTgxJUFFJUU4JUFEJUIwJUU4JUFCJTk2JUUzJTgyJTkyJUU1JUJFJUI5JUU1JUJBJTk1JUU4JUE3JUEzJUU4JUFBJUFDJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MGZkMDIyOWVjZjFiMjhmYjBiMjMwZmIwMjdkYzFkOGU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtaWtha2EmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1lN2JiN2RiNDdkYjVmYTdkYmNjYjY0ZjA5ZjI4YTFmNw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ecf35594cce03a4222ead3b20d1d589d",
+    "title_ja": "Moonshot AI「Kimi K3.2 Flash」登場：出力単価88%減で性能は3.4倍、100万トークン対応の高速モデルが個人開発にもたらすインパクト",
+    "summary_ja": "Moonshot AIは、100万トークンのコンテキストウィンドウとネイティブ動画入力を備えた軽量モデル「Kimi K3.2 Flash」を公開した。 フラッグシップ比で入力単価85%減、出力単価88%減と圧倒的な低コストを実現しつつ、推論スループットは最大3.4倍に達している。 単なるコスト削減を超え、長尺の動画解析や複雑なRAG実装が現実的な運用コストで可能になるため、個人開発者やスタートアップにとってはモデルの選択肢を再考する転換点となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "Moonshot AI「Kimi K3.2 Flash」登場：出力単価88%減で性能は3.4倍、100万トークン対応の高速モデルが個人開発にもたらすインパクト",
+        "summary": "Moonshot AIは、100万トークンのコンテキストウィンドウとネイティブ動画入力を備えた軽量モデル「Kimi K3.2 Flash」を公開した。 フラッグシップ比で入力単価85%減、出力単価88%減と圧倒的な低コストを実現しつつ、推論スループットは最大3.4倍に達している。 単なるコスト削減を超え、長尺の動画解析や複雑なRAG実装が現実的な運用コストで可能になるため、個人開発者やスタートアップにとってはモデルの選択肢を再考する転換点となるだろう。"
+      },
+      "en": {
+        "title": "Moonshot AI launches Kimi K3.2 Flash: 88% cheaper outputs, 3.4× faster inference, and native video input for builders",
+        "summary": "Moonshot AI has released Kimi K3.2 Flash, a lightweight model featuring a massive 1-million token context window and native video input capabilities. This new iteration drops input pricing by 85% and output costs by 88% compared to flagship models, while simultaneously boosting inference throughput by 3.4×. Beyond the aggressive pricing, this release makes complex, long-form video analysis and sophisticated RAG pipelines viable for independent developers without ballooning operational overhead. For builders, this represents a major shift in the economics of AI implementation, effectively turning previously prohibitively expensive data-intensive features into affordable production tools. It is time to audit your current stack and consider if the performance-to-cost ratio of K3.2 Flash unlocks new use cases for your upcoming applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-23T23:47:46.133Z"
+  },
+  {
+    "id": "art-1798069658987-yyzl9",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+    "published_at": "2026-12-23T23:00:00.000Z",
+    "og_image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news012.jpg",
+    "title_ja": "フィジカルAIで加速する「ベンダーロックイン」の教訓：手術ロボット業界が示す、ハード売り切りからソフトウェア・データドリブンへの転換戦略",
+    "summary_ja": "フィジカルAIの社会実装が先行する手術ロボット業界では、ハードウェアの売り切りモデルから、データとソフトウェアで継続的な価値を提供するビジネスモデルへの転換が急加速している。 しかし、この移行は同時に強力なベンダーロックインを生むリスクも孕んでいる。 IT部門や経営層は、単なるデバイス導入を超え、長期的なデータ連携の主導権をどう確保するかという視点が、今後あらゆる物理AI導入における戦略的要諦になると学ぶべきである。",
+    "translations": {
+      "ja": {
+        "title": "フィジカルAIで加速する「ベンダーロックイン」の教訓：手術ロボット業界が示す、ハード売り切りからソフトウェア・データドリブンへの転換戦略",
+        "summary": "フィジカルAIの社会実装が先行する手術ロボット業界では、ハードウェアの売り切りモデルから、データとソフトウェアで継続的な価値を提供するビジネスモデルへの転換が急加速している。 しかし、この移行は同時に強力なベンダーロックインを生むリスクも孕んでいる。 IT部門や経営層は、単なるデバイス導入を超え、長期的なデータ連携の主導権をどう確保するかという視点が、今後あらゆる物理AI導入における戦略的要諦になると学ぶべきである。"
+      },
+      "en": {
+        "title": "The Lesson of Vendor Lock-in in Physical AI: How Surgery Robotics Models Are Shifting From Hardware Sales to Software-Driven Ecosystems",
+        "summary": "The surgery robotics sector, a pioneer in physical AI, is rapidly pivoting away from one-time hardware sales toward recurring value models anchored in data and proprietary software. While this shift enhances clinical outcomes, it introduces acute risks of vendor lock-in where hospitals become entirely dependent on a single vendor's ecosystem. For IT leadership and enterprise strategy teams, this serves as a critical case study: deploying physical AI is no longer about device procurement, but about maintaining architectural sovereignty over your data pipeline. Builders must recognize that controlling the stack is the new frontier, and the strategic challenge is ensuring interoperability before proprietary software dependencies fully restrict your operational flexibility in the long run."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス",
+      "研究"
+    ],
+    "created_at": "2026-12-23T23:47:38.987Z"
+  },
+  {
     "id": "art-1798068841320-23a3m",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -8845,32 +8951,6 @@
     "created_at": "2026-12-23T00:48:07.046Z"
   },
   {
-    "id": "art-1797986880460-zg5p0",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/KAIN666/items/9f504479126c882b0aab",
-    "published_at": "2026-12-23T00:45:57.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkZhNzA3ZDhmOGIyZmJmNmU1Mjk0NTU0YzZkMjMwYTczYj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MjQ3ZGE3NjUzNDlkMjVlZDVhYWM5MjhmYzc2M2MyM2Q%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D5639a598668e20b3eab96644bf701e2b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUFBJUUzJTgxJTlDJUUzJTgwJThDJUUzJTgzJTg4JUUzJTgzJUFDJUUzJTgzJUIzJUUzJTgzJTg5JUU4JUE4JTgwJUU4JUFBJTlFJUUzJTgwJThEJUUzJTgyJTg4JUUzJTgyJThBJUUzJTgwJThDJUU2JTlFJUFGJUUzJTgyJThDJUUzJTgxJTlGJUU4JUE4JTgwJUU4JUFBJTlFJUUzJTgwJThEJUUzJTgxJUFFJUU2JTk2JUI5JUUzJTgxJThDJUU5JUFCJTk4JUU1JThEJTk4JUU0JUJFJUExJUUzJTgxJUFBJUUzJTgxJUFFJUUzJTgxJThCJUVGJUJDJTlGJTIwQUklRTYlOTklODIlRTQlQkIlQTMlRTMlODElQUUlRTMlODIlQjMlRTMlODMlQkMlRTMlODMlODclRTMlODIlQTMlRTMlODMlQjMlRTMlODIlQjAlRTMlODMlQkIlRTglQTglQUQlRTglQTglODglRTMlODMlQkIlRTMlODMlQUMlRTMlODMlOTMlRTMlODMlQTUlRTMlODMlQkMlRTglQUIlOTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz02Zjk5M2MxOGY4MDc1Nzc3ZjAzM2E5MzQ2NDdiNjMzZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBLQUlONjY2JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9OTZkZDNiOWIwMjFlOWUxMGI5MzBkZGM3Zjg4NTI1MWI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=01c4615c8c7be3854dc69f7b9cd4f41f",
-    "title_ja": "なぜ「トレンド言語」より「枯れた言語」が高単価なのか？AI時代に求められる堅実なコーディングと設計戦略",
-    "summary_ja": "なぜ最新のトレンド言語よりもJavaやPHPなどの「枯れた言語」の方が高単価な案件が多いのか。 AIがコードを生成する現代において、エンジニアの価値は単なる実装スキルから、大規模システムの複雑性を理解し、メンテナンスコストを抑える設計能力へとシフトしている。 単に新しい文法を知っているだけではAIに代替されやすい。 ビジネスの継続性を支えるレガシーシステムとの統合や、堅牢なアーキテクチャを構築できる「枯れた技術」への習熟こそが、高単価を維持する強力な武器となる。",
-    "translations": {
-      "ja": {
-        "title": "なぜ「トレンド言語」より「枯れた言語」が高単価なのか？AI時代に求められる堅実なコーディングと設計戦略",
-        "summary": "なぜ最新のトレンド言語よりもJavaやPHPなどの「枯れた言語」の方が高単価な案件が多いのか。 AIがコードを生成する現代において、エンジニアの価値は単なる実装スキルから、大規模システムの複雑性を理解し、メンテナンスコストを抑える設計能力へとシフトしている。 単に新しい文法を知っているだけではAIに代替されやすい。 ビジネスの継続性を支えるレガシーシステムとの統合や、堅牢なアーキテクチャを構築できる「枯れた技術」への習熟こそが、高単価を維持する強力な武器となる。"
-      },
-      "en": {
-        "title": "Why Mature Languages Command Higher Pay Than Trending Tech: Strategic Coding and Design in the Age of AI",
-        "summary": "Why do mature languages like Java or PHP often command higher developer rates than the latest trendy frameworks? As AI automates boilerplate and basic implementation, an engineer's true value has shifted from mere syntax knowledge to architectural mastery, specifically the ability to manage complexity and minimize long-term maintenance costs. Simply knowing the latest language makes one easily replaceable by AI tools. Instead, true professional leverage now comes from deep familiarity with mature technology stacks, which are essential for integrating complex legacy systems and building robust, stable architectures that businesses actually rely on. For builders aiming for high-value contracts, prioritizing architectural depth over chasing the newest language trend is the most reliable strategy to remain indispensable to enterprise clients."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-23T00:48:00.460Z"
-  },
-  {
     "id": "art-1797986872595-1uvtb",
     "source_id": "source-simonwillison",
     "source_name": "Simon Willison's Weblog",
@@ -13507,33 +13587,6 @@
     "created_at": "2026-12-22T04:32:40.871Z"
   },
   {
-    "id": "art-1797913082765-gtk1e",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/h4lmiran/books/ai-experiment-governance",
-    "published_at": "2026-12-21T18:43:58.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--oY-AcOq9--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci83NDYwN2YwZjQzLnBuZw==%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE",
-    "title_ja": "AIの時系列予測における「未来リーク」や後出し調整を構造的に排除する、4段工場型アーキテクチャと実験ガバナンスの構築手法",
-    "summary_ja": "AIエージェントを用いた時系列予測や定量分析では、未来の情報を誤って参照する「未来リーク」や、後出しのパラメータ調整による見かけ上の精度向上が発生しやすい。 これを防ぐため、独立監査や軽量な確率的バックテスト（PBT）を組み込んだ「4段工場アーキテクチャ」を提案する。 開発者は、単なる運用の注意喚起ではなく、検証プロセス自体をパイプライン上で構造的に分離し、再現性を担保する仕組みを構築すべきだ。",
-    "translations": {
-      "ja": {
-        "title": "AIの時系列予測における「未来リーク」や後出し調整を構造的に排除する、4段工場型アーキテクチャと実験ガバナンスの構築手法",
-        "summary": "AIエージェントを用いた時系列予測や定量分析では、未来の情報を誤って参照する「未来リーク」や、後出しのパラメータ調整による見かけ上の精度向上が発生しやすい。 これを防ぐため、独立監査や軽量な確率的バックテスト（PBT）を組み込んだ「4段工場アーキテクチャ」を提案する。 開発者は、単なる運用の注意喚起ではなく、検証プロセス自体をパイプライン上で構造的に分離し、再現性を担保する仕組みを構築すべきだ。"
-      },
-      "en": {
-        "title": "Preventing Future Leakage in AI Time-Series Forecasting Using a Four-Stage Factory Architecture for Rigorous Experiment Governance",
-        "summary": "AI-driven time-series forecasting and quantitative analysis often suffer from \"future leakage,\" where models inadvertently reference future data, or misleading performance gains from post-hoc parameter adjustments. To structurally eliminate these silent failures, this framework introduces a \"four-stage factory architecture\" incorporating independent audits and lightweight Probabilistic Backtesting (PBT). Rather than relying on human judgment or vague operational protocols, developers must bake rigorous validation pipelines directly into their workflows to enforce separation of concerns. The takeaway for builders is that data integrity cannot be maintained by caution alone; you must design your evaluation architecture to physically partition training and testing data, ensuring that performance metrics reflect reality rather than a skewed model reality."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-22T04:18:02.765Z"
-  },
-  {
     "id": "art-1797913073994-s1js4",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -14809,33 +14862,6 @@
       "開発"
     ],
     "created_at": "2026-12-21T21:33:06.443Z"
-  },
-  {
-    "id": "art-1797888769320-2qcjn",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/sakidori/articles/20261115-saas-exit-score-weights",
-    "published_at": "2026-12-21T21:11:56.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--DO4Xct4d--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SaaS%2520%25E5%25A3%25B2%25E5%258D%25B4%25E3%2581%25AE%25E6%25BA%2596%25E5%2582%2599%25E3%2581%25AB%25E4%25BD%25BF%25E3%2581%2586%25E6%258C%2587%25E6%25A8%2599%25EF%25BC%259A100%25E7%2582%25B9%25E3%2581%25AB%25E5%2589%25B2%25E3%2581%25A3%25E3%2581%259F5%25E3%2581%25A4%25E3%2581%25AE%25E9%2585%258D%25E7%2582%25B9%25E3%2581%25A8%25E3%2580%2581%25E7%2582%25B9%25E3%2581%258C%25E6%258C%2587%25E3%2581%2599%25E8%25A1%258C%25E5%258B%2595%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:sakidori%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkwNTgxN2IyYTYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発SaaS売却に向けた5つのKPI設計術――100点満点で評価する解約率や顧客集中度など、出口戦略のための指標整理",
-    "summary_ja": "SaaS売却を検討する個人開発者向けに、事業の健全性を可視化する5つのKPIを提案する。 具体的には解約率（30点）、平均継続月数（20点）、顧客集中度（20点）、成長率（15点）、顧客数（15点）の合計100点でスコアリングし、自身の事業が買い手にとってどの程度の魅力を持つかを判断する。 単なる数値算出に留まらず、週末から着手可能な「点数を上げるための具体的アクション」へ落とし込む設計が重要だ。 売却査定よりも、今のプロダクトをどう改善すべきか悩む個人開発者の羅針盤となる。",
-    "translations": {
-      "ja": {
-        "title": "個人開発SaaS売却に向けた5つのKPI設計術――100点満点で評価する解約率や顧客集中度など、出口戦略のための指標整理",
-        "summary": "SaaS売却を検討する個人開発者向けに、事業の健全性を可視化する5つのKPIを提案する。 具体的には解約率（30点）、平均継続月数（20点）、顧客集中度（20点）、成長率（15点）、顧客数（15点）の合計100点でスコアリングし、自身の事業が買い手にとってどの程度の魅力を持つかを判断する。 単なる数値算出に留まらず、週末から着手可能な「点数を上げるための具体的アクション」へ落とし込む設計が重要だ。 売却査定よりも、今のプロダクトをどう改善すべきか悩む個人開発者の羅針盤となる。"
-      },
-      "en": {
-        "title": "Five Essential Metrics for Preparing Your Indie SaaS for Exit and How to Score Each KPI",
-        "summary": "Preparing an indie SaaS for acquisition requires focus on five key metrics rather than just valuation estimates. This framework assigns a 100-point total weight across churn rate (30), average lifetime (20), customer concentration (20), growth rate (15), and total customer count (15) to evaluate business health. Rather than obsessing over broker fees or market hype, the goal is to pinpoint exactly where your product stands and what needs optimization. By quantifying these specific dimensions, you can convert abstract business performance into actionable weekend tasks. For solo builders, this scoring system acts as a roadmap to improve product resilience and attractiveness, ensuring your development efforts directly contribute to a successful exit strategy."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-21T21:32:49.320Z"
   },
   {
     "id": "art-1797888758965-vfw73",
@@ -22442,32 +22468,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-18T03:33:09.772Z"
-  },
-  {
-    "id": "art-1797561152638-f6mv1",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
-    "published_at": "2026-12-18T01:35:00.000Z",
-    "og_image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/18/cover_news049.jpg",
-    "title_ja": "2026年11月の連続IT障害、原因の48%が「拙速なパッチ適用」と判明——米IT責任者が語る緊急対応の代償と運用の落とし穴",
-    "summary_ja": "2026年11月に多発した大規模IT障害に関する調査で、48％のIT責任者が原因として「新規の脆弱性に対する拙速なパッチ適用」を挙げた。 緊急性が高いセキュリティ対応が、かえってシステム全体の安定性を損なうリスクを露呈している。 開発チームは、脆弱性対応のスピードだけでなく、徹底的なテストと段階的なデプロイプロセスの維持が、ビジネス継続性の観点から不可欠であることを再認識する必要がある。",
-    "translations": {
-      "ja": {
-        "title": "2026年11月の連続IT障害、原因の48%が「拙速なパッチ適用」と判明——米IT責任者が語る緊急対応の代償と運用の落とし穴",
-        "summary": "2026年11月に多発した大規模IT障害に関する調査で、48％のIT責任者が原因として「新規の脆弱性に対する拙速なパッチ適用」を挙げた。 緊急性が高いセキュリティ対応が、かえってシステム全体の安定性を損なうリスクを露呈している。 開発チームは、脆弱性対応のスピードだけでなく、徹底的なテストと段階的なデプロイプロセスの維持が、ビジネス継続性の観点から不可欠であることを再認識する必要がある。"
-      },
-      "en": {
-        "title": "48% of IT leaders attribute November 2026 major system outages to hasty vulnerability patching and rushed emergency response cycles",
-        "summary": "A new survey regarding the major IT outages in November 2026 reveals that 48% of IT leaders identify \"hasty patching\" of newly discovered vulnerabilities as the primary root cause. This finding exposes the dangerous trade-off between emergency security response and overall system stability, where rushed fixes inadvertently introduced catastrophic failures. For engineering teams, this highlights that rapid remediation efforts must not bypass rigorous testing, canary deployments, or phased rollouts, even under high-pressure scenarios. The crucial lesson is that speed cannot come at the expense of infrastructure reliability. Builders must balance patching agility with comprehensive validation to prevent critical downtime, ensuring that security-driven urgency does not compromise the underlying architecture’s stability during live production updates."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-18T02:32:32.638Z"
   },
   {
     "id": "art-1797557581380-f2591",
