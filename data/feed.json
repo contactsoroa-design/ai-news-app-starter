@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1797998590106-03dkx",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/manaty226/articles/20261223_aauth",
+    "published_at": "2026-12-22T21:30:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--GAHPYEra--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AE%25E8%25AA%258D%25E8%25A8%25BC%25E8%25AA%258D%25E5%258F%25AF%25E3%2583%2597%25E3%2583%25AD%25E3%2583%2588%25E3%2582%25B3%25E3%2583%25AB%25E4%25BB%2595%25E6%25A7%2598AAuth%25E3%2582%2592%25E8%25AA%25AD%25E3%2582%2593%25E3%2581%25A7%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:manaty226%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUl0YnZta2VJN2s0UFJ5VzRiT0pncnNiUEVVel8yQ0J2RFBsZG92QUllRnA9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの認証規格「AAuth」とは？OAuth 2.0の父が挑む自律型システムの権限委譲とセキュリティの未来",
+    "summary_ja": "OAuth 2.0の策定に関わったDick Hardt氏らが主導する新プロトコル「AAuth」が、OpenID FoundationのWGで策定されている。 AIエージェントがユーザーに代わってツールを操作する際、単なるAPIトークンの共有では解決できない「権限委譲」と「範囲限定」の課題に対し、AAuthはどのような標準仕様を提示しているのか。 人間を介さないエージェント間の認可フローの要諦を整理する。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの認証規格「AAuth」とは？OAuth 2.0の父が挑む自律型システムの権限委譲とセキュリティの未来",
+        "summary": "OAuth 2.0の策定に関わったDick Hardt氏らが主導する新プロトコル「AAuth」が、OpenID FoundationのWGで策定されている。 AIエージェントがユーザーに代わってツールを操作する際、単なるAPIトークンの共有では解決できない「権限委譲」と「範囲限定」の課題に対し、AAuthはどのような標準仕様を提示しているのか。 人間を介さないエージェント間の認可フローの要諦を整理する。"
+      },
+      "en": {
+        "title": "Deep dive into AAuth: How the creator of OAuth 2.0 is standardizing authorization protocols for autonomous AI agents",
+        "summary": "AAuth, a new protocol currently under development by the OpenID Foundation, aims to standardize how AI agents handle authorization. Led by Dick Hardt, one of the original authors of OAuth 2.0, this draft addresses the specific security hurdles that arise when autonomous agents need to act on a user's behalf across diverse tools. Unlike traditional web logins, AI agents require more granular, context-aware permission scopes that standard OAuth 2.0 struggles to accommodate natively. This deep dive examines why AAuth is necessary for the next generation of agentic workflows, exploring how it manages delegation and security in environments where human approval is not feasible for every single API call or resource access request."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "セキュリティ",
+      "アップデート"
+    ],
+    "created_at": "2026-12-23T04:03:10.106Z"
+  },
+  {
+    "id": "art-1797998583933-j4c47",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://recued.github.io/inbox-over-christmas/code.html",
+    "published_at": "2026-12-23T03:11:05.000Z",
+    "og_image_url": "https://recued.github.io/inbox-over-christmas/pictures/code.png",
+    "title_ja": "銀行の二要素認証コードをAIが自動取得して入力、脆弱性を突く自動化攻撃の実証事例とセキュリティの教訓",
+    "summary_ja": "銀行が送信した二要素認証（2FA）コードをAIエージェントがメールから自動的に読み取り、認証画面に突破口を開く実験的な攻撃手法が報告された。 これはメールの受信トレイが自動化されたエージェントに解放されている場合、セキュリティ境界が完全に無効化されるリスクを示している。 開発者は、LLMにメールアクセス権限を与える際、機密情報が含まれる受信トレイを隔離する設計や、人間の介在を必須とする認証フローの構築が急務であることを改めて認識すべきだ。",
+    "translations": {
+      "ja": {
+        "title": "銀行の二要素認証コードをAIが自動取得して入力、脆弱性を突く自動化攻撃の実証事例とセキュリティの教訓",
+        "summary": "銀行が送信した二要素認証（2FA）コードをAIエージェントがメールから自動的に読み取り、認証画面に突破口を開く実験的な攻撃手法が報告された。 これはメールの受信トレイが自動化されたエージェントに解放されている場合、セキュリティ境界が完全に無効化されるリスクを示している。 開発者は、LLMにメールアクセス権限を与える際、機密情報が含まれる受信トレイを隔離する設計や、人間の介在を必須とする認証フローの構築が急務であることを改めて認識すべきだ。"
+      },
+      "en": {
+        "title": "Researchers demonstrate how an AI agent can autonomously read bank 2FA codes from email and bypass authentication",
+        "summary": "A new proof-of-concept demonstrates how an autonomous AI agent, when given inbox access, can intercept bank-issued two-factor authentication (2FA) codes and automatically input them to bypass account security. This exploit highlights the critical danger of granting LLMs unrestricted access to email accounts, effectively neutralizing the entire premise of 2FA layers designed to confirm human identity. For builders integrating AI agents into workflows, this serves as a stark warning: never give autonomous systems access to sensitive, high-trust mailboxes unless strictly partitioned. Security architectures must now assume that any code reaching an inbox is potentially readable by an automated agent, mandating human-in-the-loop verification for critical authentication steps to prevent total account takeover."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "開発"
+    ],
+    "created_at": "2026-12-23T04:03:03.933Z"
+  },
+  {
+    "id": "art-1797998577898-h8u6v",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/kitepon/articles/developer-cloud-v211",
+    "published_at": "2026-12-23T03:34:48.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0q2thwLM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25AA%25E3%2581%2584%25E9%2596%258B%25E7%2599%25BA%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25AB%25E3%2583%2580%25E3%2582%2592%25E8%2587%25AA%25E5%25AE%2585NAS%25E3%2581%25B8%25E8%2587%25AA%25E5%258B%2595%25E9%2580%2580%25E9%2581%25BF%25E3%2581%2597%25E3%2581%25A6%25E9%2596%258B%25E3%2581%2584%25E3%2581%259F%25E7%259E%25AC%25E9%2596%2593%25E3%2581%25AB%25E6%2588%25BB%25E3%2581%2599Developer%2520Cloud%2520v2.1.1%25E3%2582%2592%25E5%2585%25AC...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25AF%25E3%2582%25AA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2JkYjAxOWM1MzAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "ローカルSSDの容量不足を解消：使っていない開発フォルダをNASへ自動退避し、アクセス時に即復元する「Developer Cloud v2.1.1」",
+    "summary_ja": "「Developer Cloud v2.1.1」は、Rustのビルド成果物やnode_modules、git worktree等で肥大化しがちな開発フォルダを、検知してNASへ自動退避するツール。 アクセスした瞬間にデータが復元されるため、ユーザーは容量不足を気にせず作業に集中できる。 内蔵SSDが数テラバイトあってもAI開発での作業フォルダ増殖に悩むエンジニアにとって、ストレージ管理を自動化し、作業効率を劇的に改善する実用的なソリューションとなる。",
+    "translations": {
+      "ja": {
+        "title": "ローカルSSDの容量不足を解消：使っていない開発フォルダをNASへ自動退避し、アクセス時に即復元する「Developer Cloud v2.1.1」",
+        "summary": "「Developer Cloud v2.1.1」は、Rustのビルド成果物やnode_modules、git worktree等で肥大化しがちな開発フォルダを、検知してNASへ自動退避するツール。 アクセスした瞬間にデータが復元されるため、ユーザーは容量不足を気にせず作業に集中できる。 内蔵SSDが数テラバイトあってもAI開発での作業フォルダ増殖に悩むエンジニアにとって、ストレージ管理を自動化し、作業効率を劇的に改善する実用的なソリューションとなる。"
+      },
+      "en": {
+        "title": "Developer Cloud v2.1.1 automatically offloads unused build folders to NAS, instantly restoring them on access to save local SSD space",
+        "summary": "Developer Cloud v2.1.1 solves the local SSD storage crunch caused by bloated development directories, such as massive Rust target folders, node_modules, and git worktrees used in parallel for AI coding. The utility automatically detects inactive project folders and migrates them to a home NAS, effectively offloading gigabytes of build artifacts without manual cleanup. Crucially, the system restores the directory instantly the moment you access it, providing a seamless experience that feels like the data never left the local drive. For developers managing dozens of repositories, this tool eliminates the constant battle against disk space limits, allowing builders to maintain large, high-velocity environments without upgrading hardware or fearing storage depletion mid-project."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-23T04:02:57.898Z"
+  },
+  {
+    "id": "art-1797998568357-re9sz",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/wantan75/items/e191de557634f0e80f7d",
+    "published_at": "2026-12-23T03:47:40.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjM0NTU1NjExNiUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0zMzcwOGMxYmI4N2VmYTc3MGU1YzM5NzQ2Y2E4ZmY0YQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dcbd52c922a15b98e61ce44121707ce78?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUFBJUUzJTgxJTlDJUU4JUIxJThBJUUzJTgxJThCJUUzJTgxJUFCJUUzJTgxJUFBJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgyJThCJUUzJTgxJUFFJUUzJTgxJUFCJUU3JTg0JUE2JUU3JTg3JUE1JUU2JTg0JTlGJUUzJTgxJThDJUUzJTgxJTgyJUUzJTgyJThCJUUzJTgxJUFFJUUzJTgxJThCJUUzJTgwJTgxJUU2JTlDJTgwJUU1JUJFJThDJUU5JTgwJTlBJUU3JTg5JTkyJUUzJTgyJUIyJUUzJTgzJUJDJUUzJTgzJUEwJUUzJTgyJTkyJUU0JUJEJUJGJUUzJTgxJUEzJUUzJTgxJUE2JUU4JTgwJTgzJUUzJTgxJTg4JUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZTkxNzA4ZTFjZDBhODNjNjUwZjUxODkyNjlhYTY1MTA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB3YW50YW43NSZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTk5OTdlY2JlODg0M2UyYWNlMGRjYzQ1MDUzZjk3MTlj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=346759abc6cba0386c58829e1dce2c2a",
+    "title_ja": "「豊かさ」と「焦燥感」の正体――最後通牒ゲームから読み解く、現代エンジニアが抱える心理的バイアスと最適化の罠",
+    "summary_ja": "経済的な豊かさを手に入れても消えない「焦燥感」について、行動経済学の「最後通牒ゲーム」を用いて考察する。 他者との比較や相対評価が報酬系を支配し、絶対的な資産価値よりも不公平感や取り分への執着がストレスを生んでいる可能性が高い。 エンジニアにとって、プロダクト開発の最適化だけでなく、自身の認知バイアスを理解し「相対的満足」の罠から脱却することが、持続可能なキャリアを築くための重要なスキルセットとなる。",
+    "translations": {
+      "ja": {
+        "title": "「豊かさ」と「焦燥感」の正体――最後通牒ゲームから読み解く、現代エンジニアが抱える心理的バイアスと最適化の罠",
+        "summary": "経済的な豊かさを手に入れても消えない「焦燥感」について、行動経済学の「最後通牒ゲーム」を用いて考察する。 他者との比較や相対評価が報酬系を支配し、絶対的な資産価値よりも不公平感や取り分への執着がストレスを生んでいる可能性が高い。 エンジニアにとって、プロダクト開発の最適化だけでなく、自身の認知バイアスを理解し「相対的満足」の罠から脱却することが、持続可能なキャリアを築くための重要なスキルセットとなる。"
+      },
+      "en": {
+        "title": "Why do engineers feel anxious despite success? Using the Ultimatum Game to analyze the psychology of relative wealth",
+        "summary": "This article explores the lingering anxiety often felt by successful engineers, applying the 'Ultimatum Game' from behavioral economics to explain why objective wealth fails to quell restlessness. Because human reward systems prioritize relative standing over absolute gain, the focus on unfairness and social comparison creates constant pressure. The author argues that for builders, optimizing one’s own cognitive biases is just as critical as optimizing code. Escaping the trap of relative satisfaction is essential for long-term career sustainability in high-pressure tech environments. By recognizing that the brain is hardwired for competition rather than contentment, builders can consciously recalibrate their metrics for success beyond simple financial accumulation to avoid burnout and maintain professional clarity."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-23T04:02:48.357Z"
+  },
+  {
     "id": "art-1797997735567-3teoq",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -8814,32 +8920,6 @@
     "created_at": "2026-12-22T05:17:46.999Z"
   },
   {
-    "id": "art-1797916660640-lm5pc",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/kinamocchi_tech/items/f96f7bcaf488909b4625",
-    "published_at": "2026-12-22T05:15:16.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0Mzg0NDQ3JTJGZWM0ZjA1Y2RhOTZlOGM5YmE3MjZjZTVlMDIyYzllODZmOTNjZmY3ZSUyRnhfbGFyZ2UucG5nJTNGMTc3NDE2Njk3Mj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTNiYzkwOWUzOWZjMmNkOWNhZDY5MWNlOTljMjNlZjU%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D1edb03140b2d8e63033cca2f1a84f7d3?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJUU3JTg0JUExJUU2JTk2JTk5JUU3JTg5JTg4JUUzJTgxJThDU29ubmV0JTIwNS42JUUzJTgxJUFCJUUzJTgwJTgyT3B1cyUyMDUuNiVFMyU4MSVBRiVFOCVBQSVCMiVFOSU4NyU5MSVFMyU4MSU5NyVFMyU4MSVBNiVFMyU4MiU4MiVFNiVBRCVBMiVFMyU4MSVCRSVFMyU4MiU4QiVFOCVCMyVBQSVFNSU5NSU4RiVFMyU4MSU4QyVFMyU4MSU4MiVFMyU4MiU4QiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTFhYWYyZjk2ODEyMzdmNDlhMmFjODc1NTc5NTRkNmMx&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBraW5hbW9jY2hpX3RlY2gmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1jYTY4MTM4NjQzMTE0YmFhOTVkZGYxY2QwYTIyMWZmOQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=b3d5d0efdb75f54810cfc32cb2914a06",
-    "title_ja": "Claude無料版が「3.5 Sonnet」に大幅強化、一方で「3.5 Opus」の回答停止問題や課金ユーザーの制限回避が課題に",
-    "summary_ja": "AnthropicはClaudeの無料ユーザー向けに「Claude 3.5 Sonnet」を順次開放し、推論能力を大幅に引き上げた。 一方で、最上位モデル「Claude 3.5 Opus」において、課金環境下でも特定の質問で回答が強制終了する挙動が確認されており、安定性と制限閾値の設計がユーザー間で議論となっている。 AIアプリ開発者は、モデルの賢さだけでなく、こうした予期せぬ回答停止やAPI制限がUXに与える影響を考慮し、フォールバック戦略を構築する必要がある。",
-    "translations": {
-      "ja": {
-        "title": "Claude無料版が「3.5 Sonnet」に大幅強化、一方で「3.5 Opus」の回答停止問題や課金ユーザーの制限回避が課題に",
-        "summary": "AnthropicはClaudeの無料ユーザー向けに「Claude 3.5 Sonnet」を順次開放し、推論能力を大幅に引き上げた。 一方で、最上位モデル「Claude 3.5 Opus」において、課金環境下でも特定の質問で回答が強制終了する挙動が確認されており、安定性と制限閾値の設計がユーザー間で議論となっている。 AIアプリ開発者は、モデルの賢さだけでなく、こうした予期せぬ回答停止やAPI制限がUXに与える影響を考慮し、フォールバック戦略を構築する必要がある。"
-      },
-      "en": {
-        "title": "Claude free tier upgrades to 3.5 Sonnet as users report stalling issues with paid 3.5 Opus models",
-        "summary": "Anthropic has rolled out Claude 3.5 Sonnet to the free tier, significantly boosting reasoning capabilities for casual users. However, reports are surfacing that the flagship 3.5 Opus model often halts abruptly on specific prompts, even for paying subscribers, highlighting ongoing challenges with output reliability and strict usage limits. For developers integrating these models, the takeaway is clear: do not rely solely on the raw intelligence of top-tier models. You must implement robust error handling and model fallback strategies to protect your UX when these services hit their internal safety or rate-limit thresholds. Understanding these failure modes early is critical for maintaining app stability when dealing with unpredictable LLM behavior in production environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-22T05:17:40.640Z"
-  },
-  {
     "id": "art-1797916653493-l3yu9",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -10543,32 +10623,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-21T23:32:30.200Z"
-  },
-  {
-    "id": "art-1797895078370-zomy4",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://iacr.org/policy/ai_statement.html",
-    "published_at": "2026-12-21T22:56:11.000Z",
-    "og_image_url": null,
-    "title_ja": "国際暗号学会（IACR）がAI生成物の学術利用に関する声明を発表、AIを「著者の補助」と位置づけ無制限のAI執筆を禁止へ",
-    "summary_ja": "国際暗号学会（IACR）は、暗号学の学術研究におけるAI活用の公式声明を発表した。 論文執筆においてAIはあくまで補助ツールであり、内容の正確性と責任は人間が負うべきだと明示し、AIによる無制限な論文執筆を禁止した。 研究の誠実さを守るため、AI使用の開示義務や「人間が内容を精査した」ことの保証を強調する指針となっており、AI時代の学術論文における倫理基準の新たなモデルケースといえる。",
-    "translations": {
-      "ja": {
-        "title": "国際暗号学会（IACR）がAI生成物の学術利用に関する声明を発表、AIを「著者の補助」と位置づけ無制限のAI執筆を禁止へ",
-        "summary": "国際暗号学会（IACR）は、暗号学の学術研究におけるAI活用の公式声明を発表した。 論文執筆においてAIはあくまで補助ツールであり、内容の正確性と責任は人間が負うべきだと明示し、AIによる無制限な論文執筆を禁止した。 研究の誠実さを守るため、AI使用の開示義務や「人間が内容を精査した」ことの保証を強調する指針となっており、AI時代の学術論文における倫理基準の新たなモデルケースといえる。"
-      },
-      "en": {
-        "title": "IACR issues official policy on AI usage in cryptographic research, mandating human accountability and prohibiting fully AI-generated papers",
-        "summary": "The International Association for Cryptologic Research (IACR) has released a formal policy governing the use of generative AI in cryptographic studies. The statement clarifies that AI tools are strictly intended as assistive technologies, not independent authors, effectively prohibiting papers generated entirely by AI. To maintain scientific integrity, authors are now required to disclose AI usage and provide an explicit guarantee that a human has verified the content's accuracy and technical soundness. This shift highlights a critical movement within academic circles to define clear ethical boundaries, ensuring that accountability for research findings remains firmly with human experts despite the increased prevalence of LLM-assisted drafting tools in complex scientific fields."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-21T23:17:58.370Z"
   },
   {
     "id": "art-1797895060455-j0tee",
@@ -14361,32 +14415,6 @@
     "created_at": "2026-12-21T07:18:33.547Z"
   },
   {
-    "id": "art-1797836579767-itr91",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/stdai/articles/67a2e52ff35caf",
-    "published_at": "2026-12-20T23:00:09.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--isYEbVlZ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:16%25C3%259716%25E3%2581%25AE%25E3%2583%2589%25E3%2583%2583%25E3%2583%2588%25E7%25B5%25B5%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E8%25A9%25B1%25E3%2581%2599%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25A0%25E3%2583%2581%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2588%25E3%2582%2592Cloudflare%2520Durable%2520Objects%25E3%2581%25A7%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:stdai%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lQemk0cDBOX0NHeF84Nlp0TTh5c2drTEFTSTFpaW8tZFFNeGdGaUE9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "文字不要の16x16ドット絵ランダムチャット「16dot chat」開発記、Cloudflare Durable Objectsでリアルタイム通信を実装",
-    "summary_ja": "「16dot chat」は文字入力を一切排除し、16x16のドット絵のみで匿名対話するユニークなランダムチャットサービスだ。 技術面ではフレームワークを用いない純粋なHTMLフロントエンドと、状態管理にCloudflare Durable ObjectsとWebSocketを組み合わせたバックエンド構成を採用している。",
-    "translations": {
-      "ja": {
-        "title": "文字不要の16x16ドット絵ランダムチャット「16dot chat」開発記、Cloudflare Durable Objectsでリアルタイム通信を実装",
-        "summary": "「16dot chat」は文字入力を一切排除し、16x16のドット絵のみで匿名対話するユニークなランダムチャットサービスだ。 技術面ではフレームワークを用いない純粋なHTMLフロントエンドと、状態管理にCloudflare Durable ObjectsとWebSocketを組み合わせたバックエンド構成を採用している。"
-      },
-      "en": {
-        "title": "Building 16dot chat: A text-free, pixel-art random chat app powered by Cloudflare Durable Objects for seamless real-time state management",
-        "summary": "16dot chat is a unique, anonymous random chat platform that completely eliminates text input, allowing users to communicate solely via 16x16 pixel art. The application architecture relies on a lightweight, framework-free HTML frontend paired with a robust backend built on Cloudflare Workers and Durable Objects. By using Durable Objects to handle WebSocket connections and persistent state management, the developer successfully created a registration-free, immediate-access experience without complex server overhead. For indie developers, this project serves as an excellent case study on how to leverage serverless primitives to handle volatile real-time state without maintaining a traditional persistent server or database infrastructure, proving that simple, constrained interaction models can drive engaging social product design."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-21T07:02:59.767Z"
-  },
-  {
     "id": "art-1797836570394-7wsuf",
     "source_id": "source-arxiv",
     "source_name": "arXiv (cs.AI / cs.CL)",
@@ -14595,33 +14623,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-21T05:32:52.271Z"
-  },
-  {
-    "id": "art-1797830277770-5205y",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/ryuji_kokawa/articles/410fe22eb6a0f3",
-    "published_at": "2026-12-21T00:20:33.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--pdKHNUFO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E5%258B%2595%25E7%2594%25BB%25E3%2582%25B9%25E3%2582%25BF%25E3%2582%25B8%25E3%2582%25AA%25E3%2580%258CNereo%25E3%2580%258D%25E3%2581%25A7%25E8%2587%25AA%25E7%25A4%25BE%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%25E3%2581%25AEX%25E5%25BA%2583%25E5%2591%258A%25E5%258B%2595%25E7%2594%25BB%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%25EF%25BC%2588%25E3%2583%258A%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E7%2594%259F%25E6%2588%2590%25E3%2583%25BB%25E8%2587%25AA%25E5%258B%2595%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25AF%25E6%25A4%259C%25E8%25A8%25BC%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E7%25B2%2589%25E5%25B7%259D%2520%25E7%25AB%259C%25E6%25B2%25BB%25EF%25BD%259C%25E5%2590%2588%25E5%2590%258C%25E4%25BC%259A%25E7%25A4%25BE%25E9%25B3%25B3%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIzNDhiN2YyODkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AI動画スタジオ「Nereo」の実力検証：自社サービス広告の制作効率とナレーション品質を徹底チェック",
-    "summary_ja": "AI動画・画像スタジオ「Nereo」を活用し、自社運営サービスのX（旧Twitter）向け広告動画を実際に制作した検証レポート。 Seedance 2.5などの最新モデルを統合したNereoで、台本からナレーション生成、視覚演出までのプロセスを構築し、制作工数を劇的に削減する。 特にAIによる動画素材の生成速度や、ナレーションの自然さが広告運用の費用対効果にどう寄与するか、実開発者視点で詳しく解説する。",
-    "translations": {
-      "ja": {
-        "title": "AI動画スタジオ「Nereo」の実力検証：自社サービス広告の制作効率とナレーション品質を徹底チェック",
-        "summary": "AI動画・画像スタジオ「Nereo」を活用し、自社運営サービスのX（旧Twitter）向け広告動画を実際に制作した検証レポート。 Seedance 2.5などの最新モデルを統合したNereoで、台本からナレーション生成、視覚演出までのプロセスを構築し、制作工数を劇的に削減する。 特にAIによる動画素材の生成速度や、ナレーションの自然さが広告運用の費用対効果にどう寄与するか、実開発者視点で詳しく解説する。"
-      },
-      "en": {
-        "title": "Testing Nereo AI video studio: Streamlining ad creative production and automated narration for SaaS marketing campaigns",
-        "summary": "This hands-on review explores Nereo, an AI-powered video and image studio, by documenting the creation of promotional ads for a real-world SaaS product. Utilizing Nereo’s integration with models like Seedance 2.5, the workflow transforms scripts into polished video assets with synthetic narration, significantly cutting down production cycles compared to manual editing. The author evaluates whether AI-generated visual effects and natural-sounding voiceovers can maintain enough quality to drive meaningful conversion on platforms like X. For founders and solo developers, this breakdown highlights how to integrate Nereo into a lean marketing stack, optimizing ad spend by automating the creative heavy lifting that typically requires external video editors or expensive production agencies."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "動画",
-      "マーケ・集客・ASO",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-21T05:17:57.770Z"
   },
   {
     "id": "art-1797829379279-7j4px",
