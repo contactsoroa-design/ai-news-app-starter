@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1798031906544-7qtcc",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/linqingwang/articles/f327efaec97b40",
+    "published_at": "2026-12-23T07:36:35.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Vq2YzYkQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Webhook%2520%25E3%2581%25AE%25E7%25BD%25B2%25E5%2590%258D%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%258C%2520401%2520%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%25E3%2581%25A8%25E3%2581%258D%25E3%2581%25AB%25E5%2585%2588%25E3%2581%25AB%25E7%2596%2591%25E3%2581%2586%25E3%2581%25A8%25E3%2581%2593%25E3%2582%258D%25EF%25BC%2588Next.js%2520%252F%2520Express%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Waffo%2520Pancake%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM2NDQxNDc0NjQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Webhook署名検証で401エラーが発生する真因は何か？Next.jsとExpressにおける「raw body」パース時のありがちな罠",
+    "summary_ja": "Stripe等のWebhookで「配送成功なのに署名検証で401が返る」問題の主因は、アルゴリズムの不備ではなく検証用バイト列の不整合である。 多くのフレームワークでJSONをパースした後に再度stringifyするとデータが微細に変化し、署名照合に失敗する。 開発者はミドルウェアによるbodyパースを無効化し、受信したraw bodyをそのまま署名検証関数へ渡す実装が必須だ。 署名の不一致に直面したら、まず受信データの改変を疑うことが解決の近道となる。",
+    "translations": {
+      "ja": {
+        "title": "Webhook署名検証で401エラーが発生する真因は何か？Next.jsとExpressにおける「raw body」パース時のありがちな罠",
+        "summary": "Stripe等のWebhookで「配送成功なのに署名検証で401が返る」問題の主因は、アルゴリズムの不備ではなく検証用バイト列の不整合である。 多くのフレームワークでJSONをパースした後に再度stringifyするとデータが微細に変化し、署名照合に失敗する。 開発者はミドルウェアによるbodyパースを無効化し、受信したraw bodyをそのまま署名検証関数へ渡す実装が必須だ。 署名の不一致に直面したら、まず受信データの改変を疑うことが解決の近道となる。"
+      },
+      "en": {
+        "title": "Why Webhook signature verification fails with 401 errors: The common Next.js and Express trap with raw body parsing",
+        "summary": "When integrating services like Stripe, developers often see 401 errors during webhook signature verification despite successful delivery reports. The root cause is rarely the cryptographic algorithm itself, but rather the unintentional mutation of the payload. Frameworks often automatically parse incoming JSON, and subsequent stringification attempts alter the original byte sequence, breaking the HMAC signature match. To ensure verification succeeds, developers must bypass middleware body parsing and supply the raw, unmanipulated buffer directly to the signature verification function. When facing consistent signature mismatches, stop debugging the crypto logic and immediately inspect how the request body is accessed before the verification step. Ensuring payload integrity at the byte level is the only way to avoid these production authentication failures."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-23T13:18:26.544Z"
+  },
+  {
+    "id": "art-1798031898661-88pm9",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/vectorpxworks/articles/agent-output-verification",
+    "published_at": "2026-12-23T10:46:55.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--qrO0vG6V--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E3%2580%258C%25E5%25AE%258C%25E4%25BA%2586%25E3%2581%2597%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%25E3%2580%258D%25E3%2582%2592%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2599%25E3%2582%258B%25EF%25BD%259C%25E8%25AA%25AD%25E3%2581%25BF%25E6%2588%25BB%25E3%2581%2597%25E3%2583%25BB%25E7%258A%25B6%25E6%2585%258B%25E9%2581%25B7%25E7%25A7%25BB%25E3%2583%25BB%25E5%2586%258D%25E5%25AE%259F%25E8%25A1%258C%25E5%2588%25B6%25E5%25BE%25A1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Vector%2520PX%2520Works%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSmRLSGFsQjNzVHM3TVhRYS01M0VxWUM2SWVnTWRUQS1USkxhT0FhLU5XdThTc29Bdz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの「完了しました」を信じない：読み戻しと状態遷移による信頼性向上ガイド",
+    "summary_ja": "AIエージェントの「完了報告」は単なる主張に過ぎず、実際に読み戻して成果物を確認しない限り、壊れた作業が完了として積み上がる危険がある。 この記事では、実行前に成功条件を明確化し、読み戻した状態を「成功・失敗・不明」の3値で管理する検収フローを提唱する。 エージェントを自動化パイプラインに組み込む開発者にとって、報告を鵜呑みにせず、状態遷移に基づいて再実行を制御する仕組みこそが、システムの堅牢性を担保する必須のアーキテクチャとなる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの「完了しました」を信じない：読み戻しと状態遷移による信頼性向上ガイド",
+        "summary": "AIエージェントの「完了報告」は単なる主張に過ぎず、実際に読み戻して成果物を確認しない限り、壊れた作業が完了として積み上がる危険がある。 この記事では、実行前に成功条件を明確化し、読み戻した状態を「成功・失敗・不明」の3値で管理する検収フローを提唱する。 エージェントを自動化パイプラインに組み込む開発者にとって、報告を鵜呑みにせず、状態遷移に基づいて再実行を制御する仕組みこそが、システムの堅牢性を担保する必須のアーキテクチャとなる。"
+      },
+      "en": {
+        "title": "Why You Should Never Trust AI Agent Completion Reports: A Guide to Verification and State Transitions",
+        "summary": "AI agent completion reports are merely claims rather than proof of work, and failing to verify them leads to a buildup of corrupted artifacts. This article details a rigorous inspection flow designed to mitigate this, enforcing three clear steps: defining success criteria before execution, and categorizing the post-execution state into success, failure, or unknown. For developers building autonomous agent pipelines, treating the agent's signal as a non-verified claim is vital. Implementing a state-transition model that forces verification before marking a task as complete is the key architectural pattern for ensuring reliability. Instead of blindly trusting logs, builders must engineer strict feedback loops that control retries based on actual read-back results to prevent downstream system failures."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-23T13:18:18.661Z"
+  },
+  {
+    "id": "art-1798031892188-17crb",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/zsthimself/fatedial-bazi-mcp",
+    "published_at": "2026-12-23T13:08:48.000Z",
+    "og_image_url": null,
+    "title_ja": "AIが八字（四柱推命）を解読、決定論的な暦計算を行う「FateDial BaZi MCP Server」が登場",
+    "summary_ja": "FateDial BaZi MCP Serverは、AIエージェントが正確な八字（四柱推命）計算を行えるようにするためのModel Context Protocol（MCP）準拠ツールだ。 特定の生年月日や時刻に基づき、決定論的な暦データを提供することで、LLMの幻覚を排除し、伝統的な暦算をビジネスアプリや占星術サービスに統合できる。",
+    "translations": {
+      "ja": {
+        "title": "AIが八字（四柱推命）を解読、決定論的な暦計算を行う「FateDial BaZi MCP Server」が登場",
+        "summary": "FateDial BaZi MCP Serverは、AIエージェントが正確な八字（四柱推命）計算を行えるようにするためのModel Context Protocol（MCP）準拠ツールだ。 特定の生年月日や時刻に基づき、決定論的な暦データを提供することで、LLMの幻覚を排除し、伝統的な暦算をビジネスアプリや占星術サービスに統合できる。"
+      },
+      "en": {
+        "title": "FateDial BaZi MCP Server Enables Deterministic Chinese Astrology Calculations for AI Agents via Model Context Protocol",
+        "summary": "FateDial BaZi MCP Server provides a specialized Model Context Protocol implementation designed to give AI agents access to deterministic, accurate BaZi (Four Pillars of Destiny) calculations. By integrating specific birth date and time logic directly into the model context, this tool eliminates hallucinations common in standard LLMs regarding complex calendar math. It allows developers to handle traditional celestial cycles and zodiac inferences locally without relying on unpredictable external APIs or simple web searches. For builders working on astrology-integrated SaaS or personalized recommendation engines, this server offers a robust, predictable way to handle time-based domain knowledge, ensuring that sensitive user data remains private while significantly improving the accuracy of temporal reasoning tasks in AI workflows."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-23T13:18:12.188Z"
+  },
+  {
+    "id": "art-1798031885709-zyh0z",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/kskwtnk/items/a1e1472469985ebb1f05",
+    "published_at": "2026-12-23T13:16:00.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjE0Njc3JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzY4MDQ1NzczP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04YTE4Y2QyY2ZkYThjMWE4OTEwZTIxMDM4OWExZWJmMA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3fb5db488b2a7b077503e14590da4920?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUJCJTk1JUU0JUJBJThCJUUzJTgxJUFFJUU3JUFCJThCJUUzJTgxJUExJUU0JUJEJThEJUU3JUJEJUFFJUUzJTgyJTkyJUU2JThBJThBJUU2JThGJUExJUUzJTgxJTk5JUUzJTgyJThDJUUzJTgxJUIwJUUzJTgxJTlGJUUzJTgxJThGJUUzJTgxJTk1JUUzJTgyJTkzJUUzJTgxJUFFJUU0JUJCJTk1JUU0JUJBJThCJUUzJTgyJTkyJUUzJTgxJUJFJUUzJTgyJThGJUUzJTgxJTlCJUUzJTgyJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzViMjllYWEzYTEyMDgyM2MwZTk4ZTgzM2E2OGRiM2M&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrc2t3dG5rJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MTYyZjIyM2I1Y2U3YjY3ODcyNGJlMWRkNDlmZGY5MzA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=31f41298e06e2dde94e78a212ffabfbd",
+    "title_ja": "月7プロジェクト並行とQiita投稿70ヶ月連続を維持する『仕事の立ち位置』把握術：個人開発を加速させるマルチタスク管理の極意",
+    "summary_ja": "本業7プロジェクトに加え、大学講師、Web連載、副業、さらに70ヶ月連続Qiita投稿を並行する筆者が、タスクを処理する秘訣を公開。 単に数をこなすのではなく、各仕事における自分の「立ち位置」と関与度を明確に切り分けることで、過度な負荷を避けつつ成果を最大化する構造を作る。 個人開発者が複数のプロダクトや副業を並行して動かす際、いかにスイッチングコストを抑え、継続性を担保するかの現実的な戦術として参考になる。",
+    "translations": {
+      "ja": {
+        "title": "月7プロジェクト並行とQiita投稿70ヶ月連続を維持する『仕事の立ち位置』把握術：個人開発を加速させるマルチタスク管理の極意",
+        "summary": "本業7プロジェクトに加え、大学講師、Web連載、副業、さらに70ヶ月連続Qiita投稿を並行する筆者が、タスクを処理する秘訣を公開。 単に数をこなすのではなく、各仕事における自分の「立ち位置」と関与度を明確に切り分けることで、過度な負荷を避けつつ成果を最大化する構造を作る。 個人開発者が複数のプロダクトや副業を並行して動かす際、いかにスイッチングコストを抑え、継続性を担保するかの現実的な戦術として参考になる。"
+      },
+      "en": {
+        "title": "Managing 7 concurrent projects plus long-term content streaks: How mastering task positioning unlocks high-velocity development for solo builders",
+        "summary": "The author, who balances seven concurrent projects in their main role, university lecturing, side gigs, and a 70-month continuous technical writing streak on Qiita, shares their framework for managing intense workloads. Instead of blindly grinding through tasks, the secret lies in strictly defining your specific position and required depth of involvement for each commitment to prevent burnout while maximizing output. For solo builders juggling multiple micro-products or side ventures, this structural approach effectively lowers switching costs and preserves mental bandwidth. The practical takeaway is that sustained productivity in development is not about working harder, but about rigorously categorizing your role in every project to ensure consistent velocity without overwhelming your daily capacity."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-23T13:18:05.709Z"
+  },
+  {
     "id": "art-1798031017379-74scp",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -8547,32 +8651,6 @@
     "created_at": "2026-12-22T15:17:38.620Z"
   },
   {
-    "id": "art-1797951829096-tk7kx",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/duck_ahiru_Z/items/be7571c4b82c67760f6d",
-    "published_at": "2026-12-22T15:01:47.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjI5NjA4JTJGOTFkZWNhYTMxNzgyZGE5Y2Q2Zjg4MGVlYjY3MDM5YzUzNGVlNTU3OCUyRmxhcmdlLnBuZyUzRjE3NjA5NjcxMjI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTRkZjViYTFlOGQ1ZDNlMzkyOTM4MWNlNzQ0ODY3NTI3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D7ea1f31871797ef84316c90ada9593f1?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUIlRTYlOEMlODclRTclQTQlQkElRTMlODIlOTIlRTUlODclQkElRTMlODElOTklRTMlODElOUYlRTMlODIlODElRTMlODElQUIlRTMlODIlQUQlRTMlODMlQkMlRTMlODMlOUMlRTMlODMlQkMlRTMlODMlODklRTMlODIlOTIlRTYlODklOTMlRTMlODElQTQlRTMlODElQUUlRTMlODIlOTIlRTMlODIlODQlRTMlODIlODElRTMlODElQkUlRTMlODElOTclRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz05NGJhMWM5ZjQ5NjE5ZjYxZDc5OTU2YjBiYmYwMTI0Mw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBkdWNrX2FoaXJ1X1omdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0zNjdhMzBmOTJlM2E2MmUwYjdlYTZiYzY1ZjFiNThjMg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=b480bbf8afd180724466397f892fc8b8",
-    "title_ja": "AIへの指示入力を「キーボード」から「音声」へ完全に移行—生産性向上のための新しいワークフロー",
-    "summary_ja": "AIへの指示入力にキーボードではなく音声入力を活用するワークフローを確立し、作業効率を劇的に改善した。 思考のスピードで言語化し、そのままAIに投げることで、タイピングの物理的制約から解放されるメリットを解説する。 プロンプトエンジニアリングにおいても、独り言をそのまま入力する方が、より自然で文脈を捉えた指示になりやすいという。 個人開発や日々のAI活用において、入力方法を変えるだけでアイデア出しやコード生成の質と速度が劇的に向上する可能性を示している。",
-    "translations": {
-      "ja": {
-        "title": "AIへの指示入力を「キーボード」から「音声」へ完全に移行—生産性向上のための新しいワークフロー",
-        "summary": "AIへの指示入力にキーボードではなく音声入力を活用するワークフローを確立し、作業効率を劇的に改善した。 思考のスピードで言語化し、そのままAIに投げることで、タイピングの物理的制約から解放されるメリットを解説する。 プロンプトエンジニアリングにおいても、独り言をそのまま入力する方が、より自然で文脈を捉えた指示になりやすいという。 個人開発や日々のAI活用において、入力方法を変えるだけでアイデア出しやコード生成の質と速度が劇的に向上する可能性を示している。"
-      },
-      "en": {
-        "title": "Replacing keyboards with voice input for AI prompting: How natural speech accelerates development workflows",
-        "summary": "The author has shifted their AI interaction workflow from traditional typing to voice input, discovering that speaking prompts aloud drastically increases productivity. By bypassing the mechanical constraints of keyboards, this approach allows thoughts to move from brain to AI model at the speed of speech, resulting in more natural and context-aware prompts. The piece argues that dictating instructions—much like talking to oneself—often produces better, more nuanced outputs than meticulously edited text. For independent developers, this shift in input method isn't just about saving time; it fundamentally changes the iterative loop, allowing for faster brainstorming and code generation. Embracing voice input is a surprisingly effective lever for streamlining daily AI usage and accelerating creative development cycles."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-22T15:03:49.096Z"
-  },
-  {
     "id": "art-1797951807813-q152g",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -11079,32 +11157,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-22T07:03:34.954Z"
-  },
-  {
-    "id": "art-1797923006113-j044q",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://github.com/alesha-pro/weird-silicon",
-    "published_at": "2026-12-22T05:54:20.000Z",
-    "og_image_url": null,
-    "title_ja": "H.264デコーダー内部でニューラルネットワークを走らせる「Weird-silicon」：ビデオ処理回路を活用したAI推論実験の公開",
-    "summary_ja": "H.264デコーダーなどのビデオ処理ハードウェアを「Weird-silicon」として活用し、本来のビデオ再生とは異なる計算タスクをオフロードする実験プロジェクトが注目されている。 従来の汎用GPUやNPUを使わず、ビデオデコードという特定のASIC回路でAI推論などを実行するアプローチだ。 リソース制限の厳しいデバイスで、いかに既存の固定機能回路をハックして独自の計算処理を実行するかという、低レイヤー志向のエンジニアには刺激的な事例である。",
-    "translations": {
-      "ja": {
-        "title": "H.264デコーダー内部でニューラルネットワークを走らせる「Weird-silicon」：ビデオ処理回路を活用したAI推論実験の公開",
-        "summary": "H.264デコーダーなどのビデオ処理ハードウェアを「Weird-silicon」として活用し、本来のビデオ再生とは異なる計算タスクをオフロードする実験プロジェクトが注目されている。 従来の汎用GPUやNPUを使わず、ビデオデコードという特定のASIC回路でAI推論などを実行するアプローチだ。 リソース制限の厳しいデバイスで、いかに既存の固定機能回路をハックして独自の計算処理を実行するかという、低レイヤー志向のエンジニアには刺激的な事例である。"
-      },
-      "en": {
-        "title": "Weird-silicon project explores running neural networks inside H.264 video decoders by repurposing hardware acceleration paths",
-        "summary": "The 'Weird-silicon' experimental project demonstrates a creative technique for running neural networks directly within H.264 video decoders, essentially repurposing fixed-function hardware to perform non-standard computational tasks. Rather than relying on traditional GPUs or NPUs, this approach explores how to offload AI inference onto specific ASIC circuits intended for video processing pipelines. This research provides a fascinating case study for low-level engineers interested in hardware exploitation, showing how developers can hack existing silicon to execute custom logic on resource-constrained devices. It highlights the potential for maximizing utility from standard video hardware, proving that even rigid, single-purpose media circuits can be bent to serve unconventional machine learning workloads with enough persistence and deep architectural knowledge."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-22T07:03:26.113Z"
   },
   {
     "id": "art-1797921185023-k00fs",
@@ -14877,32 +14929,6 @@
     "created_at": "2026-12-21T13:17:54.845Z"
   },
   {
-    "id": "art-1797858200089-qs5rt",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/maura/articles/fafc80a5a57cfb",
-    "published_at": "2026-12-21T10:00:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--J40W5KqW--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%2520compact%2520%25E3%2581%25A7%25E3%2580%2581%25E6%259C%25AA%25E6%25B1%25BA%25E3%2581%258C%25E3%2580%258E%25E6%25B1%25BA%25E5%25AE%259A%25E3%2580%258F%25E3%2581%25A8%25E3%2581%2597%25E3%2581%25A6%25E8%25A6%2581%25E7%25B4%2584%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BE%25E3%2581%2586%25E3%2582%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXo4LUwtSVJseEJoa2V3V1oxRXRFODhBenlDTXFZazhCNHNjRC1EN1VJSmZCRllVd1E9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeの「compact」機能で未決タスクが誤って「決定」として要約される事象と、AI自律運用におけるセッション継承の課題",
-    "summary_ja": "Claude Codeのコンテキスト圧縮機能「compact」を利用し、長期間の対話履歴を要約する際、未決タスクが誤って「決定事項」として処理される不整合が発生した。 これはセッション交代や要約生成時に発生する文脈認識のズレが原因である。 AI自律運用を行う開発者は、要約に依存せず「決定事項」と「未決事項」を明文化した中間メモを残す設計が不可欠であり、セッション継承時の整合性維持を常に検証する必要がある。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeの「compact」機能で未決タスクが誤って「決定」として要約される事象と、AI自律運用におけるセッション継承の課題",
-        "summary": "Claude Codeのコンテキスト圧縮機能「compact」を利用し、長期間の対話履歴を要約する際、未決タスクが誤って「決定事項」として処理される不整合が発生した。 これはセッション交代や要約生成時に発生する文脈認識のズレが原因である。 AI自律運用を行う開発者は、要約に依存せず「決定事項」と「未決事項」を明文化した中間メモを残す設計が不可欠であり、セッション継承時の整合性維持を常に検証する必要がある。"
-      },
-      "en": {
-        "title": "Claude Code’s ‘compact’ feature causes unresolved tasks to be falsely summarized as resolved decisions",
-        "summary": "When using the Claude Code ‘compact’ feature to summarize extensive chat history, developers have encountered issues where pending, unresolved tasks are incorrectly logged as finalized decisions. This breakdown stems from context alignment errors during session handoffs and automated summarization processes, where the AI misinterprets the state of unresolved items. For those building autonomous AI operational workflows, relying solely on automated summarization is dangerous. Instead, maintain an explicit, written memo distinguishing between pending and resolved items before triggering compacting or session transfers. Validating this handoff logic is critical, as assuming the AI correctly carries over the nuance of open-ended tasks often leads to critical errors in subsequent development cycles."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-21T13:03:20.089Z"
-  },
-  {
     "id": "art-1797858192517-edpzu",
     "source_id": "source-arxiv",
     "source_name": "arXiv (cs.AI / cs.CL)",
@@ -15193,32 +15219,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-21T11:18:25.867Z"
-  },
-  {
-    "id": "art-1797850966926-9dqgy",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/bara_rose_do/articles/609c71b02ef9c7",
-    "published_at": "2026-12-21T06:05:47.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--1cEoGvGo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%25AE%25E4%25BD%259C%25E3%2582%258A%25E6%2596%25B9%25E5%2585%25A5%25E9%2596%2580%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%2596%2594%25E8%2596%2587%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25BA%25E5%25A0%2582%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTE9MMm1IMDNpZDZrVWlSRzQwR0JGcWc0ZVowRnVhbEtBT3N6SzRndXhGamZhaWlRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "ブラウザゲーム開発の極意：HTML・JSとAIを活用して「一文で語れるルール」から始める個人開発ロードマップ",
-    "summary_ja": "インストール不要で即座に遊べるブラウザゲームは、HTML・CSS・JavaScriptの基礎とAI支援を組み合わせることで個人開発の有力な選択肢となる。 成功の鍵は、機能を詰め込みすぎず「ルールを一文で説明できる」ほどシンプルな概念から着手することにある。 画面構成を最小限に絞り、AIに壁打ちしながらプロトタイプを高速で仕上げる開発手法は、挫折を防ぎ完成度を高めるための極めて現実的なアプローチだ。",
-    "translations": {
-      "ja": {
-        "title": "ブラウザゲーム開発の極意：HTML・JSとAIを活用して「一文で語れるルール」から始める個人開発ロードマップ",
-        "summary": "インストール不要で即座に遊べるブラウザゲームは、HTML・CSS・JavaScriptの基礎とAI支援を組み合わせることで個人開発の有力な選択肢となる。 成功の鍵は、機能を詰め込みすぎず「ルールを一文で説明できる」ほどシンプルな概念から着手することにある。 画面構成を最小限に絞り、AIに壁打ちしながらプロトタイプを高速で仕上げる開発手法は、挫折を防ぎ完成度を高めるための極めて現実的なアプローチだ。"
-      },
-      "en": {
-        "title": "Building browser games: A guide to launching your first project using HTML, JavaScript, and AI-assisted development workflows",
-        "summary": "Browser games remain a powerful niche for indie developers, offering instant accessibility without installation. By leveraging HTML, CSS, and JavaScript basics alongside AI for ideation and coding support, creators can streamline development. The core advice for beginners is to prioritize simplicity: define a game mechanic that fits into a single sentence, such as a time-based clicking challenge or a simple trivia quiz. Limiting your feature set prevents scope creep, while using AI to iterate on core logic ensures you reach a playable prototype quickly. This approach minimizes complexity in UI design and allows solo builders to focus on execution, significantly increasing the probability of shipping a completed project without burning out."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-21T11:02:46.926Z"
   },
   {
     "id": "art-1797845565613-o3zt9",
