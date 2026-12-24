@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1798124629369-b8m76",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/blauhimmel525/articles/4bd6c8a4e81278",
+    "published_at": "2026-12-24T10:48:26.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Ed1zBmrx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2580%2581%25E3%2582%258C%25E3%2581%259F%25E3%2581%258B%25E5%2588%2586%25E3%2581%258B%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25A8%25E3%2581%258D%25E3%2580%2581%25E3%2582%2582%25E3%2581%2586%25E4%25B8%2580%25E5%25BA%25A6%25E9%2580%2581%25E3%2582%258B%25EF%25BC%259F%2520Python%25E3%2581%25A7%25E8%25A9%25A6%25E3%2581%2599%25E3%2583%2581%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2588%25E4%25B8%25AD%25E7%25B6%2599%25E3%2581%25AE%25E5%2586%258D%25E9%2580%2581%25E5%2588%25A4%25E6%2596%25AD%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:BlauHimmel525%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VhZGMwM2Q0MGQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "チャット中継の「送信できたか不明」を解決するPython実装：一意ID活用による重複排除と再送判断ロジック",
+    "summary_ja": "ネットワークエラーで送信成否が不明な際、安易な自動再送は二重投稿の温床となる。 本稿では一意のメッセージIDを本文に埋め込み、送信履歴と照合することで、再送すべきか否かを論理的に判定するPython実装パターンを解説する。 ACKロスト時の重複を防ぎ、複雑なチャット中継を堅牢にするための実践的な設計手法である。",
+    "translations": {
+      "ja": {
+        "title": "チャット中継の「送信できたか不明」を解決するPython実装：一意ID活用による重複排除と再送判断ロジック",
+        "summary": "ネットワークエラーで送信成否が不明な際、安易な自動再送は二重投稿の温床となる。 本稿では一意のメッセージIDを本文に埋め込み、送信履歴と照合することで、再送すべきか否かを論理的に判定するPython実装パターンを解説する。 ACKロスト時の重複を防ぎ、複雑なチャット中継を堅牢にするための実践的な設計手法である。"
+      },
+      "en": {
+        "title": "Solving 'Unknown Delivery' in Chat Relays: Python Implementation for Deduplication and Retry Logic via Unique IDs",
+        "summary": "When network errors make delivery status ambiguous, automated retries frequently cause duplicate messages. This article demonstrates a robust Python implementation designed to mitigate this by embedding unique message IDs within the payload, allowing developers to cross-reference previous transmission history before initiating a resend. By comparing current intent against existing logs, the system creates a safe barrier that prevents sending redundant data even if the initial acknowledgment was lost. For engineers building reliable chat intermediaries, this logic is critical; it turns blind retries into deterministic checks. The technical takeaway is that relying on network-level status codes is insufficient, and application-level idempotency keys are mandatory for ensuring consistent messaging in volatile network environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-24T15:03:49.369Z"
+  },
+  {
+    "id": "art-1798124593520-1ts9r",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12",
+    "published_at": "2026-12-24T14:34:59.000Z",
+    "og_image_url": "https://i.insider.com/6b296440bf37b7eb32edfde9?width=1200&format=jpeg",
+    "title_ja": "17歳の若者がAI活用でソフトウェアエンジニアに転身――コーディング嫌いを変えた「AIプログラミングツール」の衝撃と適応術",
+    "summary_ja": "かつてプログラミングに苦手意識を持っていた17歳の若者が、CursorやWindsurf等のAI支援ツールを駆使し、エンジニアとして就職を果たした事例が話題だ。 AIは単なる自動補完ではなく、未知のライブラリや言語の学習コストを大幅に引き下げ、論理的思考と実装を繋ぐインターフェースとして機能している。 技術スタックをゼロから習得する以前に、AIを使いこなして既存の複雑なシステムをハックする能力が、これからの若手エンジニアには必須の生存戦略となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "17歳の若者がAI活用でソフトウェアエンジニアに転身――コーディング嫌いを変えた「AIプログラミングツール」の衝撃と適応術",
+        "summary": "かつてプログラミングに苦手意識を持っていた17歳の若者が、CursorやWindsurf等のAI支援ツールを駆使し、エンジニアとして就職を果たした事例が話題だ。 AIは単なる自動補完ではなく、未知のライブラリや言語の学習コストを大幅に引き下げ、論理的思考と実装を繋ぐインターフェースとして機能している。 技術スタックをゼロから習得する以前に、AIを使いこなして既存の複雑なシステムをハックする能力が、これからの若手エンジニアには必須の生存戦略となるだろう。"
+      },
+      "en": {
+        "title": "How a 17-year-old, who once hated coding, landed an engineering job by leveraging AI development tools",
+        "summary": "A 17-year-old student who previously disliked programming has successfully pivoted into a professional engineering career, largely by mastering modern AI development tools like Cursor and Windsurf. Rather than relying on traditional syntax memorization, this new generation of developers uses AI to lower the friction of learning unknown libraries and debugging complex architectures. By shifting focus from manual boilerplate typing to prompt engineering and architectural reasoning, the teen bridged the gap between having no formal background and actually shipping production-ready code. For the developer community, this highlights that while fundamental logic remains crucial, the ability to orchestrate AI agents for implementation is rapidly becoming the defining skill for entering the industry without years of rote training."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-24T15:03:13.520Z"
+  },
+  {
+    "id": "art-1798124586881-x24r3",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/zmt_aki/items/22ba0e63e669fda293fc",
+    "published_at": "2026-12-24T15:01:18.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkZiOGNjYWZjMjBjMThlZDNjNTNjYmYwMzQ1YWUzYTAwZD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Zjk2ZWU1MzRiMDk0ZDAwNDg3YWQxNTdjZWU0YTdjZjY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D6fc8b432537b11be7162ca948a7bfc7b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODglRTQlQkQlQkYlRTMlODElODQlRTUlQTclOEIlRTMlODIlODElRTMlODElOUYlRUYlQkMlODElRTMlODElOTMlRTMlODIlOEMlRTMlODElQTclRTUlOEIlOUQlRTMlODElQTQlRTMlODIlOEIlRUYlQkMlODEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz03MGYyZmUzYmNhNWEzNTE3NmY5YzhlYmMwZjcyOWFkNw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB6bXRfYWtpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9Mjk1NWI4NGVjNzNmNmRhM2Q4NDYzYjk1YmNkODFhMDE&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=4fee7f5547c526a890f17b03404782ee",
+    "title_ja": "AIエージェント「Muse」を導入して1週間、設定とワークフローを最適化した個人の開発体験記",
+    "summary_ja": "開発効率を劇的に向上させるAIエージェント「Muse」を導入し、試行錯誤した1週間での設定や活用ノウハウを公開。 Muse自身との対話を通じてワークフローを自動化・最適化し、開発体験をどう変えたか、具体的な運用プロセスを解説する。 AIツールを単なるチャットボットとしてではなく、エージェントとして使いこなすための初期設定と期待すべき生産性向上の道筋が示されている。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェント「Muse」を導入して1週間、設定とワークフローを最適化した個人の開発体験記",
+        "summary": "開発効率を劇的に向上させるAIエージェント「Muse」を導入し、試行錯誤した1週間での設定や活用ノウハウを公開。 Muse自身との対話を通じてワークフローを自動化・最適化し、開発体験をどう変えたか、具体的な運用プロセスを解説する。 AIツールを単なるチャットボットとしてではなく、エージェントとして使いこなすための初期設定と期待すべき生産性向上の道筋が示されている。"
+      },
+      "en": {
+        "title": "Boosting personal development velocity: A one-week deep dive into setting up and optimizing the Muse AI agent",
+        "summary": "This report documents a one-week transition into using Muse, an AI agent designed to fundamentally accelerate personal software development workflows. By treating Muse as an active collaborator rather than a passive chatbot, the author details the necessary configuration steps and workflow adjustments required to integrate agent-based automation into daily coding tasks. The article breaks down how to move beyond basic prompts to leverage agentic capabilities for meaningful productivity gains. For independent builders looking to scale their output, the key takeaway is that agent integration requires active setup and iterative refinement of communication patterns, but it effectively transforms the development environment into a much faster, more autonomous operation compared to traditional manual coding methods."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-24T15:03:06.881Z"
+  },
+  {
+    "id": "art-1798124580165-ydhai",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/juicy_iguana4653/n/ned9902bb0f80",
+    "published_at": "2026-12-24T15:01:31.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/355090581/rectangle_large_type_2_75372b6feffc5f29856a3013c6190742.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "個人開発アプリの「削除機能」でユーザーを守るUI設計—消える対象と残る記録を明確にする確認画面の鉄則",
+    "summary_ja": "個人開発アプリで削除機能を作る際、単に「削除しますか？ 」と尋ねるだけでは不十分だ。 誤操作によるデータ消失を防ぐため、確認画面には「何が削除され、何が残るのか」という境界線を具体的に提示することが求められる。 買い物メモや写真データなど、削除対象の依存関係や関連データの保持状況を可視化することで、ユーザーの不安を払拭し、アプリ全体の信頼性を高める設計手法が重要となる。",
+    "translations": {
+      "ja": {
+        "title": "個人開発アプリの「削除機能」でユーザーを守るUI設計—消える対象と残る記録を明確にする確認画面の鉄則",
+        "summary": "個人開発アプリで削除機能を作る際、単に「削除しますか？ 」と尋ねるだけでは不十分だ。 誤操作によるデータ消失を防ぐため、確認画面には「何が削除され、何が残るのか」という境界線を具体的に提示することが求められる。 買い物メモや写真データなど、削除対象の依存関係や関連データの保持状況を可視化することで、ユーザーの不安を払拭し、アプリ全体の信頼性を高める設計手法が重要となる。"
+      },
+      "en": {
+        "title": "UI Design for Delete Functions in Indie Apps: Clearly Communicating What Stays and What Goes",
+        "summary": "When building delete functionality for indie applications, simply asking \"Are you sure? \" is insufficient for user safety. To prevent data loss from accidental clicks, confirmation screens must clearly communicate the boundary of the deletion, explicitly showing both what is being purged and what related records will remain intact. For features like shopping lists or photo archives, visualize the dependency chain and explicitly confirm which secondary data is preserved. Proactively addressing these concerns through thoughtful UI design reduces user anxiety and significantly bolsters the perceived reliability of your application. For indie developers, this simple but critical clarity turns a standard CRUD operation into a polished, trustworthy user experience that prevents support headaches down the road."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-24T15:03:00.165Z"
+  },
+  {
     "id": "art-1798123760363-wrr91",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7004,32 +7108,6 @@
     "created_at": "2026-12-23T20:47:59.636Z"
   },
   {
-    "id": "art-1798057983757-9bo0o",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/mlo/n/ncfc4093f40b2",
-    "published_at": "2026-12-23T20:19:22.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/354563301/rectangle_large_type_2_4d1be917520c4abcb22f1cd03e71ef3d.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "miso Games、運営するスポーツゲーム7本を「テレビ中継風」演出へ一斉刷新。試合前演出やスコア表示の強化で没入感を向上",
-    "summary_ja": "個人開発スタジオのmiso Gamesが、提供するスポーツゲーム7本を一挙にアップデートした。 最大の特徴はUIをテレビ中継風に刷新した点で、試合前の対戦カード表示、得点時の発光演出、状況に応じたテロップなどを導入している。 さらに、テキスト形式の実況機能追加や、3Dレンダリングに伴う起動時間の最適化も実施した。",
-    "translations": {
-      "ja": {
-        "title": "miso Games、運営するスポーツゲーム7本を「テレビ中継風」演出へ一斉刷新。試合前演出やスコア表示の強化で没入感を向上",
-        "summary": "個人開発スタジオのmiso Gamesが、提供するスポーツゲーム7本を一挙にアップデートした。 最大の特徴はUIをテレビ中継風に刷新した点で、試合前の対戦カード表示、得点時の発光演出、状況に応じたテロップなどを導入している。 さらに、テキスト形式の実況機能追加や、3Dレンダリングに伴う起動時間の最適化も実施した。"
-      },
-      "en": {
-        "title": "miso Games revamps 7 sports titles with TV-broadcast aesthetics to boost player engagement and immersion",
-        "summary": "Indie studio miso Games has updated seven of its sports titles simultaneously, pivoting to a TV-broadcast-style aesthetic. The update introduces match-day cards, score-tracking overlays that animate upon scoring, and context-aware captions, transforming the play-by-play flow. Beyond visual polish, the team implemented text-based commentary and optimized 3D asset loading to decrease initial launch times. This update serves as a lesson in high-leverage studio management: instead of building new features for one game, applying a unified, high-quality visual language across an entire portfolio can refresh the user experience for all existing players. For solo developers, this strategy of cohesive portfolio updates is a highly effective way to reignite interest and improve player retention metrics without splitting focus across disparate development roadmaps."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-23T20:33:03.757Z"
-  },
-  {
     "id": "art-1798057975716-ea8kp",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -9186,32 +9264,6 @@
     "created_at": "2026-12-23T14:03:20.393Z"
   },
   {
-    "id": "art-1798034589762-jc3tf",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://news.ycombinator.com/item?id=51023025",
-    "published_at": "2026-12-23T13:49:16.000Z",
-    "og_image_url": null,
-    "title_ja": "招待制のAI新サービス「ai.lounge.ai」の安全性と信頼性をどう判断すべきか、Hacker Newsで議論が浮上",
-    "summary_ja": "招待制で運営される新興AIサービス「ai.lounge.ai」に対し、Hacker Newsのユーザーからその正当性と安全性に関する問い合わせが投げかけられた。 開発者が未知のサービスを検討する際は、公式サイトのドメイン情報や運営会社の透明性を確認するだけでなく、招待リンクの出所や初期段階におけるデータプライバシーリスクを慎重に評価する必要がある。 未知のプラットフォームへの登録には、既存のメインアカウントとは別の認証情報を使用する等の防衛策を推奨したい。",
-    "translations": {
-      "ja": {
-        "title": "招待制のAI新サービス「ai.lounge.ai」の安全性と信頼性をどう判断すべきか、Hacker Newsで議論が浮上",
-        "summary": "招待制で運営される新興AIサービス「ai.lounge.ai」に対し、Hacker Newsのユーザーからその正当性と安全性に関する問い合わせが投げかけられた。 開発者が未知のサービスを検討する際は、公式サイトのドメイン情報や運営会社の透明性を確認するだけでなく、招待リンクの出所や初期段階におけるデータプライバシーリスクを慎重に評価する必要がある。 未知のプラットフォームへの登録には、既存のメインアカウントとは別の認証情報を使用する等の防衛策を推奨したい。"
-      },
-      "en": {
-        "title": "Hacker News community questions legitimacy of invite-only AI platform ai.lounge.ai amid rising security concerns",
-        "summary": "A new invite-only AI platform, ai.lounge.ai, has sparked scrutiny on Hacker News, with early adopters questioning its legitimacy and data handling practices. As invite-only services proliferate, builders must approach these platforms with a high degree of skepticism before connecting sensitive APIs or personal accounts. Before engaging with such services, it is critical to verify the founding team’s reputation, inspect the platform's privacy policy, and check domain registration data. As a best practice for developers exploring new AI tools, always utilize burner accounts or isolated testing environments to prevent potential data leaks. Never treat unvetted services as secure; prioritizing operational security is paramount when the platform's backend infrastructure remains completely opaque to the public."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "開発"
-    ],
-    "created_at": "2026-12-23T14:03:09.762Z"
-  },
-  {
     "id": "art-1798034582364-wno6k",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -9551,32 +9603,6 @@
       "開発"
     ],
     "created_at": "2026-12-23T12:48:44.502Z"
-  },
-  {
-    "id": "art-1798030082934-9nphq",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/suzukibelltree/items/050ea915a212a97bd038",
-    "published_at": "2026-12-23T12:37:51.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjE0MzY4MjczNiUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04Y2ZmYzVmOWQyZmRhYmI1Nzk4NzFmMmRhMTI5MGUxMA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D91c75fa4f1ee95c1256dde60cd41a4ab?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSVFMyU4MSVBOCVFMyU4MSVBRSVFNCVCQyU5QSVFOCVBOSVCMSVFMyU4MiU5MiVFMyU4MCU4QzElRTQlQkMlOUElRTglQTklQjExJUUzJTgzJTk1JUUzJTgyJUExJUUzJTgyJUE0JUUzJTgzJUFCJUUzJTgwJThEJUUzJTgxJUE3T2JzaWRpYW4lRTMlODElQUIlRTYlQUUlOEIlRTMlODElOTklRTMlODIlQjklRTMlODIlQUQlRTMlODMlQUIlRTMlODIlOTIlRTQlQkQlOUMlRTMlODElQTMlRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1kNjEwYzRkN2QyZjJmMzkwNDY3OTYxNDNmMWViMGM5Nw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzdXp1a2liZWxsdHJlZSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTkxYjAwMzNmYmEyMjRlNjM0NzQzMTFlYzdmYTg5YTQ3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=61a86708c2f29372d3176f767ff50ebf",
-    "title_ja": "Claude Codeのターミナル対話履歴をObsidianに自動保存、開発文脈を「1会話1ファイル」でナレッジ化する実践スキルの構築",
-    "summary_ja": "Claude Codeでの開発中、設計判断や実装の経緯がターミナル内に埋もれる課題を解決するため、対話履歴をObsidianへ自動で書き出す仕組みを構築した。 会話ごとに独立したMarkdownファイルとして記録することで、後からの振り返りや他プロジェクトへの知見転用を容易にする。 思考プロセスをログとして資産化し、開発の再現性を高めるための実用的なアプローチである。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeのターミナル対話履歴をObsidianに自動保存、開発文脈を「1会話1ファイル」でナレッジ化する実践スキルの構築",
-        "summary": "Claude Codeでの開発中、設計判断や実装の経緯がターミナル内に埋もれる課題を解決するため、対話履歴をObsidianへ自動で書き出す仕組みを構築した。 会話ごとに独立したMarkdownファイルとして記録することで、後からの振り返りや他プロジェクトへの知見転用を容易にする。 思考プロセスをログとして資産化し、開発の再現性を高めるための実用的なアプローチである。"
-      },
-      "en": {
-        "title": "How to Automate Exporting Claude Code Terminal Conversations into Obsidian Markdown Files for Better Context Tracking and Knowledge Management",
-        "summary": "Development sessions inside Claude Code often bury critical design decisions and implementation logic within ephemeral terminal buffers, making it difficult to reconstruct the 'why' behind specific architecture choices later. To solve this, this developer built an automation pipeline that extracts terminal conversations and saves them as standalone Markdown files within Obsidian. By treating each chat session as a distinct, searchable document, this workflow ensures that context remains accessible for future reference or cross-project knowledge reuse. Transforming these transient interactions into a durable personal knowledge base is a crucial step for builders aiming to maintain high development velocity and clear project history without relying solely on messy Git commit logs."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-23T12:48:02.934Z"
   },
   {
     "id": "art-1798029186960-wh9qn",
@@ -11614,32 +11640,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-23T02:32:46.792Z"
-  },
-  {
-    "id": "art-1797992280965-owi9b",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/blackai_tech/articles/d390d48a2aeb43",
-    "published_at": "2026-12-23T01:03:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--uxlOjb5j--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:robotune%25EF%25BC%259AMCP%2520%25E5%25AF%25BE%25E5%25BF%259C%25E3%2581%25AE%25E3%2583%25AD%25E3%2583%259C%25E3%2583%2583%25E3%2583%2588%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%2520PID%2520%25E8%25AA%25BF%25E6%2595%25B4%25E3%2583%25BB%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E7%2594%25A8%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Black%2520AI%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcxY2MxMTQ2NDguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "MCP対応のロボットアーム制御ツール「robotune」公開：AIエージェントによるPIDゲイン自動調整でセットアップを効率化",
-    "summary_ja": "Black AIが公開した「robotune」は、MCP（Model Context Protocol）に対応したロボットアーム向けのPID調整・セットアップ用ツールキットである。 従来のロボット制御ではコーディングエージェントがプログラムを毎回ゼロから作成する必要があり非効率だったが、本ツールを使えばAIが直接パラメータ調整を行えるため、実験サイクルが大幅に短縮される。",
-    "translations": {
-      "ja": {
-        "title": "MCP対応のロボットアーム制御ツール「robotune」公開：AIエージェントによるPIDゲイン自動調整でセットアップを効率化",
-        "summary": "Black AIが公開した「robotune」は、MCP（Model Context Protocol）に対応したロボットアーム向けのPID調整・セットアップ用ツールキットである。 従来のロボット制御ではコーディングエージェントがプログラムを毎回ゼロから作成する必要があり非効率だったが、本ツールを使えばAIが直接パラメータ調整を行えるため、実験サイクルが大幅に短縮される。"
-      },
-      "en": {
-        "title": "Black AI Launches robotune: An MCP-Compatible Toolkit Automating PID Gain Tuning for Robotic Arms via AI Agents",
-        "summary": "Black AI has released robotune, an MCP-compatible toolkit designed specifically to streamline PID tuning and setup workflows for robotic arms. Previously, development teams relied on coding agents that struggled with inefficiency because they had to regenerate control programs from scratch for every iteration. By integrating with the Model Context Protocol, robotune enables AI agents to manipulate control parameters directly, significantly accelerating the experimental loop for hardware tuning. For developers working at the intersection of Embodied AI and robotics, this abstraction layer removes the need for manual code generation during parameter optimization. It represents a practical leap in automating physical hardware interaction, allowing builders to focus on complex behavioral logic rather than repetitive low-level controller adjustments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-23T02:18:00.965Z"
   },
   {
     "id": "art-1797992267736-753aj",
