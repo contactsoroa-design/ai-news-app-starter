@@ -1,5 +1,84 @@
 [
   {
+    "id": "art-1798075960361-hicwi",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/coresmithlab/articles/823fea68117155",
+    "published_at": "2026-12-24T00:16:57.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--S43OlL0c--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%259D%25E3%2581%25AE%25E3%2580%258C%25E3%2581%25AF%25E3%2581%2584%25E3%2580%258D%25E3%2580%2581%25E5%2590%258C%25E6%2584%258F%25E3%2581%2598%25E3%2582%2583%25E3%2581%2582%25E3%2582%258A%25E3%2581%25BE%25E3%2581%259B%25E3%2582%2593%2520%25E2%2580%2594%2520%25E9%259F%25B3%25E5%25A3%25B0AI%25E3%2581%258C%25E7%259B%25B8%25E3%2581%25A5%25E3%2581%25A1%25E3%2581%25A8%25E5%2590%258C%25E6%2584%258F%25E3%2582%2592%25E9%2596%2593%25E9%2581%2595%25E3%2581%2588%25E3%2582%258B%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Core-Smith%25EF%25BC%2588%25E9%259F%25B3%25E5%25A3%25B0%25E5%259F%25BA%25E7%259B%25A4%25E3%2581%25AE%25E9%258D%259B%25E5%2586%25B6%25E5%25B1%258B%25EF%25BC%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyNGMyNDc1Y2EuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "音声AI開発の落とし穴：日本語の「はい」を相づちと同意で混同しないためのモデル設計とコンテキスト管理",
+    "summary_ja": "日本語における「はい」は、単なる相づちから業務上の同意まで多義的であり、音声AIがこれを文脈なしに解釈すると致命的な判断ミスを招く。 モデルに状態を持たせない設計思想のもと、相づちと確定的な同意を厳密に区別するには、発話タイミングや直前のプロンプト履歴、非言語情報の統合が不可欠となる。 開発者は「はい」の多義性を前提に、ユーザーの意図を曖昧性から分離するロジックをシステム層で実装しなければならない。",
+    "translations": {
+      "ja": {
+        "title": "音声AI開発の落とし穴：日本語の「はい」を相づちと同意で混同しないためのモデル設計とコンテキスト管理",
+        "summary": "日本語における「はい」は、単なる相づちから業務上の同意まで多義的であり、音声AIがこれを文脈なしに解釈すると致命的な判断ミスを招く。 モデルに状態を持たせない設計思想のもと、相づちと確定的な同意を厳密に区別するには、発話タイミングや直前のプロンプト履歴、非言語情報の統合が不可欠となる。 開発者は「はい」の多義性を前提に、ユーザーの意図を曖昧性から分離するロジックをシステム層で実装しなければならない。"
+      },
+      "en": {
+        "title": "Voice AI Design Trap: Why 'Hai' in Japanese is Not Always Consent and How Developers Must Handle It",
+        "summary": "In Japanese voice AI development, the word 'hai' is a notorious trap because it functions as both a casual backchanneling signal (acknowledgment) and a formal declaration of consent. If an AI agent cannot distinguish these contexts, it will inevitably misinterpret user agreement, creating critical failures in transactional workflows. Developers building state-free models must explicitly architect logic that separates mere listener feedback from confirmed user acceptance. This requires strictly auditing the utterance timing, the previous turn’s prompt history, and integrating non-verbal cues. The practical lesson for builders is that you cannot treat natural language inputs as binary signals; you must design layers of disambiguation to ensure your agent understands exactly when 'hai' means 'yes' versus 'I'm listening.'."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-24T01:32:40.361Z"
+  },
+  {
+    "id": "art-1798075954189-nnwyl",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/kakakao3526/n/n71dc367183b7",
+    "published_at": "2026-12-24T01:16:34.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/354700918/rectangle_large_type_2_2222615a3cf9cc27be85c808cf31d327.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "競艇初心者による予想AI開発記：最初の3つの失敗から学んだ、AIモデル構築で陥りがちな「過信」と「データ選定」の罠",
+    "summary_ja": "競艇を始めて2か月で負けが込んだ初心者が、学習の一環として予想AIを自作し、公開する「AI開発記」を開始した。 開発初期に直面した「当たりそうな買い方を追い求めた」「2着の予測精度不足」「初期の好成績を過信した」という3つの失敗事例を赤裸々に公開する。 AI開発におけるデータ設計の難しさと、モデルの初期成果を冷静に評価する重要性を共有することで、個人開発における試行錯誤の軌跡を提示する。",
+    "translations": {
+      "ja": {
+        "title": "競艇初心者による予想AI開発記：最初の3つの失敗から学んだ、AIモデル構築で陥りがちな「過信」と「データ選定」の罠",
+        "summary": "競艇を始めて2か月で負けが込んだ初心者が、学習の一環として予想AIを自作し、公開する「AI開発記」を開始した。 開発初期に直面した「当たりそうな買い方を追い求めた」「2着の予測精度不足」「初期の好成績を過信した」という3つの失敗事例を赤裸々に公開する。 AI開発におけるデータ設計の難しさと、モデルの初期成果を冷静に評価する重要性を共有することで、個人開発における試行錯誤の軌跡を提示する。"
+      },
+      "en": {
+        "title": "Building a Boat Racing AI: A Beginner’s Journey and the Three Critical Failures in Early Model Development",
+        "summary": "A beginner developer shares their journey of building a predictive AI for boat racing (Kyotei) after two months of betting losses. This initial report highlights three critical pitfalls encountered early on: chasing subjective betting strategies, failing to accurately predict secondary rankings, and over-optimizing based on initial lucky results. The author documents these failures to illustrate common traps in data-driven decision-making and machine learning. By openly sharing the development process, the article serves as a candid look at the reality of personal AI projects. It provides a valuable lesson for builders on why maintaining skepticism toward initial performance metrics is essential for long-term model robustness and reliable output in competitive prediction tasks."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-24T01:32:34.189Z"
+  },
+  {
+    "id": "art-1798075947144-bb0kg",
+    "source_id": "source-aismiley",
+    "source_name": "AISmiley（AIニュース）",
+    "url": "https://aismiley.co.jp/ai_news/daigas-ai-interview/",
+    "published_at": "2026-12-24T01:30:06.000Z",
+    "og_image_url": null,
+    "title_ja": "Daigasグループが全社AI活用で年間52万時間の業務を削減、利用率87％を達成した「同僚」としてのAI導入戦略とは",
+    "summary_ja": "創業120年超のDaigasグループは、組織変革プロジェクト「Daigas X」の一環として生成AIの全社活用を推進し、利用率87％と年間約52万時間の業務削減を実現した。 同社の成功の要因は、AIを単なるツールや相棒ではなく「同僚」として位置づけ、失敗を恐れない「いちびり（お調子者）」の精神で現場の活用を促したことにある。 大規模なDXには、デジタル基盤だけでなく、新しい技術を面白がって取り入れる組織文化の土壌作りが不可欠であることを示している。",
+    "translations": {
+      "ja": {
+        "title": "Daigasグループが全社AI活用で年間52万時間の業務を削減、利用率87％を達成した「同僚」としてのAI導入戦略とは",
+        "summary": "創業120年超のDaigasグループは、組織変革プロジェクト「Daigas X」の一環として生成AIの全社活用を推進し、利用率87％と年間約52万時間の業務削減を実現した。 同社の成功の要因は、AIを単なるツールや相棒ではなく「同僚」として位置づけ、失敗を恐れない「いちびり（お調子者）」の精神で現場の活用を促したことにある。 大規模なDXには、デジタル基盤だけでなく、新しい技術を面白がって取り入れる組織文化の土壌作りが不可欠であることを示している。"
+      },
+      "en": {
+        "title": "Daigas Group achieves 87% AI adoption and saves 520,000 annual hours by treating AI as a coworker",
+        "summary": "The 120-year-old Daigas Group has successfully integrated generative AI across its organization, achieving an 87% adoption rate and saving an estimated 520,000 work hours annually. As part of their broader \"Daigas X\" organizational transformation, the company pivoted from viewing AI as a simple assistant or \"sidekick\" to treating it as a functional \"coworker.\" This shift was powered by a unique internal culture that encourages experimentation, allowing employees to adopt AI with enthusiasm rather than fear. For builders and leaders, this case study underscores that successful digital transformation at scale requires not just robust infrastructure, but an organizational mindset that embraces new technology with a spirit of curiosity and practical experimentation."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "ビジネス",
+      "開発"
+    ],
+    "created_at": "2026-12-24T01:32:27.144Z"
+  },
+  {
     "id": "art-1798075162432-idfhk",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -11159,32 +11238,6 @@
     "created_at": "2026-12-22T18:47:42.692Z"
   },
   {
-    "id": "art-1797964448869-44rrj",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/tenuki_lab/n/nd9c0228f2366",
-    "published_at": "2026-12-22T18:27:09.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/354044222/rectangle_large_type_2_21867291de92a2627f1314cb83700748.jpg?fit=bounds&quality=85&width=1280",
-    "title_ja": "AIでゲーム開発が即座に完結する時代、あえて半年以上かけて「手作り」で挑む理由と開発哲学",
-    "summary_ja": "AIを活用して短期間でゲームを完成させることが容易になった現代において、あえて半年以上をかけてゲームを開発し続ける意義を再定義する。 効率化が追求される中で、敢えて時間をかけてこだわることで得られる深みやクオリティ、そして開発者としての満足感を言語化する。 単なるスピード競争に陥らず、自分の作りたい体験をじっくり形にしたい個人開発者にとって、AIを補助ツールとして活用しつつも、コアとなる創造性をどう守るかの指針となる考察である。",
-    "translations": {
-      "ja": {
-        "title": "AIでゲーム開発が即座に完結する時代、あえて半年以上かけて「手作り」で挑む理由と開発哲学",
-        "summary": "AIを活用して短期間でゲームを完成させることが容易になった現代において、あえて半年以上をかけてゲームを開発し続ける意義を再定義する。 効率化が追求される中で、敢えて時間をかけてこだわることで得られる深みやクオリティ、そして開発者としての満足感を言語化する。 単なるスピード競争に陥らず、自分の作りたい体験をじっくり形にしたい個人開発者にとって、AIを補助ツールとして活用しつつも、コアとなる創造性をどう守るかの指針となる考察である。"
-      },
-      "en": {
-        "title": "Why build games slowly over months when AI makes rapid development possible today?",
-        "summary": "In an era where AI tools allow anyone to generate functional games in mere days, this reflection explores the intentional decision to spend over six months developing a project manually. While rapid prototyping is efficient, this piece argues for the unique depth and quality that come from dedicating significant time to creative craft, rather than just chasing the fastest release cycle. For solo builders caught in the pressure of constant shipping, this analysis serves as a reminder that AI should act as a supporting catalyst rather than a replacement for creative vision. The takeaway is that balancing efficiency with deliberate, long-term craft is essential for maintaining the soul of a game and the developer's satisfaction."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-22T18:34:08.869Z"
-  },
-  {
     "id": "art-1797964441255-43if7",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -13556,32 +13609,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-22T07:48:00.845Z"
-  },
-  {
-    "id": "art-1797924793272-i8a9o",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/sagasa/articles/ai-agent-safe-cli-design",
-    "published_at": "2026-12-21T23:00:07.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--GMouKer2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AGENTS.md%25E3%2581%25AB%25E3%2580%258C%25E3%2582%2584%25E3%2582%258B%25E3%2581%25AA%25E3%2580%258D%25E3%2582%2592%25E8%25B6%25B3%25E3%2581%2599%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E3%2581%25AF%25E7%25A0%25B4%25E7%25B6%25BB%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A6%252C654%25E3%2582%25A4%25E3%2583%2599%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E5%25AE%259F%25E6%25B8%25AC%25E3%2581%25A8288%25E8%25A9%25A6%25E8%25A1%258C%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%258B%25E3%2582%2589%25E8%25A6%258B%25E3%2581%2588%25E3%2581%259FAI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:sagasa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pPRjkwSVgtdHdWSm1TVmpNbFhFZ2Y3VV9uV3ZkLWRXaEswTjBWPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AGENTS.mdの指示追加は限界？6,654イベントの検証で判明したAIエージェント向けCLI設計の重要性",
-    "summary_ja": "AIコーディングエージェントの運用で、AGENTS.mdに禁止事項を追記し続ける手法は、長時間のタスクでは逸脱を防げないことが6,654イベントの実測データから判明した。 プロンプト制御には限界があり、機械的に判定可能な制約はCLI側で強制的にブロックする設計への移行が不可欠である。 社内ツールやMCPを開発するエンジニアに対し、文章による指示頼みから、システム仕様によるガードレール実装へのパラダイムシフトを推奨する。",
-    "translations": {
-      "ja": {
-        "title": "AGENTS.mdの指示追加は限界？6,654イベントの検証で判明したAIエージェント向けCLI設計の重要性",
-        "summary": "AIコーディングエージェントの運用で、AGENTS.mdに禁止事項を追記し続ける手法は、長時間のタスクでは逸脱を防げないことが6,654イベントの実測データから判明した。 プロンプト制御には限界があり、機械的に判定可能な制約はCLI側で強制的にブロックする設計への移行が不可欠である。 社内ツールやMCPを開発するエンジニアに対し、文章による指示頼みから、システム仕様によるガードレール実装へのパラダイムシフトを推奨する。"
-      },
-      "en": {
-        "title": "Why AGENTS.md instructions fail: Testing 6,654 events reveals a critical design shift for AI agent CLIs",
-        "summary": "Analyzing 6,654 events and 288 trials, this study confirms that appending \"do not\" rules to AGENTS.md or instruction files is fundamentally flawed for long-running AI coding tasks. Relying on prompt-based constraints fails as task duration increases, leading to inevitable deviations from desired behavior. The author demonstrates why engineers building internal CLI tools or MCP servers must abandon the reliance on text-based prompt engineering. Instead, builders should shift toward hard-coded, system-level enforcement within the CLI itself to prevent errors. For those managing AI coding agents like Claude Code or Codex, the core takeaway is to build guardrails directly into the tool's execution layer rather than chasing an endless game of prompt-based prohibition."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-22T07:33:13.272Z"
   },
   {
     "id": "art-1797923909355-z9a1p",
@@ -46594,32 +46621,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-03T09:02:07.233Z"
-  },
-  {
-    "id": "art-1796287611032-r02xe",
-    "source_id": "source-aismiley",
-    "source_name": "AISmiley（AIニュース）",
-    "url": "https://aismiley.co.jp/ai_news/asteria-redcliff-robot-partnership/",
-    "published_at": "2026-12-03T08:45:48.000Z",
-    "og_image_url": "https://aismiley.co.jp/wp-content/uploads/2026/12/asteria-redcliff-robot-partnership-2.png",
-    "title_ja": "アステリアとレッドクリフがロボット事業で資本業務提携、導入から保守までの一貫体制で日本国内の社会実装を加速",
-    "summary_ja": "アステリアとレッドクリフがロボットソリューション事業で資本業務提携を締結した。 アステリアのソフトウェア開発力と、ドローンやロボットの運用に強みを持つレッドクリフのノウハウを統合し、選定から導入、保守運用までをワンストップで提供する体制を構築する。 単なる機材販売にとどまらず、現場での実用性を重視した運用支援を行うことで、人手不足が深刻な日本国内においてロボットの社会実装を本格化させる狙いだ。",
-    "translations": {
-      "ja": {
-        "title": "アステリアとレッドクリフがロボット事業で資本業務提携、導入から保守までの一貫体制で日本国内の社会実装を加速",
-        "summary": "アステリアとレッドクリフがロボットソリューション事業で資本業務提携を締結した。 アステリアのソフトウェア開発力と、ドローンやロボットの運用に強みを持つレッドクリフのノウハウを統合し、選定から導入、保守運用までをワンストップで提供する体制を構築する。 単なる機材販売にとどまらず、現場での実用性を重視した運用支援を行うことで、人手不足が深刻な日本国内においてロボットの社会実装を本格化させる狙いだ。"
-      },
-      "en": {
-        "title": "Asteria and Redcliff form capital alliance to accelerate commercial robot deployment in Japan via one-stop solutions",
-        "summary": "Asteria and Redcliff have entered into a capital and business alliance to streamline the deployment of robotic solutions across Japan. By merging Asteria’s enterprise software expertise with Redcliff’s operational experience in drones and field robotics, the partnership aims to provide a comprehensive, one-stop service model covering hardware selection, system integration, and ongoing maintenance. This move shifts the focus from simple equipment sales to holistic operational support, specifically designed to address Japan’s chronic labor shortages. For companies looking to integrate robotics, the takeaway is that successful automation projects at scale require moving beyond the hardware itself to integrated, support-heavy service layers that ensure consistent performance in real-world business environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-03T08:46:51.032Z"
   },
   {
     "id": "art-1796283121591-ssep4",
