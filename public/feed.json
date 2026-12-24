@@ -1,5 +1,82 @@
 [
   {
+    "id": "art-1798119333542-sggof",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/ya7yuki9612/articles/8920e4ab01dc9c",
+    "published_at": "2026-12-24T13:27:20.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--HNP3A9zE--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%259C%259F%25E5%258F%25B0%25E5%25A4%2589%25E6%259B%25B4%25E3%2582%2592%25E5%259B%25BA%25E5%25AE%259A%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AE%25E5%25A4%2596%25E3%2581%25AB%25E5%2588%2586%25E9%259B%25A2%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259AOpsFoundation%25E3%2581%25A8Python%25203.14%25E5%2588%2587%25E6%259B%25BF%25E3%2581%25AE%25E8%25A8%2598%25E9%258C%25B2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%25A4%25E3%2582%25B7%25E3%2583%2581%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSnl1V0RJMEpRSnlKZTk0UDFDTHQzajFGTTFUSHN0X1loT0ZSSXNGQzlOUHNiNThWTmM9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの自律化に向けた「土台」の分離：OpsFoundation設計とPython 3.14移行の教訓",
+    "summary_ja": "AIエージェント「OpsAgent」の運用において、固定タスクリストの実行と「実行基盤そのものの更新」を分離するOpsFoundation設計を導入した。 これまで実行系であるPython環境の切り替えやタスク定義変更は手動介入が必要だったが、これをOpsUpdater経由で承認制の更新として自動化。 開発者は、エージェントのタスクと基盤管理を別々に管理することで、自律運用とシステム安全性を両立できる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの自律化に向けた「土台」の分離：OpsFoundation設計とPython 3.14移行の教訓",
+        "summary": "AIエージェント「OpsAgent」の運用において、固定タスクリストの実行と「実行基盤そのものの更新」を分離するOpsFoundation設計を導入した。 これまで実行系であるPython環境の切り替えやタスク定義変更は手動介入が必要だったが、これをOpsUpdater経由で承認制の更新として自動化。 開発者は、エージェントのタスクと基盤管理を別々に管理することで、自律運用とシステム安全性を両立できる。"
+      },
+      "en": {
+        "title": "Decoupling foundations from task execution: How to handle Python 3.14 migrations for autonomous AI agents",
+        "summary": "The author refactored their AI agent infrastructure by creating 'OpsFoundation' to separate routine task execution from critical environment updates, specifically targeting Python 3.14 transitions. Previously, changing the underlying task definitions or runtime versions required manual intervention from the 'Dot' AI or the human developer, which broke the autonomous workflow. By implementing a new architecture where an 'OpsUpdater' service handles these base-level changes via an approval-based mechanism, the system can now perform its own maintenance without halting the active 'OpsAgent' worker. For builders, this decoupling is a crucial lesson: separating operational state changes from application logic ensures that agents can evolve their own infrastructure without losing the reliability required for fixed task lists."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-24T13:35:33.542Z"
+  },
+  {
+    "id": "art-1798119257758-b0qpa",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/elixir_livebook/n/n3d7e39a14297",
+    "published_at": "2026-12-24T13:30:55.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/355045914/rectangle_large_type_2_80f5ac6f5da0c48d0b030965b78d27e7.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "大分イベントの季節演出を自動化：毎日0時5分のビルドで「サンタのゆんと」を5拠点に展開する運用自動化の舞台裏",
+    "summary_ja": "特定の地域イベントの季節感を表現するため、CI/CDパイプラインを毎日0時5分に自動実行し、Webサイト上のキャラクター「ゆんと」の配置を5拠点に同期させる運用フローを構築。 単なる静的サイトの更新ではなく、ビルドの自動化を活用してイベントスケジュールと連動させる手法は、メンテナンス工数を最小化しつつ体験の鮮度を維持する優れた実例だ。",
+    "translations": {
+      "ja": {
+        "title": "大分イベントの季節演出を自動化：毎日0時5分のビルドで「サンタのゆんと」を5拠点に展開する運用自動化の舞台裏",
+        "summary": "特定の地域イベントの季節感を表現するため、CI/CDパイプラインを毎日0時5分に自動実行し、Webサイト上のキャラクター「ゆんと」の配置を5拠点に同期させる運用フローを構築。 単なる静的サイトの更新ではなく、ビルドの自動化を活用してイベントスケジュールと連動させる手法は、メンテナンス工数を最小化しつつ体験の鮮度を維持する優れた実例だ。"
+      },
+      "en": {
+        "title": "Automating seasonal web events: How daily 0:05 builds sync five 'Santa Yunto' locations across an Oita regional portal",
+        "summary": "To effectively capture the seasonal feel of regional events in Oita, the author implemented an automated workflow that triggers a site rebuild every day at 0:05. This process synchronizes the placement of the 'Yunto' character across five different event locations without requiring manual intervention. Instead of managing content changes ad-hoc, this method leverages CI/CD pipelines to map real-world schedules directly to site assets, ensuring consistency while minimizing daily operational overhead. For developers managing campaign-driven sites or location-based services, this integration of scheduling with standard deployment pipelines offers a scalable blueprint for keeping digital experiences fresh and relevant, demonstrating that automation is the key to balancing complex temporal requirements with lean, maintainable infrastructure."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-24T13:34:17.758Z"
+  },
+  {
+    "id": "art-1798119250908-7inb1",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+    "published_at": "2026-12-24T12:52:00.000Z",
+    "og_image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3914x2202+0+135/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2Fca%2F72a704a640c8af4769c639b6a87e%2Fap21078382174970.jpg",
+    "title_ja": "AI時代の暗号を嘲笑う冷戦の遺物「数字放送」、なぜ現代技術でも解読不能な「絶対的安全性」を維持できるのか",
+    "summary_ja": "AIによる暗号解読技術が進化する中、冷戦時代から続く謎の短波ラジオ「数字放送」が依然として解読不能であり続けている。 この放送は、複雑なアルゴリズムではなく「ワンタイムパッド」という極めて単純かつ数学的に破綻不可能な手法を用いている。 最新のAIモデルであっても、鍵が一度しか使われず完全にランダムである限り、理論上解読は不可能である。 現代のセキュリティ設計において、複雑さよりも「真のランダム性」こそが最強の防壁であることをこの事例は我々に再認識させてくれる。",
+    "translations": {
+      "ja": {
+        "title": "AI時代の暗号を嘲笑う冷戦の遺物「数字放送」、なぜ現代技術でも解読不能な「絶対的安全性」を維持できるのか",
+        "summary": "AIによる暗号解読技術が進化する中、冷戦時代から続く謎の短波ラジオ「数字放送」が依然として解読不能であり続けている。 この放送は、複雑なアルゴリズムではなく「ワンタイムパッド」という極めて単純かつ数学的に破綻不可能な手法を用いている。 最新のAIモデルであっても、鍵が一度しか使われず完全にランダムである限り、理論上解読は不可能である。 現代のセキュリティ設計において、複雑さよりも「真のランダム性」こそが最強の防壁であることをこの事例は我々に再認識させてくれる。"
+      },
+      "en": {
+        "title": "Why Cold War-era 'Number Stations' remain uncrackable by modern AI, proving the mathematical supremacy of old-school cryptography",
+        "summary": "As AI-driven decryption capabilities grow, mysterious Cold War-era shortwave 'number stations' remain ironically uncrackable. These broadcasts utilize the 'one-time pad' method, a primitive technique that relies on absolute randomness rather than complex computational puzzles. Because the key is truly random and used only once, it remains mathematically unbreakable regardless of the brute-force power or pattern-matching prowess of modern neural networks. For developers navigating the current security landscape, this serves as a critical reminder: true data security often stems from fundamental mathematical properties rather than algorithmic complexity. While we chase advanced encryption standards, the enduring nature of these analog signals proves that simple, one-time randomness remains the ultimate, tamper-proof defense against even the most sophisticated digital adversaries."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "研究"
+    ],
+    "created_at": "2026-12-24T13:34:10.908Z"
+  },
+  {
     "id": "art-1798118293792-vycqx",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7466,32 +7543,6 @@
     "created_at": "2026-12-23T18:03:28.870Z"
   },
   {
-    "id": "art-1798049002672-u0eha",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/soudan_soyogi/n/n1166d67eec1f",
-    "published_at": "2026-12-23T17:35:04.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/354577827/rectangle_large_type_2_de4dbf3d56cd0bdd140f91513ac4a699.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "開発の「ほったらかし」は失敗の元。30日間で562回の変更を重ねて分かった、個人開発でサービスを育て続けるための現実的アプローチとは？",
-    "summary_ja": "個人開発のサービス運営において、リリース後の「ほったらかし」は失敗の始まりだ。 介護支援事業「そよぎ」の運営者である筆者が過去30日間の記録を精査したところ、細かな修正や改善は計562回にのぼった。 華やかなローンチよりも、日々の絶え間ない微調整こそがサービスの寿命を延ばし、ユーザーへの信頼を築く。 一度作って満足せず、泥臭い改善を積み重ね続けることこそが、個人開発者が生き残る唯一の道である。",
-    "translations": {
-      "ja": {
-        "title": "開発の「ほったらかし」は失敗の元。30日間で562回の変更を重ねて分かった、個人開発でサービスを育て続けるための現実的アプローチとは？",
-        "summary": "個人開発のサービス運営において、リリース後の「ほったらかし」は失敗の始まりだ。 介護支援事業「そよぎ」の運営者である筆者が過去30日間の記録を精査したところ、細かな修正や改善は計562回にのぼった。 華やかなローンチよりも、日々の絶え間ない微調整こそがサービスの寿命を延ばし、ユーザーへの信頼を築く。 一度作って満足せず、泥臭い改善を積み重ね続けることこそが、個人開発者が生き残る唯一の道である。"
-      },
-      "en": {
-        "title": "Abandoning your product is a mistake; tracking 562 updates in 30 days shows the relentless daily grind needed for successful solo development.",
-        "summary": "Launching a product is rarely the finish line; in fact, the real work begins when you stop ignoring the maintenance phase. Reflecting on their own care support service, the author audited their commit logs and discovered a staggering 562 incremental changes over just 30 days. This finding underscores a hard truth for indie hackers: true service viability isn't built on a single feature launch but through the relentless, iterative polishing of the user experience. By refusing to let their project drift into obsolescence, the developer demonstrates that persistent, small-scale adjustments are the only way to build long-term trust and retention. For any solo builder, the lesson is that success demands a sustained, disciplined cycle of continuous improvements rather than one-off release hype."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-23T18:03:22.672Z"
-  },
-  {
     "id": "art-1798048992300-c56g6",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -11667,31 +11718,6 @@
     "created_at": "2026-12-23T01:48:03.371Z"
   },
   {
-    "id": "art-1797990462694-o3dzy",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/aifan_jp/articles/ec06fcf2ec2671",
-    "published_at": "2026-12-23T00:35:03.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--16hI7d6Q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E7%2594%259F%25E6%2588%2590%25E8%25A8%2598%25E4%25BA%258B%25E3%2581%25AE%25E9%2587%258D%25E8%25A4%2587%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25AF%25E3%2582%2592Python%25E6%25A8%2599%25E6%25BA%2596%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25A9%25E3%2583%25AA%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25EF%25BC%2588%25E6%2596%2587%25E5%25AD%25973-gram%2520Jaccard%25EF%25BC%258B%25E5%258C%2585%25E5%2590%25AB%25E7%258E%2587%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:aifanjp%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzllN2QzZmZjNjIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Python標準ライブラリだけで作る「AI記事の重複チェック」実装法――文字3-gramと包含率併用で検知精度を向上",
-    "summary_ja": "生成AIによる記事量産で課題となる「タイトルは違うが中身がほぼ同じ重複記事」を、外部ライブラリなしで検知する手法を解説。 日本語特有の形態素解析を行わず、文字列を3文字ずつ分解する「文字3-gram」を基盤に、Jaccard係数と包含率を組み合わせることで、意図しないコピペや類似コンテンツを効率的に洗い出す。 記事の完全一致検索では見落とされがちな類似性を精度高く判定できるため、SEO対策やコンテンツの品質管理を自動化したい開発者にとって有用な実装パターンとなる。",
-    "translations": {
-      "ja": {
-        "title": "Python標準ライブラリだけで作る「AI記事の重複チェック」実装法――文字3-gramと包含率併用で検知精度を向上",
-        "summary": "生成AIによる記事量産で課題となる「タイトルは違うが中身がほぼ同じ重複記事」を、外部ライブラリなしで検知する手法を解説。 日本語特有の形態素解析を行わず、文字列を3文字ずつ分解する「文字3-gram」を基盤に、Jaccard係数と包含率を組み合わせることで、意図しないコピペや類似コンテンツを効率的に洗い出す。 記事の完全一致検索では見落とされがちな類似性を精度高く判定できるため、SEO対策やコンテンツの品質管理を自動化したい開発者にとって有用な実装パターンとなる。"
-      },
-      "en": {
-        "title": "Building an AI-generated article duplicate checker with Python standard libs using character 3-grams and containment ratio",
-        "summary": "As AI content generation scales, identifying articles that are nearly identical despite different titles becomes crucial. This article provides a lightweight implementation using only Python's standard library, bypassing the need for heavy Japanese morphological analysis by utilizing character 3-grams to tokenize text. By combining the Jaccard similarity index with a containment ratio, developers can detect not only simple duplicates but also cases where shorter articles are entirely subsumed within longer ones. This approach catches content that standard file or title matching misses, providing a practical, zero-dependency solution for maintaining high content quality and SEO health. For developers building content pipelines, this logic offers a scalable way to automate quality control without adding external package bloat."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-23T01:47:42.694Z"
-  },
-  {
     "id": "art-1797989550849-w4ag9",
     "source_id": "source-aismiley",
     "source_name": "AISmiley（AIニュース）",
@@ -11716,32 +11742,6 @@
       "開発"
     ],
     "created_at": "2026-12-23T01:32:30.849Z"
-  },
-  {
-    "id": "art-1797988717468-pcw67",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/namespace/articles/pmp-ai-mistake-patterns",
-    "published_at": "2026-12-22T22:00:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--pDJrLQjQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2583%258D%25E3%2581%258D%25E3%2581%25AA%25E3%2581%258C%25E3%2582%2589%25E3%2581%25AE%25E8%25B3%2587%25E6%25A0%25BC%25E5%258B%2589%25E5%25BC%25B7%25E3%2581%25A7%25E3%2580%2581AI%25E3%2581%25AB%25E3%2580%258C%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AE%25E9%2596%2593%25E9%2581%2595%25E3%2581%2588%25E6%2596%25B9%25E3%2580%258D%25E3%2582%2592%25E8%25A6%258B%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:namespace%2528%25E3%2583%258D%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%25B9%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B9%2529%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjBmSVpXeDZJX1FHYU8wUjJ0R3BwbGtMcGN6aHJickhNUk5qQ3dKald1T0MxTTYxYmk9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "働きながらの短期合格術：PMP試験を15時間で突破した「AIによる誤答パターン分析」という学習戦略",
-    "summary_ja": "実務経験3年以上のPMが、わずか15時間の学習でPMP試験に一発合格した具体的な戦略を紹介。 試験勉強の核心は、過去問を解いて終わりにするのではなく、LLMを活用して「自分が繰り返し選んでしまう誤答の思考回路」を特定することにある。 単なる暗記ではなく、自分の弱点や論理の飛躍をAIに指摘させることで、限られた時間でも効率的にスコアを最大化できる。 この手法は資格試験だけでなく、選択式の試験対策における強力なハックになり得る。",
-    "translations": {
-      "ja": {
-        "title": "働きながらの短期合格術：PMP試験を15時間で突破した「AIによる誤答パターン分析」という学習戦略",
-        "summary": "実務経験3年以上のPMが、わずか15時間の学習でPMP試験に一発合格した具体的な戦略を紹介。 試験勉強の核心は、過去問を解いて終わりにするのではなく、LLMを活用して「自分が繰り返し選んでしまう誤答の思考回路」を特定することにある。 単なる暗記ではなく、自分の弱点や論理の飛躍をAIに指摘させることで、限られた時間でも効率的にスコアを最大化できる。 この手法は資格試験だけでなく、選択式の試験対策における強力なハックになり得る。"
-      },
-      "en": {
-        "title": "How a busy project manager used AI to spot recurring error patterns and pass the PMP in 15 hours",
-        "summary": "A project manager with three years of field experience passed the PMP exam in just 15 hours of study by shifting from rote memorization to targeted cognitive analysis. Instead of simply reviewing practice questions, the author fed their mistakes into an LLM to identify specific, recurring logic flaws and bias-driven error patterns. This strategy allowed the candidate to treat AI as a personalized tutor, uncovering gaps in their decision-making process that typical study guides would miss. By analyzing how they habitually chose the wrong answer, the author maximized efficiency during a time-crunched schedule. This methodology serves as a high-leverage template for anyone tackling multiple-choice professional certifications where identifying your specific mental shortcuts is the key to faster mastery."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-23T01:18:37.468Z"
   },
   {
     "id": "art-1797988689279-k7uk4",
