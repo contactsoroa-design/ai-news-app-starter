@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1798227228981-0vo6w",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/chenjs/articles/cffaa8ed712997",
+    "published_at": "2026-12-25T09:50:11.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--J5_Aml2n--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2594%25BB%25E5%2583%258F%25E7%2594%259F%25E6%2588%2590%25E3%2582%2592%25E5%2590%258C%25E6%259C%259F%25E3%2583%25AA%25E3%2582%25AF%25E3%2582%25A8%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25A7%25E5%25BE%2585%25E3%2581%25A4%25E3%2581%25AE%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2581%259F%25E8%25A9%25B1%2520%25E2%2580%2594%2520%25E3%2582%25BF%25E3%2582%25B9%25E3%2582%25AF%25E7%258A%25B6%25E6%2585%258B%25E6%25A9%259F%25E6%25A2%25B0%25E3%2583%25BB%25E5%2586%25AA%25E7%25AD%2589%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%25BB%25E3%2583%259D%25E3%2583%25BC%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E9%2580%2580%25E9%2581%25BF%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%25E3%2583%25A1%25E3%2583%25A2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E9%2599%2588%25E8%25A7%2581%25E5%25B1%25B1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjgxSDl3emxwSzRORDhMMFg2NEhxZU9oY0tJb1ZlZ2VHNEtnNzBNc2thVHZCdE9nPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "画像生成APIを同期リクエストから非同期へ切り替え：状態機械と冪等キーを用いた失敗に強いUX改善設計",
+    "summary_ja": "AI画像生成は応答に時間がかかり同期処理ではタイムアウトや失敗が多発する。 これを解決するため、リクエストを即座にキューへ回し、状態機械でタスクを管理する非同期アーキテクチャへと刷新した。 冪等キーによる再送ガードとポーリング実装を採用することで、ネットワーク切断やタイムアウトを許容しつつUXを維持する。 重い外部APIを組み込む開発者にとって、生成処理をリクエストと切り離して管理するこの設計パターンは必須の知識だ。",
+    "translations": {
+      "ja": {
+        "title": "画像生成APIを同期リクエストから非同期へ切り替え：状態機械と冪等キーを用いた失敗に強いUX改善設計",
+        "summary": "AI画像生成は応答に時間がかかり同期処理ではタイムアウトや失敗が多発する。 これを解決するため、リクエストを即座にキューへ回し、状態機械でタスクを管理する非同期アーキテクチャへと刷新した。 冪等キーによる再送ガードとポーリング実装を採用することで、ネットワーク切断やタイムアウトを許容しつつUXを維持する。 重い外部APIを組み込む開発者にとって、生成処理をリクエストと切り離して管理するこの設計パターンは必須の知識だ。"
+      },
+      "en": {
+        "title": "Replacing Synchronous AI Image Generation APIs with Asynchronous Polling, State Machines, and Idempotency Keys",
+        "summary": "AI image generation APIs often take too long to complete, causing HTTP timeouts and frustrating failure states in synchronous implementations. To fix this, the system was refactored into an asynchronous architecture where requests are queued immediately, and a state machine manages the task lifecycle. By enforcing idempotency keys for safe retries and implementing a polling mechanism, the application remains resilient against network drops and backend latency. For builders integrating heavy external AI services, separating long-running processes from the HTTP request-response cycle is critical. This architectural shift ensures that users aren't left waiting on a blocked connection and that the overall system reliability significantly increases despite the inherent instability of high-latency generative AI endpoints."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "画像生成"
+    ],
+    "created_at": "2026-12-25T19:33:48.981Z"
+  },
+  {
+    "id": "art-1798227161536-fkkn1",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/kkultem/articles/ed98f8c8cf05f1",
+    "published_at": "2026-12-25T12:35:29.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--dcu587K5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2584%25A1%25E6%2596%2599%25E3%2581%25AE%25E7%2594%259F%25E6%25B4%25BB%25E8%25A8%2588%25E7%25AE%2597%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%25929%25E5%2580%258B%25E3%2580%2581GitHub%2520Pages%25E3%2581%25A7%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%25A6%25E5%2585%25AC%25E9%2596%258B%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kkultem%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvay5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "GitHub Pagesを活用し、韓国生活に特化した無料の計算ツール9種を開発・公開―ログイン不要かつ広告なしのミニマル設計を実現",
+    "summary_ja": "GitHub Pagesを使い、韓国の社会保険や税制、家賃、旅行予算などを扱う生活計算ツール9種を個人開発・公開した。 スマホ検索時の広告に疲弊した経験から「ログイン不要・入力データは非送信・1画面完結」というUXを徹底している。 個人開発において、特定のニッチな社会制度や生活課題に焦点を当て、広告なしのツールを提供することはユーザーから高い信頼を獲得する有効な手段となる。",
+    "translations": {
+      "ja": {
+        "title": "GitHub Pagesを活用し、韓国生活に特化した無料の計算ツール9種を開発・公開―ログイン不要かつ広告なしのミニマル設計を実現",
+        "summary": "GitHub Pagesを使い、韓国の社会保険や税制、家賃、旅行予算などを扱う生活計算ツール9種を個人開発・公開した。 スマホ検索時の広告に疲弊した経験から「ログイン不要・入力データは非送信・1画面完結」というUXを徹底している。 個人開発において、特定のニッチな社会制度や生活課題に焦点を当て、広告なしのツールを提供することはユーザーから高い信頼を獲得する有効な手段となる。"
+      },
+      "en": {
+        "title": "Developer launches collection of 9 ad-free, minimal life-planning calculators on GitHub Pages, specifically tailored for Korean social and tax systems",
+        "summary": "A developer recently deployed nine specialized lifestyle calculators on GitHub Pages, covering critical Korean financial metrics like social insurance, tax exemptions, retirement payouts, and rental budgets. Frustrated by the ad-heavy experiences of existing mobile web tools, the project enforces a strict user experience: no logins, no server-side data processing, and a simple one-screen workflow. By focusing on the specific regulatory nuances of the Korean system—such as cross-border shopping VAT and 2026 tax thresholds—the developer created a utilitarian resource that prioritizes privacy over monetization. For individual developers, this project demonstrates that building highly reliable, ad-free solutions for niche, complex local regulations is a viable strategy to deliver genuine value without needing a backend server."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-25T19:32:41.536Z"
+  },
+  {
+    "id": "art-1798227155419-hm6sx",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/beaverlab/n/nf78c30ac0785",
+    "published_at": "2026-12-25T19:16:01.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/354074539/rectangle_large_type_2_ce057267599c8affdcc0bd866f766575.jpg?fit=bounds&quality=85&width=1280",
+    "title_ja": "AI営業システムの「工場」化とメンテナンスの泥沼：AI同士の通信役を卒業するための意思決定の自動化",
+    "summary_ja": "法人への営業メール送付を自動化するため、Webスクレイピングから送信までを「工場」のように構築したが、システムの故障対応でAIと人間が介在する非効率が発生した。 著者はAI同士の伝書鳩になるのを防ぐため、意思決定原則を共有ファイルに定義し、AIに権限と作業環境を委譲することで「メンテナンス機をメンテナンスする」ループから脱却した。 開発効率を最大化するには、AIに対して単なるタスク実行ではなく、判断基準を明確に共有することが不可欠である。",
+    "translations": {
+      "ja": {
+        "title": "AI営業システムの「工場」化とメンテナンスの泥沼：AI同士の通信役を卒業するための意思決定の自動化",
+        "summary": "法人への営業メール送付を自動化するため、Webスクレイピングから送信までを「工場」のように構築したが、システムの故障対応でAIと人間が介在する非効率が発生した。 著者はAI同士の伝書鳩になるのを防ぐため、意思決定原則を共有ファイルに定義し、AIに権限と作業環境を委譲することで「メンテナンス機をメンテナンスする」ループから脱却した。 開発効率を最大化するには、AIに対して単なるタスク実行ではなく、判断基準を明確に共有することが不可欠である。"
+      },
+      "en": {
+        "title": "From AI Sales System to Factory Maintenance: How Setting Decision Principles Stops You from Becoming an AI Interface",
+        "summary": "The author built a fully automated cold email pipeline, essentially an \"email factory\" handling everything from scraping corporate leads to delivery. However, system maintenance quickly turned the author into a manual interface between different AIs—relaying error reports and instructions back and forth, which proved unsustainable. To escape this loop of maintaining the machines that maintain the factory, the author codified explicit decision-making principles and adjusted agent permissions. By delegating authority instead of just tasks, the system finally passed 528 regression tests without constant manual intervention. The takeaway for builders is clear: to scale agent-based automation, you must treat your AI tools as autonomous workers by defining clear operating constraints rather than becoming the bottleneck in their communication chain."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-25T19:32:35.419Z"
+  },
+  {
+    "id": "art-1798227149137-20o7j",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/Gonzaa21/flowreplay",
+    "published_at": "2026-12-25T19:25:28.000Z",
+    "og_image_url": null,
+    "title_ja": "AIエージェントのツール呼び出しを記録・再現する「FlowReplay」公開、デバッグや動作検証を劇的に効率化",
+    "summary_ja": "AIエージェントが実行するツール呼び出しのシーケンスを記録し、特定条件で再実行できるオープンソースツール「FlowReplay」が公開された。 複雑な推論チェーンのデバッグや、エージェントの動作検証において、特定の実行結果を再現しやすくなるため開発効率が大幅に向上する。 AIエージェント開発において、ブラックボックス化しがちな推論プロセスの可視化とテスト自動化は、品質担保のための必須要件となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントのツール呼び出しを記録・再現する「FlowReplay」公開、デバッグや動作検証を劇的に効率化",
+        "summary": "AIエージェントが実行するツール呼び出しのシーケンスを記録し、特定条件で再実行できるオープンソースツール「FlowReplay」が公開された。 複雑な推論チェーンのデバッグや、エージェントの動作検証において、特定の実行結果を再現しやすくなるため開発効率が大幅に向上する。 AIエージェント開発において、ブラックボックス化しがちな推論プロセスの可視化とテスト自動化は、品質担保のための必須要件となるだろう。"
+      },
+      "en": {
+        "title": "FlowReplay launches as a new tool to record and replay AI agent tool calls for easier debugging",
+        "summary": "FlowReplay has been released as an open-source utility designed to record the exact sequence of tool calls executed by AI agents, allowing developers to replay these interactions under specific conditions. By capturing these sequences, the tool makes it significantly easier to debug complex inference chains and verify agent behaviors without needing to trigger the entire AI process from scratch each time. For builders creating autonomous agent workflows, the ability to replay granular tool calls solves the common issue of black-box inference, enabling faster iteration cycles and more robust testing protocols. Integrating this into your development stack is a practical way to ensure quality and consistency as agentic logic grows increasingly complex and harder to audit manually."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-25T19:32:29.137Z"
+  },
+  {
     "id": "art-1798226304371-4jedv",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -7727,33 +7831,6 @@
     "created_at": "2026-12-24T23:33:15.757Z"
   },
   {
-    "id": "art-1798155189362-zpkgy",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/catoocraft/n/n893553a2d6f5",
-    "published_at": "2026-12-24T23:31:58.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/355203020/rectangle_large_type_2_f23fa6e2ad8e8413138c68029f3819dc.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "日記アプリ「Memotto mp」に自動データ同期機能を追加、バックアップ忘れによるデータ損失を未然に防ぐ実装へ",
-    "summary_ja": "個人開発アプリ「Memotto mp」がアップデートされ、新たに「自動データ同期」機能が実装された。 長期利用で課題となりがちなバックアップ忘れを解消し、デバイス変更や意図せぬデータ消失のリスクを根本から低減する設計だ。 ユーザーの手間を省きつつデータの永続性を保証することは、生活記録系のツールにおいて継続率を高める重要なUX改善である。 開発者は、こうした「地味だが必須」なデータ管理機能の提供が、ユーザーの信頼獲得に直結することを再認識すべきだ。",
-    "translations": {
-      "ja": {
-        "title": "日記アプリ「Memotto mp」に自動データ同期機能を追加、バックアップ忘れによるデータ損失を未然に防ぐ実装へ",
-        "summary": "個人開発アプリ「Memotto mp」がアップデートされ、新たに「自動データ同期」機能が実装された。 長期利用で課題となりがちなバックアップ忘れを解消し、デバイス変更や意図せぬデータ消失のリスクを根本から低減する設計だ。 ユーザーの手間を省きつつデータの永続性を保証することは、生活記録系のツールにおいて継続率を高める重要なUX改善である。 開発者は、こうした「地味だが必須」なデータ管理機能の提供が、ユーザーの信頼獲得に直結することを再認識すべきだ。"
-      },
-      "en": {
-        "title": "Memotto mp diary app rolls out automatic data synchronization to prevent data loss from forgotten manual backups",
-        "summary": "The personal development diary app Memotto mp has officially launched an automatic data synchronization feature to address the common pain point of user-driven backups being forgotten over time. By automating the sync process, the update proactively mitigates the risk of data loss during device migrations or unexpected app deletions, ensuring long-term persistence for personal journals. Eliminating the manual burden of data management represents a critical UX enhancement that directly improves retention rates for lifestyle and productivity tools. For independent developers, this release underscores the vital importance of prioritizing invisible, robust infrastructure—features that may seem minor but are essential for building lasting user trust and maintaining the reliability of personal digital records."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-24T23:33:09.362Z"
-  },
-  {
     "id": "art-1798155181143-lsx30",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -9553,32 +9630,6 @@
       "開発"
     ],
     "created_at": "2026-12-24T16:04:22.812Z"
-  },
-  {
-    "id": "art-1798128256531-zlrm8",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.youtube.com/watch?v=XZ5ThIH5C1A",
-    "published_at": "2026-12-24T15:33:41.000Z",
-    "og_image_url": null,
-    "title_ja": "S&PがNvidiaの信用格付けを引き下げ、AI業界を巡る「循環型ファイナンス」のリスクと持続可能性に警鐘",
-    "summary_ja": "S&PグローバルがNvidiaの信用格付けを引き下げた背景には、AI投資熱がもたらす「循環型ファイナンス」の構造的な懸念がある。 大手テック企業がNvidiaからGPUを巨額購入し、そのNvidiaがまた投資収益を還元するループに依存した市場構造は、実際の需要と乖離するリスクを抱えている。 開発者や投資家は、単なるAIブームに踊らされるのではなく、実利に基づいた収益モデルを持つプロダクト開発への回帰が不可欠な局面に来ていると再認識すべきである。",
-    "translations": {
-      "ja": {
-        "title": "S&PがNvidiaの信用格付けを引き下げ、AI業界を巡る「循環型ファイナンス」のリスクと持続可能性に警鐘",
-        "summary": "S&PグローバルがNvidiaの信用格付けを引き下げた背景には、AI投資熱がもたらす「循環型ファイナンス」の構造的な懸念がある。 大手テック企業がNvidiaからGPUを巨額購入し、そのNvidiaがまた投資収益を還元するループに依存した市場構造は、実際の需要と乖離するリスクを抱えている。 開発者や投資家は、単なるAIブームに踊らされるのではなく、実利に基づいた収益モデルを持つプロダクト開発への回帰が不可欠な局面に来ていると再認識すべきである。"
-      },
-      "en": {
-        "title": "S&P downgrades Nvidia credit rating, raising critical concerns over the sustainability of AI-driven circular financing models",
-        "summary": "S&P Global’s recent downgrade of Nvidia’s credit standing shines a spotlight on the potential instability of current AI financing loops. The analysis suggests that the industry is trapped in a precarious circular pattern where massive tech giants purchase GPUs, effectively fueling the revenue growth of the very semiconductor companies that are often the primary investors in the AI ecosystem. This creates a feedback loop that may disconnect real-world end-user demand from artificial capital injection. For builders and product owners, this serves as a sober warning: the AI hype cycle is not a guaranteed perpetual growth engine. Professionals must prioritize concrete utility and sustainable revenue generation in their products rather than relying on an infrastructure bubble that could face significant corrections."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "開発"
-    ],
-    "created_at": "2026-12-24T16:04:16.531Z"
   },
   {
     "id": "art-1798125489117-h86am",
@@ -11687,32 +11738,6 @@
     "created_at": "2026-12-24T01:48:04.349Z"
   },
   {
-    "id": "art-1798075960361-hicwi",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/coresmithlab/articles/823fea68117155",
-    "published_at": "2026-12-24T00:16:57.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--S43OlL0c--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%259D%25E3%2581%25AE%25E3%2580%258C%25E3%2581%25AF%25E3%2581%2584%25E3%2580%258D%25E3%2580%2581%25E5%2590%258C%25E6%2584%258F%25E3%2581%2598%25E3%2582%2583%25E3%2581%2582%25E3%2582%258A%25E3%2581%25BE%25E3%2581%259B%25E3%2582%2593%2520%25E2%2580%2594%2520%25E9%259F%25B3%25E5%25A3%25B0AI%25E3%2581%258C%25E7%259B%25B8%25E3%2581%25A5%25E3%2581%25A1%25E3%2581%25A8%25E5%2590%258C%25E6%2584%258F%25E3%2582%2592%25E9%2596%2593%25E9%2581%2595%25E3%2581%2588%25E3%2582%258B%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Core-Smith%25EF%25BC%2588%25E9%259F%25B3%25E5%25A3%25B0%25E5%259F%25BA%25E7%259B%25A4%25E3%2581%25AE%25E9%258D%259B%25E5%2586%25B6%25E5%25B1%258B%25EF%25BC%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyNGMyNDc1Y2EuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "音声AI開発の落とし穴：日本語の「はい」を相づちと同意で混同しないためのモデル設計とコンテキスト管理",
-    "summary_ja": "日本語における「はい」は、単なる相づちから業務上の同意まで多義的であり、音声AIがこれを文脈なしに解釈すると致命的な判断ミスを招く。 モデルに状態を持たせない設計思想のもと、相づちと確定的な同意を厳密に区別するには、発話タイミングや直前のプロンプト履歴、非言語情報の統合が不可欠となる。 開発者は「はい」の多義性を前提に、ユーザーの意図を曖昧性から分離するロジックをシステム層で実装しなければならない。",
-    "translations": {
-      "ja": {
-        "title": "音声AI開発の落とし穴：日本語の「はい」を相づちと同意で混同しないためのモデル設計とコンテキスト管理",
-        "summary": "日本語における「はい」は、単なる相づちから業務上の同意まで多義的であり、音声AIがこれを文脈なしに解釈すると致命的な判断ミスを招く。 モデルに状態を持たせない設計思想のもと、相づちと確定的な同意を厳密に区別するには、発話タイミングや直前のプロンプト履歴、非言語情報の統合が不可欠となる。 開発者は「はい」の多義性を前提に、ユーザーの意図を曖昧性から分離するロジックをシステム層で実装しなければならない。"
-      },
-      "en": {
-        "title": "Voice AI Design Trap: Why 'Hai' in Japanese is Not Always Consent and How Developers Must Handle It",
-        "summary": "In Japanese voice AI development, the word 'hai' is a notorious trap because it functions as both a casual backchanneling signal (acknowledgment) and a formal declaration of consent. If an AI agent cannot distinguish these contexts, it will inevitably misinterpret user agreement, creating critical failures in transactional workflows. Developers building state-free models must explicitly architect logic that separates mere listener feedback from confirmed user acceptance. This requires strictly auditing the utterance timing, the previous turn’s prompt history, and integrating non-verbal cues. The practical lesson for builders is that you cannot treat natural language inputs as binary signals; you must design layers of disambiguation to ensure your agent understands exactly when 'hai' means 'yes' versus 'I'm listening.'."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-24T01:32:40.361Z"
-  },
-  {
     "id": "art-1798075947144-bb0kg",
     "source_id": "source-aismiley",
     "source_name": "AISmiley（AIニュース）",
@@ -12004,32 +12029,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-24T00:02:45.922Z"
-  },
-  {
-    "id": "art-1798069679165-9d8aj",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/da39nbv3/articles/kariokishelf-drag-drop-formats",
-    "published_at": "2026-12-23T11:30:03.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--HDdIiWfc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2590%258C%25E3%2581%2598%25E3%2583%2589%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B0%25EF%25BC%2586%25E3%2583%2589%25E3%2583%25AD%25E3%2583%2583%25E3%2583%2597%25E3%2581%25AA%25E3%2581%25AE%25E3%2581%25AB%25E3%2580%2581Explorer%25E3%2583%25BB%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2583%25BB%25E3%2583%259A%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A7%25E6%258C%2599%25E5%258B%2595%25E3%2581%258C%25E9%2581%2595%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%25E3%2580%2590C%2523%2520%252F%2520WinUI%25203%25E3%2580%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:nori3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSnBLTlRlS3QwaU41Tl93d0UtV3ZFOEtfYnpnVmV5MzhLajZLUldmZDlyQmJ5aHNTST1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Windows開発でハマるドラッグ＆ドロップの闇、アプリごとに挙動が異なる仕様と「KariokiShelf」開発で得た実装の教訓",
-    "summary_ja": "Windowsデスクトップアプリのドラッグ＆ドロップ実装は、相手側のアプリ（Explorerやブラウザ等）によって仕様や挙動が異なり、統一的なインターフェースを実現するのが極めて困難だ。 特に「KariokiShelf」という一時保管アプリを開発する中で、データ形式の互換性やドロップターゲットの要求仕様がアプリごとに全く違うことが分かった。",
-    "translations": {
-      "ja": {
-        "title": "Windows開発でハマるドラッグ＆ドロップの闇、アプリごとに挙動が異なる仕様と「KariokiShelf」開発で得た実装の教訓",
-        "summary": "Windowsデスクトップアプリのドラッグ＆ドロップ実装は、相手側のアプリ（Explorerやブラウザ等）によって仕様や挙動が異なり、統一的なインターフェースを実現するのが極めて困難だ。 特に「KariokiShelf」という一時保管アプリを開発する中で、データ形式の互換性やドロップターゲットの要求仕様がアプリごとに全く違うことが分かった。"
-      },
-      "en": {
-        "title": "Why Windows Drag-and-Drop Isn't Universal: Lessons Learned from Building a File Staging Utility with WinUI 3",
-        "summary": "Building a reliable drag-and-drop experience on Windows is deceptively complex because target applications—like File Explorer, web browsers, or MS Paint—handle data transfers through inconsistent, non-standardized implementations. While developing 'KariokiShelf,' a utility designed to temporarily hold files and text snippets, it became clear that simply utilizing native Windows APIs does not guarantee uniform behavior. Each receiving application enforces unique constraints on data formats and drop target acceptance protocols, creating a fragmented landscape for developers. For those building drag-and-drop tools, the core takeaway is that a functional UI requires building robust compatibility layers to normalize these disparate behaviors across the Windows ecosystem, rather than assuming OS-level support is universal and predictable."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-23T23:47:59.165Z"
   },
   {
     "id": "art-1798069658987-yyzl9",
