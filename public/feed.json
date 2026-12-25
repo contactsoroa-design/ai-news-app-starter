@@ -1,5 +1,84 @@
 [
   {
+    "id": "art-1798159688448-yzxe8",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/nyxsynth/articles/bf6f82a8292eab",
+    "published_at": "2026-12-25T00:18:14.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--8FrSEKi---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AEHTTP%2520402%25E6%25B1%25BA%25E6%25B8%2588%25E3%2581%25A7%25E3%2580%258C%25E6%259C%259F%25E9%2599%2590%25E5%2588%2587%25E3%2582%258C%25E2%2589%25A0%25E6%259C%25AA%25E6%25B1%25BA%25E6%25B8%2588%25E3%2580%258D%25E3%2582%2592%25E9%2598%25B2%25E3%2581%2590Python%25E6%25A8%2599%25E6%25BA%2596SQLite%2520WAL%25E5%25AE%259F%25E8%25A3%2585%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:NyxSynth%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlBZWDVCV2V1cjF1U2lfM1JrTGF6T1pMbEk2aTh1d0dIM19YQVBTeEx3ZTRzYU9fSTk9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントのHTTP 402決済における「未決済・期限切れ」回避術：Python標準SQLite WALによる確実なトランザクション管理",
+    "summary_ja": "自律型AIエージェントでHTTP 402決済を行う際、レシート受領前のクラッシュにより「支払い証明済みだが未決済」状態になる問題が頻発する。 これを防ぐには外部DBを避け、Python標準のSQLite WALモードを活用してトランザクションを原子的に管理するのが正攻法だ。 プロンプトによる予算制限はコンテキスト圧迫で消失しやすいため、開発者はコードレベルで確実な支払い状態の永続化を実装し、エージェントの暴走時でも課金整合性を担保する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントのHTTP 402決済における「未決済・期限切れ」回避術：Python標準SQLite WALによる確実なトランザクション管理",
+        "summary": "自律型AIエージェントでHTTP 402決済を行う際、レシート受領前のクラッシュにより「支払い証明済みだが未決済」状態になる問題が頻発する。 これを防ぐには外部DBを避け、Python標準のSQLite WALモードを活用してトランザクションを原子的に管理するのが正攻法だ。 プロンプトによる予算制限はコンテキスト圧迫で消失しやすいため、開発者はコードレベルで確実な支払い状態の永続化を実装し、エージェントの暴走時でも課金整合性を担保する必要がある。"
+      },
+      "en": {
+        "title": "Preventing AI Agent Payment Race Conditions: Implementing Atomic HTTP 402 Transactions with Python’s Native SQLite WAL Mode",
+        "summary": "When building autonomous AI agents that handle HTTP 402 payments, the most critical failure mode isn’t simple budget enforcement, but handling the race condition between signing a payment and receiving a receipt. If the process crashes or times out midway, you risk leaving the agent in an \"expired but unpaid\" state that complicates audit trails. The solution is to move away from relying on brittle system prompts for budget limits and instead use Python’s standard SQLite WAL mode to enforce atomic transaction logging locally. By ensuring the payment state is persisted before execution, developers can guarantee billing integrity even during crashes, transforming payment reliability from a prompt-based wish into an architecture-backed guarantee."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-25T00:48:08.448Z"
+  },
+  {
+    "id": "art-1798159679503-2aeaq",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/Hideki_Tamae/items/a6a82ef3bc4125ea1767",
+    "published_at": "2026-12-25T00:46:30.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY4NjE4MTklMkZkMTFjOTk3Njk1YzJhMjllZGMyODE0NDExYTgwZmFhMjk4NjMxOGY5JTJGbGFyZ2UucG5nJTNGMTc4NjYzMjg0NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Yzg2ZGNkZGZhNWVjOWM4OGFiZDRmYWQyOTUwYTc0Yzk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3c05a654f042bcae6086e153002a07fe?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9MiVFNSU4MCU4RCVFMyU4MCU4Mk9wZW5BSSVFMyU4MSVBRSVFMyU4MyVBQyVFMyU4MyU5RCVFMyU4MyVCQyVFMyU4MyU4OCVFMyU4MSVBNyVFMyU4MCU4RTY0JTI1JUUzJTgwJThGJUUzJTgxJUE4JUUzJTgwJThFMzglMjUlRTMlODAlOEYlRTMlODElOEMlRTUlODglODYlRTYlQUYlOEQlRTMlODElQUUlRTklODElOTUlRTMlODElODYlRTYlOTUlQjAlRTUlQUQlOTclRTMlODElQTAlRTMlODElQTglRTUlODglODYlRTMlODElOEIlRTMlODElQTMlRTMlODElOUYlRTYlOTclQTUlRTMlODAlODElRTglODclQUElRTUlODglODYlRTMlODElQUVRaWl0YSVFMyU4MyVBQSVFMyU4MyU5RCVFMyU4MiVCOCVFMyU4MyU4OCVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTkyYTg0MWRhZGJmNzAzN2U0ZmNiN2FlNzA1ZTg0MWU5&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBIaWRla2lfVGFtYWUmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xOThkYTFkYzQ3ZmNhMWVmNzA2Y2JiNmVkOWIzNThkNw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=4afe76aaefebb9a7f99bacc66cac889a",
+    "title_ja": "Qiita自動投稿リポジトリのコミット数と公開記事数を比較検証。直近50コミットで判明した「2倍」という乖離の正体とは",
+    "summary_ja": "OpenAIのレポートで「分母の違う数字」の混同が議論を呼ぶ中、Qiitaへの自動投稿リポジトリにおける自身の直近50コミット履歴を検証したところ、実際の公開記事数に対して「2倍」の数値となっていることが判明した。 修正や再投稿のログがそのままカウントに混入するため、開発者にとって「ツール実行ログ」と「実績指標」を等号で結ぶことの危険性が浮き彫りとなった。 自動化プロセスの指標設計における重要な示唆である。",
+    "translations": {
+      "ja": {
+        "title": "Qiita自動投稿リポジトリのコミット数と公開記事数を比較検証。直近50コミットで判明した「2倍」という乖離の正体とは",
+        "summary": "OpenAIのレポートで「分母の違う数字」の混同が議論を呼ぶ中、Qiitaへの自動投稿リポジトリにおける自身の直近50コミット履歴を検証したところ、実際の公開記事数に対して「2倍」の数値となっていることが判明した。 修正や再投稿のログがそのままカウントに混入するため、開発者にとって「ツール実行ログ」と「実績指標」を等号で結ぶことの危険性が浮き彫りとなった。 自動化プロセスの指標設計における重要な示唆である。"
+      },
+      "en": {
+        "title": "Developer analysis reveals 2x discrepancy between repository commit history and actual published article count on automated Qiita pipelines",
+        "summary": "Following recent debates regarding misinterpretation of AI performance statistics, a developer analyzed their own automated Qiita posting repository to compare git commit frequency against actual published article counts. The investigation revealed a '2x' discrepancy: counting commits directly as 'published articles' drastically inflates the actual productivity metric, as refactors, edits, and failed attempts are bundled into the git history. This finding serves as a cautionary tale for builders relying on commit logs as a proxy for output quality. The core takeaway is that developers must architect separate telemetry for meaningful milestones rather than assuming process-oriented logs accurately represent final product output. Relying on raw git commits as a performance indicator leads to dangerously misleading data insights."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-25T00:47:59.503Z"
+  },
+  {
+    "id": "art-1798159673125-8lnxd",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/nifty_human2721/n/nb05e75a57c37",
+    "published_at": "2026-12-25T00:47:03.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/355247435/rectangle_large_type_2_92f27be44d32d1331f3bd3b647cf4222.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "自作ゲーム『重力オセロ』が進化、連鎖機能で1手平均2.55石・最大14石の裏返しを実現するメカニズム",
+    "summary_ja": "個人開発ゲーム『重力オセロ』に、裏返った石が周囲を誘爆させる「連鎖モード」を12月23日に追加した。 この仕組みにより、1手あたりの平均裏返し数は2.55石、最大では14石もの大量反転が可能となり、従来のオセロとは異なるパズル的な戦略性が生まれた。 単なるルール追加が、既存のゲームロジックにどれほどの深みとリプレイ性を付与できるかを示す好例と言える。",
+    "translations": {
+      "ja": {
+        "title": "自作ゲーム『重力オセロ』が進化、連鎖機能で1手平均2.55石・最大14石の裏返しを実現するメカニズム",
+        "summary": "個人開発ゲーム『重力オセロ』に、裏返った石が周囲を誘爆させる「連鎖モード」を12月23日に追加した。 この仕組みにより、1手あたりの平均裏返し数は2.55石、最大では14石もの大量反転が可能となり、従来のオセロとは異なるパズル的な戦略性が生まれた。 単なるルール追加が、既存のゲームロジックにどれほどの深みとリプレイ性を付与できるかを示す好例と言える。"
+      },
+      "en": {
+        "title": "Gravity Othello adds chain reaction mechanics, achieving an average of 2.55 flips and up to 14 per turn",
+        "summary": "The indie game project Gravity Othello has introduced a new 'Chain Reaction' mode, released on December 23, where flipping a piece can trigger subsequent flips of adjacent pieces. This mechanic fundamentally changes the game’s depth, allowing an average of 2.55 stone flips per turn and peaking at a massive 14 flips in a single move. By transforming the standard Othello logic into a more complex puzzle-like experience, this update demonstrates how targeted rulesets can drastically increase gameplay variance and strategic engagement. For solo developers, this serves as an effective case study in how layering simple, deterministic game logic can add significant replay value to an otherwise static board game model."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-25T00:47:53.125Z"
+  },
+  {
     "id": "art-1798158795912-5vke6",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -8872,32 +8951,6 @@
     "created_at": "2026-12-24T00:17:49.084Z"
   },
   {
-    "id": "art-1798070579792-3sza3",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/keiji_ai_japan/items/59f5bd52930a1b4e6d03",
-    "published_at": "2026-12-23T23:34:08.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTIwNjg0JTJGNWNkZWY3YWY2NjdiZjE3ZDZhMWZkODExYmUwNTIxODZiNTNhNmFiNyUyRmxhcmdlLnBuZyUzRjE3OTI2NDQ1Mjc_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWFjOTYxZmMyOTIyOWJmMjEyOWU1OGEyMGMyZmNkMDE3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dc73f9f2c38f841715cf91b5d6bfee0c4?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JTg3JUE4JUU1JUJBJThBJUU4JUE5JUE2JUU5JUE4JTkzJUUzJTgxJUFFJUUzJTgyJUI3JUUzJTgyJUI5JUUzJTgzJTg2JUUzJTgzJTlFJUUzJTgzJTg2JUUzJTgyJUEzJUUzJTgzJTgzJUUzJTgyJUFGJUUzJTgzJUFDJUUzJTgzJTkzJUUzJTgzJUE1JUUzJTgzJUJDJUUzJTgxJUFCTExNJUUzJTgyJTkyJUUzJTgxJUE5JUUzJTgxJTg2JUU5JTgxJUE5JUU1JUJGJTlDJUUzJTgxJTk1JUUzJTgxJTlCJUUzJTgyJThCJUUzJTgxJThCJUVGJUJDJTlBJUUzJTgzJUFGJUUzJTgzJUJDJUUzJTgyJUFGJUUzJTgzJTk1JUUzJTgzJUFEJUUzJTgzJUJDJUUzJTgxJUE4QUklRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODgmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1jZGYyNjZiYmU1YzA3N2UwZjAzM2U0MDQ4ZWQyNDY5MQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrZWlqaV9haV9qYXBhbiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTgxNDZkMGZlN2YxZGU2MGFhMjY4Mjk1MTdhNjFkNWVj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=35077e11b370a6b8365ec24ad2e2d970",
-    "title_ja": "臨床試験システマティックレビューをAIで効率化：TrialMindチームが挑むLLM適応の技術的課題とエージェント設計",
-    "summary_ja": "臨床試験のシステマティックレビュー（SLR）は厳密な網羅性と正確性が求められ、膨大な文献検索を人間が行うと数ヶ月を要する。 TrialMindチームは、このプロセスをAIエージェントで自動化するため、LLMの推論能力を臨床特化型タスクに応用する手法を公開した。 単にLLMを叩くだけでは不十分であり、専門的な検索フィルタリング、重複排除、および根拠追跡の精度をどう担保するかが、信頼性の高い医療AI開発の鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "臨床試験システマティックレビューをAIで効率化：TrialMindチームが挑むLLM適応の技術的課題とエージェント設計",
-        "summary": "臨床試験のシステマティックレビュー（SLR）は厳密な網羅性と正確性が求められ、膨大な文献検索を人間が行うと数ヶ月を要する。 TrialMindチームは、このプロセスをAIエージェントで自動化するため、LLMの推論能力を臨床特化型タスクに応用する手法を公開した。 単にLLMを叩くだけでは不十分であり、専門的な検索フィルタリング、重複排除、および根拠追跡の精度をどう担保するかが、信頼性の高い医療AI開発の鍵となる。"
-      },
-      "en": {
-        "title": "TrialMind reveals technical frameworks for deploying LLMs into high-stakes clinical systematic reviews",
-        "summary": "Systematic literature reviews (SLRs) in clinical trials require extreme rigor and completeness, often forcing human researchers to spend months manually sifting through medical databases. The TrialMind project has released a technical roadmap detailing how LLM-based agents can automate these workflows without sacrificing scientific integrity. Their approach moves beyond simple prompting, focusing instead on robust search filtering, automated deduplication, and precise source-traceability protocols necessary for healthcare validation. For developers building domain-specific agents, the lesson is clear: accuracy in specialized fields like medicine is not solved by raw model scale, but by rigid, verifiable agentic guardrails that prioritize citation provenance and structured reasoning over generalized conversational performance. Building for regulated domains requires prioritizing verifiable truth over fluid generation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-24T00:02:59.792Z"
-  },
-  {
     "id": "art-1798070572606-anvud",
     "source_id": "source-aws-ml",
     "source_name": "AWS Machine Learning Blog",
@@ -11447,32 +11500,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-23T10:18:38.367Z"
-  },
-  {
-    "id": "art-1798021112064-duz0r",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/deepgroove_blog/articles/51c43778cb3c69",
-    "published_at": "2026-12-23T00:04:30.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--kw2Xt2kq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Cowork%25E3%2582%2592%25E5%2588%25A9%25E7%2594%25A8%25E3%2581%2597%25E5%25A7%258B%25E3%2582%2581%25E3%2581%25A6%25E3%2580%2581%25E6%259C%2580%25E5%2588%259D%25E3%2581%258B%25E3%2582%2589%25E3%2582%2584%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258A%25E3%2581%258F%25E3%2581%25B9%25E3%2581%258D%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%25E3%2581%25A8%25E5%25BE%2597%25E3%2582%2589%25E3%2582%258C%25E3%2581%259F%25E3%2583%2591%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%259E%25E3%2583%25B3%25E3%2582%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Deep%2520Groove%2520%25E4%25BB%258A%25E4%25BA%2595%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY2NjJhOTMwYjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Deep%2520Groove%2520Product%2520%2526...%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBiNjA2ZDkyZTAuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Cowork導入でバックオフィス業務を自動化：1年間の運用で得られた業務効率化の成果と最初に設定すべきベストプラクティスを解説",
-    "summary_ja": "財務・人事・法務を一人で担うバックオフィス担当者が、Claude Coworkを活用して業務効率を劇的に改善した実体験を共有。 導入初期に設定すべきプロジェクト連携の最適化やチーム設計のノウハウを解説し、1年間の運用でどの程度の生産性が向上したかを定量的に振り返る。 LLMを単なるチャットツールとしてではなく、自律的なワークフローの基盤として組み込むための具体的な戦略を示す。",
-    "translations": {
-      "ja": {
-        "title": "Claude Cowork導入でバックオフィス業務を自動化：1年間の運用で得られた業務効率化の成果と最初に設定すべきベストプラクティスを解説",
-        "summary": "財務・人事・法務を一人で担うバックオフィス担当者が、Claude Coworkを活用して業務効率を劇的に改善した実体験を共有。 導入初期に設定すべきプロジェクト連携の最適化やチーム設計のノウハウを解説し、1年間の運用でどの程度の生産性が向上したかを定量的に振り返る。 LLMを単なるチャットツールとしてではなく、自律的なワークフローの基盤として組み込むための具体的な戦略を示す。"
-      },
-      "en": {
-        "title": "Optimizing Claude Cowork for Back-Office Operations: One Year of Productivity Gains and Essential Initial Setup Strategies",
-        "summary": "This retrospective details a solo back-office operator’s one-year journey of scaling operations—spanning finance, HR, legal, and IT—by integrating Claude Cowork into their daily workflow. The author shares critical setup best practices, specifically how to configure project linkages and team structures early on, to transform the AI from a simple chatbot into a functional coworker. By implementing these foundational strategies, the operator achieved significant, measurable productivity gains over the year. The piece serves as a tactical guide for builders and operators looking to move beyond basic prompting and instead architect autonomous workflows that can handle multi-disciplinary administrative burdens at scale. It underscores why upfront structural organization is the key to long-term AI-driven efficiency."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-23T10:18:32.064Z"
   },
   {
     "id": "art-1798021085813-mr4nb",
@@ -54420,33 +54447,5 @@
       "開発"
     ],
     "created_at": "2026-11-25T01:01:57.451Z"
-  },
-  {
-    "id": "art-1795567611486-majt5",
-    "source_id": "source-claude-platform",
-    "source_name": "Claude Platform Release Notes",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-connector-sign-in-counts",
-    "published_at": "2026-11-23T00:00:00.000Z",
-    "og_image_url": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
-    "title_ja": "Claude Enterprise Analytics API修正、コネクタ利用ユーザーのカウント漏れを解消し正確性を向上",
-    "summary_ja": "Claude Enterprise Analytics APIの「Get Connector Usage」エンドポイントにおいて、コネクタを利用するユーザーがカウントされない不具合が修正された。 今回の更新により、`individual_auth_distinct_user_count`および`managed_auth_distinct_user_count`で、2026年11月19日以降のデータにおいて正確な数値が反映されるようになった。",
-    "translations": {
-      "ja": {
-        "title": "Claude Enterprise Analytics API修正、コネクタ利用ユーザーのカウント漏れを解消し正確性を向上",
-        "summary": "Claude Enterprise Analytics APIの「Get Connector Usage」エンドポイントにおいて、コネクタを利用するユーザーがカウントされない不具合が修正された。 今回の更新により、`individual_auth_distinct_user_count`および`managed_auth_distinct_user_count`で、2026年11月19日以降のデータにおいて正確な数値が反映されるようになった。"
-      },
-      "en": {
-        "title": "Claude Enterprise Analytics API fix resolves connector usage undercounting issues, affecting data since November 19",
-        "summary": "Anthropic has deployed a critical fix for the Get Connector Usage endpoint within the Claude Enterprise Analytics API, resolving an issue where users leveraging connectors were incorrectly excluded from usage metrics. Specifically, fields such as `individual_auth_distinct_user_count` and `managed_auth_distinct_user_count` will now accurately include these users, potentially resulting in higher totals or non-null values for data points captured from November 19, 2026, onward. Since this correction retroactively impacts data fetched for those dates, organizations relying on this API for audit logs or internal reporting should perform a data pull to reconcile their previous analytics. Builders should note that connector-based sessions were previously underreported, so current dashboards may see an uptick in user activity metrics following this deployment."
-      }
-    },
-    "tool_tags": [
-      "Claude"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-11-25T00:46:51.486Z"
   }
 ]
