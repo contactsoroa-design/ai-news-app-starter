@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1798284792056-l92es",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/xiangru/articles/6af1f144a30318",
+    "published_at": "2026-12-26T07:49:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--jQ2Wegwt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Codex%2520Hooks%25E3%2581%25A7%25E5%258D%25B1%25E9%2599%25BA%25E3%2581%25AA%25E3%2582%25B3%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2589%25E3%2582%2592%25E5%25AE%259F%25E8%25A1%258C%25E5%2589%258D%25E3%2581%25AB%25E3%2583%2596%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%25E3%2581%2599%25E3%2582%258B%25E5%25AE%2589%25E5%2585%25A8%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%2588%25E3%2581%25AE%25E4%25BD%259C%25E3%2582%258A%25E6%2596%25B9%25EF%25BC%2588%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%2597%25E3%2583%2588%25E5%2585%25A8%25E6%2596%2587%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%258D%2597%25E6%25A0%2584%25E7%259B%25B8%25E5%25A6%2582%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzhxeEpQREYtQjhGV3NiblZLMTdMQ2M5YzZXUlI0Z2toWmlvT2tOM2Nra3o3ZGZTOD1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの暴走を防ぐ：Codex Hooksを活用した危険コマンド実行ブロッキングの実装手法（コード全文公開）",
+    "summary_ja": "AIコーディングエージェントが持つシェル実行権限の悪用リスクを回避するため、プロンプト指示ではなく、実行経路に直接セキュリティ制約を組み込む「Codex Hooks」の手法を解説。 具体的には、特定の危険なコマンドやディレクトリ操作を検知した時点でプロセスを強制遮断するゲートウェイ層の実装を紹介する。 口約束のようなLLMへの制御に頼らず、実行環境側に物理的なガードレールを敷くことで、再帰的削除などの致命的な操作を確実に阻止する方法を学ぶ。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの暴走を防ぐ：Codex Hooksを活用した危険コマンド実行ブロッキングの実装手法（コード全文公開）",
+        "summary": "AIコーディングエージェントが持つシェル実行権限の悪用リスクを回避するため、プロンプト指示ではなく、実行経路に直接セキュリティ制約を組み込む「Codex Hooks」の手法を解説。 具体的には、特定の危険なコマンドやディレクトリ操作を検知した時点でプロセスを強制遮断するゲートウェイ層の実装を紹介する。 口約束のようなLLMへの制御に頼らず、実行環境側に物理的なガードレールを敷くことで、再帰的削除などの致命的な操作を確実に阻止する方法を学ぶ。"
+      },
+      "en": {
+        "title": "Building safety gates with Codex Hooks: Blocking dangerous shell commands for AI coding agents",
+        "summary": "AI coding agents with shell access pose a critical risk when they execute destructive commands like 'rm' or 'sudo' in the background. Relying on prompt instructions to forbid dangerous actions is ineffective because models eventually forget constraints within long contexts. This guide introduces 'Codex Hooks,' a robust architecture that embeds security restrictions directly into the execution path rather than the conversation layer. By implementing a gateway that inspects and intercepts commands before they hit the shell, developers can create a physical guardrail that automatically halts unauthorized system modifications. This approach ensures that even if an agent hallucinates or goes rogue, your infrastructure remains protected from accidental or malicious recursive deletion, establishing a zero-trust model for autonomous code execution environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-26T11:33:12.056Z"
+  },
+  {
+    "id": "art-1798284783390-k42wd",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/jin112343/items/3cfca61a3038f029395f",
+    "published_at": "2026-12-26T11:18:25.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzkyOTExNyUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc5ODE1Nzk2OT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NzVkMTkzZTE5NWY5NjZmMDI1NzgwYTAxYmE4NzFjYmM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Debd0c7999ba8c7f9d9386ae5a6d250bb?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODglRTMlODElQUIlRTklODElOEIlRTclOTQlQTglRTMlODIlOTIlRTQlQkIlQkIlRTMlODElOUIlRTMlODIlOEIlRTMlODElQTglRTMlODElOEQlRTMlODAlODElRTYlODklQkYlRTglQUElOEQlRTMlODIlOTIlRTYlQUUlOEIlRTMlODElOTklRTYlOTMlOEQlRTQlQkQlOUMlRTMlODElQTglRTYlQUUlOEIlRTMlODElOTUlRTMlODElQUElRTMlODElODQlRTYlOTMlOEQlRTQlQkQlOUMlRTMlODElQUUlRTclQjclOUElRTUlQkMlOTUlRTMlODElOEQmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz04MjYxNjA1NjlmNDFkNThjZjdhNTY4NjI2MWNjMjIzMw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBqaW4xMTIzNDMmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz00NmJhNmQ4NWJlZjRiYzEyMDFiZmZkZmJlMTAwOTFkZQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=7a741ddd930fc94a3012cb34f03e53e3",
+    "title_ja": "AIエージェントへの業務委任における「承認が必要な操作」の判断基準：作業スピードではなく事故防止を最優先にした線引きの考え方",
+    "summary_ja": "AIエージェントに運用を任せる際、どこまで自動化し、どこで人間が承認すべきかの判断基準を「作業の速さ」ではなく「事故の防ぎやすさ」に基づいて再定義した。 取り返しのつく定型作業は自動化し、対外的なやり取りや本人性が必要な手続きは承認必須とするというシンプルな区分を採用。 AI運用を実務に組み込む際、速度を追求して自動化を進めるのではなく、失敗した際の影響範囲から「人間の介在」をどこに残すべきかを戦略的に設計することが、安全なAIエージェント運用の要となる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントへの業務委任における「承認が必要な操作」の判断基準：作業スピードではなく事故防止を最優先にした線引きの考え方",
+        "summary": "AIエージェントに運用を任せる際、どこまで自動化し、どこで人間が承認すべきかの判断基準を「作業の速さ」ではなく「事故の防ぎやすさ」に基づいて再定義した。 取り返しのつく定型作業は自動化し、対外的なやり取りや本人性が必要な手続きは承認必須とするというシンプルな区分を採用。 AI運用を実務に組み込む際、速度を追求して自動化を進めるのではなく、失敗した際の影響範囲から「人間の介在」をどこに残すべきかを戦略的に設計することが、安全なAIエージェント運用の要となる。"
+      },
+      "en": {
+        "title": "Establishing boundaries for AI agent delegation: Why safety and error prevention must override speed in your automation strategy",
+        "summary": "When delegating operational tasks to AI agents, the critical decision for automation boundaries should not be based on speed, but rather on preventing catastrophic accidents. This framework divides operations into three categories: routine tasks that are easily reversible should be fully automated, external interactions require human approval, and sensitive procedures involving personal identity must remain manual. For builders, the key lesson is not to push for maximum automation immediately, but to strategically define where human intervention remains necessary based on the blast radius of a potential failure. By prioritizing safety over throughput, engineers can effectively scale AI operations without the risk of unrecoverable errors occurring when an agent executes a faulty command in production."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-26T11:33:03.390Z"
+  },
+  {
+    "id": "art-1798284776869-ggy69",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/dreamy_deer6985/n/n433028f97ee8",
+    "published_at": "2026-12-26T11:15:38.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/356110677/rectangle_large_type_2_ff3ab68e31408ab00afa6bb8d2cd6753.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "「30万閲覧で課金0」の衝撃――SNSでバズらせるより重要な、個人開発が広告費ゼロでも売上を生むための「地味な」集客改善策3選",
+    "summary_ja": "多くの個人開発者が「SNSでのバズ」を成長の必須条件と考えがちだが、30万閲覧を集めても課金ゼロという現実は少なくない。 本記事では、華やかな拡散に頼らず、地味ながらも着実に収益へと繋げるための集客・改善手法を3つに絞って解説する。 SNSでの拡散はあくまで一過性のアテンションであり、長期的な収益化には、プロダクトの文脈に合致したユーザーを確実に捕まえる堅実な動線設計こそが、副業開発者が最初に取り組むべき重要な戦略となる。",
+    "translations": {
+      "ja": {
+        "title": "「30万閲覧で課金0」の衝撃――SNSでバズらせるより重要な、個人開発が広告費ゼロでも売上を生むための「地味な」集客改善策3選",
+        "summary": "多くの個人開発者が「SNSでのバズ」を成長の必須条件と考えがちだが、30万閲覧を集めても課金ゼロという現実は少なくない。 本記事では、華やかな拡散に頼らず、地味ながらも着実に収益へと繋げるための集客・改善手法を3つに絞って解説する。 SNSでの拡散はあくまで一過性のアテンションであり、長期的な収益化には、プロダクトの文脈に合致したユーザーを確実に捕まえる堅実な動線設計こそが、副業開発者が最初に取り組むべき重要な戦略となる。"
+      },
+      "en": {
+        "title": "Why 300,000 viral views yielded zero revenue: The three 'boring' marketing strategies that actually drive sustainable sales for solo builders",
+        "summary": "Many solo builders assume that viral social media traffic is the golden ticket to monetization, yet data proves that 300,000 views can frequently result in zero paying customers. This article deconstructs why chasing viral metrics is often a distraction and outlines three reliable, low-profile acquisition strategies that actually convert users into paying subscribers without spending a dime on ads. Instead of relying on the ephemeral nature of social media spikes, developers should focus on building direct, intent-driven funnels that reach users exactly when they are looking for a solution. For independent builders, the practical takeaway is that sustainable growth comes from boring, repeatable processes that match product value to specific user problems rather than hollow vanity metrics."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "マーケ・集客・ASO",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-26T11:32:56.869Z"
+  },
+  {
+    "id": "art-1798284769513-4o5hs",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/shoyomayabot/articles/ds930-ai-driven-dev-guide",
+    "published_at": "2026-12-26T10:08:44.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0KJMpVvH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B8%25E3%2582%25BF%25E3%2583%25AB%25E5%25BA%2581%25E3%2580%258CAI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E5%25AE%259F%25E8%25B7%25B5%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2580%258D%25E3%2582%2592%25E8%25AA%25AD%25E3%2582%2593%25E3%2581%25A7%25E3%2580%2581%25E5%25AE%259F%25E9%259A%259B%25E3%2581%25AE%25E6%25A5%25AD%25E5%258B%2599%25E3%2581%25AB%25E5%25BD%2593%25E3%2581%25A6%25E3%2581%25AF%25E3%2582%2581%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:mayabot%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "デジタル庁「AI駆動開発実践ガイドブック」全96ページ公開：AIエージェント活用の精度を高める7つのプロンプト型と実務への応用手法",
+    "summary_ja": "デジタル庁が公開した「AI駆動開発実践ガイドブック（DS-930）」は、政府システム構築を想定しつつも、民間の受託開発に即戦力で転用可能なAIコーディングのベストプラクティス集だ。 特にAIの出力精度を引き上げるための「7つの型」や、チェックリストを活用したレビュープロセスは、エンジニアの生産性を劇的に変える即効性がある。 開発者が既存の業務フローにAIエージェントを組み込み、品質を担保しながら開発スピードを最大化するためのロードマップとして極めて有用な一冊と言える。",
+    "translations": {
+      "ja": {
+        "title": "デジタル庁「AI駆動開発実践ガイドブック」全96ページ公開：AIエージェント活用の精度を高める7つのプロンプト型と実務への応用手法",
+        "summary": "デジタル庁が公開した「AI駆動開発実践ガイドブック（DS-930）」は、政府システム構築を想定しつつも、民間の受託開発に即戦力で転用可能なAIコーディングのベストプラクティス集だ。 特にAIの出力精度を引き上げるための「7つの型」や、チェックリストを活用したレビュープロセスは、エンジニアの生産性を劇的に変える即効性がある。 開発者が既存の業務フローにAIエージェントを組み込み、品質を担保しながら開発スピードを最大化するためのロードマップとして極めて有用な一冊と言える。"
+      },
+      "en": {
+        "title": "Japan's Digital Agency Releases 96-Page AI-Driven Development Guide: 7 Prompting Patterns to Optimize AI Coding Agents",
+        "summary": "Japan’s Digital Agency recently published the comprehensive 'AI-Driven Development Practice Guidebook' (DS-930), outlining systematic workflows for using coding agents in government information systems. While designed for public sector procurement, the guide’s methodology—specifically the seven prompt patterns to enhance AI output accuracy—is highly applicable to private sector software engineering. The document bridges the gap between theoretical AI potential and reliable production by offering concrete checklists and review protocols that keep AI-generated code quality in check. For builders navigating the shift to AI-augmented development, this guide acts as a practical handbook for standardizing prompts and integrating agents into professional delivery cycles, ultimately turning AI from an experimental tool into a robust, repeatable development resource."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-26T11:32:49.513Z"
+  },
+  {
     "id": "art-1798283902429-mobaf",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -7857,33 +7962,6 @@
     "created_at": "2026-12-25T14:36:03.444Z"
   },
   {
-    "id": "art-1798209340752-lsuig",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/kotaro_ai_lab/items/91053e24914bcd23cf02",
-    "published_at": "2026-12-25T14:29:37.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzkyNzE4NCUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc3MDk1MTM5Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZmI1Y2IwYmI0Yjk4ODE5NzZjZDQ3NzAxYWY5Nzk5MDU%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZiNDUwMjA1NTY0YzM0MzEyYjAwMzIyYTM5ZjhiZDM5NGYwMWZjOTVjJTJGb3JpZ2luYWwuanBnJTNGMTc3MTkwMTI2NT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz01NGNlNzZiNjg0MDk2ODI2NGZkOGVlMzcyYmYwNjVmZQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dc202f7e15eedee39ef5bd3311522ce3a?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwMjAyNyVFNSVCOSVCNCVFNyU4OSU4OCVFMyU4MCU5MSVFMyU4MiVBOCVFMyU4MyVCMyVFMyU4MiVCOCVFMyU4MyU4QiVFMyU4MiVBMiVFMyU4MSU4QyVFNiU4QSVCQyVFMyU4MSU5NSVFMyU4MSU4OCVFMyU4MiU4QiVFMyU4MSVCOSVFMyU4MSU4RCVFNiU4QSU4MCVFOCVBMSU5MyVFMyU4MyU4OCVFMyU4MyVBQyVFMyU4MyVCMyVFMyU4MyU4OTEwJUU5JTgxJUI4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MDllZmQwZTczZjQwMDIzOGRjYmEyNGFmODM2MzA2MDM&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrb3Rhcm9fYWlfbGFiJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NzI4YzJiZDg3MTAyOWY1NDA0NzY2MmU1ZmVkMTMxOTQ&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=5qCq5byP5Lya56S-R29vZCAgTGFiIOmWi-eZuumDqA&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=2daf7199600bb750f764d648e21b1992",
-    "title_ja": "【2027年版】エンジニアが今すぐ押さえるべき技術トレンド10選：AIエージェントから分散コンピューティングの最新動向までを徹底解説",
-    "summary_ja": "Good Labのエンジニアが、2027年の技術トレンドとして注目すべき10の主要分野を網羅的に解説。 AIエージェントの自律化から分散処理技術の進化まで、現場で求められるスキルセットの変化と未来のスタンダードを提示している。 単なる技術の羅列に留まらず、なぜ今その技術が重要なのかという背景を読み解くことで、エンジニアは自身のキャリア戦略や技術選定の優先順位を明確にできるだろう。",
-    "translations": {
-      "ja": {
-        "title": "【2027年版】エンジニアが今すぐ押さえるべき技術トレンド10選：AIエージェントから分散コンピューティングの最新動向までを徹底解説",
-        "summary": "Good Labのエンジニアが、2027年の技術トレンドとして注目すべき10の主要分野を網羅的に解説。 AIエージェントの自律化から分散処理技術の進化まで、現場で求められるスキルセットの変化と未来のスタンダードを提示している。 単なる技術の羅列に留まらず、なぜ今その技術が重要なのかという背景を読み解くことで、エンジニアは自身のキャリア戦略や技術選定の優先順位を明確にできるだろう。"
-      },
-      "en": {
-        "title": "2027 Technical Trends for Engineers: 10 Essential Areas from Autonomous AI Agents to Distributed Computing Architectures",
-        "summary": "A software engineer from Good Lab presents ten critical technology trends defining the 2027 landscape, ranging from the rise of autonomous AI agents to advancements in distributed computing. The analysis provides a comprehensive roadmap for the shifting skill sets required in modern development, contextualizing why these specific technologies are becoming industry standards. Beyond merely listing tools, the article empowers developers to audit their own career strategies and prioritize their technical learning paths by understanding the underlying architectural shifts driving the market. In an environment where the tech stack evolves rapidly, this insight reinforces that the most durable advantage for any builder is a deep, fundamental understanding of core architecture rather than simple reliance on current popular frameworks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-25T14:35:40.752Z"
-  },
-  {
     "id": "art-1798209323697-ix4or",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -10781,32 +10859,6 @@
     "created_at": "2026-12-24T20:47:48.163Z"
   },
   {
-    "id": "art-1798144371106-hc6je",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/ai_secretary/articles/fa99150b05edab",
-    "published_at": "2026-12-24T13:08:28.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--V9Wi9M4Q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2590%258D%25E5%2589%258D%25E3%2582%2592%25E4%25BC%258F%25E3%2581%259B%25E3%2581%25A6AI%25E3%2581%25AB%25E9%2580%2581%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E6%259C%25AC%25E4%25BA%25BA%25E3%2581%25AF%25E5%25BD%2593%25E3%2581%25A6%25E3%2582%2589%25E3%2582%258C%25E3%2581%259F%2520%25E2%2580%2595%252040%25E4%25BB%25B6%25E4%25B8%25AD%25E7%25B4%258429%25E4%25BB%25B6%25E3%2581%258C%25E7%25B5%259E%25E3%2582%258A%25E8%25BE%25BC%25E3%2582%2581%25E3%2581%259F%25E5%25AE%259F%25E6%25B8%25AC%25E3%2581%25A8%25E3%2580%2581%25E6%25B8%25A1%25E3%2581%2599%25E5%2589%258D%25E3%2581%25AE%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25AF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E7%25A7%2598%25E6%259B%25B8%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcwNWRiOTM4YWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIによる個人情報再特定のリスク―名前を伏せた相談メモの約7割が名簿照合で本人特定される実態と対策",
-    "summary_ja": "AIを用いた実験で、名前や社員番号を伏せた40件の相談メモのうち約29件が、名簿との照合により本人特定されることが判明した。 クラウドの攻撃AIを用いた場合も同程度の精度で特定が可能だ。 これは相談内容に含まれる部署、時期、個別の事情が強力な識別子となるためである。 「匿名化すれば大丈夫」という認識は甘く、AIによる推論能力の向上を前提に、機密データを扱う際は入力前の徹底したマスキングや情報の粒度調整が不可欠となる。",
-    "translations": {
-      "ja": {
-        "title": "AIによる個人情報再特定のリスク―名前を伏せた相談メモの約7割が名簿照合で本人特定される実態と対策",
-        "summary": "AIを用いた実験で、名前や社員番号を伏せた40件の相談メモのうち約29件が、名簿との照合により本人特定されることが判明した。 クラウドの攻撃AIを用いた場合も同程度の精度で特定が可能だ。 これは相談内容に含まれる部署、時期、個別の事情が強力な識別子となるためである。 「匿名化すれば大丈夫」という認識は甘く、AIによる推論能力の向上を前提に、機密データを扱う際は入力前の徹底したマスキングや情報の粒度調整が不可欠となる。"
-      },
-      "en": {
-        "title": "AI can re-identify de-identified counseling notes with 70% accuracy, proving simple anonymization is insufficient for enterprise privacy",
-        "summary": "Recent experiments reveal that stripping names and IDs from 40 counseling notes is insufficient, as AI can re-identify roughly 70% of individuals by correlating specific details like department, project timeline, and unique circumstances against existing rosters. Even using off-the-shelf cloud AI models, attackers achieved nearly identical success rates in guessing the original subjects. This findings demonstrate that typical masking strategies often fail because the contextual substance of the data functions as a reliable identifier. Developers must stop assuming simple redaction guarantees privacy. For builders handling sensitive datasets, the key takeaway is to implement rigorous data scrubbing and granular information blurring before any API ingestion, treating the input context itself as a significant privacy risk."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-24T20:32:51.106Z"
-  },
-  {
     "id": "art-1798141669468-ju2rz",
     "source_id": "source-github-copilot",
     "source_name": "GitHub Copilot Changelog",
@@ -11261,32 +11313,6 @@
     "created_at": "2026-12-24T17:34:25.450Z"
   },
   {
-    "id": "art-1798131765101-1aeoi",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/thirota_dev/articles/tonosama-model",
-    "published_at": "2026-12-24T15:02:53.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--85x70sbY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25AE%25BF%25E6%25A7%2598%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%2520%25E2%2580%2595%2520AI%25E3%2582%2592%25E5%25AE%25B6%25E8%2587%25A3%25E3%2581%25AB%25E3%2580%2581%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2582%2592%25E6%25A5%25BD%25E3%2581%2597%25E3%2582%2580%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Taka%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS2JIN0lCRGtNVnoyeVZ2SWZOWEsyQ2JtLTgtT0lQWVhZVFhKV01pQUdVTmFYcW1CeUg9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIを家臣に見立てて指揮する個人開発手法「殿様モデル」とは？人間が主導権を握り生産性を最大化する5つの原則を解説",
-    "summary_ja": "筆者が提唱する「殿様モデル」は、GitHubを城、複数のAIを家臣と位置づけ、人間が常に意思決定権を持つ開発手法だ。 特定のAIツールに依存せず、役割に応じて適材適所でAIを使い分け、開発ルールを一元管理する。 このアプローチにより、AIに振り回されず、かつ圧倒的な速度で個人開発を推進する体制が構築できる。",
-    "translations": {
-      "ja": {
-        "title": "AIを家臣に見立てて指揮する個人開発手法「殿様モデル」とは？人間が主導権を握り生産性を最大化する5つの原則を解説",
-        "summary": "筆者が提唱する「殿様モデル」は、GitHubを城、複数のAIを家臣と位置づけ、人間が常に意思決定権を持つ開発手法だ。 特定のAIツールに依存せず、役割に応じて適材適所でAIを使い分け、開発ルールを一元管理する。 このアプローチにより、AIに振り回されず、かつ圧倒的な速度で個人開発を推進する体制が構築できる。"
-      },
-      "en": {
-        "title": "Scaling Solo Dev with the “Tonosama Model”: A 5-Principle Strategy for Leading Multiple AI Agents as Your Vassals",
-        "summary": "The “Tonosama Model” redefines solo development by positioning the human developer as a feudal lord, GitHub as the home castle, and various AI models as specialized vassals. Instead of becoming tethered to one chat interface, developers establish a standardized codebase and operational “rules” that all AI assistants must follow, ensuring the human retains total control over decision-making. By assigning specific roles to different models—like coding, research, or planning—builders avoid AI fatigue and keep consistent project momentum. The core insight is that productivity increases when you stop treating AI as a creative partner and start treating it as a specialized workforce subject to your architectural authority and strict final review."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-24T17:02:45.101Z"
-  },
-  {
     "id": "art-1798130892389-9169g",
     "source_id": "source-starterstory",
     "source_name": "Starter Story (Solo Developer)",
@@ -11527,33 +11553,6 @@
       "開発"
     ],
     "created_at": "2026-12-24T12:48:07.178Z"
-  },
-  {
-    "id": "art-1798115568208-23bhj",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/takababa/articles/20261224-fusen25",
-    "published_at": "2026-12-24T00:47:09.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--hYTJ90Qj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AA%25E3%2582%2589%25E3%2580%2581%25E3%2581%2584%25E3%2581%258F%25E3%2582%2589%25E6%2589%2595%25E3%2581%2586%25E3%2581%258B%25E3%2580%2582%25E6%259D%25A5%25E5%25B9%25B4%25E3%2581%25AE%25E6%259C%2589%25E6%2596%2599%25E5%258C%2596%25E3%2582%2592%25E8%2580%2583%25E3%2581%2588%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25EF%25BD%259C%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%2597%25E3%2581%259FWeb%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E6%25A0%25A1%25E6%25AD%25A3%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2580%258CfuSen%25E3%2580%258D%25E7%25AC%25AC%25E4%25BA%258C%25E5%258D%2581%25E4%25BA%2594%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:takababa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0VRdTNvdGNOd05UR1l5VEtJblJZcHdlTFRPX01BY2lyUU5CY1FpaF9XN20zS2FkQ1hnUT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeで開発したWeb校正ツール「fuSen」、来年からの有料化を表明―収益化に向けた個人開発者の心理的葛藤と戦略",
-    "summary_ja": "Claude Codeを活用して2ヶ月で開発したWeb校正ツール「fuSen」の開発者が、来年からの有料化方針を表明した。 現在無料のサービスをどう収益化し、ユーザーに納得してもらうかという課題に対し、作者は自身の心理的葛藤を吐露しつつ、信頼構築のために事前の告知を重視している。 個人開発において、無料公開から課金への移行タイミングや価格設定は最も難易度が高い意思決定の一つであり、本事例は将来的なマネタイズを見据えたプロダクト開発における透明性の重要性を浮き彫りにしている。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeで開発したWeb校正ツール「fuSen」、来年からの有料化を表明―収益化に向けた個人開発者の心理的葛藤と戦略",
-        "summary": "Claude Codeを活用して2ヶ月で開発したWeb校正ツール「fuSen」の開発者が、来年からの有料化方針を表明した。 現在無料のサービスをどう収益化し、ユーザーに納得してもらうかという課題に対し、作者は自身の心理的葛藤を吐露しつつ、信頼構築のために事前の告知を重視している。 個人開発において、無料公開から課金への移行タイミングや価格設定は最も難易度が高い意思決定の一つであり、本事例は将来的なマネタイズを見据えたプロダクト開発における透明性の重要性を浮き彫りにしている。"
-      },
-      "en": {
-        "title": "Claude Code-built 'fuSen' proofreading tool announces shift to paid model, highlighting indie developer monetization hurdles and transparency",
-        "summary": "The developer behind 'fuSen,' a web proofreading tool built in two months using Claude Code, has officially announced plans to pivot from a free offering to a paid model next year. Navigating the transition from a free tool to a monetized product poses significant psychological and strategic challenges for indie builders, particularly regarding pricing and user retention. By proactively informing current users that no immediate changes are occurring and emphasizing transparent communication, the developer aims to maintain trust while moving toward a sustainable revenue stream. This case serves as a vital reminder for indie makers that deciding when and how to introduce paywalls is as critical to product lifecycle management as the initial coding phase itself."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-24T12:32:48.208Z"
   },
   {
     "id": "art-1798111986184-dgmsh",
