@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1798320798297-fpkel",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/museaiinvite/articles/7d978068ecde87",
+    "published_at": "2026-12-26T14:58:11.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--XKT5_odS--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Muse%2520AI%2520%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E3%2581%25AE%25E8%25A6%258B%25E7%25A9%258D%25E3%2582%2582%25E3%2582%258A%25E3%2581%25A7%25E5%25B9%25B3%25E5%259D%2587%25E3%2581%25A8%25E4%25B8%25AD%25E5%25A4%25AE%25E5%2580%25A4%25E3%2581%258C%25E3%2581%259A%25E3%2582%258C%25E3%2582%258B%25E7%2590%2586%25E7%2594%25B1%25E3%2582%2592%2520Python%2520%25E3%2581%25A7%25E8%25A9%25A6%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Muse%2520AI%2520Invite%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FmY2RiNTgxMDYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Muse AIのトークン消費量見積もり、平均値ではなく「中央値」を使うべき理由とPythonによる検証シミュレーション",
+    "summary_ja": "生成AIのトークン見積もりにおいて、平均値と中央値の乖離がコスト予測を狂わせる原因となる。 例えば、短い作業が続く中に例外的な長文生成が1件混ざるだけで、平均値は実態とかけ離れる。 Pythonを用いたシミュレーションを通じて、なぜ繰り返し実行時には平均ではなく中央値ベースの概算が安全なのかを解説する。 API課金プランを組むエンジニアにとって、外れ値に引きずられない統計的な見積もり手法の習得は不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "Muse AIのトークン消費量見積もり、平均値ではなく「中央値」を使うべき理由とPythonによる検証シミュレーション",
+        "summary": "生成AIのトークン見積もりにおいて、平均値と中央値の乖離がコスト予測を狂わせる原因となる。 例えば、短い作業が続く中に例外的な長文生成が1件混ざるだけで、平均値は実態とかけ離れる。 Pythonを用いたシミュレーションを通じて、なぜ繰り返し実行時には平均ではなく中央値ベースの概算が安全なのかを解説する。 API課金プランを組むエンジニアにとって、外れ値に引きずられない統計的な見積もり手法の習得は不可欠だ。"
+      },
+      "en": {
+        "title": "Why developers should use median over mean when estimating Muse AI token consumption for API billing and cost projections",
+        "summary": "Estimating token consumption for AI projects often leads to budget overruns when engineers rely on averages rather than medians. In a data set with four short tasks and one long, outlier-heavy generation, the arithmetic mean jumps significantly higher than the median, creating a misleading cost forecast. This Python-based simulation illustrates why the median provides a safer, more realistic baseline for batch processing or repetitive AI workflows. For developers managing API spending, understanding how to isolate outliers is critical for accurate budgeting. Relying on simple averages can distort projections, whereas using the median ensures your infrastructure planning accounts for typical usage rather than anomalous spikes that blow out monthly operational expenses."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-26T21:33:18.297Z"
+  },
+  {
+    "id": "art-1798320791938-9ehct",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/MZY-JCLSET/items/5aa0771fd8826d64d217",
+    "published_at": "2026-12-26T20:56:37.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY0MjZiN2IwNjFjNTlhMmY2YmI4OTE2OGI3ZjliMWY4NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MGNhY2ZjYjllYjgyNjcyOWNkMWVkYzQ2MjQ3Yzg4MTY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df312cd6b2dc1c3e14a5d25b32ceee795?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9RGF0YVNwaWRlciVFMyU4MSVBRSVFMyU4MiVBOCVFMyU4MyVBOSVFMyU4MyVCQyVFOCVBQSVCRiVFNiU5RiVCQiVFMyU4MiU5Mk5vdGlvbiUyMEFJJUUzJTgxJUE3JUU4JTg3JUFBJUU1JThCJTk1JUU1JThDJTk2JUUzJTgxJTk3JUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MDc5MzRlZDRmYTk2YWI4MDg4ZTI5Y2RmNjkxYmQxZjk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNWlktSkNMU0VUJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MWI5MDhlOTM4YjMyYzQ5MDEzYzUwMDNjMzgzMmQxNWE&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=475a49452a0b569b312123e7f285af8e",
+    "title_ja": "DataSpiderのスクリプトエラー調査をNotion AIで全自動化、仕様書読み込みとログ解析を連携させた運用効率化の仕組み",
+    "summary_ja": "DataSpiderのスクリプトで発生するエラー調査を、Notion AIを活用して自動化するワークフローを構築。 Notionに蓄積した仕様書情報とエラーログをAIに読み込ませ、原因特定から解消案の提示までを自動化することで、人的な調査コストを大幅に削減した。 仕様書管理とAIの連携は、複雑なエンタープライズツールを扱う際のメンテナンス工数を減らす実用的なアプローチである。",
+    "translations": {
+      "ja": {
+        "title": "DataSpiderのスクリプトエラー調査をNotion AIで全自動化、仕様書読み込みとログ解析を連携させた運用効率化の仕組み",
+        "summary": "DataSpiderのスクリプトで発生するエラー調査を、Notion AIを活用して自動化するワークフローを構築。 Notionに蓄積した仕様書情報とエラーログをAIに読み込ませ、原因特定から解消案の提示までを自動化することで、人的な調査コストを大幅に削減した。 仕様書管理とAIの連携は、複雑なエンタープライズツールを扱う際のメンテナンス工数を減らす実用的なアプローチである。"
+      },
+      "en": {
+        "title": "Automating DataSpider script error analysis with Notion AI to streamline troubleshooting workflows and reduce investigation time",
+        "summary": "Developers are now automating the error investigation process for DataSpider scripts by integrating Notion AI with existing documentation. By feeding technical specifications stored in Notion alongside real-time error logs into an AI agent, the system can pinpoint root causes and suggest immediate fixes without manual debugging. This implementation significantly reduces the operational overhead typically required to troubleshoot complex enterprise middleware. The key takeaway for builders is that centralizing documentation within a collaborative knowledge base like Notion isn't just for reference; when paired with LLM automation, it transforms static specs into dynamic troubleshooting assets that drastically cut down incident response times for mission-critical backend workflows."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-26T21:33:11.938Z"
+  },
+  {
+    "id": "art-1798320785941-crvoq",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/ariadne_rag/n/n4440b6ffa176",
+    "published_at": "2026-12-26T21:25:55.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/356323553/rectangle_large_type_2_953109c7ccbf14ab793c21ad8e16736b.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "ローカルRAG「Ariadne」開発者がAIの全自動更新を捨てた理由——「AIが調べ、人間が判断する」ワークフローへ至るまでの設計哲学",
+    "summary_ja": "時間軸を考慮したGraphRAGシステム「Ariadne」を開発する中で、AIによる全自動更新から「AIが調査し、人間が最終判断する」フローへ設計を方針転換した。 仕様変更やルール改定が頻発する環境では、AIの完全自動更新は情報の混在や誤答を招きやすい。 情報の信頼性を担保するためには、AIの分析能力と人間の意思決定プロセスを分離することが、実用的なRAG構築における現実的な解となる。",
+    "translations": {
+      "ja": {
+        "title": "ローカルRAG「Ariadne」開発者がAIの全自動更新を捨てた理由——「AIが調べ、人間が判断する」ワークフローへ至るまでの設計哲学",
+        "summary": "時間軸を考慮したGraphRAGシステム「Ariadne」を開発する中で、AIによる全自動更新から「AIが調査し、人間が最終判断する」フローへ設計を方針転換した。 仕様変更やルール改定が頻発する環境では、AIの完全自動更新は情報の混在や誤答を招きやすい。 情報の信頼性を担保するためには、AIの分析能力と人間の意思決定プロセスを分離することが、実用的なRAG構築における現実的な解となる。"
+      },
+      "en": {
+        "title": "Why Ariadne’s developer abandoned fully automated AI updates for a ‘Human-in-the-Loop’ research workflow in local GraphRAG systems",
+        "summary": "While building Ariadne, a local GraphRAG system focused on time-series data, the developer shifted away from fully automated AI updates toward a workflow where the AI researches, but the human decides. In environments where rules and specifications frequently change, autonomous AI updates often cause information confusion and incorrect retrieval. The developer argues that to maintain high trust and data integrity, you must separate AI analysis from human decision-making. This architectural pivot suggests that for production-grade RAG, keeping a human in the loop is not a weakness but a critical safeguard against hallucinations. For builders of agentic systems, the key takeaway is to design for human oversight early, ensuring that automated systems augment decision-making rather than attempting to replace it entirely."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-26T21:33:05.941Z"
+  },
+  {
+    "id": "art-1798320779460-4kljc",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
+    "published_at": "2026-12-26T21:29:21.000Z",
+    "og_image_url": null,
+    "title_ja": "2026年のAIプロダクトマネージャーが語る「AI疲れ」の正体：過熱する開発競争と現実的な成果の乖離、そして未来への問い",
+    "summary_ja": "2026年のAIプロダクトマネージャーへのインタビューでは、現在のAI開発現場が直面する「過度な期待」と「実装の現実」との深刻な乖離が浮き彫りになっている。 初期のAIブームのような興奮は冷め、持続可能な収益化や実際のユーザー課題解決という本質的なタスクが重くのしかかっている。 開発者は技術的な面白さだけでなく、AIがビジネスとして本当に価値を生んでいるかという厳しい現実に目を向ける必要がある時期に来ていると言えるだろう。",
+    "translations": {
+      "ja": {
+        "title": "2026年のAIプロダクトマネージャーが語る「AI疲れ」の正体：過熱する開発競争と現実的な成果の乖離、そして未来への問い",
+        "summary": "2026年のAIプロダクトマネージャーへのインタビューでは、現在のAI開発現場が直面する「過度な期待」と「実装の現実」との深刻な乖離が浮き彫りになっている。 初期のAIブームのような興奮は冷め、持続可能な収益化や実際のユーザー課題解決という本質的なタスクが重くのしかかっている。 開発者は技術的な面白さだけでなく、AIがビジネスとして本当に価値を生んでいるかという厳しい現実に目を向ける必要がある時期に来ていると言えるだろう。"
+      },
+      "en": {
+        "title": "Interview with a 2026 AI Product Manager: Confronting the Reality Gap Between Hype, Implementation, and Actual Business Value",
+        "summary": "This candid interview with an AI Product Manager from 2026 cuts through the industry noise, highlighting the widening chasm between initial generative AI hype and the grinding reality of sustainable implementation. As the adrenaline of the initial gold rush fades, teams are confronting the sobering weight of achieving actual, measurable user value rather than just deploying flashy features. The discussion serves as a critical warning for builders: the era of blind enthusiasm is ending, and the market is now aggressively filtering for AI solutions that generate verifiable revenue or solve tangible pain points. For those in the trenches, shifting focus from model capabilities to product-market fit is no longer optional; it is a fundamental survival requirement for the next phase of development."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "ビジネス",
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-26T21:32:59.460Z"
+  },
+  {
     "id": "art-1798319869278-c9q1e",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7395,32 +7500,6 @@
     "created_at": "2026-12-26T02:32:47.275Z"
   },
   {
-    "id": "art-1798251496807-n4l04",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/ideal_moose4338/n/n6073f1c6da31",
-    "published_at": "2026-12-26T02:15:20.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/355874604/rectangle_large_type_2_11c443b01588139536ceb8f3a46feb05.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "「献立迷子」を解決するAIレシピ提案アプリを個人開発――ユーザー体験を最適化する日次ルーチン解消の工夫と技術スタック",
-    "summary_ja": "「今日何を作るか」という毎日の意思決定コストを解消するため、献立が被らない独自のアルゴリズムを搭載した個人開発アプリが注目を集めている。 ユーザーが直感的に操作できるシンプルなUI設計に加え、継続的な利用を促すためのプッシュ通知やフィードバックループの実装が鍵となった。 個人開発者がニッチな日常の不便を解消する際、いかにコア機能を絞り込み、ユーザーの習慣に定着させるかという「課題解決の泥臭いプロセス」が参考になる事例だ。",
-    "translations": {
-      "ja": {
-        "title": "「献立迷子」を解決するAIレシピ提案アプリを個人開発――ユーザー体験を最適化する日次ルーチン解消の工夫と技術スタック",
-        "summary": "「今日何を作るか」という毎日の意思決定コストを解消するため、献立が被らない独自のアルゴリズムを搭載した個人開発アプリが注目を集めている。 ユーザーが直感的に操作できるシンプルなUI設計に加え、継続的な利用を促すためのプッシュ通知やフィードバックループの実装が鍵となった。 個人開発者がニッチな日常の不便を解消する際、いかにコア機能を絞り込み、ユーザーの習慣に定着させるかという「課題解決の泥臭いプロセス」が参考になる事例だ。"
-      },
-      "en": {
-        "title": "Building an AI-powered meal planning app to solve daily decision fatigue: Insights on optimizing UX for personal development",
-        "summary": "A solo developer has launched a meal planning app designed to eliminate the daily cognitive burden of deciding what to cook, utilizing a unique algorithm that ensures menu variety without repetition. Beyond the core logic, the project emphasizes a minimalist UI and strategic push notifications to drive daily habit retention, proving that personal productivity tools rely heavily on removing micro-frictions. This case study serves as a masterclass for independent builders on how to narrow down scope to solve a singular, persistent pain point effectively. It demonstrates that the path to success for niche apps often lies not in complex feature sets, but in creating a seamless, reliable feedback loop that users can integrate effortlessly into their busy, everyday routines."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-26T02:18:16.807Z"
-  },
-  {
     "id": "art-1798251490533-aa27h",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -7578,33 +7657,6 @@
       "開発"
     ],
     "created_at": "2026-12-26T01:48:28.369Z"
-  },
-  {
-    "id": "art-1798249695466-xurw1",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/xdaily/items/ef50cc1ac8294db64a76",
-    "published_at": "2026-12-26T01:33:22.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM1NjU2JTJGYzM4MWVkNGM1NjE2ZjQ3NjE1MjA4ZjhkZGMzYWE3YzNlYmUxM2U5YyUyRmxhcmdlLnBuZyUzRjE3OTUxNjM2MzE_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWVlNDY2NGRhZGU0MjQ2ZWE0NWE4OGIzODRiZTIyODU3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D36d6bd4348e0232ae26876c343af13eb?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9T3BlbkFJJTIwJUUzJTgxJThDJUU1JTg4JUE5JUU3JTk0JUE4JUU0JUI4JThBJUU5JTk5JTkwJUUzJTgyJTkyJTIwMiUyMCVFNSU5QiU5RSVFMyU4MyVBQSVFMyU4MiVCQiVFMyU4MyU4MyVFMyU4MyU4OCVFMyU4MSVBQSVFMyU4MSVBOSVFMyU4MCU4MTEyJTJGMjYlMjAlRTMlODElQUUlMjBBSSUyMCVFMyU4MyU4QiVFMyU4MyVBNSVFMyU4MyVCQyVFMyU4MiVCOSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWU5MGI5MzhjMmQ5MzBmNDliYjFkMmI5YTlmY2I4NWMx&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB4ZGFpbHkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xNjdmOGQ3MDdkMjliNjYzMTQwNmRjNmU5NTFkNDk2MQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=8b0627d4c4ff57ec0019b3d463f123be",
-    "title_ja": "OpenAI、クリスマス期間にChatGPTの利用上限を2回リセット―APIや開発関連の動向を含む12月26日のAI業界ニュースまとめ",
-    "summary_ja": "12月26日公開のAIニュースによると、OpenAIはクリスマス期間中にChatGPTの利用上限を異例の2回リセットする措置をとった。 年末年始は多くの開発者がAPIやモデルの調整を行う時期であり、こうした柔軟な制限緩和はAPI消費量や計算リソースを管理する開発者にとって重要な判断材料となる。 本稿ではその他、直近で注目すべきAI開発関連の技術アップデートや主要なサービス変更を網羅的に解説する。",
-    "translations": {
-      "ja": {
-        "title": "OpenAI、クリスマス期間にChatGPTの利用上限を2回リセット―APIや開発関連の動向を含む12月26日のAI業界ニュースまとめ",
-        "summary": "12月26日公開のAIニュースによると、OpenAIはクリスマス期間中にChatGPTの利用上限を異例の2回リセットする措置をとった。 年末年始は多くの開発者がAPIやモデルの調整を行う時期であり、こうした柔軟な制限緩和はAPI消費量や計算リソースを管理する開発者にとって重要な判断材料となる。 本稿ではその他、直近で注目すべきAI開発関連の技術アップデートや主要なサービス変更を網羅的に解説する。"
-      },
-      "en": {
-        "title": "OpenAI resets ChatGPT usage limits twice over the holidays: A roundup of key AI developer news for December 26",
-        "summary": "In a surprise update for the holiday week, OpenAI performed two separate resets on ChatGPT usage limits to accommodate heavier traffic. For builders managing AI infrastructure, these intermittent limit resets serve as a critical reminder that platform throughput can be unpredictable during high-demand windows. This December 26 roundup tracks the shift in model availability and API usage patterns that directly impact development cycles. The digest synthesizes essential technical news for builders, ensuring you stay ahead of policy adjustments and emerging model capabilities. Beyond the OpenAI updates, the report dives into recent shifts in AI research and tool ecosystem updates, providing developers with the actionable context needed to optimize their workflows for the remainder of the calendar year."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-26T01:48:15.466Z"
   },
   {
     "id": "art-1798249689262-c9six",
@@ -10764,58 +10816,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-25T08:18:18.825Z"
-  },
-  {
-    "id": "art-1798186692292-kwh0d",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/neoru/articles/d9f4f5d2daac5f",
-    "published_at": "2026-12-25T01:34:24.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--nJ6-fses--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E5%2590%258C%25E3%2581%2598%25E6%2589%258B%25E6%2588%25BB%25E3%2582%258A%25E3%2581%258C%25E8%25B5%25B7%25E3%2581%258D%25E3%2582%258B%25E3%2580%2582%25E5%25A4%25B1%25E6%2595%2597%25E3%2582%25923%25E7%25A8%25AE%25E9%25A1%259E%25E3%2581%25AB%25E5%2588%2586%25E3%2581%2591%25E3%2581%25A6%25E9%2598%25B2%25E3%2581%2590%25E3%2581%25AB%25E3%2581%25AF%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:NEORU%25EF%25BD%259CAI%2520Business%2520OS%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E0NDUzYzJmODUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIへの依頼で同じ手戻りが起きる原因を特定する手法。「前提抜け」「勝手な改変」「確認漏れ」の3分類で、AIの回答精度とワークフローを劇的に改善する",
-    "summary_ja": "AIの生成タスクで繰り返し発生する手戻りは、失敗を「前提抜け」「勝手な改変」「確認漏れ」の3つに分類することで根本解決できる。 例えば、集計期間のような前提条件が不足している場合は着手前の確認を徹底し、不要な書き換えが起きる場合は変更範囲を明確にする必要がある。 単に注意書きを増やすのではなく、失敗の種類に応じてどこでプロンプトを止めるべきかを見極めることが、高品質な出力を安定して得るための鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "AIへの依頼で同じ手戻りが起きる原因を特定する手法。「前提抜け」「勝手な改変」「確認漏れ」の3分類で、AIの回答精度とワークフローを劇的に改善する",
-        "summary": "AIの生成タスクで繰り返し発生する手戻りは、失敗を「前提抜け」「勝手な改変」「確認漏れ」の3つに分類することで根本解決できる。 例えば、集計期間のような前提条件が不足している場合は着手前の確認を徹底し、不要な書き換えが起きる場合は変更範囲を明確にする必要がある。 単に注意書きを増やすのではなく、失敗の種類に応じてどこでプロンプトを止めるべきかを見極めることが、高品質な出力を安定して得るための鍵となる。"
-      },
-      "en": {
-        "title": "How to Stop Repetitive AI Rework by Categorizing Prompt Failures into Missing Assumptions, Unauthorized Changes, and Verification Gaps",
-        "summary": "AI-driven tasks often fail due to repetitive rework, but you can systematically fix this by categorizing errors into \"missing assumptions,\" \"unauthorized changes,\" and \"verification gaps.\" When you encounter issues like inaccurate data aggregation, identifying that a missing assumption—such as an undefined date range—occurred allows you to enforce a pre-check step before execution begins. Similarly, labeling output interference helps restrict the AI's modification scope. Instead of simply adding more warnings to your prompt, you must pinpoint exactly where the workflow should pause based on the error type. This structured diagnostic approach improves output quality more effectively than endless prompt tweaking, ensuring your AI agents deliver consistent results by targeting the specific logic failures inherent in your current request pattern."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-25T08:18:12.292Z"
-  },
-  {
-    "id": "art-1798185782202-q0jwo",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/waitlab/articles/claude-code-pkill-f-partial-match",
-    "published_at": "2026-12-24T23:57:09.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--cqs8aRw---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2584%25A1%25E4%25BA%25BA%25E3%2581%25AE%2520Claude%2520Code%2520%25E3%2581%258C%2520pkill%2520-f%2520%2522cat%2522%2520%25E3%2582%2592%25E6%2589%2593%25E3%2581%25A3%25E3%2581%259F%25E7%259B%25B4%25E5%25BE%258C%25E3%2580%2581Claude%2520%25E3%2581%25AE%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%258C%25E8%2590%25BD%25E3%2581%25A1%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:WaitLab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWwzazc5TGljaUlvemVUdnYwZXVneHlMUmxnVjI2Sk1XbF9yVUJ3ZGVUSTY0OFlETEtYdz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeで「pkill -f cat」を実行したらアプリが全終了、無人セッションがデスクトップごと道連れになった原因と対策",
-    "summary_ja": "Claude Codeで「pkill -f cat」を実行した際、プロセスを特定せずに全滅させるpkillの仕様により、Claudeデスクトップアプリ自体が巻き込まれてクラッシュする事象が発生した。 この問題は、AIエージェントが親プロセスや共有環境を誤って停止させてしまう典型的な事例であり、ログ解析による原因特定と、実行前に確認を挟むフックスクリプトでの防御が必須となる。 自動化ツールにコマンドを任せる際は、影響範囲を制限する保護策の実装が不可欠である。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeで「pkill -f cat」を実行したらアプリが全終了、無人セッションがデスクトップごと道連れになった原因と対策",
-        "summary": "Claude Codeで「pkill -f cat」を実行した際、プロセスを特定せずに全滅させるpkillの仕様により、Claudeデスクトップアプリ自体が巻き込まれてクラッシュする事象が発生した。 この問題は、AIエージェントが親プロセスや共有環境を誤って停止させてしまう典型的な事例であり、ログ解析による原因特定と、実行前に確認を挟むフックスクリプトでの防御が必須となる。 自動化ツールにコマンドを任せる際は、影響範囲を制限する保護策の実装が不可欠である。"
-      },
-      "en": {
-        "title": "Why running 'pkill -f cat' inside Claude Code crashes your entire desktop app and how to patch it",
-        "summary": "A user running Claude Code encountered a catastrophic failure when the agent executed 'pkill -f cat' to clean up a hanging process. Because pkill without specific qualifiers wipes all processes matching the pattern, the command inadvertently terminated the primary Claude desktop application, severing all concurrent sessions and remote mobile connections. This incident highlights the critical danger of granting AI agents broad shell permissions without sufficient constraints. The author provides a method for debugging such shell conflicts via logs and shares a safeguard hook script that forces the agent to request confirmation before running sweeping process-killing commands. For developers shipping agents, the takeaway is simple: never grant wide-reaching permission tools without implementing protective wrappers that prevent self-destruction."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-25T08:03:02.202Z"
   },
   {
     "id": "art-1798185773556-3qz6u",
