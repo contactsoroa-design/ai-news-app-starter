@@ -1,5 +1,84 @@
 [
   {
+    "id": "art-1798339670058-2545g",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/kimedai/articles/f46b67b45c9a7a",
+    "published_at": "2026-12-27T00:52:09.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--LGq3QqTf--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AE%25E5%258F%25B0%25E5%25B8%25B3%25E6%25A4%259C%25E7%25B4%25A2%25E3%2581%258C%25E3%2580%258C%25E8%25BF%2594%25E4%25BA%258B%25E3%2581%25AA%25E3%2581%2597%25E3%2580%258D%25E3%2581%25A8%25E8%25A8%2580%25E3%2581%2586%25E3%2581%25AE%25E3%2581%25AB%25E3%2580%2581%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%25AF%25E3%2581%2582%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%259A200%25E4%25BB%25B6%25E8%25AA%25AD%25E3%2582%2593%25E3%2581%25A7%25E3%2581%258B%25E3%2582%2589%25E7%25B5%259E%25E3%2582%258B%25E6%25A4%259C%25E7%25B4%25A2%25E3%2581%25AE%25E8%2590%25BD%25E3%2581%25A8%25E3%2581%2597%25E7%25A9%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kimedai%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZhYTc4N2QyM2MuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの台帳検索で「データなし」と誤認？MCP検索ツールの罠と正確なクエリ設計の検証方法",
+    "summary_ja": "AIに複数の記録を読み込ませるシステムで、検索ツールが実在する記録を「なし」と報告する事象が発生。 調査の結果、検索ロジックの不備が原因と判明した。 条件を絞るほどヒット件数が増えるという矛盾した挙動を特定し、MCPツールにおける検索実装の落とし穴を解説する。 複雑なログ解析やエージェント開発において、検索の再現性と正確なクエリ条件の設計は最優先事項となる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの台帳検索で「データなし」と誤認？MCP検索ツールの罠と正確なクエリ設計の検証方法",
+        "summary": "AIに複数の記録を読み込ませるシステムで、検索ツールが実在する記録を「なし」と報告する事象が発生。 調査の結果、検索ロジックの不備が原因と判明した。 条件を絞るほどヒット件数が増えるという矛盾した挙動を特定し、MCPツールにおける検索実装の落とし穴を解説する。 複雑なログ解析やエージェント開発において、検索の再現性と正確なクエリ条件の設計は最優先事項となる。"
+      },
+      "en": {
+        "title": "Debugging AI agent hallucinations in ledger search: Why MCP search tools might incorrectly report data missing",
+        "summary": "An AI system querying ledgers via MCP tools erroneously reported missing records that clearly existed in the database. Further investigation revealed the failure wasn't due to LLM reasoning, but faulty underlying search logic. The author discovered a counter-intuitive behavior where adding specific search filters actually returned more results than broader queries, highlighting critical implementation pitfalls. This article documents how to diagnose inconsistent search tool outputs, verify query logic, and ensure reliability when agents process large, sequential logs. For developers building agentic workflows, the lesson is clear: don't blame the LLM for 'hallucinations' until you have rigorously stress-tested the retrieval logic and confirmed that query filters act predictably across all datasets."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-27T02:47:50.058Z"
+  },
+  {
+    "id": "art-1798339660919-v5rv1",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/yuuki_apps/n/ne7547c3d7e9b",
+    "published_at": "2026-12-27T02:16:12.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/356449554/rectangle_large_type_2_c0071a1758f7be2e8ca044889ea38511.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "個人開発でアプリ15本をリリース、端末内保存・広告なし・トラッキング排除を貫く「潔い」設計判断とその代償",
+    "summary_ja": "美容室経営と並行してAIを活用し、15本のアプリを開発してきた結城裕也氏が、自身の開発哲学を公開した。 「端末内保存・ユーザー登録不要・広告なし・データ収集なし」という非常にストイックな方針を貫くことで、サーバーコストをゼロに抑え、プライバシー重視の信頼を獲得している。 一方で、マネタイズが買い切りモデルに限定されるという制約や、ユーザー行動のブラックボックス化といったトレードオフも存在することを指摘。",
+    "translations": {
+      "ja": {
+        "title": "個人開発でアプリ15本をリリース、端末内保存・広告なし・トラッキング排除を貫く「潔い」設計判断とその代償",
+        "summary": "美容室経営と並行してAIを活用し、15本のアプリを開発してきた結城裕也氏が、自身の開発哲学を公開した。 「端末内保存・ユーザー登録不要・広告なし・データ収集なし」という非常にストイックな方針を貫くことで、サーバーコストをゼロに抑え、プライバシー重視の信頼を獲得している。 一方で、マネタイズが買い切りモデルに限定されるという制約や、ユーザー行動のブラックボックス化といったトレードオフも存在することを指摘。"
+      },
+      "en": {
+        "title": "Developer ships 15 apps with zero servers or ads: The hard trade-offs of an offline-first, privacy-focused build strategy",
+        "summary": "Solo developer Yuya Yuki shares the philosophy behind his portfolio of 15 AI-powered apps, all built on a rigid mandate: local-only storage, no user registration, no ads, and zero data tracking. This minimalist approach eliminates server overhead and builds user trust, but it imposes significant trade-offs, forcing the developer to rely exclusively on upfront purchase models while operating without any analytics on user behavior. By prioritizing privacy and independence over scalable backend architectures, Yuki maintains these tools indefinitely without maintenance costs or recurring API bills. This strategy offers a compelling blueprint for solo builders who prioritize long-term sustainability and user sovereignty over rapid growth or iterative feature cycles driven by data-heavy feedback loops."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-27T02:47:40.919Z"
+  },
+  {
+    "id": "art-1798339654322-appcz",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://noteai.com/ai-agent-loop-prompt",
+    "published_at": "2026-12-27T02:29:16.000Z",
+    "og_image_url": "https://noteai.com/noteai/social/campaigns/checklist.png",
+    "title_ja": "AIエージェントのループ処理を完遂させる「思考停止」防止テクニック：タスク終了まで実行を維持するプロンプト設計の要諦",
+    "summary_ja": "AIエージェントが複雑なタスクの途中で回答を切り上げてしまう問題に対し、完了条件を明確に定義し、再帰的な自己チェックを組み込むためのプロンプト設計手法が公開された。 単なる指示出しではなく、状態管理をエージェント自身に持たせることで、ループ処理の中断を防ぎ、複雑な工程を最後まで完遂させることが可能になる。 エージェント開発者は、曖昧な指示を避け、構造化された「完了判断ロジック」を埋め込むことで、プロダクトの信頼性を大幅に向上できる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントのループ処理を完遂させる「思考停止」防止テクニック：タスク終了まで実行を維持するプロンプト設計の要諦",
+        "summary": "AIエージェントが複雑なタスクの途中で回答を切り上げてしまう問題に対し、完了条件を明確に定義し、再帰的な自己チェックを組み込むためのプロンプト設計手法が公開された。 単なる指示出しではなく、状態管理をエージェント自身に持たせることで、ループ処理の中断を防ぎ、複雑な工程を最後まで完遂させることが可能になる。 エージェント開発者は、曖昧な指示を避け、構造化された「完了判断ロジック」を埋め込むことで、プロダクトの信頼性を大幅に向上できる。"
+      },
+      "en": {
+        "title": "Preventing AI agent abandonment: Practical prompt engineering techniques to ensure complex multi-step tasks run to completion without premature termination",
+        "summary": "To stop AI agents from prematurely terminating complex tasks, engineers are adopting strict completion-condition frameworks that enforce recursive self-checks within the agent’s logic. Instead of relying on vague prompts, this method requires embedding explicit state-tracking mechanisms so the model can verify its own progress against a defined success criteria before signaling completion. By offloading state management to the agent’s own reasoning loop, developers can effectively mitigate the common failure mode where models stop responding mid-workflow. This approach is essential for builders developing reliable autonomous agents, as it shifts the responsibility of task completion from external orchestration to the prompt structure itself, ensuring higher reliability and consistent output in multi-step automation workflows."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-27T02:47:34.322Z"
+  },
+  {
     "id": "art-1798338767442-kxv0p",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -7399,32 +7478,6 @@
     "created_at": "2026-12-26T07:33:47.041Z"
   },
   {
-    "id": "art-1798270420563-hcfk9",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/crisp_flax9316/n/nc3d61c3dc51f",
-    "published_at": "2026-12-26T07:14:33.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/356013227/rectangle_large_type_2_6d0d4c7c35e580c151bbdc598944b832.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "AIへの感想依頼で「ネタバレ」を避けるプロンプト術：初見の反応を引き出すための情報提示のタイミングとは",
-    "summary_ja": "AIに創作物の感想を求める際、依頼文に結末や重要な伏線を含めると「初見の感想」は得られない。 AIに純粋な未読者として振る舞わせるには、制作側の事情を隠し、情報を小出しにするプロンプト設計が不可欠だ。 本記事では、実際の試遊データに基づき、どのタイミングでどの情報を渡すべきかを考察し、2段階で構成する具体的なプロンプトのテンプレートを提示する。 読者の視点を正確に把握したい開発者は必読の内容だ。",
-    "translations": {
-      "ja": {
-        "title": "AIへの感想依頼で「ネタバレ」を避けるプロンプト術：初見の反応を引き出すための情報提示のタイミングとは",
-        "summary": "AIに創作物の感想を求める際、依頼文に結末や重要な伏線を含めると「初見の感想」は得られない。 AIに純粋な未読者として振る舞わせるには、制作側の事情を隠し、情報を小出しにするプロンプト設計が不可欠だ。 本記事では、実際の試遊データに基づき、どのタイミングでどの情報を渡すべきかを考察し、2段階で構成する具体的なプロンプトのテンプレートを提示する。 読者の視点を正確に把握したい開発者は必読の内容だ。"
-      },
-      "en": {
-        "title": "Avoid Spoilers in AI Prompts: How to Get Genuine First-Impression Feedback on Your Creative Work",
-        "summary": "When asking AI for feedback on your creative work, including spoilers or context about the outcome in your prompt inevitably ruins the possibility of getting a genuine first-time reaction. To make an AI simulate an actual reader or player, you must withhold creator context and reveal details only when necessary. This piece analyzes two real-world testing scenarios to demonstrate exactly what to share and when to share it, ensuring the AI maintains the required suspension of disbelief. The article concludes with a reusable two-stage prompt template designed to isolate specific narrative beats. For indie developers and writers, this structured approach is crucial for capturing accurate user sentiment before releasing your project to the public."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-26T07:33:40.563Z"
-  },
-  {
     "id": "art-1798270353444-rsmwg",
     "source_id": "source-github-trending",
     "source_name": "GitHub Trending (AI / TypeScript / Python)",
@@ -8180,32 +8233,6 @@
       "マーケ・集客・ASO"
     ],
     "created_at": "2026-12-26T04:48:17.426Z"
-  },
-  {
-    "id": "art-1798259681052-sq6qr",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://sahin.io/blog/people-who-are-really-serious-about-ai-should-make-their-own-hardware",
-    "published_at": "2026-12-26T03:56:00.000Z",
-    "og_image_url": "https://sahin.io/images/articles/people-who-are-really-serious-about-ai-should-make-their-own-hardware.jpg",
-    "title_ja": "「AIを極めるならハードウェア自作へ」、ソフトウェアの限界を突破するAIビルダーの新たな戦略論",
-    "summary_ja": "既存のクラウドGPUや高レベルAPIに依存するだけでは、AIモデルの性能やコスト効率は頭打ちになる。 本稿は、真にAIを追求する開発者が、カスタムハードウェアや低レベルなハードウェア最適化を自ら手掛けるべき理由を説く。 ソフトウェアの抽象化レイヤーを剥がし、ハードウェアの構造を深く理解して計算資源を再設計することこそが、今後のAI開発における決定的な競争優位性となる。 AIの未来は単なるモデル構築ではなく、ハードウェアとソフトウェアの境界を消し去る垂直統合にある。",
-    "translations": {
-      "ja": {
-        "title": "「AIを極めるならハードウェア自作へ」、ソフトウェアの限界を突破するAIビルダーの新たな戦略論",
-        "summary": "既存のクラウドGPUや高レベルAPIに依存するだけでは、AIモデルの性能やコスト効率は頭打ちになる。 本稿は、真にAIを追求する開発者が、カスタムハードウェアや低レベルなハードウェア最適化を自ら手掛けるべき理由を説く。 ソフトウェアの抽象化レイヤーを剥がし、ハードウェアの構造を深く理解して計算資源を再設計することこそが、今後のAI開発における決定的な競争優位性となる。 AIの未来は単なるモデル構築ではなく、ハードウェアとソフトウェアの境界を消し去る垂直統合にある。"
-      },
-      "en": {
-        "title": "Why Serious AI Builders Must Build Their Own Hardware to Transcend Software-Defined Limitations",
-        "summary": "Relying solely on high-level APIs or standard cloud GPU instances has hit a performance ceiling for advanced AI development, making hardware proficiency the next frontier for serious builders. This article argues that true innovation requires moving beyond abstract software layers to understand and manipulate custom hardware or low-level architecture directly. By controlling the underlying silicon and hardware-software interface, developers can optimize compute resources in ways impossible through standard cloud stacks. The author contends that the future of competitive advantage in AI lies not in model architecture alone, but in vertical integration where the builder deeply re-engineers the compute environment. For builders aiming to scale, learning to design for the hardware layer is becoming an essential skill to escape the diminishing returns of software-only optimization."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-26T04:34:41.052Z"
   },
   {
     "id": "art-1798259553831-bo7cj",
@@ -10136,32 +10163,6 @@
       "画像生成"
     ],
     "created_at": "2026-12-25T15:47:43.181Z"
-  },
-  {
-    "id": "art-1798212787721-1o740",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/mimet/articles/claude-code-token-benchmark",
-    "published_at": "2026-12-25T13:15:34.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--U19FOJTY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25AE%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E7%25AF%2580%25E7%25B4%2584%25E3%2582%2592273%25E5%259B%259E%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2597%25E3%2581%259F%25E3%2580%2582%25E5%25AE%2589%25E3%2581%258F%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25E8%25A8%25AD%25E5%25AE%259A%25E3%2581%25A8%25E3%2580%2581%25E9%25BB%2599%25E3%2581%25A3%25E3%2581%25A6%25E5%25A4%25B1%25E6%2595%2597%25E3%2581%2597%25E3%2581%259F%25E8%25A8%25AD%25E5%25AE%259A%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:mimet%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXhEQUk0RU81bzM0Vi1JS1pWOEM5R2V5a05iV3ZSMDBzSHlPT1BuREs5VEd1R3Z3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeのトークン消費を273回検証：コスト削減の最適設定と「黙って失敗する」落とし穴",
-    "summary_ja": "Claude Codeの利用コスト最適化のため、起動設定やMCPの読み込み条件を273回検証した。 結論として、利用しない道具やスキルを起動時に読み込ませない設定が、短期タスクのコスト削減には極めて有効である。 一方で、必要なスキルを読み込ませずに実行すると、警告なしで失敗するケースが多発した。 開発者はコスト削減のために不要なコンテキストを削る際、タスク遂行に必要な依存関係まで排除していないか注意が必要だ。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeのトークン消費を273回検証：コスト削減の最適設定と「黙って失敗する」落とし穴",
-        "summary": "Claude Codeの利用コスト最適化のため、起動設定やMCPの読み込み条件を273回検証した。 結論として、利用しない道具やスキルを起動時に読み込ませない設定が、短期タスクのコスト削減には極めて有効である。 一方で、必要なスキルを読み込ませずに実行すると、警告なしで失敗するケースが多発した。 開発者はコスト削減のために不要なコンテキストを削る際、タスク遂行に必要な依存関係まで排除していないか注意が必要だ。"
-      },
-      "en": {
-        "title": "Optimizing Claude Code: Findings from 273 tests on token costs, efficiency gains, and silent failures",
-        "summary": "To optimize Claude Code token usage, 273 separate experiments were conducted, focusing on how startup settings and MCP (Model Context Protocol) loading affect costs. The analysis confirms that excluding unused tools and skills at startup is highly effective for reducing expenses during short tasks. However, the tests revealed a significant pitfall: when necessary skills are omitted, the agent often fails silently without triggering any warnings or errors. For developers aggressively pruning context to lower bills, this highlights the critical danger of removing implicit dependencies. While minimizing context helps, maintain a balance; ensure that critical task-solving instructions aren't inadvertently stripped away in the pursuit of cost optimization, or you risk unrecoverable, error-free failures."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-25T15:33:07.721Z"
   },
   {
     "id": "art-1798212583340-w47qx",
