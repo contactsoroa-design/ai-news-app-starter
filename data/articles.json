@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1798391896350-bnsch",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/moridev/articles/bc5cacf5f1ed9d",
+    "published_at": "2026-12-27T13:18:44.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--l0dodxjA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ADR%2520%25E3%2581%258B%25E3%2582%2589%2520Claude%2520Code%2520%25E3%2581%25AE%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E7%2594%259F%25E6%2588%2590%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E3%2583%2591%25E3%2582%25B9%25E3%2581%2594%25E3%2581%25A8%25E3%2581%25AB%25E8%25AA%25AD%25E3%2581%25BF%25E8%25BE%25BC%25E3%2581%25BE%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:moridev%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2dPYzJQci1IeE1oc19oNG8wTVBjWEJDRG96RFlFVnpXYUVzYmNOPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeのルール運用をADRから自動生成してコンテキストへ注入し、開発の意思決定をコードに反映させる手法",
+    "summary_ja": "ADR（Architecture Decision Record）には設計判断の履歴が残るが、コードとの乖離が起きやすい。 本記事では、ADRからClaude Code用のルールを自動生成し、パスごとに動的に読み込ませることで、実装時に設計上の制約や過去の決定経緯をAIに確実に参照させる運用フローを解説する。 設計判断の意図をAIに共有し、実装の不整合を防ぐための実用的なアプローチである。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeのルール運用をADRから自動生成してコンテキストへ注入し、開発の意思決定をコードに反映させる手法",
+        "summary": "ADR（Architecture Decision Record）には設計判断の履歴が残るが、コードとの乖離が起きやすい。 本記事では、ADRからClaude Code用のルールを自動生成し、パスごとに動的に読み込ませることで、実装時に設計上の制約や過去の決定経緯をAIに確実に参照させる運用フローを解説する。 設計判断の意図をAIに共有し、実装の不整合を防ぐための実用的なアプローチである。"
+      },
+      "en": {
+        "title": "Automating Claude Code rules from ADRs to inject context and enforce architectural decisions during implementation",
+        "summary": "Architecture Decision Records often suffer from drift where actual code diverges from the original technical intent, especially when team members rely heavily on AI tools like Claude Code. This piece details a workflow to programmatically extract rules from ADRs and inject them into Claude Code on a path-specific basis. By ensuring that AI agents always reference the reasoning, rejected alternatives, and implementation history recorded in your ADRs, developers can prevent architectural drift and keep LLMs aligned with project constraints. The practical takeaway is that by treating ADRs as a structured input source for AI rather than static documentation, you can bridge the gap between design decisions and AI-assisted implementation effectively."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-27T17:18:16.350Z"
+  },
+  {
+    "id": "art-1798391889934-33nzc",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/tsk623/articles/56b901e047ce89",
+    "published_at": "2026-12-27T14:56:12.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--gavdei88--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25A4%25BE%25E5%25A4%2596%25E7%25A7%2598PDF%25E3%2583%25BBCSV%25E3%2582%2592%25E5%25A4%2596%25E9%2583%25A8%25E9%2580%2581%25E4%25BF%25A1%25E3%2581%2597%25E3%2581%25AA%25E3%2581%2584%25E6%25A5%25AD%25E5%258B%2599%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E9%259B%2586%25E3%2582%2592%2520Astro%2520%252B%2520Cloudflare%2520Workers%2520%25E7%2584%25A1%25E6%2596%2599%25E6%259E%25A0%25EF%25BC%2588...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%259F%25E3%2581%2599%25E3%2581%258F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSktxM1hwTVdYTlJIcG1XWXcxNndkN2tRZGxCYVZHdHJSOWJ3bnE2SXVjeWV1QnF3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "社外秘データを守る「完全ブラウザ完結」業務ツールをAstro＋Cloudflare Workersの無料枠で開発し、固定費ゼロを実現",
+    "summary_ja": "請求書結合やCSV変換など、社外秘データを含むPDF・Excel作業を安全に行うため、ブラウザのメモリ内処理だけで完結するツール集を個人開発した。 バックエンドにAstroとCloudflare Workersの無料枠を採用し、サーバー送信なしの完全クライアントサイド実行を実現。 外部サービスへのアップロードを禁止する企業のセキュリティポリシーを遵守しつつ、コストゼロで実用的なソリューションを構築する貴重な事例である。",
+    "translations": {
+      "ja": {
+        "title": "社外秘データを守る「完全ブラウザ完結」業務ツールをAstro＋Cloudflare Workersの無料枠で開発し、固定費ゼロを実現",
+        "summary": "請求書結合やCSV変換など、社外秘データを含むPDF・Excel作業を安全に行うため、ブラウザのメモリ内処理だけで完結するツール集を個人開発した。 バックエンドにAstroとCloudflare Workersの無料枠を採用し、サーバー送信なしの完全クライアントサイド実行を実現。 外部サービスへのアップロードを禁止する企業のセキュリティポリシーを遵守しつつ、コストゼロで実用的なソリューションを構築する貴重な事例である。"
+      },
+      "en": {
+        "title": "Building a Suite of Secure Browser-Based Tools Using Astro and Cloudflare Workers for Free, Zero-Cost Operations",
+        "summary": "To handle sensitive PDF and CSV tasks like merging invoices or fixing character encoding without risking data leaks, the developer built a suite of client-side web tools that process files strictly within the browser's memory. By leveraging Astro and the free tier of Cloudflare Workers, the platform eliminates the need for external server uploads, ensuring that corporate data never leaves the local machine. This architecture adheres to strict security policies while incurring zero monthly operating costs. For builders, this project serves as a practical blueprint for developing privacy-first utilities that solve everyday business pain points while bypassing the privacy risks associated with traditional SaaS alternatives, all while maintaining a sustainable, free-tier deployment strategy."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-27T17:18:09.934Z"
+  },
+  {
+    "id": "art-1798391883589-1xkmx",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.youtube.com/watch?v=pA2W8RcdTog",
+    "published_at": "2026-12-27T15:46:10.000Z",
+    "og_image_url": null,
+    "title_ja": "AIによる制作は真の『クリエイション』か？ツール活用と創造性の定義を巡るHacker Newsの深い議論",
+    "summary_ja": "Hacker Newsで提起された「AIを使って物を作る行為は、果たして真の創作と言えるのか」という問いに対し、エンジニアやクリエイターたちが活発に意見を交わしている。 AIがコードやコンテンツの大部分を生成する時代において、人間の役割は「構築者」から「キュレーター」や「監督」へとシフトしているのではないかという議論が中心だ。 単なる自動化とクリエイティブな意思決定の境界線を探るこの議論は、AIを活用する全開発者が自身のプロダクト制作プロセスを再考する契機となる。",
+    "translations": {
+      "ja": {
+        "title": "AIによる制作は真の『クリエイション』か？ツール活用と創造性の定義を巡るHacker Newsの深い議論",
+        "summary": "Hacker Newsで提起された「AIを使って物を作る行為は、果たして真の創作と言えるのか」という問いに対し、エンジニアやクリエイターたちが活発に意見を交わしている。 AIがコードやコンテンツの大部分を生成する時代において、人間の役割は「構築者」から「キュレーター」や「監督」へとシフトしているのではないかという議論が中心だ。 単なる自動化とクリエイティブな意思決定の境界線を探るこの議論は、AIを活用する全開発者が自身のプロダクト制作プロセスを再考する契機となる。"
+      },
+      "en": {
+        "title": "Are we actually creating with AI? A critical debate on the shift from builder to curator",
+        "summary": "A provocative discussion on Hacker News challenges the definition of creation in the age of generative models, questioning whether using AI to produce artifacts still qualifies as 'making' things. As models handle increasing portions of coding, design, and content generation, the consensus among participants is that the human role is pivoting fundamentally from hands-on builder to high-level curator or project director. This shift forces a deeper look at what constitutes authentic creative intent versus simple algorithmic assembly. For developers integrating AI, the takeaway is that your value increasingly lies in the architecture of the goal and the selection of outputs, rather than the mechanical execution of the work itself. Distinguishing between genuine creation and automated synthesis is essential for evaluating long-term professional identity."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-27T17:18:03.589Z"
+  },
+  {
+    "id": "art-1798391873370-jo8wr",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/yazaguchi/n/nb08ed0b5ec10",
+    "published_at": "2026-12-27T17:10:40.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/356885369/rectangle_large_type_2_9070b4453d76476aa2302a8cc0626701.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "無料Markdownエディタ「ArcMD 1.0」正式公開：Git履歴管理機能を実装し、メモの誤上書きや過去データ損失を防止",
+    "summary_ja": "Markdownエディタ「ArcMD」がバージョン1.0へ到達した。 最大の特徴はGitによる変更履歴管理機能で、編集中に文章を誤って上書きしてしまった場合でも、簡単に過去のバージョンへ復元できる。 無料ツールでありながら、執筆プロセスの安心感を高めるこの実装は、単なるメモ帳を超えた堅牢なドキュメント管理を求める個人開発者やライターにとって強力な武器となるだろう。",
+    "translations": {
+      "ja": {
+        "title": "無料Markdownエディタ「ArcMD 1.0」正式公開：Git履歴管理機能を実装し、メモの誤上書きや過去データ損失を防止",
+        "summary": "Markdownエディタ「ArcMD」がバージョン1.0へ到達した。 最大の特徴はGitによる変更履歴管理機能で、編集中に文章を誤って上書きしてしまった場合でも、簡単に過去のバージョンへ復元できる。 無料ツールでありながら、執筆プロセスの安心感を高めるこの実装は、単なるメモ帳を超えた堅牢なドキュメント管理を求める個人開発者やライターにとって強力な武器となるだろう。"
+      },
+      "en": {
+        "title": "Free Markdown editor ArcMD hits 1.0, adding Git-based history management to prevent accidental data loss",
+        "summary": "The free Markdown editor ArcMD has officially reached version 1.0, introducing a built-in Git history management system designed to protect your writing from accidental overwrites. By leveraging Git, the app allows users to seamlessly revert to previous versions, ensuring that edits made in haste or by mistake never result in permanent data loss. For developers and technical writers who prioritize document integrity over feature bloat, this implementation offers a professional-grade safety net that is rarely found in standard note-taking tools. It marks a significant shift, transforming a simple writing interface into a robust, version-controlled workspace that allows builders to focus on content creation without the constant anxiety of file corruption or irreversible deletion."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-27T17:17:53.370Z"
+  },
+  {
     "id": "art-1798391038036-19tfi",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -8685,33 +8789,6 @@
     "created_at": "2026-12-26T16:47:46.155Z"
   },
   {
-    "id": "art-1798302808658-2a6x8",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://newscompass.live/we-read-the-robots-files-of-the-1000-biggest-sites-even-chatgpt-locks-out-ai-crawlers/",
-    "published_at": "2026-12-26T16:23:14.000Z",
-    "og_image_url": "https://newscompass.live/wp-content/uploads/og/7122.jpg?v=1798297203",
-    "title_ja": "主要サイト1000社のrobots.txtを解析、ChatGPTでさえ他社のAIクローラーを徹底拒否する「独占的なデータ防衛」の現状",
-    "summary_ja": "主要Webサイト1000社のrobots.txtファイルを分析した調査により、ChatGPTを運営するOpenAIでさえ、自社サイトにおいては競合他社のAIクローラーからのアクセスを厳格に遮断している実態が明らかになった。 パブリッシャーがAI学習用データの利用を巡りクローラーの選別を強める中、AIモデル提供側も「自社のデータは守るが他社のクローラーは制限する」という二重基準を適用している。",
-    "translations": {
-      "ja": {
-        "title": "主要サイト1000社のrobots.txtを解析、ChatGPTでさえ他社のAIクローラーを徹底拒否する「独占的なデータ防衛」の現状",
-        "summary": "主要Webサイト1000社のrobots.txtファイルを分析した調査により、ChatGPTを運営するOpenAIでさえ、自社サイトにおいては競合他社のAIクローラーからのアクセスを厳格に遮断している実態が明らかになった。 パブリッシャーがAI学習用データの利用を巡りクローラーの選別を強める中、AIモデル提供側も「自社のデータは守るが他社のクローラーは制限する」という二重基準を適用している。"
-      },
-      "en": {
-        "title": "Analysis of 1,000 top site robots.txt files reveals even ChatGPT actively blocks competing AI crawlers",
-        "summary": "A deep dive into the robots.txt files of the internet's 1,000 most popular websites has revealed a stark reality: even OpenAI, the powerhouse behind ChatGPT, actively enforces blocks against competing AI crawlers on its own domains. As publishers increasingly tighten access to AI training data, this analysis highlights that major AI model providers are operating with a double standard, strictly protecting their own content while continuing to scrape the broader web. For developers building AI products, this serves as a critical reminder of the shifting data landscape. You must account for increasingly restrictive robots.txt policies early in your architecture, as the web is rapidly becoming a closed garden where data access is no longer guaranteed."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-26T16:33:28.658Z"
-  },
-  {
     "id": "art-1798302793244-rt3x6",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -10582,33 +10659,6 @@
     "created_at": "2026-12-26T01:48:09.262Z"
   },
   {
-    "id": "art-1798248763183-yr5pg",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/dairab001/articles/ai-watch-2026-w52",
-    "published_at": "2026-12-26T00:43:53.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--dIOgOgak--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AE%25E5%258A%25B9%25E6%259E%259C%25E3%2581%25AF%25E3%2580%2581%25E5%2585%25A5%25E3%2582%258C%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E6%25B8%25AC%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25A8%25E5%2588%2586%25E3%2581%258B%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25EF%25BD%259C%25E6%25B5%25B7%25E5%25A4%2596AI%25E8%25A8%2598%25E4%25BA%258B%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%2583%25E3%2583%2581%2520%25234%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E9%259B%25BB%25E6%2592%2583%25EF%25BC%25A1%25EF%25BC%25A9%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk2OWEyMjNiNjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "「AI導入前にROIと評価基準を定義せよ」：海外テック記事5選から学ぶ、効果検証なきAI実装の落とし穴とベンチマーク設定の重要性",
-    "summary_ja": "海外のテックトレンドでは、AI投資対効果の測定や学習モデルの停止条件、コーディング実験など、多岐にわたる検証手法が議論されている。 これらに共通するのは「何と比較して良し悪しを決めるか」というベースラインの重要性だ。 闇雲にツールを導入するのではなく、実装前に評価基準と対照群を確立することこそが、現場でAIを実用的な武器に変える唯一の道筋である。",
-    "translations": {
-      "ja": {
-        "title": "「AI導入前にROIと評価基準を定義せよ」：海外テック記事5選から学ぶ、効果検証なきAI実装の落とし穴とベンチマーク設定の重要性",
-        "summary": "海外のテックトレンドでは、AI投資対効果の測定や学習モデルの停止条件、コーディング実験など、多岐にわたる検証手法が議論されている。 これらに共通するのは「何と比較して良し悪しを決めるか」というベースラインの重要性だ。 闇雲にツールを導入するのではなく、実装前に評価基準と対照群を確立することこそが、現場でAIを実用的な武器に変える唯一の道筋である。"
-      },
-      "en": {
-        "title": "Define Benchmarks Before Deployment: Five Lessons from Global AI Trends on Measuring ROI and Implementation Success",
-        "summary": "Recent international tech analysis highlights a critical recurring theme: you cannot determine AI efficacy without establishing a rigorous baseline before deployment. By examining diverse use cases—ranging from calculating ROI and validating automated grading to determining when to halt model training and generating legacy code like ABAP—it becomes clear that successful AI integration relies on predefined benchmarks rather than ad-hoc implementation. Builders often focus on the tool’s output, yet the real challenge lies in designing reliable comparison metrics beforehand to measure actual utility. If you lack a clear control group or evaluation standard against which to test your agents, you are not innovating; you are simply gambling on unverified automation that may fail to deliver business value."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-26T01:32:43.183Z"
-  },
-  {
     "id": "art-1798244277809-g8fjp",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -11356,32 +11406,6 @@
       "開発"
     ],
     "created_at": "2026-12-25T17:47:57.753Z"
-  },
-  {
-    "id": "art-1798219965192-e8pqq",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/zakky_lab/articles/2a38c21e9fda39",
-    "published_at": "2026-12-25T13:00:39.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s---WcWmt4E--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%259D%259E%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%258CAI%25E3%2581%25A8%25E6%25A0%25AA%25E4%25BE%25A1%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E5%259F%25BA%25E7%259B%25A4%25E3%2582%2592%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%2597%25E3%2581%25A6%25E7%259B%25B4%25E9%259D%25A2%25E3%2581%2597%25E3%2581%259F%25E6%2584%258F%25E6%2580%259D%25E6%25B1%25BA%25E5%25AE%259A%25E3%2581%25AE%25E5%25A3%2581%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ZAKKY%2520Lab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E1MzM3NGM2MWMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "非エンジニアがChatGPTと株価データ基盤を構築する際、盲目的な提案承認がシステム崩壊を招くメカニズムと教訓",
-    "summary_ja": "個人開発者がAIの提案を吟味せず承認し続ける開発手法は、システム設計上のボトルネックや不整合を生む典型的な罠となる。 非エンジニアにとってAIは強力な補助者だが、コード生成に依存しすぎると全体像を見失い、いざ実装という段階で動かないシステムが出来上がるリスクが高い。 重要なのは、AIに丸投げするのではなく、各仕様の妥当性とシステム全体の整合性を人間側が能動的に問い直すことにある。",
-    "translations": {
-      "ja": {
-        "title": "非エンジニアがChatGPTと株価データ基盤を構築する際、盲目的な提案承認がシステム崩壊を招くメカニズムと教訓",
-        "summary": "個人開発者がAIの提案を吟味せず承認し続ける開発手法は、システム設計上のボトルネックや不整合を生む典型的な罠となる。 非エンジニアにとってAIは強力な補助者だが、コード生成に依存しすぎると全体像を見失い、いざ実装という段階で動かないシステムが出来上がるリスクが高い。 重要なのは、AIに丸投げするのではなく、各仕様の妥当性とシステム全体の整合性を人間側が能動的に問い直すことにある。"
-      },
-      "en": {
-        "title": "Why blindly accepting every AI suggestion is a trap for non-engineer developers building data infrastructure",
-        "summary": "For non-engineer builders, relying entirely on AI for technical decisions creates a high risk of building systems that fail at the integration stage. This article explores the common pitfall of blindly approving every ChatGPT recommendation, which often results in fragmented, incompatible code rather than a functional stock data platform. The author argues that treating AI as a decision-maker rather than a tool masks critical design oversights that only appear when the code is actually deployed. The takeaway for independent builders is clear: maintaining architectural ownership is essential. You must actively validate the logic and consistency of each AI suggestion, rather than outsourcing your critical thinking to the model, to ensure the final product is both stable and operational."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-25T17:32:45.192Z"
   },
   {
     "id": "art-1798218234469-17ife",
@@ -54361,31 +54385,5 @@
       "ビジネス"
     ],
     "created_at": "2026-11-27T18:01:58.658Z"
-  },
-  {
-    "id": "art-1795799799698-kspzn",
-    "source_id": "source-benchlm",
-    "source_name": "BenchLM（モデル動向）",
-    "url": "https://af.net/news/zambia-ministry-of-health-aifod-nairobi-summit/",
-    "published_at": "2026-11-27T17:14:35.000Z",
-    "og_image_url": "https://af.net/wp-content/uploads/AIFOD_Nairobi-2027_Zambia-Ministry-of-Health-cover.jpg",
-    "title_ja": "ザンビア保健省が「AI Time for Africa」参画へ、2027年2月のナイロビAIサミットにおけるマッチングプログラムに参加決定",
-    "summary_ja": "ザンビア保健省が、2027年2月17日から19日にかけて国連ナイロビ事務所で開催される「AI Time for Africa」サミットのマッチングプログラムへの参加を表明した。 同省は外務・国際協力省に続き、ザンビア政府として2つ目の参加機関となる。 アフリカにおけるAI活用と政策連携を加速させるため、政府機関とテクノロジー領域の主要プレーヤーを引き合わせるマッチングの重要性が高まっている。",
-    "translations": {
-      "ja": {
-        "title": "ザンビア保健省が「AI Time for Africa」参画へ、2027年2月のナイロビAIサミットにおけるマッチングプログラムに参加決定",
-        "summary": "ザンビア保健省が、2027年2月17日から19日にかけて国連ナイロビ事務所で開催される「AI Time for Africa」サミットのマッチングプログラムへの参加を表明した。 同省は外務・国際協力省に続き、ザンビア政府として2つ目の参加機関となる。 アフリカにおけるAI活用と政策連携を加速させるため、政府機関とテクノロジー領域の主要プレーヤーを引き合わせるマッチングの重要性が高まっている。"
-      },
-      "en": {
-        "title": "Zambia’s Ministry of Health joins 2027 AIFOD Nairobi Summit to participate in AI matchmaking programs for African growth",
-        "summary": "Zambia’s Ministry of Health has officially accepted an invitation to join the matchmaking program at the AIFOD “AI Time for Africa” Summit, scheduled for February 17–19, 2027, at the United Nations Office in Nairobi. This move makes the Ministry of Health the second Zambian government body to commit, following the Ministry of Foreign Affairs and International Cooperation. The summit aims to bridge the gap between emerging AI solutions and public sector infrastructure in developing nations. For developers and tech builders focused on the African market, this highlights a growing trend of direct governmental engagement in AI procurement and infrastructure design, suggesting that local policy alignment will be as critical as technical scalability for success in this region."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-11-27T17:16:39.699Z"
   }
 ]
