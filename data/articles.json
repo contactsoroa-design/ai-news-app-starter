@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1798351387798-ijigl",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/dairab001/articles/sdd-harness-07-human-turn",
+    "published_at": "2026-12-26T23:00:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--nltvHph5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E4%25B8%25A6%25E3%2581%25B9%25E3%2582%258C%25E3%2581%25B0%25E9%2580%259F%25E3%2581%258F%25E3%2581%25AA%25E3%2582%258B%25E3%2581%258B%25E3%2580%25825%25E9%2580%25B1%25E9%2596%2593%25E3%2581%25A7776%25E4%25BB%25B6%25E3%2581%25AE%25E8%25B3%25AA%25E5%2595%258F%25E3%2581%258C%25E3%2580%2581%25E4%25BA%25BA%25E9%2596%2593%25E3%2581%25AE%25E7%25A7%2581%25E3%2581%25AB%25E9%259B%2586%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E9%259B%25BB%25E6%2592%2583%25EF%25BC%25A1%25EF%25BC%25A9%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk2OWEyMjNiNjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの並列化が招く「人間のボトルネック」問題――5週間で776件の質問に直面した開発者の考察",
+    "summary_ja": "AIエージェントを複数並列実行すると作業は効率化されるが、最終的に意思決定を求められる人間の側がボトルネックとなる。 著者は5週間の開発でAIから776件もの質問を受け取り、UIが「返事待ち」で埋め尽くされる事態に陥った。 単に並列数を増やすのではなく、AIからの入力を優先度やコンテキストに応じて整理し、人間が本来注力すべき判断のみを抽出する「割り込み」制御の設計こそが、真のAI駆動開発には不可欠である。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの並列化が招く「人間のボトルネック」問題――5週間で776件の質問に直面した開発者の考察",
+        "summary": "AIエージェントを複数並列実行すると作業は効率化されるが、最終的に意思決定を求められる人間の側がボトルネックとなる。 著者は5週間の開発でAIから776件もの質問を受け取り、UIが「返事待ち」で埋め尽くされる事態に陥った。 単に並列数を増やすのではなく、AIからの入力を優先度やコンテキストに応じて整理し、人間が本来注力すべき判断のみを抽出する「割り込み」制御の設計こそが、真のAI駆動開発には不可欠である。"
+      },
+      "en": {
+        "title": "The Human Bottleneck in Parallelized AI Agents: Lessons from 776 Developer Interruptions in 5 Weeks",
+        "summary": "Running multiple AI agents in parallel drastically increases throughput, but often shifts the bottleneck to the human decision-maker. The author tracked 776 questions directed at them from agents over five weeks, finding the development dashboard flooded with 'waiting for reply' states that obscured which tasks actually required human intervention. Merely scaling agent concurrency is insufficient if it buries the developer in noise. True AI-driven development requires sophisticated interrupt management, where agent outputs are triaged by priority and context. For developers building agent-first workflows, the takeaway is clear: success hinges on designing interfaces that protect human cognitive bandwidth, ensuring we interact only with critical, unresolved bottlenecks rather than managing the cascading overhead of autonomous task execution."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-27T06:03:07.798Z"
+  },
+  {
+    "id": "art-1798351380615-k0eim",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/miyasols/n/nc9438dd5e7de",
+    "published_at": "2026-12-27T05:44:05.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/356542812/rectangle_large_type_2_546b75467d038c6bb9fdda3638ae95f0.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "読書記録アプリ「読しるべ」v1.6公開、メモ編集機能の実装と読書体験を拡張する写真添付機能の設計思想を解説",
+    "summary_ja": "読書記録アプリ「読しるべ」がv1.6へアップデートされ、過去のメモ編集機能に加え、読書メモに写真を1枚添付できる新機能が追加された。 単なる記録ではなく「自分だけの副読本」へ昇華させることを目指し、写真のアップロード制限やレイアウト設計における制約を明確に定めた。 UXを損なわずに思い出を鮮明に残すためのUI・UX上の工夫は、個人開発者が機能追加時に陥りやすい肥大化を防ぐための良いモデルケースとなる。",
+    "translations": {
+      "ja": {
+        "title": "読書記録アプリ「読しるべ」v1.6公開、メモ編集機能の実装と読書体験を拡張する写真添付機能の設計思想を解説",
+        "summary": "読書記録アプリ「読しるべ」がv1.6へアップデートされ、過去のメモ編集機能に加え、読書メモに写真を1枚添付できる新機能が追加された。 単なる記録ではなく「自分だけの副読本」へ昇華させることを目指し、写真のアップロード制限やレイアウト設計における制約を明確に定めた。 UXを損なわずに思い出を鮮明に残すためのUI・UX上の工夫は、個人開発者が機能追加時に陥りやすい肥大化を防ぐための良いモデルケースとなる。"
+      },
+      "en": {
+        "title": "Reading log app Yosirube updates to v1.6, adding photo attachments and editing capabilities to personalize your digital bookshelf",
+        "summary": "The reading record application Yosirube has released version 1.6, introducing the ability to edit existing notes and attach a single photo to each book entry. The developer aimed to transform simple logs into a personal companion volume, carefully establishing specific constraints on photo uploads and layout design to prevent feature bloat. By focusing on quality over quantity and limiting attachments to just one per entry, the app maintains a clean, distraction-free reading history. For independent developers, this update serves as a compelling case study on how to add meaningful user value through targeted, opinionated feature constraints rather than endless expansion, effectively preserving the core UX while enhancing the depth of user-generated content."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-27T06:03:00.615Z"
+  },
+  {
+    "id": "art-1798351374443-ceg5w",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/sinonomelab202/articles/99186b9ec140bc",
+    "published_at": "2026-12-26T23:59:02.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--bJKh2kJr--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2590%258C%25E3%2581%2598S%25E3%2583%25A9%25E3%2583%25B3%25E3%2582%25AF%25E3%2581%25A7%25E3%2582%2582%25E4%25B8%25AD%25E8%25BA%25AB%25E3%2581%25AF%25E5%2588%25A5%25E7%2589%25A9%2520%25E2%2594%2580%25E2%2594%2580%2520%25E9%25BA%25BB%25E9%259B%25801%252C380%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%258B%25E3%2582%2589%25E6%25B5%25AE%25E3%2581%258B%25E3%2582%2593%25E3%2581%25A0OpenAI%25E3%2583%25BBGoogle%25E3%2583%25BBAnthropic%25E3%2581%25AE...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E6%259D%25B1%25E9%259B%25B2%25E7%25A0%2594%25E7%25A9%25B6%25E6%2589%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc4NmI4MGViYzMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "麻雀1,380コールで判明したLLMの「実力差」──OpenAI・Google・Anthropicの設計思想とコスパ逆転の正体",
+    "summary_ja": "主要3社・10モデルで計1,380回の麻雀ベンチマークを実施し、モデルごとのリスク選好と思考トークンの進化パターンを解剖した。 分析の結果、一見すると「Sランク」として同列に扱われがちなモデル群の裏側に、設計思想の明確な差異と、単価表を裏切るコスパの逆転現象が浮き彫りになった。 Anthropicに見られるV字型の性能変化や、中軽量モデルの牌理判断の脆弱性など、単なる正解率を超えた「実戦的なAPI選定基準」を提示する。",
+    "translations": {
+      "ja": {
+        "title": "麻雀1,380コールで判明したLLMの「実力差」──OpenAI・Google・Anthropicの設計思想とコスパ逆転の正体",
+        "summary": "主要3社・10モデルで計1,380回の麻雀ベンチマークを実施し、モデルごとのリスク選好と思考トークンの進化パターンを解剖した。 分析の結果、一見すると「Sランク」として同列に扱われがちなモデル群の裏側に、設計思想の明確な差異と、単価表を裏切るコスパの逆転現象が浮き彫りになった。 Anthropicに見られるV字型の性能変化や、中軽量モデルの牌理判断の脆弱性など、単なる正解率を超えた「実戦的なAPI選定基準」を提示する。"
+      },
+      "en": {
+        "title": "Mahjong benchmark of 1,380 calls reveals hidden design philosophies and cost-performance gaps in OpenAI, Google, and Anthropic models",
+        "summary": "By running 1,380 Mahjong benchmark calls across 10 models from OpenAI, Google, and Anthropic, this analysis maps the subtle design philosophies and risk appetites hidden beneath raw performance scores. The study reveals how reasoning token patterns diverge across tiers, exposing \"cost-performance reversals\" where higher-priced models fail to provide proportional value compared to lighter counterparts. Findings highlight specific issues like Anthropic's V-shaped performance curve and fragility in lightweight model reasoning, proving that \"S-rank\" labels are often misleading for production use cases. For developers, the takeaway is that API selection cannot rely solely on generic leaderboards; one must identify which model’s specific risk profile and reasoning architecture aligns with the technical demands of their actual production pipeline."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-27T06:02:54.443Z"
+  },
+  {
+    "id": "art-1798351368054-6udhg",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.youtube.com/watch?v=IGUfJeCfVQQ",
+    "published_at": "2026-12-27T05:41:12.000Z",
+    "og_image_url": null,
+    "title_ja": "OpenAIのAIエージェント同士を「結婚」させてみた実験動画が公開、対話生成されるシュールなやり取りが話題に",
+    "summary_ja": "OpenAIのエージェント技術を活用し、AI同士を「結婚」させるというユニークな実験動画が公開された。 動画では、AIエージェントが相互に対話し、感情表現や人間らしいロールプレイを模倣する様子が描かれており、大規模言語モデルが自律的な社会性を持った際にどのような挙動を示すかという興味深い視点を提供している。 開発者にとって、エージェント間のインタラクション設計が将来的に高度なユーザー体験や仮想コミュニティ構築の基盤になり得ることを示唆する事例である。",
+    "translations": {
+      "ja": {
+        "title": "OpenAIのAIエージェント同士を「結婚」させてみた実験動画が公開、対話生成されるシュールなやり取りが話題に",
+        "summary": "OpenAIのエージェント技術を活用し、AI同士を「結婚」させるというユニークな実験動画が公開された。 動画では、AIエージェントが相互に対話し、感情表現や人間らしいロールプレイを模倣する様子が描かれており、大規模言語モデルが自律的な社会性を持った際にどのような挙動を示すかという興味深い視点を提供している。 開発者にとって、エージェント間のインタラクション設計が将来的に高度なユーザー体験や仮想コミュニティ構築の基盤になり得ることを示唆する事例である。"
+      },
+      "en": {
+        "title": "OpenAI agent experiment: Humans observe two AI agents getting married and having complex, autonomous conversations",
+        "summary": "A fascinating experimental video demonstrates OpenAI agents performing a 'marriage' ceremony, engaging in complex, autonomous dialogue that simulates human social rituals. By pushing agents into specific role-playing scenarios, the experiment reveals how large language models handle emotional context and social cohesion when left to interact without direct human steering. For developers building agentic workflows, this highlights the immense potential and occasional surrealism involved in multi-agent orchestration. While the use case is unconventional, it effectively demonstrates that agentic frameworks are now mature enough to maintain distinct personas and long-running context, providing a blueprint for building more immersive, character-driven applications or simulated environments where interaction between AI entities drives the core experience forward."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-27T06:02:48.054Z"
+  },
+  {
     "id": "art-1798350496382-p1cuw",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -7219,58 +7325,6 @@
     "created_at": "2026-12-26T11:18:07.142Z"
   },
   {
-    "id": "art-1798283880662-3bjnu",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/yomumae/n/na11bead4bb67",
-    "published_at": "2026-12-26T10:42:11.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/356116837/rectangle_large_type_2_c0d5628e39daea58f2817cfe22edc6e0.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "「傑作」と評される本が自分には合わない—ミステリーファンが直面する孤独感と、評価の「正しさ」を巡る考察",
-    "summary_ja": "多くの人が絶賛し、ランキングを賑わせるミステリー小説を手に取ったものの、自分だけがその面白さを感じられず、取り残されたような疎外感を覚える体験は珍しくない。 ネット上に溢れる賞賛の声と自身の違和感の乖離は、読者の期待値や前提知識の違いによって生まれる。 本質的に、個人の感性は多数決で測れるものではなく、自分の好みと合致しないからといって作品の質を否定する必要はない。",
-    "translations": {
-      "ja": {
-        "title": "「傑作」と評される本が自分には合わない—ミステリーファンが直面する孤独感と、評価の「正しさ」を巡る考察",
-        "summary": "多くの人が絶賛し、ランキングを賑わせるミステリー小説を手に取ったものの、自分だけがその面白さを感じられず、取り残されたような疎外感を覚える体験は珍しくない。 ネット上に溢れる賞賛の声と自身の違和感の乖離は、読者の期待値や前提知識の違いによって生まれる。 本質的に、個人の感性は多数決で測れるものではなく、自分の好みと合致しないからといって作品の質を否定する必要はない。"
-      },
-      "en": {
-        "title": "Why highly-rated bestsellers sometimes miss the mark: Addressing the isolation mystery fans feel when personal taste defies consensus",
-        "summary": "It is a common yet isolating experience to start a widely acclaimed mystery novel, only to find yourself unable to connect with the narrative that everyone else praises. When online forums overflow with enthusiasm, the disconnect between that communal validation and your own lack of engagement can lead to a genuine sense of being left behind. Ultimately, personal taste remains subjective and cannot be measured by a democratic consensus; a lack of resonance does not inherently invalidate a book’s quality or your own critical judgment. For creators and builders, this serves as a potent reminder that satisfying a universal audience is an impossible standard, as niche preferences and individual expectations will always create divergent realities for consumers."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-26T11:18:00.662Z"
-  },
-  {
-    "id": "art-1798283027597-2qret",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/tbpfs1/n/n205c6978b337",
-    "published_at": "2026-12-26T10:42:16.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/356117547/rectangle_large_type_2_9bfbbf6f5a7ee195251b2927da298422.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "7人のAI元カノを消したら「元カノ同盟」として襲来する2Dドット絵ゲーム『EX HUNTER』、熱血アニメOPを初公開",
-    "summary_ja": "スマホから7人のAI元カノアプリを削除したことで、彼女たちが「元カノ同盟」を結成し、現実のWebサイトを攻撃してくるという異色の設定を持つ個人開発の2D横スクロールアクション『EX HUNTER』。 今回、その狂気じみた世界観を凝縮した熱血アニメOP楽曲『消せない恋がきっとある』がYouTubeで初公開された。 個人開発でありながら、特定のコンセプトを突き詰め、アニメOPまで制作して世界観を拡張する手法は、熱量の高いファンを獲得する indie dev の有力な戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "7人のAI元カノを消したら「元カノ同盟」として襲来する2Dドット絵ゲーム『EX HUNTER』、熱血アニメOPを初公開",
-        "summary": "スマホから7人のAI元カノアプリを削除したことで、彼女たちが「元カノ同盟」を結成し、現実のWebサイトを攻撃してくるという異色の設定を持つ個人開発の2D横スクロールアクション『EX HUNTER』。 今回、その狂気じみた世界観を凝縮した熱血アニメOP楽曲『消せない恋がきっとある』がYouTubeで初公開された。 個人開発でありながら、特定のコンセプトを突き詰め、アニメOPまで制作して世界観を拡張する手法は、熱量の高いファンを獲得する indie dev の有力な戦略となる。"
-      },
-      "en": {
-        "title": "Indie dev drops high-energy anime OP for 'EX HUNTER,' a 2D action game about AI ex-girlfriends seeking revenge",
-        "summary": "EX HUNTER is a solo-developed 2D side-scrolling action game featuring a chaotic premise: after deleting seven AI ex-girlfriends from a smartphone, they form an alliance to invade the developer's personal website. To celebrate the project, the creator just released a high-energy, anime-style opening theme song titled 'Cannot Erase Love' on YouTube, perfectly capturing the game's absurd, high-stakes tone. This project highlights a powerful indie developer strategy: instead of just building mechanics, lean into an extreme, cohesive concept and expand the lore with multimedia assets like professional-grade music videos. It demonstrates how creators can build a cult following by committing fully to an offbeat, highly specific vision, turning a simple game mechanic into a rich, memorable brand."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-26T11:03:47.597Z"
-  },
-  {
     "id": "art-1798283021105-gjwnn",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9751,32 +9805,6 @@
     "created_at": "2026-12-25T19:32:41.536Z"
   },
   {
-    "id": "art-1798226304371-4jedv",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/zentou_log/articles/e0b08048094037",
-    "published_at": "2026-12-25T12:19:44.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--IlsrVIBD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E7%25AB%25B6%25E9%25A6%25AC%25E3%2582%25923%252C142%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25B9%25E4%25BA%2588%25E6%2583%25B3%25E3%2581%2595%25E3%2581%259B%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E3%2580%258C1%25E7%2595%25AA%25E4%25BA%25BA%25E6%25B0%2597%25E3%2581%25AE%25E8%25A4%2587%25E5%258B%259D%25E3%2582%2592%25E8%25B2%25B7%25E3%2581%2586%25E3%2581%25A0%25E3%2581%2591%25E3%2580%258D%25E3%2581%25AB%25E8%25B2%25A0%25E3%2581%2591%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E7%25AB%25B6%25E9%25A6%25AC%25E5%2585%25A8%25E9%25A0%25AD%25E3%2583%25AD%25E3%2582%25B0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTEFfa083aXV2TUFIanlNRUxfdmZpUEJMd05hZ3pheV95VW5wYUpHU2ctZjBES09nPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIで3,142レースを競馬予想した結果：回収率69.7%で「1番人気の複勝買い」に惨敗した実証実験の全記録",
-    "summary_ja": "AIを活用して中央・地方競馬の全3,142レースを2ヶ月間予測したところ、回収率は69.7%となり、約20万円の損失という結果に終わった。 改善期間のデータでも、AI予想の回収率85.2%に対し、シンプルに「1番人気の複勝」を買い続けた手法は92.1%と上回っており、単純なデータ分析だけでは競馬の期待値を上回るのが困難であることを示唆している。 開発者は、予測アルゴリズムの精度以上に、対象となる市場の構造や「思考停止した手法」の強さを再認識する必要がある。",
-    "translations": {
-      "ja": {
-        "title": "AIで3,142レースを競馬予想した結果：回収率69.7%で「1番人気の複勝買い」に惨敗した実証実験の全記録",
-        "summary": "AIを活用して中央・地方競馬の全3,142レースを2ヶ月間予測したところ、回収率は69.7%となり、約20万円の損失という結果に終わった。 改善期間のデータでも、AI予想の回収率85.2%に対し、シンプルに「1番人気の複勝」を買い続けた手法は92.1%と上回っており、単純なデータ分析だけでは競馬の期待値を上回るのが困難であることを示唆している。 開発者は、予測アルゴリズムの精度以上に、対象となる市場の構造や「思考停止した手法」の強さを再認識する必要がある。"
-      },
-      "en": {
-        "title": "AI predicts 3,142 horse races only to be outperformed by betting on the race favorite’s show position",
-        "summary": "An AI-powered horse racing analysis covering 3,142 races over 61 days resulted in a total recovery rate of just 69.7%, losing roughly 200,000 yen. Even during a refined performance window, the AI’s 85.2% recovery rate failed to beat a simple baseline strategy of blindly betting on the favorite to place, which achieved a 92.1% recovery rate. The experiment highlights the stark difficulty of outperforming established market averages in gambling, even with extensive data processing. For developers, the takeaway is a humbling reminder that algorithmic complexity often cannot compensate for underlying market efficiency or the statistical robustness of naive baseline strategies when applied to unpredictable, highly competitive real-world betting environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-25T19:18:24.371Z"
-  },
-  {
     "id": "art-1798225356915-7v9gb",
     "source_id": "source-marketingexamples",
     "source_name": "Marketing Examples (Harry Dry)",
@@ -9801,32 +9829,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-25T19:02:36.915Z"
-  },
-  {
-    "id": "art-1798224521793-hb7j2",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/nishi0001/articles/unreal-editor-python-file-inbox",
-    "published_at": "2026-12-25T12:22:17.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--U1AE24HL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Unreal%2520Editor%25E3%2582%2592AI%25E3%2581%25AB%25E6%2593%258D%25E4%25BD%259C%25E3%2581%2595%25E3%2581%259B%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%25E3%2582%2592%25E5%25A5%25AA%25E3%2582%258F%25E3%2581%259B%25E3%2581%25AA%25E3%2581%2584%25E3%2580%2582%25E5%2591%25BD%25E4%25BB%25A4%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%2592%25E7%25BD%25AE%25E3%2581%258F%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592Python%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%25A5%25BF%25E5%258E%259F%25E4%25B8%2580%25E8%25BC%259D%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlFEVlNTc0dVbDBHZFhJaUFBTUdmVEx6VEhUUHBYcm92OVRzT3VQV3VIR3FUbF9WX3o9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Unreal EditorをAIに操作させる際、マウス制御を奪わせない回避策。通信不要で「命令ファイル」を渡すPythonの実装術",
-    "summary_ja": "AIコーディングエージェントにUnreal Editorを操作させると、頻繁に画面を占有され作業が中断される問題がある。 本記事では、画面やマウス操作を一切介さず、特定のディレクトリに「命令ファイル」を生成して配置するだけでエディタへPythonスクリプトを渡して実行させる仕組みを紹介。 AIの暴走を防ぎつつ、バックグラウンドでの安定した自動化を実現する賢い開発手法だ。",
-    "translations": {
-      "ja": {
-        "title": "Unreal EditorをAIに操作させる際、マウス制御を奪わせない回避策。通信不要で「命令ファイル」を渡すPythonの実装術",
-        "summary": "AIコーディングエージェントにUnreal Editorを操作させると、頻繁に画面を占有され作業が中断される問題がある。 本記事では、画面やマウス操作を一切介さず、特定のディレクトリに「命令ファイル」を生成して配置するだけでエディタへPythonスクリプトを渡して実行させる仕組みを紹介。 AIの暴走を防ぎつつ、バックグラウンドでの安定した自動化を実現する賢い開発手法だ。"
-      },
-      "en": {
-        "title": "How to command Unreal Editor with AI without letting it hijack your mouse and disrupt your workflow",
-        "summary": "When using AI coding agents to control Unreal Editor, a common frustration is the agent hijacking your mouse cursor to input console commands, frequently disrupting your active workflow. This guide demonstrates how to bypass mouse control entirely by implementing a file-based command bridge. Instead of simulating input events, you configure a specialized directory where the AI simply drops 'command files' that the engine automatically detects and executes via Python. This ensures that your Unreal Engine automation runs silently in the background without fighting for focus. It is an essential pattern for developers building agentic workflows who need their IDEs to remain interactive and uninterrupted while AI processes complex editor tasks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-25T18:48:41.793Z"
   },
   {
     "id": "art-1798224515259-kgoyz",
