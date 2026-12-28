@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1798457579054-92a5t",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/kurikinton/articles/ad508823345dd8",
+    "published_at": "2026-12-28T01:00:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--oqqA82Qo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E5%25AE%259A%25E6%259C%259F%25E5%25AE%259F%25E8%25A1%258C%25E3%2582%2592%25E5%25A2%2597%25E3%2582%2584%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E6%259C%25AA%25E5%2587%25A6%25E7%2590%2586%25E3%2581%258C%25E6%25BA%259C%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%25E3%2580%2582%25E6%259C%2580%25E6%2596%25B01%25E4%25BB%25B6%25E3%2581%25A0%25E3%2581%2591%25E5%2587%25A6%25E7%2590%2586%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E5%258F%25A4%25E3%2581%2584%25E3%2582%2582%25E3%2581%25AE%25E3%2581%25AF%25E4%25BB%25B6%25E6%2595%25B0%25E3%2581%25A0%25E3%2581%2591%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%2599%25E3%2582%258B%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%258F%25E3%2582%258A%25E3%2581%258D%25E3%2582%2593%25E3%2581%25A8%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q2YTY2ZGM2OTcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの定期タスク過多問題を解決する「最新1件処理」戦略：未処理スタックを防ぎ、古い通知を捨てる実装ルール",
+    "summary_ja": "AIエージェントに動画制作や記事作成などの定期タスクを任せる際、実行失敗や未処理の通知が蓄積する「タスク滞留」が課題となる。 この問題を解消するため、未処理の依頼が溜まっている場合は古いものを無視し、最新の1件だけを処理したうえで滞留数を記録するフローを導入した。 定期実行における「律儀な全処理」を避けるアーキテクチャ設計こそ、AI運用コストを最適化し、実用性を維持するための鉄則である。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの定期タスク過多問題を解決する「最新1件処理」戦略：未処理スタックを防ぎ、古い通知を捨てる実装ルール",
+        "summary": "AIエージェントに動画制作や記事作成などの定期タスクを任せる際、実行失敗や未処理の通知が蓄積する「タスク滞留」が課題となる。 この問題を解消するため、未処理の依頼が溜まっている場合は古いものを無視し、最新の1件だけを処理したうえで滞留数を記録するフローを導入した。 定期実行における「律儀な全処理」を避けるアーキテクチャ設計こそ、AI運用コストを最適化し、実用性を維持するための鉄則である。"
+      },
+      "en": {
+        "title": "Implementing a 'Process Latest Only' Logic to Prevent AI Task Backlogs When Automating Routine Workflows Like Video Creation",
+        "summary": "Automating recurring AI tasks like content creation often leads to silent backlogs where failed or pending notifications pile up, causing the agent to waste tokens and time processing stale data. To mitigate this, I implemented a strict \"latest-only\" processing rule: when the agent wakes up to a backlog, it skips historical requests, processes solely the most recent entry, and logs the count of abandoned tasks instead. This strategy prevents the common pitfall of blindly executing accumulated queues, which creates latency and potentially incorrect model outputs. For builders deploying autonomous agents, discarding stale state rather than treating queue depth as an immutable requirement is essential for cost control and maintaining consistent system responsiveness in dynamic environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-28T11:32:59.054Z"
+  },
+  {
+    "id": "art-1798457570332-kfzkq",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
+    "published_at": "2026-12-28T11:07:44.000Z",
+    "og_image_url": "https://www.kdnuggets.com/wp-content/uploads/kdn-bala-python-structured-llm-output-libraries.webp",
+    "title_ja": "LLMから構造化データを抽出するPythonライブラリ6選：JSON出力の信頼性とスキーマ制約を担保する開発手法",
+    "summary_ja": "大規模言語モデル（LLM）から確実な構造化データを得るための主要Pythonライブラリ6選が紹介された。 Pydanticを用いた型定義やInstructor、Outlinesなどのフレームワークを活用することで、生成AIアプリ開発で課題となる「不正確なJSONフォーマット」を回避し、スキーマの厳密な準拠が可能になる。",
+    "translations": {
+      "ja": {
+        "title": "LLMから構造化データを抽出するPythonライブラリ6選：JSON出力の信頼性とスキーマ制約を担保する開発手法",
+        "summary": "大規模言語モデル（LLM）から確実な構造化データを得るための主要Pythonライブラリ6選が紹介された。 Pydanticを用いた型定義やInstructor、Outlinesなどのフレームワークを活用することで、生成AIアプリ開発で課題となる「不正確なJSONフォーマット」を回避し、スキーマの厳密な準拠が可能になる。"
+      },
+      "en": {
+        "title": "Top 6 Python Libraries for Structured LLM Outputs: Achieving Reliable JSON Schema Enforcement in GenAI Apps",
+        "summary": "This guide highlights six essential Python libraries designed to force large language models into outputting reliable, structured data. By leveraging frameworks like Instructor, Outlines, and Pydantic, developers can bypass the fragility of raw text generation and guarantee strict adherence to JSON schemas. Relying solely on prompt engineering often leads to inconsistent formatting in production; instead, integrating these specialized libraries acts as a critical guardrail for data validation and parsing. For builders shipping LLM-based applications, adopting a programmatic approach to schema enforcement is now the standard requirement for building resilient pipelines that reliably transform unstructured model responses into clean, downstream-ready data structures that integrate seamlessly with legacy backend systems."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-28T11:32:50.332Z"
+  },
+  {
+    "id": "art-1798457564133-pdwpw",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/hebogaeru_desu/n/n929c27eb5e1a",
+    "published_at": "2026-12-28T11:14:32.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/357306197/rectangle_large_type_2_3e09ff448ffd45f580abab23b46f8ffd.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "Gemini活用の極意：AIタスクを「7つの役割」に細分化して、スマホを本格的な開発スタジオへと進化させる方法",
+    "summary_ja": "AIへの指示が複雑になると回答の精度が低下する問題を解決するため、タスクを7つの専門的役割に分割するフレームワークが注目されている。 単一のプロンプトで全てを解決させず、役割ごとにAIを使い分けることで、スマートフォン環境でも高度な開発ワークフローを再現可能だ。 制約の多いモバイル開発において、AIエージェントを擬似的にチーム化し、段階的に成果を積み上げるアプローチは、個人開発者の生産性を大きく引き上げる鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "Gemini活用の極意：AIタスクを「7つの役割」に細分化して、スマホを本格的な開発スタジオへと進化させる方法",
+        "summary": "AIへの指示が複雑になると回答の精度が低下する問題を解決するため、タスクを7つの専門的役割に分割するフレームワークが注目されている。 単一のプロンプトで全てを解決させず、役割ごとにAIを使い分けることで、スマートフォン環境でも高度な開発ワークフローを再現可能だ。 制約の多いモバイル開発において、AIエージェントを擬似的にチーム化し、段階的に成果を積み上げるアプローチは、個人開発者の生産性を大きく引き上げる鍵となる。"
+      },
+      "en": {
+        "title": "Gemini Strategy: How breaking AI tasks into seven specialized roles transforms your smartphone into a full-scale development studio",
+        "summary": "To solve the accuracy degradation caused by jamming complex instructions into a single prompt, creators are adopting a framework that segments AI tasks into seven distinct specialized roles. Instead of relying on a single all-encompassing request, users can chain these roles to replicate professional development workflows directly within a mobile environment. This modular strategy overcomes the inherent limitations of smartphone-based coding by treating AI agents as a collaborative team, allowing users to build complex products incrementally. For solo developers, learning to orchestrate these compartmentalized AI interactions is the defining skill for maintaining high-quality output while working on the go, proving that a mobile setup is fully capable of production-grade development."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化",
+      "アップデート"
+    ],
+    "created_at": "2026-12-28T11:32:44.133Z"
+  },
+  {
+    "id": "art-1798457557867-k2tu7",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/ai_lab_0358/items/bbbb0cbf9b3c27b90c3b",
+    "published_at": "2026-12-28T11:27:28.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTUxNDMxJTJGODQ1MWFlZGE0NGM1NzUzZmY3OTlhNjliYjhkODg4MTM0M2I1MjkzOCUyRnhfbGFyZ2UucG5nJTNGMTc5NzY1NjczNT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MjcyNmI5MGRlOWNiMTc4ZjA2MjJhMjFhOTJlNzFkN2U%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dc0b63e3f5f2808cbbe44354b029f2528?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R2l0SHViJTIwQ29waWxvdCVFMyU4MiVCMyVFMyU4MyVCQyVFMyU4MyU4NyVFMyU4MiVBMyVFMyU4MyVCMyVFMyU4MiVCMCVFMyU4MiVBOCVFMyU4MyVCQyVFMyU4MiVCOCVFMyU4MiVBNyVFMyU4MyVCMyVFMyU4MyU4OCVFMyU4MSVBRSVFNCVCQiU5NSVFNiVBNyU5OCVFRiVCRCU5QyVFMyU4MiVBRiVFMyU4MyVBOSVFMyU4MiVBNiVFMyU4MyU4OSVFMyU4MSVBN2lzc3VlJUUzJTgyJTkyJUU0JUJCJUJCJUUzJTgxJTlCJUUzJTgyJThCJUU2JUI1JTgxJUUzJTgyJThDJUUzJTgxJUE4JUU1JTg4JUI2JUU5JTk5JTkwJUUzJTgyJTkyJUU1JTg1JUFDJUU1JUJDJThGJUUzJTgzJTg5JUUzJTgyJUFEJUUzJTgzJUE1JUUzJTgzJUExJUUzJTgzJUIzJUUzJTgzJTg4JUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MGVjMmRjNWI0NmY0N2ViMDNiZjlkMWU4OGUwOWMzOGM&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhaV9sYWJfMDM1OCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWE0MGQ4NzliZjA0NGQ3MjhhOTVjMzQzYjU3ZGIzODlj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6afd3c6b8ef371bf91afe35868beb4d0",
+    "title_ja": "GitHub Copilotコーディングエージェントの仕様を徹底解説：クラウド実行の制限とIssueを完遂させるワークフロー",
+    "summary_ja": "GitHub Copilotのコーディングエージェントにおける、クラウド上でのIssue自動処理の流れと、ローカル環境との連携・制約を解説する。 クラウド実行時には、処理内容がブラックボックス化しやすく、デバッグや進捗把握が困難になる場面が多い。 開発者はエージェントに任せる範囲を慎重に見極め、クラウドの制約を理解した上で、ローカルでの手動介入と役割分担を行う設計が重要である。",
+    "translations": {
+      "ja": {
+        "title": "GitHub Copilotコーディングエージェントの仕様を徹底解説：クラウド実行の制限とIssueを完遂させるワークフロー",
+        "summary": "GitHub Copilotのコーディングエージェントにおける、クラウド上でのIssue自動処理の流れと、ローカル環境との連携・制約を解説する。 クラウド実行時には、処理内容がブラックボックス化しやすく、デバッグや進捗把握が困難になる場面が多い。 開発者はエージェントに任せる範囲を慎重に見極め、クラウドの制約を理解した上で、ローカルでの手動介入と役割分担を行う設計が重要である。"
+      },
+      "en": {
+        "title": "GitHub Copilot Coding Agent Workflow: Understanding Cloud Execution Limits and Managing Automated Issue Resolution",
+        "summary": "GitHub Copilot's coding agent automates complex development tasks by offloading issue resolution to cloud-based environments, but this abstraction frequently introduces transparency challenges. Developers often face significant hurdles when debugging the agent's actions, as cloud execution creates a black-box environment that obscures specific code changes and logic flows. To maintain productivity, builders must delineate clear boundaries between what is safely handled by the agent and what requires local oversight. The takeaway is that relying blindly on automated agents without verifying their remote execution logs leads to integration friction. Success with modern coding agents requires treating them as collaborative teammates with defined scopes rather than as autonomous replacements that handle full project lifecycles without any human intervention or visibility."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-28T11:32:37.867Z"
+  },
+  {
     "id": "art-1798456686959-29u1i",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -7193,32 +7297,6 @@
     "created_at": "2026-12-27T17:03:14.823Z"
   },
   {
-    "id": "art-1798390092089-n0wza",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/risoku_uma/n/nc6891934f93a",
-    "published_at": "2026-12-27T16:28:10.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/356876783/rectangle_large_type_2_088b07984bbb34b766dab2a27172edd8.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "「競馬AI」開発者が直面する4つの壁：第1弾は生成AIで予想を聞くことの致命的な欠陥と限界",
-    "summary_ja": "競馬AI開発において多くのエンジニアがつまずく「4つの壁」のうち、第1回は「生成AIに予想を尋ねる」ことの構造的欠陥に焦点を当てる。 推論に頼るLLMは過去の膨大なデータから相関を見出すことは得意だが、最新のレース展開や不確定要素を考慮した勝利予測においては論理的な一貫性を欠きやすい。 個人の競馬AI開発で失敗を避けるためには、生成AIを万能な予想屋として使うのではなく、あくまでデータ解析やクエリ補助のツールとして適切に位置づけることが不可欠だ。",
-    "translations": {
-      "ja": {
-        "title": "「競馬AI」開発者が直面する4つの壁：第1弾は生成AIで予想を聞くことの致命的な欠陥と限界",
-        "summary": "競馬AI開発において多くのエンジニアがつまずく「4つの壁」のうち、第1回は「生成AIに予想を尋ねる」ことの構造的欠陥に焦点を当てる。 推論に頼るLLMは過去の膨大なデータから相関を見出すことは得意だが、最新のレース展開や不確定要素を考慮した勝利予測においては論理的な一貫性を欠きやすい。 個人の競馬AI開発で失敗を避けるためには、生成AIを万能な予想屋として使うのではなく、あくまでデータ解析やクエリ補助のツールとして適切に位置づけることが不可欠だ。"
-      },
-      "en": {
-        "title": "Why building a horse racing AI often fails: Avoiding the trap of relying solely on LLM predictions",
-        "summary": "In this breakdown of the four critical pitfalls facing amateur horse racing AI developers, the focus falls on the common mistake of asking generative AI to predict race winners. While LLMs excel at summarizing historical data, they often suffer from structural hallucinations and lack the specific betting logic needed to navigate volatile race variables. Relying on an AI to generate direct predictions leads to inconsistent results and model collapse. For builders, the key lesson is not to use generative AI as an oracle, but rather to treat it as a specialized tool for structured data analysis or query engineering, ensuring the underlying statistical rigor remains separated from the creative language generation layer."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-27T16:48:12.089Z"
-  },
-  {
     "id": "art-1798390085647-trmoo",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -8318,32 +8396,6 @@
     "created_at": "2026-12-27T13:02:57.561Z"
   },
   {
-    "id": "art-1798376570833-joqzz",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://youtu.be/JfvMBF_iyyA?si=7UFDRsMqaXxoR1uA",
-    "published_at": "2026-12-27T12:55:54.000Z",
-    "og_image_url": null,
-    "title_ja": "AIがもたらす「すべてが安くなる」という未来、それがなぜ経済的崩壊やデフレの引き金になるのか？専門家が紐解くAI経済学のパラドックス",
-    "summary_ja": "AIが労働コストを極限まで引き下げ、「すべてが安くなる」世界は、一見理想的に見えるが、実際にはデフレの加速や購買力の減退を招く深刻な経済リスクを孕んでいる。 AIによる生産性向上は、需要の創出よりも供給過多を急激に加速させ、価格破壊が賃金水準の低下と連鎖する悪循環に陥る懸念がある。 単なる技術革新として捉えるのではなく、AIがもたらす経済構造の激変と、持続可能な市場価値を維持するための新たな戦略を今こそ設計する必要がある。",
-    "translations": {
-      "ja": {
-        "title": "AIがもたらす「すべてが安くなる」という未来、それがなぜ経済的崩壊やデフレの引き金になるのか？専門家が紐解くAI経済学のパラドックス",
-        "summary": "AIが労働コストを極限まで引き下げ、「すべてが安くなる」世界は、一見理想的に見えるが、実際にはデフレの加速や購買力の減退を招く深刻な経済リスクを孕んでいる。 AIによる生産性向上は、需要の創出よりも供給過多を急激に加速させ、価格破壊が賃金水準の低下と連鎖する悪循環に陥る懸念がある。 単なる技術革新として捉えるのではなく、AIがもたらす経済構造の激変と、持続可能な市場価値を維持するための新たな戦略を今こそ設計する必要がある。"
-      },
-      "en": {
-        "title": "Why the AI-driven future of ultra-cheap goods and services could trigger a massive economic paradox and deflationary collapse",
-        "summary": "The promise that AI will make everything cheaper initially sounds like a utopia, but economic experts warn it may actually trigger a dangerous cycle of deflation and purchasing power erosion. As AI slashes labor costs, the rapid surge in supply threatens to far outpace demand, potentially locking the global market into a spiral where price drops are mirrored by stagnant or falling wages. This creates a structural paradox where increased productivity ironically undermines the consumer base necessary to sustain economic growth. For builders and entrepreneurs, the takeaway is clear: simply leveraging AI to undercut competitors on price is a race to the bottom that ignores the systemic instability caused by unchecked supply, necessitating smarter strategies focused on genuine value creation rather than pure commoditization."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-27T13:02:50.833Z"
-  },
-  {
     "id": "art-1798376562342-3l2d0",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9079,32 +9131,6 @@
       "開発"
     ],
     "created_at": "2026-12-27T09:33:09.320Z"
-  },
-  {
-    "id": "art-1798363064210-evcvq",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/motoki418/items/a98bc2f01fa4d18fa671",
-    "published_at": "2026-12-27T09:14:29.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxMDY1MDU3JTJGM2E5NjAyMjdkZTNlNzUxYTQ0ODA0MTU2NzZlOWRkNGVhZGNjODM1YSUyRnhfbGFyZ2UucG5nJTNGMTc5ODE1NzQ5Mj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Y2FhMzZiMThiOTU4NDE4NmQ2ZDhmMWE2NGRmYTJmYTQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De84870d95f7ca7e76ae361dc0ddb43b7?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJThDJUUzJTgxJTkzJUUzJTgxJUFFJUUzJTgzJTkwJUUzJTgyJUIwJUU3JTlCJUI0JUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgwJThEJUUzJTgxJThDJUUzJTgwJThDJUUzJTgyJUEyJUUzJTgzJTk3JUUzJTgzJUFBJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgwJThEJUUzJTgxJUFCJUUzJTgxJUFBJUUzJTgxJUEzJUUzJTgxJTlGJUUzJTgwJTgyRGV2aW4lRTMlODElQUUyJUU1JUI5JUI0JUU5JTk2JTkzJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZjdlYTBhYmZhOTQzYmVhY2YxNTI4OTBhZWVkMDM4MzM&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtb3Rva2k0MTgmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz00YTRjZmNmOTIxOGZlOWQ5YzNhMWIxMzEwNjdiOTUyZA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=e9d07f9bf144fcf69e735485b7001a52",
-    "title_ja": "AIエンジニアDevinの2年間の進化：単なるバグ修正ツールから44日間で1,134件のPRをこなす全自動アプリ開発エージェントへの飛躍",
-    "summary_ja": "2年前、Cognition社のDevinはSlack経由での小規模なバグ修正を主目的としていたが、現在はAndroidアプリのフルスクラッチ開発を完遂するレベルに成長した。 直近の事例では、わずか44日間で1,134件ものプルリクエストを処理し、人間の意図を汲んで機能実装からデバッグまでを自律的に完結させている。 この劇的な進化は、AIエージェントが既存コードのメンテナンスだけでなく、ゼロからのプロダクト創出を担うフェーズへ完全に移行したことを示唆している。",
-    "translations": {
-      "ja": {
-        "title": "AIエンジニアDevinの2年間の進化：単なるバグ修正ツールから44日間で1,134件のPRをこなす全自動アプリ開発エージェントへの飛躍",
-        "summary": "2年前、Cognition社のDevinはSlack経由での小規模なバグ修正を主目的としていたが、現在はAndroidアプリのフルスクラッチ開発を完遂するレベルに成長した。 直近の事例では、わずか44日間で1,134件ものプルリクエストを処理し、人間の意図を汲んで機能実装からデバッグまでを自律的に完結させている。 この劇的な進化は、AIエージェントが既存コードのメンテナンスだけでなく、ゼロからのプロダクト創出を担うフェーズへ完全に移行したことを示唆している。"
-      },
-      "en": {
-        "title": "The Evolution of Devin: From Simple Bug-Fixing Tool to Autonomous Agent Shipping 1,134 Pull Requests in 44 Days",
-        "summary": "Two years ago, Cognition’s Devin was primarily positioned as a collaborative tool for resolving minor bug fixes via Slack. Today, the agent has evolved significantly, demonstrating the capability to build entire Android applications from scratch. In a recent internal stress test, the model autonomously generated 1,134 pull requests over a 44-day period, handling complex feature implementation, testing, and debugging without human intervention. This milestone underscores a fundamental shift in the capabilities of AI engineering agents; they are no longer restricted to patching legacy codebases but are now fully capable of driving end-to-end product development. For developers, this rapid acceleration confirms that autonomous agents are rapidly maturing into reliable partners for complex, full-stack software engineering projects."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-27T09:17:44.210Z"
   },
   {
     "id": "art-1798363057066-2i4sv",
@@ -11327,32 +11353,6 @@
       "開発"
     ],
     "created_at": "2026-12-26T16:33:06.258Z"
-  },
-  {
-    "id": "art-1798301008499-tzzj0",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/manga_kanri_lab/articles/f3fca194de3ad4",
-    "published_at": "2026-12-26T09:50:45.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Obj2qJ8i--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E4%25BB%2595%25E4%25BA%258B%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E6%2589%258B%25E6%2588%25BB%25E3%2582%258A%25E3%2581%258C%25E5%25A2%2597%25E3%2581%2588%25E3%2582%258B%25E7%2590%2586%25E7%2594%25B1%25E3%2581%25A8%25E3%2580%258C%25E6%258C%2587%25E7%25A4%25BA%25E6%259B%25B8%25E3%2581%25AE%25E5%259E%258B%25E3%2580%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BE%25E3%2582%2593%25E3%2581%258C%25E7%25AE%25A1%25E7%2590%2586%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvbS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIエージェントへの業務委任で手戻りが激増する「3つの落とし穴」と、防ぐための指示書テンプレート設計術",
-    "summary_ja": "AIエージェントへの指示が曖昧で範囲が勝手に拡大する、文脈欠落による再判断、検証なき進捗報告といった「3つの落とし穴」が、手戻りの主要因だ。 これらはAIの性能不足ではなく、運用の設計ミスに起因する。 解決策として、役割定義と作業範囲を明確化した「指示書の型」を導入すべきだ。 AIに作業を丸投げするのではなく、人間が意図と制約を明文化したプロンプト設計を行うことが、実務でAIを活用し成果を出すための唯一の道である。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントへの業務委任で手戻りが激増する「3つの落とし穴」と、防ぐための指示書テンプレート設計術",
-        "summary": "AIエージェントへの指示が曖昧で範囲が勝手に拡大する、文脈欠落による再判断、検証なき進捗報告といった「3つの落とし穴」が、手戻りの主要因だ。 これらはAIの性能不足ではなく、運用の設計ミスに起因する。 解決策として、役割定義と作業範囲を明確化した「指示書の型」を導入すべきだ。 AIに作業を丸投げするのではなく、人間が意図と制約を明文化したプロンプト設計を行うことが、実務でAIを活用し成果を出すための唯一の道である。"
-      },
-      "en": {
-        "title": "Why delegating work to AI agents causes endless rework and how to fix it with structural prompting",
-        "summary": "Delegating tasks to AI agents often leads to massive rework due to three common failures: scope creep from ambiguous prompts, broken context continuity between sessions, and unverified work acceptance. These issues are rarely AI performance limitations; they are fundamental operational design flaws. To solve this, developers must move beyond casual prompting and adopt standardized instruction templates that strictly define roles, boundaries, and explicit acceptance criteria. Instead of simply asking an agent to perform a task, builders should codify their operational constraints and intent into reusable schemas. Treating AI agents as junior staff that requires rigorous process documentation—rather than magic black boxes—is the only way to stop recurring errors and actually increase productivity in complex production environments."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-26T16:03:28.499Z"
   },
   {
     "id": "art-1798300986549-1dl96",
