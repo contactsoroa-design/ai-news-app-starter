@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1798439607369-wzo3v",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/cadok/articles/zenn_deterministic_cad_mcp",
+    "published_at": "2026-12-28T01:52:33.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--ETQc2sTd--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Rust%25E8%25A3%25BD2D%2520CAD%25E3%2581%25AB97%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25AEMCP%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%2597%25E3%2581%25A6%25E6%25B0%2597%25E3%2581%25A5%25E3%2581%2584%25E3%2581%259F%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%25AE%25E5%258B%2598%25E6%2589%2580%25E3%2581%25A8%25E8%25A9%25A6%25E8%25A1%258C%25E9%258C%25AF%25E8%25AA%25A4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:cadok%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgzOWUxNjlkZTQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Rust製2D CAD「CADOK」が実証するMCPサーバー活用術：AIによる自動作図と手動操作を分離する設計思想",
+    "summary_ja": "Rustとwgpu、eguiで構築された2D建築CAD「CADOK」は、AIによる自動作図と手動製図の精度問題を分離アーキテクチャで解決した。 MCP（Model Context Protocol）サーバーを介してAIに作図指示を送る設計を採用し、普段はAI推論ゼロで動作し、ユーザーが明示的に依頼した時のみAIが介入する仕組みを実現している。",
+    "translations": {
+      "ja": {
+        "title": "Rust製2D CAD「CADOK」が実証するMCPサーバー活用術：AIによる自動作図と手動操作を分離する設計思想",
+        "summary": "Rustとwgpu、eguiで構築された2D建築CAD「CADOK」は、AIによる自動作図と手動製図の精度問題を分離アーキテクチャで解決した。 MCP（Model Context Protocol）サーバーを介してAIに作図指示を送る設計を採用し、普段はAI推論ゼロで動作し、ユーザーが明示的に依頼した時のみAIが介入する仕組みを実現している。"
+      },
+      "en": {
+        "title": "How Rust-based CADOK uses local MCP servers to safely integrate AI-driven drafting with manual precision",
+        "summary": "The Rust-based 2D architectural CAD tool, CADOK, tackles the reliability dilemma where AI drafting interventions often compromise manual accuracy by implementing a strict separation architecture. By building a custom local MCP (Model Context Protocol) server, the tool ensures AI remains dormant during standard operations, only executing autonomous drafting tasks when explicitly invoked by the user. This design effectively creates an explicit bridge between LLMs like Claude and internal rendering logic without letting the AI hallucinate over manual input. For developers looking to bridge AI and specialized desktop software, this pattern demonstrates how decoupling AI inference from core drawing operations is the only way to maintain the high precision required for professional engineering and architectural workflows."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-28T06:33:27.369Z"
+  },
+  {
+    "id": "art-1798439600312-94b4h",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/arnaudderosin/articles/440c5d94bb7b39",
+    "published_at": "2026-12-28T02:30:06.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--caPaBHtq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B3%25E3%2583%2594%25E3%2583%25BC%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E8%258B%25B1%25E8%25AA%259E%25E3%2582%2582%25E3%2580%2581%25E3%2581%25A7%25E3%2581%258D%25E3%2581%25AA%25E3%2581%2584%25E8%258B%25B1%25E8%25AA%259E%25E3%2582%2582%25E3%2580%2581%25E3%2581%259D%25E3%2581%25AE%25E5%25A0%25B4%25E3%2581%25A7%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E3%2581%25AB%25E3%2580%2582Claude%2520Code%25E3%2581%25A7%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259FMac%25E3%2581%25AE%25E7%25BF%25BB%25E8%25A8%25B3%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Arnaud%2520Derosin%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTDlhcTVTQnBqcVhkd3J5ejRiZnhmR3FkemZnbUxia0o4RzlzeUI4dUFwZ0xnLXp6Nzg9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeを活用して開発したMac翻訳アプリ「Emebal」：コピー不可なテキストもその場で日本語変換可能に",
+    "summary_ja": "フランス人エンジニアが、業務上の漢字読解の壁を突破するために「Claude Code」を駆使してMac向け翻訳アプリ「Emebal」を自作した。 このツールは、UI上でコピー不可能なテキストでも即座に日本語化できる点が特徴で、開発者自身の体験から、日本人の同僚が直面する英語ドキュメント読解の課題解決にも貢献している。 APIを活用して言語間の翻訳をシームレスに行うアプローチは、特定のUI制約に縛られずツールを拡張したい個人開発者にとって有益な実装事例といえる。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeを活用して開発したMac翻訳アプリ「Emebal」：コピー不可なテキストもその場で日本語変換可能に",
+        "summary": "フランス人エンジニアが、業務上の漢字読解の壁を突破するために「Claude Code」を駆使してMac向け翻訳アプリ「Emebal」を自作した。 このツールは、UI上でコピー不可能なテキストでも即座に日本語化できる点が特徴で、開発者自身の体験から、日本人の同僚が直面する英語ドキュメント読解の課題解決にも貢献している。 APIを活用して言語間の翻訳をシームレスに行うアプローチは、特定のUI制約に縛られずツールを拡張したい個人開発者にとって有益な実装事例といえる。"
+      },
+      "en": {
+        "title": "Developer builds Emebal with Claude Code: A Mac translation utility for text that resists standard copying",
+        "summary": "A French software engineer addressed the friction of navigating Japanese kanji in daily work by building Emebal, a custom Mac translation utility created using Claude Code. The app stands out by capturing and translating on-screen text that is otherwise unselectable or locked against standard copy-paste actions. While originally designed to help the creator read Japanese PRs and documentation, the tool proves equally useful for Japanese colleagues struggling with English technical docs and global team communications. By leveraging Claude Code to prototype and refine the tool, the project demonstrates how individual developers can solve persistent UI limitations by building custom translation overlays that bypass restricted text blocks, effectively turning any application window into an interactive, readable interface for international collaboration."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-28T06:33:20.312Z"
+  },
+  {
+    "id": "art-1798439580095-j0xoe",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/clean_holly147/n/n0142e2f3dbe1",
+    "published_at": "2026-12-28T05:55:05.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/354707765/rectangle_large_type_2_6c8633ff6e52200562a16ddc09d6cb2c.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "試験直前の1週間だけ20ドル課金、航空操縦士290人が愛用する「AI試験官」のニッチな収益化モデル",
+    "summary_ja": "航空操縦士の資格試験対策に特化したAI試験官ツールが、試験直前の1週間のみ20ドルを支払うという独自課金モデルで290人の有料ユーザーを獲得している。 広範な汎用ツールではなく、特定の高難度試験という強い課題に対して極めて高い「緊急性」を持つユーザーに絞り込むことが、高い解約率を許容する持続可能なニッチ収益化の鍵となっている。",
+    "translations": {
+      "ja": {
+        "title": "試験直前の1週間だけ20ドル課金、航空操縦士290人が愛用する「AI試験官」のニッチな収益化モデル",
+        "summary": "航空操縦士の資格試験対策に特化したAI試験官ツールが、試験直前の1週間のみ20ドルを支払うという独自課金モデルで290人の有料ユーザーを獲得している。 広範な汎用ツールではなく、特定の高難度試験という強い課題に対して極めて高い「緊急性」を持つユーザーに絞り込むことが、高い解約率を許容する持続可能なニッチ収益化の鍵となっている。"
+      },
+      "en": {
+        "title": "Niche AI proctor tool finds success by charging pilots $20 for a single week of exam prep",
+        "summary": "A specialized AI proctor tool for aviation licensing has successfully converted 290 paid users by focusing on an extremely specific, high-stakes moment: the week immediately preceding an exam. Instead of aiming for monthly recurring revenue, the creator charges a flat $20 fee for one week of intensive prep, effectively banking on the high urgency of pilots who need immediate results. This case study illustrates how targeting hyper-specific, high-difficulty exam domains creates a unique willingness to pay for short-term access. For indie builders, the takeaway is that you don't always need long-term retention if your product delivers a concentrated, high-value outcome during a brief window of peak customer need."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-28T06:33:00.095Z"
+  },
+  {
+    "id": "art-1798439572353-61mkp",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/Hideki_Tamae/items/c331c849d44c2baadd9a",
+    "published_at": "2026-12-28T06:25:13.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY4NjE4MTklMkZkMTFjOTk3Njk1YzJhMjllZGMyODE0NDExYTgwZmFhMjk4NjMxOGY5JTJGbGFyZ2UucG5nJTNGMTc4NjYzMjg0NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Yzg2ZGNkZGZhNWVjOWM4OGFiZDRmYWQyOTUwYTc0Yzk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3c05a654f042bcae6086e153002a07fe?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9NiUyRjEwJUUzJTgwJTgyJUU2JTk2JUIwJUUzJTgxJTk3JUUzJTgxJTg0JUU4JUE4JTk4JUU0JUJBJThCJUUzJTgzJThEJUUzJTgyJUJGJUUzJTgyJTkyJUU2JThFJUEyJUUzJTgxJTk3JUUzJTgxJUE2JUU3JTlCJUI0JUU4JUJGJTkxJUUzJTgxJUFFQUklRTYlQTUlQUQlRTclOTUlOEMlRTMlODMlOEIlRTMlODMlQTUlRTMlODMlQkMlRTMlODIlQjklRTMlODIlOTIxMCVFNCVCQiVCNiVFOCVBQSVCRiVFMyU4MSVCOSVFMyU4MSU5RiVFMyU4MiU4OSVFMyU4MCU4MSVFMyU4MSU5MyVFMyU4MSVBRSVFNiU5NSVCMCVFNSVBRCU5NyVFMyU4MSVBRiVFMyU4MSU5OSVFMyU4MSVBNyVFMyU4MSVBQiVFOCU4NyVBQSVFNSU4OCU4NiVFMyU4MSVBRSVFOSU4MSU4RSVFNSU4RSVCQiVFOCVBOCU5OCVFNCVCQSU4QiVFMyU4MSVBOCVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWIxYzNhZjRlNGRkNGM4NWViNDA2ODJhMmI3NjY5OTRk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBIaWRla2lfVGFtYWUmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xOThkYTFkYzQ3ZmNhMWVmNzA2Y2JiNmVkOWIzNThkNw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=423b8f91dc639e2eb63740bf0360f144",
+    "title_ja": "AI業界ニュースのネタ探し、リサーチした10件中6件が過去記事と重複：インプット過多な個人開発者が陥る「ネタ切れ」の境界線",
+    "summary_ja": "直近のAI業界ニュースを10件リサーチしたところ、6件がすでに過去の自著と内容が重複するという事態が発生した。 これはインプットの速さにアウトプットが追いついていない証拠であり、膨大な情報量に対して発信の差別化が難しくなっている現状を示している。 同じ領域で発信し続ける個人開発者は、速報性よりも「独自の視点や深掘り」で独自性を確保しなければ、読者に届くコンテンツを作り続けることは困難になる。",
+    "translations": {
+      "ja": {
+        "title": "AI業界ニュースのネタ探し、リサーチした10件中6件が過去記事と重複：インプット過多な個人開発者が陥る「ネタ切れ」の境界線",
+        "summary": "直近のAI業界ニュースを10件リサーチしたところ、6件がすでに過去の自著と内容が重複するという事態が発生した。 これはインプットの速さにアウトプットが追いついていない証拠であり、膨大な情報量に対して発信の差別化が難しくなっている現状を示している。 同じ領域で発信し続ける個人開発者は、速報性よりも「独自の視点や深掘り」で独自性を確保しなければ、読者に届くコンテンツを作り続けることは困難になる。"
+      },
+      "en": {
+        "title": "Caught in an AI news loop: Why 60% of my research for new articles is already recycled content",
+        "summary": "While hunting for fresh AI industry news, I discovered that 60% of my top research candidates were topics I had already covered in past articles. This high rate of overlap underscores the challenging reality for niche builders and content creators: the speed of AI development often outpaces our ability to produce differentiated analysis. When you operate in a high-velocity sector like AI, simply reporting news is insufficient because your audience is already saturated. To remain relevant, builders must pivot away from rapid-fire aggregation and toward unique synthesis or deeper technical perspectives that provide value beyond the initial headlines. Simply keeping pace with the industry is no longer enough to avoid content exhaustion and ensure your insights actually resonate with your audience."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-28T06:32:52.353Z"
+  },
+  {
     "id": "art-1798438756217-i9vg2",
     "source_id": "source-aismiley",
     "source_name": "AISmiley（AIニュース）",
@@ -7521,32 +7626,6 @@
     "created_at": "2026-12-27T11:03:11.074Z"
   },
   {
-    "id": "art-1798369384180-ihyq0",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/mogumaru_777/n/ne7f4ed622e9d",
-    "published_at": "2026-12-27T11:01:56.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/352152777/rectangle_large_type_2_f6d18595d8d5c1cd1ee84ef863ffa756.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "AIと作るゲーム制作の挫折を防ぐ。最初の一歩を極限まで小さくする「指示の型」5選と雛形を公開",
-    "summary_ja": "個人開発でゲームやWebアプリを制作する際、大きな目標に圧倒され着手できない問題を解消する「指示の型」5つを解説。 AIへの依頼を具体的かつ小単位に分解することで、着手の心理的障壁を下げる手法を紹介する。 開発の第一歩を「環境構築」や「主要機能のプロトタイプ」まで極小化し、継続的な成果を出すためのプロンプト雛形を提案する。 作りかけのプロジェクトを完成させるための、現実的かつ再現性の高いアプローチだ。",
-    "translations": {
-      "ja": {
-        "title": "AIと作るゲーム制作の挫折を防ぐ。最初の一歩を極限まで小さくする「指示の型」5選と雛形を公開",
-        "summary": "個人開発でゲームやWebアプリを制作する際、大きな目標に圧倒され着手できない問題を解消する「指示の型」5つを解説。 AIへの依頼を具体的かつ小単位に分解することで、着手の心理的障壁を下げる手法を紹介する。 開発の第一歩を「環境構築」や「主要機能のプロトタイプ」まで極小化し、継続的な成果を出すためのプロンプト雛形を提案する。 作りかけのプロジェクトを完成させるための、現実的かつ再現性の高いアプローチだ。"
-      },
-      "en": {
-        "title": "Overcoming Indie Dev Paralysis: 5 Essential Prompt Patterns to Shrink Your First Game Development Step",
-        "summary": "When building indie games or web apps with AI, developers often hit a wall simply because their initial goals are too vast to execute. This guide introduces five specific prompt patterns designed to break down overwhelming project milestones into actionable, micro-tasks that lower the barrier to entry. By refining how you instruct your AI agent—focusing on minute details like environment setup or singular functional prototypes—you can eliminate the procrastination that plagues early-stage creators. The article provides ready-to-use prompt templates that turn ambitious concepts into manageable, immediate coding sessions. For independent builders, these techniques offer a repeatable blueprint to transform vague ideas into shipped products by focusing entirely on shrinking that critical first step."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-27T11:03:04.180Z"
-  },
-  {
     "id": "art-1798368482525-ucqyb",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -9488,32 +9567,6 @@
       "開発"
     ],
     "created_at": "2026-12-27T02:18:51.718Z"
-  },
-  {
-    "id": "art-1798337925511-yi7d7",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/wqtfdmscd/items/aa6a67d1a7f2087cbbdb",
-    "published_at": "2026-12-27T02:13:50.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS3JQdWpmQkFCbklHaS05b0lmZHFjUVhFWmZITmhlRTVwRm5WWWdhNEQ4Nlc3SVpYRSUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1jNTQzMTMwY2E3MTgwYjIxOGNkYTRjYWY0MmM2NmNhZg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df2a4474303fad5c02c806cb6db1ef540?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUFGJUUzJTgzJUFBJUUzJTgyJUI5JUUzJTgzJTlFJUUzJTgyJUI5JUUzJTgzJUJCJUU2JTlBJTk3JUU2JTg5JTgwJUUzJTgyJUI5JUUzJTgzJTlFJUUzJTgzJTlCJUU1JThCJTk1JUU3JTk0JUJCJUUzJTgxJUFFJUUzJTgzJThFJUUzJTgyJUE0JUUzJTgyJUJBJUVGJUJDJTg2JUUzJTgzJTlDJUUzJTgyJUIxJUUzJTgyJTkyQUklRTglQjYlODUlRTglQTclQTMlRTUlODMlOEYlRTMlODElQTclRTclOUIlQjQlRTMlODElOTklRTYlQTQlOUMlRTglQTglQkMlRTMlODMlQTElRTMlODMlQTIlRUYlQkMlODg2MCVFMyU4MyU5NSVFMyU4MyVBQyVFMyU4MyVCQyVFMyU4MyVBMCVFOCVCQyU5RCVFNSVCQSVBNiVFMyU4MyVCQiVFNiU5OSU4MiVFNSVCQSU4RiVFNSVBRSU4OSVFNSVBRSU5QSVFNiU4MCVBNyVFRiVCQyU4NlZNJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9Y2U3MzMyMjYyMmIwODE3OTRmNzlkNzI5ODQ0MTdkMzE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB3cXRmZG1zY2QmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1lYmE2ZDgyY2ViNGNmNTRiYmJkMmY4MmM4NWYzMzhkZQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=92493da9ff59efb11d0bb81b23bb848f",
-    "title_ja": "暗所スマホ動画のノイズとボケをAIで補正する検証：FlashVSR活用と60fps時序安定化のポイント",
-    "summary_ja": "年末のイベントや夜景など、低照度下で撮影されたスマホ動画は高ISOノイズや手ブレにより画質が激しく劣化する。 本記事では、ブラウザベースのAI動画超解像技術「FlashVSR」を用い、60fps動画のノイズ除去と時序安定性を検証した。 VMAFスコアによる品質評価を交えつつ、SNS再圧縮に負けないクリアな映像を作るためのパラメータ設定を解説する。 個人開発者がモバイル撮影の限界をAIパイプラインで突破する際の技術的指針となる。",
-    "translations": {
-      "ja": {
-        "title": "暗所スマホ動画のノイズとボケをAIで補正する検証：FlashVSR活用と60fps時序安定化のポイント",
-        "summary": "年末のイベントや夜景など、低照度下で撮影されたスマホ動画は高ISOノイズや手ブレにより画質が激しく劣化する。 本記事では、ブラウザベースのAI動画超解像技術「FlashVSR」を用い、60fps動画のノイズ除去と時序安定性を検証した。 VMAFスコアによる品質評価を交えつつ、SNS再圧縮に負けないクリアな映像を作るためのパラメータ設定を解説する。 個人開発者がモバイル撮影の限界をAIパイプラインで突破する際の技術的指針となる。"
-      },
-      "en": {
-        "title": "Evaluating AI-Driven Denoising for Dark Smartphone Video: Optimizing Temporal Stability and VMAF for 60FPS Clips",
-        "summary": "Smartphones struggle with low-light footage during events like Christmas or concerts, where high ISO noise, low shutter speeds, and social media compression ruin visual quality. This article explores an AI-powered super-resolution pipeline using FlashVSR to restore dark, noisy clips, focusing on achieving temporal stability at 60FPS. The author performs a technical deep dive into luminance handling and VMAF quality metrics to benchmark how effectively these models clean up artifacts. For developers, this provides a practical blueprint for integrating video restoration workflows into apps, demonstrating how to maintain crisp, artifact-free footage that survives platform re-compression. It serves as a necessary guide for anyone looking to augment mobile capture with robust, browser-based AI processing."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "動画"
-    ],
-    "created_at": "2026-12-27T02:18:45.511Z"
   },
   {
     "id": "art-1798337012865-tad18",
@@ -11483,32 +11536,6 @@
     "created_at": "2026-12-26T11:33:12.056Z"
   },
   {
-    "id": "art-1798284769513-4o5hs",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/shoyomayabot/articles/ds930-ai-driven-dev-guide",
-    "published_at": "2026-12-26T10:08:44.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0KJMpVvH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B8%25E3%2582%25BF%25E3%2583%25AB%25E5%25BA%2581%25E3%2580%258CAI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E5%25AE%259F%25E8%25B7%25B5%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2580%258D%25E3%2582%2592%25E8%25AA%25AD%25E3%2582%2593%25E3%2581%25A7%25E3%2580%2581%25E5%25AE%259F%25E9%259A%259B%25E3%2581%25AE%25E6%25A5%25AD%25E5%258B%2599%25E3%2581%25AB%25E5%25BD%2593%25E3%2581%25A6%25E3%2581%25AF%25E3%2582%2581%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:mayabot%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "デジタル庁「AI駆動開発実践ガイドブック」全96ページ公開：AIエージェント活用の精度を高める7つのプロンプト型と実務への応用手法",
-    "summary_ja": "デジタル庁が公開した「AI駆動開発実践ガイドブック（DS-930）」は、政府システム構築を想定しつつも、民間の受託開発に即戦力で転用可能なAIコーディングのベストプラクティス集だ。 特にAIの出力精度を引き上げるための「7つの型」や、チェックリストを活用したレビュープロセスは、エンジニアの生産性を劇的に変える即効性がある。 開発者が既存の業務フローにAIエージェントを組み込み、品質を担保しながら開発スピードを最大化するためのロードマップとして極めて有用な一冊と言える。",
-    "translations": {
-      "ja": {
-        "title": "デジタル庁「AI駆動開発実践ガイドブック」全96ページ公開：AIエージェント活用の精度を高める7つのプロンプト型と実務への応用手法",
-        "summary": "デジタル庁が公開した「AI駆動開発実践ガイドブック（DS-930）」は、政府システム構築を想定しつつも、民間の受託開発に即戦力で転用可能なAIコーディングのベストプラクティス集だ。 特にAIの出力精度を引き上げるための「7つの型」や、チェックリストを活用したレビュープロセスは、エンジニアの生産性を劇的に変える即効性がある。 開発者が既存の業務フローにAIエージェントを組み込み、品質を担保しながら開発スピードを最大化するためのロードマップとして極めて有用な一冊と言える。"
-      },
-      "en": {
-        "title": "Japan's Digital Agency Releases 96-Page AI-Driven Development Guide: 7 Prompting Patterns to Optimize AI Coding Agents",
-        "summary": "Japan’s Digital Agency recently published the comprehensive 'AI-Driven Development Practice Guidebook' (DS-930), outlining systematic workflows for using coding agents in government information systems. While designed for public sector procurement, the guide’s methodology—specifically the seven prompt patterns to enhance AI output accuracy—is highly applicable to private sector software engineering. The document bridges the gap between theoretical AI potential and reliable production by offering concrete checklists and review protocols that keep AI-generated code quality in check. For builders navigating the shift to AI-augmented development, this guide acts as a practical handbook for standardizing prompts and integrating agents into professional delivery cycles, ultimately turning AI from an experimental tool into a robust, repeatable development resource."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-26T11:32:49.513Z"
-  },
-  {
     "id": "art-1798283895232-le1lc",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -11638,32 +11665,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-26T10:03:24.421Z"
-  },
-  {
-    "id": "art-1798275771025-se8cc",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/aiinfralab/articles/39340053590364",
-    "published_at": "2026-12-26T03:27:53.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--gtBhVTzV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%259C%25AC%25E7%2595%25AAAI%25E3%2581%25AE%25E5%25AE%2588%25E3%2582%258A%25E6%2596%25B9%25EF%25BC%259A%25E3%2583%2587%25E3%2583%25A2%25E3%2581%25A8%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25E3%2581%25AE%25E9%2581%2595%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E7%25B3%25BB%25E7%25BB%259F%25E5%25AE%2588%25E9%2597%25A8%25E4%25BA%25BA%2520%257C%2520Systems%2520...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MyN2QwMTNlZWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "本番環境のAI開発で必須となる「守り」の設計論：監視・ロールバック・説明責任を実装しデモとシステムを分かつ境界線とは",
-    "summary_ja": "AI開発においてデモと本番環境の境界線は、異常検知、影響遮断、状態復旧、そして説明責任の4要素にある。 本番AIでは、単なるモデルの性能だけでなく、GPU・メモリ・推論キュー・再起動率などの詳細監視と、迅速なロールバック体制を構築して初めて「システム」として成立する。 開発者はモデルの賢さを追求するだけでなく、想定外の入力やノード不調を前提とした堅牢なインフラ設計を初期から組み込む必要がある。",
-    "translations": {
-      "ja": {
-        "title": "本番環境のAI開発で必須となる「守り」の設計論：監視・ロールバック・説明責任を実装しデモとシステムを分かつ境界線とは",
-        "summary": "AI開発においてデモと本番環境の境界線は、異常検知、影響遮断、状態復旧、そして説明責任の4要素にある。 本番AIでは、単なるモデルの性能だけでなく、GPU・メモリ・推論キュー・再起動率などの詳細監視と、迅速なロールバック体制を構築して初めて「システム」として成立する。 開発者はモデルの賢さを追求するだけでなく、想定外の入力やノード不調を前提とした堅牢なインフラ設計を初期から組み込む必要がある。"
-      },
-      "en": {
-        "title": "Beyond the Demo: Essential Design Principles for Defending Production AI Systems Against Unexpected Failures",
-        "summary": "The critical divide between a successful AI demo and a production-ready system rests on four pillars: anomaly detection, impact mitigation, rollback capabilities, and accountability. Real-world AI environments face unpredictable inputs, unstable nodes, and complex permission conflicts that models alone cannot solve. Building a robust production system requires rigorous observability—monitoring GPU utilization, inference queues, and restart metrics—alongside defined rollback paths for models and configurations. Developers must move past the naive assumption that model performance equals system stability. Instead, engineers should prioritize building defensive infrastructure that can identify issues, isolate failures, and maintain historical auditability, treating these mechanisms not as afterthoughts but as core architectural requirements for shipping reliable, production-grade AI applications to actual end users."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-26T09:02:51.025Z"
   },
   {
     "id": "art-1798274887231-zumjo",
