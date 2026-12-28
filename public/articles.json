@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1798499863518-ckrem",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/kyomodokka/items/9ecc0375afcc822f824b",
+    "published_at": "2026-12-28T22:07:36.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTU1OTgwJTJGMTkyMjYyNjY3NWM2ODgwOTY0ZDUzMWY2Y2QyNTU0MWY3ZTAzYTg1OSUyRnhfbGFyZ2UucG5nJTNGMTc5ODQ5NDgyOT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NDUzNGMxZDk4YWY0NWY5NGYyM2M4YTcwM2I0N2IzOGI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Da0e0296dfcee036cc76cdd679486305e?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9ZmF0YWwlM0ElMjBwYXRoc3BlYyUyMGRpZCUyMG5vdCUyMG1hdGNoJTIwYW55JTIwZmlsZXMlRTMlODElQTclRTMlODAlODFBSSVFMyU4MSVBRSVFNCVCRCU5QyVFMyU4MSVBMyVFMyU4MSU5RiVFNyU4OSVBOSVFMyU4MSU4QzYlRTUlOUIlOUUlRTYlQjYlODglRTMlODElODglRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hNTUwMjM3MzhhMTUxOTQ5NmQxMzQ5ZDU4ODQ1YThkMQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBreW9tb2Rva2thJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NWVhYzA3NDJhMjQwNDQ5OWUwYjdkMWNhOTFmMzEwNmQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=829650c4a5e288c0abb9720291aeefaa",
+    "title_ja": "GitHub Actions×AI自動コーディングの罠：ファイルパスの不一致で作業成果が6回連続消失した開発体験",
+    "summary_ja": "GitHub Actions上でAIにコード生成を自動実行させた際、Gitの「pathspec did not match any files」エラーが原因で成果物が6回連続して消失する事態が発生した。 AIが生成したファイルがコミット対象から外れ、結果として自動リトライ機構が空のブランチを検知して無限ループに陥ったのだ。",
+    "translations": {
+      "ja": {
+        "title": "GitHub Actions×AI自動コーディングの罠：ファイルパスの不一致で作業成果が6回連続消失した開発体験",
+        "summary": "GitHub Actions上でAIにコード生成を自動実行させた際、Gitの「pathspec did not match any files」エラーが原因で成果物が6回連続して消失する事態が発生した。 AIが生成したファイルがコミット対象から外れ、結果として自動リトライ機構が空のブランチを検知して無限ループに陥ったのだ。"
+      },
+      "en": {
+        "title": "Caught in a loop: How an AI coding workflow in GitHub Actions wiped 6 attempts due to pathspec errors",
+        "summary": "A developer recently encountered a frustrating infinite loop while automating code generation via GitHub Actions, where a \"fatal: pathspec did not match any files\" error caused the CI environment to discard work six times in a row. Because the AI-generated files were missing from the Git index, the automation retry logic repeatedly picked up the unresolved issue and restarted the task from scratch, only to fail in identical fashion. The core lesson here is that relying on AI to commit outputs directly to a pipeline requires strict validation of file existence and Git tracking. Without explicit checks to verify that the generated artifacts are actually staged before commit, automation can easily turn into a destructive cycle that burns credits and productivity."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-28T23:17:43.518Z"
+  },
+  {
+    "id": "art-1798499857428-lavwp",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://jason-tang.vercel.app/research/cavemanbench/",
+    "published_at": "2026-12-28T22:18:33.000Z",
+    "og_image_url": "https://jason-tang.vercel.app/research/cavemanbench/Simulated-days.png",
+    "title_ja": "AIは物理法則を発明できるか？未踏の科学的発見を評価するベンチマーク「CavemanBench」が登場",
+    "summary_ja": "「CavemanBench」は、AIが既知の物理法則や技術的発明を「ゼロから」再発見できるかを検証するための新しいベンチマークだ。 既存のLLMが単なる知識検索ではなく、論理的推論によって新たな発見を導き出せるかを評価する。 単にネット上のデータを学習するだけでなく、未踏の科学的課題に対してAIがどの程度「創造的な推論」で突破口を開けるかを確認する試みである。",
+    "translations": {
+      "ja": {
+        "title": "AIは物理法則を発明できるか？未踏の科学的発見を評価するベンチマーク「CavemanBench」が登場",
+        "summary": "「CavemanBench」は、AIが既知の物理法則や技術的発明を「ゼロから」再発見できるかを検証するための新しいベンチマークだ。 既存のLLMが単なる知識検索ではなく、論理的推論によって新たな発見を導き出せるかを評価する。 単にネット上のデータを学習するだけでなく、未踏の科学的課題に対してAIがどの程度「創造的な推論」で突破口を開けるかを確認する試みである。"
+      },
+      "en": {
+        "title": "Can AI invent physics from scratch? CavemanBench arrives to test the creative reasoning limits of modern LLMs",
+        "summary": "CavemanBench is a new, rigorous benchmark designed to determine if modern AI agents can independently rediscover known physical laws and fundamental inventions from first principles rather than relying on rote training data. The core premise pushes beyond simple knowledge retrieval to evaluate whether LLMs possess true logical reasoning capabilities sufficient to drive original scientific breakthroughs. By framing AI as a potential partner for novel research, the benchmark forces models to tackle unseen scientific challenges through iterative testing and creative hypothesis generation. For builders aiming to transition AI from a smart autocomplete tool into a genuine scientific engine, this framework serves as a critical stress test for evaluating whether your reasoning pipelines can actually solve problems outside their original training distribution."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-28T23:17:37.428Z"
+  },
+  {
+    "id": "art-1798499849468-vcgwr",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/alwayshopedfor/n/naaf0a85c9749",
+    "published_at": "2026-12-28T23:16:44.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/357541389/rectangle_large_type_2_8cbf2397123585a513cc4ece3268130d.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "非エンジニアがClaudeと開発した「光を指で動かせる写真アプリ」、アイデア先行で構築した開発プロセスを公開",
+    "summary_ja": "プログラミング未経験の写真愛好家が、Claudeを相棒に「撮った写真の光を指で動かせる」アプリの開発に成功した。 Claudeに逐一コードを記述させる対話型の手法を採用することで、技術的な壁を突破し、12月24日から構想を具現化している。 専門知識がなくてもAIを「共創パートナー」として活用すれば、エンジニアリングの制約を超えて独創的なユーザー体験を作り出せるという好例だ。",
+    "translations": {
+      "ja": {
+        "title": "非エンジニアがClaudeと開発した「光を指で動かせる写真アプリ」、アイデア先行で構築した開発プロセスを公開",
+        "summary": "プログラミング未経験の写真愛好家が、Claudeを相棒に「撮った写真の光を指で動かせる」アプリの開発に成功した。 Claudeに逐一コードを記述させる対話型の手法を採用することで、技術的な壁を突破し、12月24日から構想を具現化している。 専門知識がなくてもAIを「共創パートナー」として活用すれば、エンジニアリングの制約を超えて独創的なユーザー体験を作り出せるという好例だ。"
+      },
+      "en": {
+        "title": "Non-coder leverages Claude to build a photo app that lets users manipulate light via touch interface",
+        "summary": "A photography enthusiast with no programming background has successfully built a custom app that allows users to move light sources within photos using touch controls, all by collaborating with Claude. By treating the AI as a full-time co-pilot to generate and refine code, the developer bypassed traditional skill barriers that usually prevent non-technical creators from shipping functional software. This project serves as a compelling case study for builders: specialized coding skills are becoming secondary to the ability to effectively prompt and direct AI models toward specific, creative UX goals. For individual creators, this methodology proves that AI can act as a bridge, transforming abstract aesthetic concepts into viable digital products without the typical months of upfront engineering study."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-28T23:17:29.468Z"
+  },
+  {
     "id": "art-1798499070095-lsy7y",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -8432,33 +8510,6 @@
     "created_at": "2026-12-28T00:49:00.090Z"
   },
   {
-    "id": "art-1798418933804-kuv8o",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
-    "published_at": "2026-12-28T00:12:41.000Z",
-    "og_image_url": null,
-    "title_ja": "米中AI開発競争の最前線：オープンソースAIモデルにおける中国の追い上げと米国の対抗戦略を徹底分析",
-    "summary_ja": "英エコノミスト誌は、米中のAI覇権争いにおいて、オープンソースAIモデルが新たな主戦場となっている現状を詳報している。 中国は国家主導のリソースと豊富な人材を活用し、Llama等のオープンモデルをベースに高い性能を持つ独自モデルを急速に開発・公開している。 米国側は輸出規制や技術制限で対抗するが、オープンソースの性質上、技術の拡散を防ぐことは極めて困難だ。",
-    "translations": {
-      "ja": {
-        "title": "米中AI開発競争の最前線：オープンソースAIモデルにおける中国の追い上げと米国の対抗戦略を徹底分析",
-        "summary": "英エコノミスト誌は、米中のAI覇権争いにおいて、オープンソースAIモデルが新たな主戦場となっている現状を詳報している。 中国は国家主導のリソースと豊富な人材を活用し、Llama等のオープンモデルをベースに高い性能を持つ独自モデルを急速に開発・公開している。 米国側は輸出規制や技術制限で対抗するが、オープンソースの性質上、技術の拡散を防ぐことは極めて困難だ。"
-      },
-      "en": {
-        "title": "The Open AI Arms Race: Can US Innovation Outpace China’s Rapid Adaptation of Open-Source Models?",
-        "summary": "The Economist examines the intensifying US-China AI rivalry, focusing on how open-source models have become a critical battleground for national competitiveness. China is aggressively utilizing vast state resources and engineering talent to refine and deploy powerful open-source models derived from architectures like Llama, often matching top-tier Western capabilities. While the US government attempts to leverage export controls and silicon restrictions to maintain a lead, the borderless nature of open-source software makes containing these technologies increasingly difficult. For builders, this geopolitical friction suggests that relying solely on proprietary US-based APIs could become a strategic liability. Smart engineering teams should prioritize model agnosticism and consider potential regulatory divergence, ensuring their infrastructure can pivot if international trade policies continue to fracture the global AI landscape."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-28T00:48:53.804Z"
-  },
-  {
     "id": "art-1798418030674-xmd3c",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -8906,33 +8957,6 @@
     "created_at": "2026-12-27T22:47:30.124Z"
   },
   {
-    "id": "art-1798410811762-j6rqr",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/xeje/items/2f86b41e982360d82825",
-    "published_at": "2026-12-27T22:17:42.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MzA5MDM5JTJGNzllMzNjZmRhOTUxYTg3MTM0YmU0NjNkMDk2ZjNkZmNmMzJhMzIyYyUyRnhfbGFyZ2UucG5nJTNGMTc2NjE5OTgzMj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9M2RjMGQyZTQ0YTE3NzM1MzViNzhmN2VmNmViYzJkNjA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D59c79b6af9df1524dfb292b62820a5bc?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUUlRTMlODAlOEMlRTQlQkElOEIlRTUlODklOEQlRTUlQUQlQTYlRTclQkYlOTIlRTMlODMlOTYlRTMlODMlQUQlRTMlODMlODMlRTMlODIlQUYlRTMlODAlOEQlRTMlODElQTglRTclODklQjklRTYlQTglQTklRTMlODIlQTIlRTMlODIlQUYlRTMlODIlQkIlRTMlODIlQjklRTUlOEMlOTYlRTMlODElOEMlRTglQTElOUQlRTYlOTIlODMlRUYlQkMlODEyMDI2JUU1JUI5JUI0JUU2JTlDJUFCJUUzJTgxJUFFJUU1JTg4JUI2JUU5JTk5JTkwJUUzJTgxJUE4JUU4JTg0JUIxJUUzJTgzJUFEJUUzJTgzJTgzJUUzJTgyJUFGJUUzJTgyJUE0JUUzJTgzJUIzJUU4JUE4JUFEJUU4JUE4JTg4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YjllNGQwYjM0ZGQyMGI5YzU5ZDZjZjM0ZTc2YzhjODk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB4ZWplJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9Zjg5ZmYyNmU1NTdmYTliNGE2ZGI5NWUyMzlmN2U0MjA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9fc4aeaa138bb3165acc6d267da1b554",
-    "title_ja": "2026年末のAI戦略転換：OpenAIとAnthropicが強める特権アクセス制限と脱ロックイン設計の重要性",
-    "summary_ja": "2026年末に向け、OpenAIやAnthropicといった主要AI企業がモデルの利用制限や特定のパートナー限定アクセスを急速に強化しており、開発者界隈で議論が加熱している。 汎用的なAPI利用が制限される中、特定の基盤モデルに依存する開発リスクが顕在化している。 今後、特定のプロバイダーに縛られないマルチモデル対応のアーキテクチャや、自社データを用いたファインチューニング戦略への移行が、個人開発者が生き残るための必須条件となる。",
-    "translations": {
-      "ja": {
-        "title": "2026年末のAI戦略転換：OpenAIとAnthropicが強める特権アクセス制限と脱ロックイン設計の重要性",
-        "summary": "2026年末に向け、OpenAIやAnthropicといった主要AI企業がモデルの利用制限や特定のパートナー限定アクセスを急速に強化しており、開発者界隈で議論が加熱している。 汎用的なAPI利用が制限される中、特定の基盤モデルに依存する開発リスクが顕在化している。 今後、特定のプロバイダーに縛られないマルチモデル対応のアーキテクチャや、自社データを用いたファインチューニング戦略への移行が、個人開発者が生き残るための必須条件となる。"
-      },
-      "en": {
-        "title": "The 2026 AI Strategy Shift: Why OpenAI and Anthropic’s Access Restrictions Demand Multi-Model Architecture",
-        "summary": "As we approach the end of 2026, OpenAI and Anthropic are aggressively tightening model access, restricting API availability, and funneling advanced capabilities toward exclusive partners, sparking intense debate among independent developers. This consolidation effectively ends the era of easy access to frontier models, exposing the fragility of building solely on a single vendor's stack. To mitigate this lock-in risk, developers must pivot toward model-agnostic architectures that allow seamless switching between different backends. Building wrappers around specific APIs is no longer a viable long-term moat. Moving forward, investing in proprietary data curation and maintaining a portable, multi-model infrastructure will be the defining difference between projects that survive the ecosystem's volatility and those that get wiped out by sudden policy changes."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-27T22:33:31.762Z"
-  },
-  {
     "id": "art-1798410750788-q4ymw",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -8958,32 +8982,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-27T22:32:30.788Z"
-  },
-  {
-    "id": "art-1798409889338-qk5ac",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/hshimada/items/ac425f8bc990ad4b8216",
-    "published_at": "2026-12-27T22:17:07.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTUwODg2JTJGYzk4MTA4Nzc2ZmZmZDFmYmI0ZDc0MDYzNTcwMDZjMzFhMWYxNjc1YyUyRmxhcmdlLnBuZyUzRjE3OTc1MzkwODM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTRlODgzNWM0NmRiZmUzMzJlNjZkYzE2OTMxMDQxZjU2%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De8e79d001841954d4d8884f3388e4f32?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU5JTgwJTlBJUU4JUE5JUIxJUUzJTgxJUFCJUU1JThGJTgyJUU1JThBJUEwJUUzJTgxJTk5JUUzJTgyJThCQUklRTMlODMlOUMlRTMlODIlQTQlRTMlODIlQjklRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODglRTMlODIlOTIlRTMlODAlODFQeXRob24lRTMlODElQTclRTQlQkQlOUMlRTMlODIlOEImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz05ZTcwMjI1ZTNjZWE3YTg4NTA5ODc1ODhjNzgxZTJjNw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBoc2hpbWFkYSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWNiYWZlN2ZhODJjOWYxYjI5Njk5ZjI3Mjk2ZmRlMGE2&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=4a1f9e271b54bb0debbba20d528444fa",
-    "title_ja": "Pythonで通話参加型AIボイスエージェントを構築する：音声認識・合成の配置とアーキテクチャ設計の基礎",
-    "summary_ja": "通話に参加するAIエージェント開発における最大の課題は、音声認識と合成処理をクライアント側で行うか、サーバー側で行うかという配置設計である。 本記事では、通話サービスの外にもう一本接続を張る最も直感的なアーキテクチャをPythonで実装し、遅延と接続性のバランスを解説する。 通話体験を最適化するには、通信経路のボトルネックを理解し、AI応答のリアルタイム性を損なわないための適切な配置戦略を選択することが不可欠だ。",
-    "translations": {
-      "ja": {
-        "title": "Pythonで通話参加型AIボイスエージェントを構築する：音声認識・合成の配置とアーキテクチャ設計の基礎",
-        "summary": "通話に参加するAIエージェント開発における最大の課題は、音声認識と合成処理をクライアント側で行うか、サーバー側で行うかという配置設計である。 本記事では、通話サービスの外にもう一本接続を張る最も直感的なアーキテクチャをPythonで実装し、遅延と接続性のバランスを解説する。 通話体験を最適化するには、通信経路のボトルネックを理解し、AI応答のリアルタイム性を損なわないための適切な配置戦略を選択することが不可欠だ。"
-      },
-      "en": {
-        "title": "Building Python-based AI Voice Agents for Live Calls: Architectural Patterns for Real-Time Speech Processing",
-        "summary": "The primary hurdle when developing AI voice agents that join live calls is determining the optimal placement of speech recognition and synthesis logic: should it run client-side, on a centralized server, or via a side-channel connection? This guide demonstrates the most straightforward implementation using Python, focusing on how to establish a secondary connection outside the main call service to handle AI interaction efficiently. By evaluating these architectural patterns, developers can effectively mitigate latency issues while maintaining high-fidelity audio streams. For builders aiming to create conversational AI agents, the key takeaway is that architecture placement dictates the responsiveness of the experience; choosing a robust, low-latency connection strategy is far more critical than optimizing individual model inference speeds alone."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "音声"
-    ],
-    "created_at": "2026-12-27T22:18:09.338Z"
   },
   {
     "id": "art-1798408997479-5xd2p",
