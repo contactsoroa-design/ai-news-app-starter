@@ -1,5 +1,84 @@
 [
   {
+    "id": "art-1798429773002-vp6ft",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/lush_sorrel8238/n/ncd9b4e98891f",
+    "published_at": "2026-12-28T03:32:33.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/357071219/rectangle_large_type_2_1b23f8cd4122c06df5ef3574cc715496.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "回収率の信頼区間推定で陥る「行単位再抽出」の罠――クラスタ・ブートストラップによる精度改善の統計的手法を解説",
+    "summary_ja": "賭けの回収率を算出する際、個別の賭け単位で再抽出するブートストラップ法では、レース内相関を無視するため、信頼区間の被覆率が大きく低下する。 シミュレーションでは相関0.3の条件で被覆率は81％まで下がり、データ数を増やしても改善しない。 対して、レース単位で再抽出を行うクラスタ・ブートストラップ法は、区間幅を広げることで被覆率を95％前後へ適切に維持できる。",
+    "translations": {
+      "ja": {
+        "title": "回収率の信頼区間推定で陥る「行単位再抽出」の罠――クラスタ・ブートストラップによる精度改善の統計的手法を解説",
+        "summary": "賭けの回収率を算出する際、個別の賭け単位で再抽出するブートストラップ法では、レース内相関を無視するため、信頼区間の被覆率が大きく低下する。 シミュレーションでは相関0.3の条件で被覆率は81％まで下がり、データ数を増やしても改善しない。 対して、レース単位で再抽出を行うクラスタ・ブートストラップ法は、区間幅を広げることで被覆率を95％前後へ適切に維持できる。"
+      },
+      "en": {
+        "title": "Why row-level bootstrapping fails for betting ROI confidence intervals and why you should use cluster bootstrapping instead",
+        "summary": "When estimating confidence intervals for betting return rates, standard row-level bootstrapping ignores intra-race correlations, leading to significantly lower coverage rates than the nominal 95%. Simulations show that with a correlation of 0.3, coverage drops to 81% and fails to recover even as sample sizes increase, creating a false sense of precision. Conversely, cluster bootstrapping—resampling by entire races—widens the interval by approximately 1.5×, effectively anchoring coverage between 93.5% and 96.7%. For builders and data analysts working with grouped or correlated datasets, this study serves as a critical reminder: if you fail to group resampling by your clusters, your confidence intervals are statistically invalid and will lead to flawed decision-making, regardless of your dataset's total volume."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-28T03:49:33.002Z"
+  },
+  {
+    "id": "art-1798429706593-29zm7",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/plimoai/items/a8736f1b36a109424ba4",
+    "published_at": "2026-12-28T03:37:24.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTUzOTM5JTJGZWFjMTRiMzIzN2U1ZTQyOWRlOGExZGRjMjE2YmE1ZGZmNDQyOGQzNiUyRmxhcmdlLnBuZyUzRjE3OTgwOTE1NTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTg5MGUxOGEyYWZmODAyMzQ0N2U5YjEyOTJmOGQzZjll%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D12053a557dd3c4aebaf4ee721aa505fe?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODMlOTQlRTMlODMlQjMlRTMlODMlOUMlRTMlODIlQjElRTglQTMlOUMlRTYlQUQlQTMlRTMlODElQUYlRTMlODElQTklRTMlODElOTMlRTMlODElQkUlRTMlODElQTclRTYlOUMlQUMlRTQlQkElQkElRTMlODIlOTIlRTclQjYlQUQlRTYlOEMlODElRTMlODElQTclRTMlODElOEQlRTMlODIlOEIlRTMlODElOEIlMjAlRTYlODklOEIlRTMlODMlOTYlRTMlODMlQUMlRTMlODElQTglRTQlQkQlOEUlRTglQTclQTMlRTUlODMlOEYlRTUlQkElQTYlRTMlODElQUUlRTUlQTIlODMlRTclOTUlOEMlRTUlQUUlOUYlRTYlQjglQUMmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hMjNmYWFmZjUyYWQwMjY4NGVhZWZlZGE3NjUxNjRkYg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBwbGltb2FpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9YTBiODQ0NWFmMmRmOTQwMWZkMWFjOTQ0ZjcxZTU3NjA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=320f76f7d660ecec241c85c44e64bfce",
+    "title_ja": "AI画像鮮鋭化の限界：手ブレ・ピンボケ写真復元で「本人らしさ」をどこまで維持できるのか？精度と変質の境界を検証",
+    "summary_ja": "暗所撮影や集合写真で発生する手ブレやピンボケを、最新のAI画像鮮鋭化ツールで復元する際の「本人らしさ」の維持限界について考察する。 単に解像度を上げるだけでなく、生成AIによる補完が顔の特徴にどのような改変を加えているかをエンジニアの視点で分析。 実用的な復元率と、本来の顔立ちから離れてしまう「AIによる幻覚（ハルシネーション）」の境界線を把握することは、サービス開発において非常に重要である。",
+    "translations": {
+      "ja": {
+        "title": "AI画像鮮鋭化の限界：手ブレ・ピンボケ写真復元で「本人らしさ」をどこまで維持できるのか？精度と変質の境界を検証",
+        "summary": "暗所撮影や集合写真で発生する手ブレやピンボケを、最新のAI画像鮮鋭化ツールで復元する際の「本人らしさ」の維持限界について考察する。 単に解像度を上げるだけでなく、生成AIによる補完が顔の特徴にどのような改変を加えているかをエンジニアの視点で分析。 実用的な復元率と、本来の顔立ちから離れてしまう「AIによる幻覚（ハルシネーション）」の境界線を把握することは、サービス開発において非常に重要である。"
+      },
+      "en": {
+        "title": "The Limits of AI Image Sharpening: Measuring Face Identity Retention vs. Distortion in Motion Blur Restoration",
+        "summary": "This technical deep dive explores the limits of AI-based sharpening tools when restoring blurry or out-of-focus photos, specifically questioning how much of a person's original identity is preserved during reconstruction. While modern upscaling algorithms can restore visual clarity to dark or motion-blurred event photos in seconds, the engineering challenge lies in separating genuine detail recovery from generative AI 'hallucinations' that alter facial features. By analyzing the boundary between faithful restoration and algorithmic distortion, developers can better assess the utility of these tools in production environments. For builders integrating image enhancement into consumer apps, understanding this threshold is critical to avoiding uncanny artifacts that degrade trust while successfully salvaging low-quality captures."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "画像生成",
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-28T03:48:26.593Z"
+  },
+  {
+    "id": "art-1798429698842-bpsjj",
+    "source_id": "source-aismiley",
+    "source_name": "AISmiley（AIニュース）",
+    "url": "https://aismiley.co.jp/ai_news/chatgpt-ads-user-survey/",
+    "published_at": "2026-12-28T03:00:12.000Z",
+    "og_image_url": null,
+    "title_ja": "ChatGPT広告の購買行動への影響調査：ユーザーの約3割が検討リストに追加、1割超が実際の購入・契約へ至る",
+    "summary_ja": "PLAN-BマーケティングパートナーズがChatGPT広告に対するユーザーの意識と行動を調査し、広告接触者の約3割が商品・サービスを購買検討リストに入れ、1割以上が実際に購入や契約に至った事実を明らかにした。 AIチャットボット内広告は、単なる認知拡大のみならず、具体的な購買意欲の醸成に高い有効性を示している。 広告主やマーケティング担当者は、従来の検索広告やSNS広告と併せて、LLM上の対話型広告を顧客獲得チャネルとして戦略的に組み込む必要があるだろう。",
+    "translations": {
+      "ja": {
+        "title": "ChatGPT広告の購買行動への影響調査：ユーザーの約3割が検討リストに追加、1割超が実際の購入・契約へ至る",
+        "summary": "PLAN-BマーケティングパートナーズがChatGPT広告に対するユーザーの意識と行動を調査し、広告接触者の約3割が商品・サービスを購買検討リストに入れ、1割以上が実際に購入や契約に至った事実を明らかにした。 AIチャットボット内広告は、単なる認知拡大のみならず、具体的な購買意欲の醸成に高い有効性を示している。 広告主やマーケティング担当者は、従来の検索広告やSNS広告と併せて、LLM上の対話型広告を顧客獲得チャネルとして戦略的に組み込む必要があるだろう。"
+      },
+      "en": {
+        "title": "PLAN-B survey reveals ChatGPT ads drive 30% consideration rate and over 10% conversion for products",
+        "summary": "A recent user survey conducted by PLAN-B Marketing Partners highlights the tangible impact of ads placed within ChatGPT, finding that approximately 30% of users who engaged with these ads added the advertised goods or services to their consideration list. Even more notably, over 10% of these users reported completing a purchase or contract, suggesting that AI-driven chat interfaces are becoming a potent channel for driving direct conversions rather than just brand awareness. For marketers and growth teams, these findings confirm that conversational advertising inside LLMs is moving beyond experimental territory into a reliable acquisition funnel. The practical takeaway is that integrating LLM-based ads should be a core component of digital strategy alongside traditional search and social media campaigns to capture high-intent users effectively."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "マーケ・集客・ASO",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-28T03:48:18.842Z"
+  },
+  {
     "id": "art-1798428881952-aevo4",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -7173,32 +7252,6 @@
     "created_at": "2026-12-27T09:03:06.287Z"
   },
   {
-    "id": "art-1798362179789-wh7ew",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/ai_naoyuki/n/n76eddf87c044",
-    "published_at": "2026-12-27T09:01:36.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/356514932/rectangle_large_type_2_66faab670ace8b5bc146a23909c2c237.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "noteのつながりを可視化する「noterマップ」公開。推しクリエイターがフォローしている相手をグラフで探索可能に",
-    "summary_ja": "note上のクリエイター同士のフォロー関係を可視化するWebツール「noterマップ」が公開された。 ユーザーが入力したIDを起点に、そのクリエイターがフォローしている相手をたどり、ネットワークグラフとして相互のつながりを探索できる。 推しが誰を推しているのかを可視化することで、自身の趣味嗜好に近い新しいクリエイターの発掘や、プラットフォーム内のコミュニティ構造の理解を深めるのに役立つだろう。",
-    "translations": {
-      "ja": {
-        "title": "noteのつながりを可視化する「noterマップ」公開。推しクリエイターがフォローしている相手をグラフで探索可能に",
-        "summary": "note上のクリエイター同士のフォロー関係を可視化するWebツール「noterマップ」が公開された。 ユーザーが入力したIDを起点に、そのクリエイターがフォローしている相手をたどり、ネットワークグラフとして相互のつながりを探索できる。 推しが誰を推しているのかを可視化することで、自身の趣味嗜好に近い新しいクリエイターの発掘や、プラットフォーム内のコミュニティ構造の理解を深めるのに役立つだろう。"
-      },
-      "en": {
-        "title": "New 'noter Map' visualizes creator connections on note by mapping follow networks between users",
-        "summary": "A new web-based utility called 'noter Map' has been released, allowing users to visualize follow relationships between creators on the note platform. By entering a creator's ID, the tool generates a network graph that traces who they follow, revealing the deeper connections within their network. This utility makes it easy to discover new creators who align with one's specific interests by seeing who your favorite creators support. For community observers and power users, the tool offers a clear window into the social topology of the platform. It serves as a practical discovery engine for finding high-quality, relevant content creators based on the social signals and established taste networks of current favorites."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-27T09:02:59.789Z"
-  },
-  {
     "id": "art-1798362172235-qukn6",
     "source_id": "source-producthunt-ai",
     "source_name": "Product Hunt (AI Category)",
@@ -9355,32 +9408,6 @@
       "開発"
     ],
     "created_at": "2026-12-27T00:17:30.647Z"
-  },
-  {
-    "id": "art-1798329827202-m8e7t",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/kantenworks/items/07bb3c342f868afd692c",
-    "published_at": "2026-12-27T00:00:01.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTQ4NjAzJTJGZWU3NjQyODk0MjMyZWE0MzRmNzY5MzQ0YjVkN2ZkNmZhNjc4MTg4YyUyRmxhcmdlLnBuZyUzRjE3OTcyMDk3NzI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWQ4NzE4MTEwN2FmY2QyNWI2N2Y0Y2M2YzNmNWM4MzA0%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dbebf2c5e2c04b068d207679a4f80520b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJTlDJUUzJTgyJUJGJUUzJTgzJUIzJUUzJTgyJTkyJUU5JTlBJUEwJUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgyJTgyJUU4JUFBJThEJUU1JThGJUFGJUUzJTgxJUFCJUUzJTgxJUFGJUUzJTgxJUFBJUUzJTgyJTg5JUUzJTgxJUFBJUUzJTgxJTg0JTIwJUUyJTgwJTk1JTIwJUU0JUJCJTk2JUU0JUJBJUJBJUUzJTgxJUFFJUU0JUJBJTg4JUU3JUI0JTg0JUUzJTgyJTkyJUUzJTgyJUFEJUUzJTgzJUEzJUUzJTgzJUIzJUUzJTgyJUJCJUUzJTgzJUFCJUUzJTgxJUE3JUUzJTgxJThEJUUzJTgxJTlGJUU2JTlFJUI2JUU3JUE5JUJBJUUzJTgyJUEyJUUzJTgzJTk3JUUzJTgzJUFBJUUzJTgxJUE4JUUzJTgwJTgxUUElRTMlODElOEMlRTglQTYlOEIlRTMlODIlOEIlRTMlODElQjklRTMlODElOEQlRTMlODAlOEMlRTYlOTMlOEQlRTQlQkQlOUMlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz05MjhiNzY2ZjNlZTk4Nzc0NzZhNWMxNzgyNGY5NzRmOA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrYW50ZW53b3JrcyZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWE0OGU3YWU3NDU3Y2Q1NzAzMWRhNzE3NTEyYjhkYTZm&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=41b730db2b04bd25dc509ab46f79b0fe",
-    "title_ja": "UIでボタンを隠しても認可にはならない―他人の予約をキャンセル可能な欠陥を防ぐための「操作の入口」での判定要件",
-    "summary_ja": "画面上のボタンを非表示にするのは単なるUI制御であり、認可とは呼べない。 他人の予約をキャンセルできてしまう脆弱性は、操作を受け付けるサーバー側のAPIエンドポイントで「誰が、どのデータを、どのような状態で操作する権利を持つか」を検証していないことに起因する。 年末年始などの高負荷時期に事故を起こさないためにも、開発者はクライアントサイドの表示制御をセキュリティと誤認せず、必ずバックエンドのコントローラー層でIDや権限チェックを強制すべきである。",
-    "translations": {
-      "ja": {
-        "title": "UIでボタンを隠しても認可にはならない―他人の予約をキャンセル可能な欠陥を防ぐための「操作の入口」での判定要件",
-        "summary": "画面上のボタンを非表示にするのは単なるUI制御であり、認可とは呼べない。 他人の予約をキャンセルできてしまう脆弱性は、操作を受け付けるサーバー側のAPIエンドポイントで「誰が、どのデータを、どのような状態で操作する権利を持つか」を検証していないことに起因する。 年末年始などの高負荷時期に事故を起こさないためにも、開発者はクライアントサイドの表示制御をセキュリティと誤認せず、必ずバックエンドのコントローラー層でIDや権限チェックを強制すべきである。"
-      },
-      "en": {
-        "title": "Hiding buttons in your UI is not authorization: How to prevent insecure direct object reference (IDOR) in booking apps",
-        "summary": "Hiding buttons in your UI is merely a visual preference, not a security boundary. Many booking applications suffer from critical vulnerabilities where users can cancel others' reservations simply because the backend API lacks proper authorization checks at the entry point. Developers must validate whether a user has the specific rights to perform an action on a target object, regardless of what the frontend allows. Relying on UI-side visibility controls creates a dangerous gap; when handling high-volume periods like holiday bookings, server-side validation of ownership and state is the only reliable defense. Ensure that your API controllers enforce strict authorization logic for every request, treating all incoming payload identifiers as untrusted until validated against the current session."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-27T00:03:47.202Z"
   },
   {
     "id": "art-1798329753426-y44fh",
@@ -47512,32 +47539,6 @@
       "開発"
     ],
     "created_at": "2026-12-07T09:17:52.899Z"
-  },
-  {
-    "id": "art-1796634162860-j8svq",
-    "source_id": "source-aismiley",
-    "source_name": "AISmiley（AIニュース）",
-    "url": "https://aismiley.co.jp/ai_news/bell24-e-hisho-ai-course/",
-    "published_at": "2026-12-07T08:38:09.000Z",
-    "og_image_url": "https://aismiley.co.jp/wp-content/uploads/2026/11/bell24-e-hisho.png",
-    "title_ja": "ベルシステム24、電話代行サービス「e秘書」にAI搭載の新コースを追加。24時間365日の自動応答体制を確立",
-    "summary_ja": "ベルシステム24は、電話代行サービス「e秘書」において、AIを活用した「AI秘書コース」の提供を開始した。 これにより、専任のIT人材が不在の企業でも、24時間365日体制での電話受付や取りこぼし防止が可能となる。 人手不足が深刻なカスタマーサポート業務において、コストを抑えつつ対応品質を維持・向上させるための現実的な自動化ソリューションとして、中小企業の業務効率化を大きく後押しするだろう。",
-    "translations": {
-      "ja": {
-        "title": "ベルシステム24、電話代行サービス「e秘書」にAI搭載の新コースを追加。24時間365日の自動応答体制を確立",
-        "summary": "ベルシステム24は、電話代行サービス「e秘書」において、AIを活用した「AI秘書コース」の提供を開始した。 これにより、専任のIT人材が不在の企業でも、24時間365日体制での電話受付や取りこぼし防止が可能となる。 人手不足が深刻なカスタマーサポート業務において、コストを抑えつつ対応品質を維持・向上させるための現実的な自動化ソリューションとして、中小企業の業務効率化を大きく後押しするだろう。"
-      },
-      "en": {
-        "title": "BellSystem24 launches AI-powered 'AI Secretary' course for its 24/7 telephone reception service, eliminating missed calls",
-        "summary": "BellSystem24 has introduced an AI-powered 'AI Secretary' course for its established e-hisho telephone answering service, enabling businesses to automate inbound call handling around the clock. By leveraging AI to manage incoming queries 24/7, companies without dedicated IT staff can effectively eliminate missed opportunities and maintain high service standards during off-hours. This update provides a pragmatic solution for SMBs struggling with labor shortages, offering a way to modernize customer support infrastructure without incurring the overhead of a full-scale call center. For developers and business owners, this highlights a clear trend: integrating AI agents into traditional outsourced services is becoming a standard move to optimize operational resilience and scalability in client-facing communications."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "アップデート"
-    ],
-    "created_at": "2026-12-07T09:02:42.860Z"
   },
   {
     "id": "art-1796630619817-rgo0p",
