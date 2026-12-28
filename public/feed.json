@@ -1,5 +1,84 @@
 [
   {
+    "id": "art-1798492705818-0o7h3",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/ai_shihan/articles/09da078633fe28",
+    "published_at": "2026-12-28T09:32:27.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--MUmG9sa3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AE%25E5%25AE%259A%25E6%259C%259F%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%25A7%25E3%2580%2581%25E6%25A4%259C%25E5%2587%25BA%25E3%2581%25AE%25E3%2580%258C%25E4%25BB%258A%25E3%2581%2599%25E3%2581%2590%25E5%2587%25BA%25E3%2581%2597%25E3%2581%25A6%25E3%2580%258D%25E3%2581%25A8%25E4%25BA%2588%25E7%25B4%2584%25E3%2581%258C%25E3%2581%25B6%25E3%2581%25A4%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ai_shihan%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvYS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude CodeでSNS投稿を自動化する際の罠：予約システムと未投稿検出機能が競合し、告知が「フライング投稿」される仕組み的欠陥",
+    "summary_ja": "Claude Codeを活用し、SNS投稿を「予約配信」と「未投稿検出による即時生成」の二段構えで自動化する際、両者の競合により意図しないフライング投稿が発生する問題が浮上した。 予約側は特定の未来日時を指定する一方、検出側は「告知未完了」という状態のみを監視しており、予約の有無を考慮しないため重複が発生する。 AIエージェントによる自動化において、状態管理の不整合がどのように運用ミスを引き起こすか、その教訓を示す事例である。",
+    "translations": {
+      "ja": {
+        "title": "Claude CodeでSNS投稿を自動化する際の罠：予約システムと未投稿検出機能が競合し、告知が「フライング投稿」される仕組み的欠陥",
+        "summary": "Claude Codeを活用し、SNS投稿を「予約配信」と「未投稿検出による即時生成」の二段構えで自動化する際、両者の競合により意図しないフライング投稿が発生する問題が浮上した。 予約側は特定の未来日時を指定する一方、検出側は「告知未完了」という状態のみを監視しており、予約の有無を考慮しないため重複が発生する。 AIエージェントによる自動化において、状態管理の不整合がどのように運用ミスを引き起こすか、その教訓を示す事例である。"
+      },
+      "en": {
+        "title": "Caught in the Loop: Why Claude Code automation caused early social posts due to scheduling and detection conflicts",
+        "summary": "A developer using Claude Code to automate social media posts via a two-pronged system—scheduled queueing and an 'ad-hoc detection' agent—discovered a dangerous race condition causing premature publishing. The scheduler manages future-dated content, but the detection agent scans only for missing notifications without verifying existing reservations, leading the AI to ignore planned timing and post early. This clash reveals a critical flaw in agentic architectures where disparate triggers share common state without a unified source of truth. The takeaway for builders is clear: when orchestration agents operate independently on the same dataset, they must implement a global reservation lock or status check to prevent overlapping directives from effectively breaking your intended delivery schedule."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-28T21:18:25.818Z"
+  },
+  {
+    "id": "art-1798492699331-ygtg6",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/iro_engineer/articles/60b7529311fa1b",
+    "published_at": "2026-12-28T13:54:07.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--b1E1aAtn--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%25E9%259F%25B3%25E6%25BA%2590%25E3%2581%258B%25E3%2582%2589%25E3%2583%2594%25E3%2582%25A2%25E3%2583%258E%25E8%25AD%259C%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E8%25A9%25B1%2520%25281%2529%2520%25E5%2585%25A8%25E4%25BD%2593%25E5%2583%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:IRO%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E4ZGRhOTg5NDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "音声ファイルからピアノ譜（MusicXML）を自動生成するツールを個人開発、AIを活用して楽曲解析パイプラインを構築する全5回の連載が始動",
+    "summary_ja": "MP3等の音声ファイルからピアノ楽譜（MusicXML）を自動生成するツールの個人開発プロセスを全5回で解説する連載が開始された。 Webエンジニアである著者が、ステム分離技術を前段に組み込み、自作ルールベースから専用モデルへの移行を進めるなど、楽曲の解析と採譜の自動化に挑む過程を記録している。 複雑な音楽データの変換ロジックを個人でどう設計し、AIをどう活用して実装精度を高めているか、開発者にとって実践的なヒントが得られる内容だ。",
+    "translations": {
+      "ja": {
+        "title": "音声ファイルからピアノ譜（MusicXML）を自動生成するツールを個人開発、AIを活用して楽曲解析パイプラインを構築する全5回の連載が始動",
+        "summary": "MP3等の音声ファイルからピアノ楽譜（MusicXML）を自動生成するツールの個人開発プロセスを全5回で解説する連載が開始された。 Webエンジニアである著者が、ステム分離技術を前段に組み込み、自作ルールベースから専用モデルへの移行を進めるなど、楽曲の解析と採譜の自動化に挑む過程を記録している。 複雑な音楽データの変換ロジックを個人でどう設計し、AIをどう活用して実装精度を高めているか、開発者にとって実践的なヒントが得られる内容だ。"
+      },
+      "en": {
+        "title": "Building an AI-powered pipeline to transcribe raw audio into piano sheet music (MusicXML) as a solo developer",
+        "summary": "A new five-part technical series documents the solo development of a tool that automatically converts MP3 audio files into structured piano sheet music in MusicXML format. The author, a professional web engineer, details the architectural journey of integrating stem separation as a preprocessing step before moving from custom heuristic rules to specialized machine learning models for transcription. This write-up provides a transparent look at the practical challenges of mapping complex audio signals to musical notation, offering valuable insights for developers looking to build domain-specific AI pipelines. By sharing the transition from hard-coded rules to model-based inference, the series serves as a blueprint for those navigating the nuances of automated music processing and signal conversion in personal projects."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-28T21:18:19.331Z"
+  },
+  {
+    "id": "art-1798492693104-hli7c",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/tanakanekosuke/items/04f2dce6d4922fbf864a",
+    "published_at": "2026-12-28T20:55:00.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS2ZJTlVWMXNGNFFjSFpoSkNrbTBOMGJENEo3Y2dMNHZMMjRvdjJIam01akRnNXlLeHUlM0RzOTYtYz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MzgxNWRhNGYxOWFjOWI2MWJhZDdmNTg3Yzg0YWYyMTE%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Defe52ae56fd16a29a9c17ee5c8c8c9f3?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwJUU2JUI1JUI3JUU1JUE0JTk2JUUzJTgzJTg2JUUzJTgzJTgzJUUzJTgyJUFGJUU1JThCJTk1JUU1JTkwJTkxJUUzJTgwJTkxQW5zaWJsZSVFNCVCRSVCNSVFNSVBRSVCMyVFMyU4MyVCQk9wZW5TU0glMjAxMC43JUUzJTgzJUJCJUU1JUE0JUE3JUU4JUE2JThGJUU2JUE4JUExJUU5JTg3JThFJUU1JUE0JTk2JUUzJTgzJTg3JUUzJTgzJUJDJUUzJTgyJUJGJUU4JUE3JUEzJUU2JTlFJTkwJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YjdjNTA2MjM1ZWFmZDAwMWZkMThlMGIwZDZhN2YwNDc&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0YW5ha2FuZWtvc3VrZSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWI5OWU2Y2JlOTQxN2RkMWZiNDk1MTIzM2MxOTljN2Uz&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=76d9f014c6a73943fc33e5e5fa3b8e99",
+    "title_ja": "Ansibleの侵害事例から学ぶ防御策、OpenSSH 10.7の標準採用、大規模データ解析手法：今エンジニアが押さえるべき重要技術トレンド",
+    "summary_ja": "Ansibleのサプライチェーン侵害事例から学ぶ防御策、OpenSSH 10.7採用によるインフラ標準の変革、そして効率的な大規模野外データの解析手法について掘り下げる。 セキュリティの脆弱性を防ぐための設定管理の重要性が増す現在、単なるツール導入に留まらず、基盤となるインフラ全体の防御戦略を見直すことが、現代のエンジニアには不可欠なスキルとなっている。 実務での実装力を高めるために、これらの最新動向を網羅的に理解しておこう。",
+    "translations": {
+      "ja": {
+        "title": "Ansibleの侵害事例から学ぶ防御策、OpenSSH 10.7の標準採用、大規模データ解析手法：今エンジニアが押さえるべき重要技術トレンド",
+        "summary": "Ansibleのサプライチェーン侵害事例から学ぶ防御策、OpenSSH 10.7採用によるインフラ標準の変革、そして効率的な大規模野外データの解析手法について掘り下げる。 セキュリティの脆弱性を防ぐための設定管理の重要性が増す現在、単なるツール導入に留まらず、基盤となるインフラ全体の防御戦略を見直すことが、現代のエンジニアには不可欠なスキルとなっている。 実務での実装力を高めるために、これらの最新動向を網羅的に理解しておこう。"
+      },
+      "en": {
+        "title": "Navigating the Ansible Supply Chain Breach, OpenSSH 10.7 Standards, and Advanced Large-Scale Field Data Analysis for Modern Engineering Teams",
+        "summary": "This deep dive examines the critical lessons from the recent Ansible supply chain breach, the shift toward OpenSSH 10.7 as an infrastructure standard, and modern techniques for analyzing massive field datasets. As configuration management security becomes the front line of defense, engineers must move beyond basic tool implementations to adopt robust, end-to-end security architectures. The discussion emphasizes that infrastructure integrity isn't just about patching—it's about fundamentally rethinking how systems handle data and access in a global threat landscape. By integrating these practices, developers can secure their pipelines against sophisticated vulnerabilities while simultaneously leveraging advanced analytics to maintain performance at scale. Proactive hardening of infrastructure is the key differentiator for resilient production environments today."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-28T21:18:13.104Z"
+  },
+  {
     "id": "art-1798491795991-vmiso",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -8826,32 +8905,6 @@
     "created_at": "2026-12-27T20:03:07.361Z"
   },
   {
-    "id": "art-1798401774033-fgfjo",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/omnesisdev/items/47ba17fdc28468196c23",
-    "published_at": "2026-12-27T19:53:02.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY3ZTljZDg2ZTZiZjRlNjExZDY2ZjU1OWIzOGZhZDBhNz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZGVlYmI3NmQwMGUzMzQ4YzgwNGMwM2RlOWI2ZjFlOTQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D671f65eb9f94cf34d7c4bf551359c69f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9V2hhdHNBcHAlRTMlODAlODFpTWVzc2FnZSVFMyU4MCU4MUFwcGxlJTIwSGVhbHRoJUUzJTgwJTgxJUU5JThBJTgwJUU4JUExJThDJUUzJTgzJTg3JUUzJTgzJUJDJUUzJTgyJUJGJUUzJTgyJTkyJUU4JTg3JUFBJUU1JTg4JTg2JUUzJTgxJUFFJUUzJTgyJUI1JUUzJTgzJUJDJUUzJTgzJTkwJUUzJTgzJUJDJUUzJTgxJUFCJUU5JTlCJTg2JUUzJTgyJTgxJUUzJTgxJUE2JUUzJTgwJTgxQ2xhdWRlJTIwJUUzJTgyJTg0JTIwQ2hhdEdQVCUyMCVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTQwZTBlMmNlNGRlMDE5YTZiNWY2MDMxNDRiOTM2Mzdl&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBvbW5lc2lzZGV2JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZGMyODhhNmUwN2EwZWI2ZjRmNDQxNGEyM2Q4ZGZkOTM&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6876b3a648dfea946b68210d89680410",
-    "title_ja": "個人データ統合OSS「Omnesis」登場：WhatsAppや銀行口座情報をローカル集約し、Claude/ChatGPTのMCP経由で検索・活用可能に",
-    "summary_ja": "個人開発者が公開した「Omnesis」は、WhatsApp、iMessage、Apple Health、銀行口座などの分散データを自身のサーバーへ集約し、MCP（Model Context Protocol）を通じてClaudeやChatGPTから横断検索・活用できるOSSツールだ。 プライバシーを保護しつつ、AIエージェントに自身の生活データという「文脈」を安全に与えることで、パーソナライズされた高度な対話やデータ分析をローカル環境で実現する。",
-    "translations": {
-      "ja": {
-        "title": "個人データ統合OSS「Omnesis」登場：WhatsAppや銀行口座情報をローカル集約し、Claude/ChatGPTのMCP経由で検索・活用可能に",
-        "summary": "個人開発者が公開した「Omnesis」は、WhatsApp、iMessage、Apple Health、銀行口座などの分散データを自身のサーバーへ集約し、MCP（Model Context Protocol）を通じてClaudeやChatGPTから横断検索・活用できるOSSツールだ。 プライバシーを保護しつつ、AIエージェントに自身の生活データという「文脈」を安全に与えることで、パーソナライズされた高度な対話やデータ分析をローカル環境で実現する。"
-      },
-      "en": {
-        "title": "Omnesis launches as an open-source tool to centralize personal data for LLM search via MCP",
-        "summary": "Omnesis is a new open-source project that empowers developers to aggregate fragmented personal data—including WhatsApp chats, iMessage logs, Apple Health metrics, and banking records—onto a self-hosted server. By leveraging the Model Context Protocol (MCP), it enables Claude, ChatGPT, and other LLMs to securely query and analyze this private data locally. This architecture ensures that users retain full ownership of their sensitive history while granting AI agents the context needed for truly personalized insights and complex reasoning. For builders interested in sovereign AI agents, Omnesis provides a practical blueprint for connecting siloed personal digital footprints to LLM capabilities without sacrificing privacy or relying on third-party cloud data processing."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-27T20:02:54.033Z"
-  },
-  {
     "id": "art-1798400888002-f5zhw",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -11266,31 +11319,6 @@
     "created_at": "2026-12-27T04:18:13.549Z"
   },
   {
-    "id": "art-1798345072503-cda68",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/tamutamuzen/articles/e2e-first-v-model",
-    "published_at": "2026-12-27T00:19:55.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--XRJRVL9f--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AE%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AF%25E3%2580%2581%25E5%258D%2598%25E4%25BD%2593%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2588%25E3%2582%258AE2E%25E3%2581%258C%25E5%2585%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:tamutamu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYwMGY0Yzg3MjQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AI時代こそ「単体テスト」より「E2Eテスト」を優先せよ—ユースケース起点で開発の質とスピードを担保する新・テスト戦略",
-    "summary_ja": "AI開発の現場では、コンポーネント単位の単体テストよりも、ユースケースを起点としたE2Eテストを優先する戦略が有効だ。 システム要件を「ユーザーが何を達成できるか」と定義し、最初から最後まで通して検証することで、手戻りを防ぎつつ要件を満たす品質を担保できる。 下から順に積み上げるテスト手法ではなく、ユーザー価値を軸にしたE2E開発こそが、不確実性の高いAIプロダクトにおいて開発効率を最大化する鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "AI時代こそ「単体テスト」より「E2Eテスト」を優先せよ—ユースケース起点で開発の質とスピードを担保する新・テスト戦略",
-        "summary": "AI開発の現場では、コンポーネント単位の単体テストよりも、ユースケースを起点としたE2Eテストを優先する戦略が有効だ。 システム要件を「ユーザーが何を達成できるか」と定義し、最初から最後まで通して検証することで、手戻りを防ぎつつ要件を満たす品質を担保できる。 下から順に積み上げるテスト手法ではなく、ユーザー価値を軸にしたE2E開発こそが、不確実性の高いAIプロダクトにおいて開発効率を最大化する鍵となる。"
-      },
-      "en": {
-        "title": "Why E2E Testing Beats Unit Tests in the AI Era: Prioritize User-Centric Use Cases for Faster, More Reliable Development",
-        "summary": "In the era of AI-driven development, rigid, bottom-up component testing is increasingly taking a backseat to E2E testing based on actual user use cases. By defining system requirements through the lens of what a user must achieve—and validating those flows from start to finish—teams can secure quality without getting bogged down by brittle tests that break during rapid iterations. Instead of building from the bottom up, prioritizing end-to-end user flows ensures that every incremental change actually moves the needle on product requirements. For builders, this strategy shifts the focus from checking individual code blocks to guaranteeing user-visible functionality, significantly reducing rework and keeping development velocity high in an environment of high uncertainty."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-27T04:17:52.503Z"
-  },
-  {
     "id": "art-1798342343705-bidn5",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -11556,32 +11584,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-26T23:33:00.624Z"
-  },
-  {
-    "id": "art-1798327062333-6v4rf",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/arumi_works/articles/arumi-blog-skill",
-    "published_at": "2026-12-26T18:45:30.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--FuNO1Eo6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:WordPress%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2581%25A6%25E3%2580%2581AI%25E3%2582%2592%25E6%259B%25BF%25E3%2581%2588%25E3%2581%25A6%25E3%2582%2582%25E4%25BD%25BF%25E3%2581%2584%25E7%25B6%259A%25E3%2581%2591%25E3%2582%2589%25E3%2582%258C%25E3%2582%258B%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A2%25E3%2583%25AB%25E3%2583%259F%25EF%25BD%259Csono%2520project%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWNNSk9TTmNFVnp1ZnYwLURFMzRBZk9BdUlPSjJqNlJVdEFRYnpNVXhjQTFYNURRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "WordPress依存からの脱却。生成AIを使い分け、特定のツールに縛られない静的ブログ構築システム「arumi-blog」の全容",
-    "summary_ja": "WordPressの運用コストに疑問を感じた開発者が、AIを駆使して構築した静的ブログ生成システム「arumi-blog」を公開。 コード生成から修正まで特定のAIに依存しない設計を徹底し、MITライセンスのAgent Skillsとして提供することで、AIツールを乗り換えてもブログの保守・拡張が可能な仕組みを実現した。 AIエージェントによる開発の自由度を高め、特定のプラットフォームにロックインされないブログ運用の新たなモデルを提示している。",
-    "translations": {
-      "ja": {
-        "title": "WordPress依存からの脱却。生成AIを使い分け、特定のツールに縛られない静的ブログ構築システム「arumi-blog」の全容",
-        "summary": "WordPressの運用コストに疑問を感じた開発者が、AIを駆使して構築した静的ブログ生成システム「arumi-blog」を公開。 コード生成から修正まで特定のAIに依存しない設計を徹底し、MITライセンスのAgent Skillsとして提供することで、AIツールを乗り換えてもブログの保守・拡張が可能な仕組みを実現した。 AIエージェントによる開発の自由度を高め、特定のプラットフォームにロックインされないブログ運用の新たなモデルを提示している。"
-      },
-      "en": {
-        "title": "Escaping WordPress dependency: Building a platform-agnostic static blog system named arumi-blog using interchangeable Generative AI workflows",
-        "summary": "Fed up with ongoing WordPress server costs, a developer built arumi-blog, a static blog generation system designed to be completely modular. By crafting the codebase via generative AI and releasing it as MIT-licensed Agent Skills, the system ensures that users are never locked into one specific model. You can bootstrap with Claude, write with Codex, and style with others, all while maintaining a persistent blog structure that functions even if you delete the AI agents involved. The project serves as a compelling case study on building decoupled, future-proof web infrastructure where AI acts as a transient collaborator rather than a rigid dependency, allowing builders to swap their backend intelligence without risking their content longevity."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-26T23:17:42.333Z"
   },
   {
     "id": "art-1798318979188-n71g1",
