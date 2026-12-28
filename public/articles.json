@@ -1,5 +1,82 @@
 [
   {
+    "id": "art-1798458478927-fdf73",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://dovilo.app/blog/switching-ai-models-without-losing-context/",
+    "published_at": "2026-12-28T11:34:50.000Z",
+    "og_image_url": "https://dovilo.app/blog/media/41ba8605d97125000d9bc23c0127a6cf14a98e4f-1200x630.jpg",
+    "title_ja": "プロジェクト進行中にAIモデルを切り替えてもコンテキストを維持する技術的アプローチと実装戦略の解説",
+    "summary_ja": "プロジェクト進行中にGPT-4からClaude 3.5へといったAIモデルの切り替えを行う際、コンテキストの喪失や一貫性の欠如が大きな障壁となる。 この記事では、抽象化層を導入してモデル固有の仕様を吸収し、プロンプトの正規化と履歴管理を一元化することで、AIモデルの変更に伴う開発の摩擦を最小限に抑える設計手法を解説する。 モデル依存を排除したアーキテクチャこそが、AIサービス開発における柔軟性と長期的なメンテナンス性を担保する。",
+    "translations": {
+      "ja": {
+        "title": "プロジェクト進行中にAIモデルを切り替えてもコンテキストを維持する技術的アプローチと実装戦略の解説",
+        "summary": "プロジェクト進行中にGPT-4からClaude 3.5へといったAIモデルの切り替えを行う際、コンテキストの喪失や一貫性の欠如が大きな障壁となる。 この記事では、抽象化層を導入してモデル固有の仕様を吸収し、プロンプトの正規化と履歴管理を一元化することで、AIモデルの変更に伴う開発の摩擦を最小限に抑える設計手法を解説する。 モデル依存を排除したアーキテクチャこそが、AIサービス開発における柔軟性と長期的なメンテナンス性を担保する。"
+      },
+      "en": {
+        "title": "How to swap AI models mid-project without losing context: A strategy for consistent cross-model development",
+        "summary": "Switching AI models mid-stream—such as moving from GPT-4 to Claude 3.5—often disrupts context or breaks output consistency, creating a significant hurdle for builders. This guide outlines how to implement a robust abstraction layer that decouples application logic from specific model providers, effectively normalizing prompts and centralizing history management to eliminate provider lock-in. By standardizing how inputs are formatted and outputs are parsed across different model APIs, developers can preserve the conversational state even when the underlying engine changes. The article concludes that building model-agnostic architectures is the only sustainable strategy for AI-native applications, ensuring that teams can pivot to more efficient or capable models without forcing a costly rewrite of the entire codebase."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-28T11:47:58.927Z"
+  },
+  {
+    "id": "art-1798458470687-wuime",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/Yu_ling/items/263372b3967e0413d3b7",
+    "published_at": "2026-12-28T11:36:45.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMjQ1NDg5JTJGcHJvZmlsZS1pbWFnZXMlMkYxNTUxNDk1NDUzP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1mNjdjOGZlOTgyYmZiNzUxMzBjMTE0MTU0ZTMzODQzMg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D78ef06c55c03ac6fb0a341741d9d2661?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJTk3JUUzJTgzJUFEJUUzJTgyJUIwJUUzJTgzJUE5JUUzJTgzJTlGJUUzJTgzJUIzJUUzJTgyJUIwJUU1JTg4JTlEJUU1JUJGJTgzJUU4JTgwJTg1JUUzJTgxJUEwJUUzJTgxJTkxJUUzJTgxJUE5JUUzJTgwJTgxQUklRTMlODElQTglRTglODclQUElRTUlODglODYlRTMlODElQUUlRTMlODMlOTklRTMlODMlQkMlRTMlODIlQjklRTclQjclQjQlRTclQkYlOTIlRTclOTQlQTglRTMlODIlQTIlRTMlODMlOTclRTMlODMlQUElRTMlODAlOENCYXNzbGluZ28lRTMlODAlOEQlRTMlODIlOTIlRTQlQkQlOUMlRTMlODElQTMlRTMlODElQTYlRTUlODUlQUMlRTklOTYlOEIlRTMlODElOTclRTMlODElOUYlRTglQTklQjEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz04M2Q0YmE5OTU2OThlNzkyYzMyZjMzODYxZDRhMjhlNQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZdV9saW5nJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9N2U3ZjM1MmE0YzJlM2YzZTE4ZTE1ZjE1YzYzNTM5OGQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=acaefaa3ece0470cbbaa10d04ce94954",
+    "title_ja": "プログラミング未経験からAIを駆使し、ベース練習用Webアプリ「Basslingo」を独力開発・リリースするまでの軌跡",
+    "summary_ja": "プログラミング初心者だった著者が、AIを積極的に活用してベース練習用Webアプリ「Basslingo」を完成させ、公開まで漕ぎ着けた開発体験記。 コード譜を見ながらアドリブでベースラインを弾く練習を効率化する目的で、ChatGPT等のツールをペアプログラミングの相棒として使いこなし、技術的な壁を突破していった過程が詳述されている。 未経験者でも生成AIという強力な武器があれば、自分に必要なツールをゼロから形にできることを証明する好例である。",
+    "translations": {
+      "ja": {
+        "title": "プログラミング未経験からAIを駆使し、ベース練習用Webアプリ「Basslingo」を独力開発・リリースするまでの軌跡",
+        "summary": "プログラミング初心者だった著者が、AIを積極的に活用してベース練習用Webアプリ「Basslingo」を完成させ、公開まで漕ぎ着けた開発体験記。 コード譜を見ながらアドリブでベースラインを弾く練習を効率化する目的で、ChatGPT等のツールをペアプログラミングの相棒として使いこなし、技術的な壁を突破していった過程が詳述されている。 未経験者でも生成AIという強力な武器があれば、自分に必要なツールをゼロから形にできることを証明する好例である。"
+      },
+      "en": {
+        "title": "From Zero Coding Experience to Launch: Building the 'Basslingo' Music Practice App Using AI Assistance",
+        "summary": "This development log details how a programming beginner successfully built and launched 'Basslingo,' a web application designed to help users practice improvised basslines. Facing the challenge of learning to play over chord progressions, the developer leveraged AI tools like ChatGPT as an interactive coding partner to overcome technical hurdles and fill knowledge gaps. By treating the AI as an indispensable pair programmer, the author transformed an initial concept into a fully functional, publicly accessible web app without prior formal training. This project serves as a compelling case study for solo builders, illustrating how modern LLMs can act as a bridge for non-technical individuals who need to construct custom, practical software solutions from scratch."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-28T11:47:50.687Z"
+  },
+  {
+    "id": "art-1798458462633-711dy",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/just_crocus563/n/na58233e925c5",
+    "published_at": "2026-12-28T11:46:52.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/357327973/rectangle_large_type_2_c2e417f5664c551e03b45de6d1cef0bd.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "「最初のボス」でプレイヤーが離脱する原因と対策：試験ではなく「授業」として戦闘の語彙を教え込む5ステップ設計術",
+    "summary_ja": "多くのゲームで最初のボスが「高すぎる壁」となり新規プレイヤーの離脱を招く主な理由は、操作や戦術の指導不足にある。 本稿では、最初のボスを単なる力試しではなく、予兆・防御・反撃の隙・フェーズ移行・攻撃手段という「戦闘の語彙」を教えるための「授業」として再定義する手法を解説する。 開発者は制作現場で陥りがちな難易度調整のミスを避け、プレイヤーが自然とゲームルールを学習できる構成を構築する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "「最初のボス」でプレイヤーが離脱する原因と対策：試験ではなく「授業」として戦闘の語彙を教え込む5ステップ設計術",
+        "summary": "多くのゲームで最初のボスが「高すぎる壁」となり新規プレイヤーの離脱を招く主な理由は、操作や戦術の指導不足にある。 本稿では、最初のボスを単なる力試しではなく、予兆・防御・反撃の隙・フェーズ移行・攻撃手段という「戦闘の語彙」を教えるための「授業」として再定義する手法を解説する。 開発者は制作現場で陥りがちな難易度調整のミスを避け、プレイヤーが自然とゲームルールを学習できる構成を構築する必要がある。"
+      },
+      "en": {
+        "title": "How to design the first boss fight as a teaching moment instead of a difficulty spike for new players",
+        "summary": "The leading cause of player churn at the first boss fight is treating the encounter as a high-stakes exam rather than a structured learning environment. This guide argues that developers should reframe the initial boss as a classroom session that explicitly teaches five essential combat vocabularies: telegraphing, defensive maneuvers, counter-attack windows, phase transitions, and core offensive tools. By analyzing common failure patterns—such as poor pacing or lack of progressive challenge—builders can avoid the trap of overwhelming players with complexity. The core takeaway is that effective boss design must function as a tutorial, ensuring players master the game’s language before they are truly tested, thereby significantly improving retention during the critical early game phase."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-28T11:47:42.633Z"
+  },
+  {
     "id": "art-1798457579054-92a5t",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -7217,33 +7294,6 @@
     "created_at": "2026-12-27T17:17:53.370Z"
   },
   {
-    "id": "art-1798391038036-19tfi",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/ammy_note/n/n53faedb24444",
-    "published_at": "2026-12-27T16:46:59.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/356880924/rectangle_large_type_2_041694f189f109f2b5ec0a087e7b12b9.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "個人開発で挑む「AI×3D文字」：言葉の壁を乗り越えブランド『CRAITE』立ち上げまでの試行錯誤と制作プロセス",
-    "summary_ja": "個人開発者がAIを活用して3D文字デザインを制作し、ブランド「CRAITE」を立ち上げるまでの苦闘を語った。 AIへの指示が意図通りに伝わらない場面では、あえて手書きラフを導入して解像度を高めるなど、AI特有の曖昧さを人間側の工夫で補う手法が鍵となった。 バラバラだった個人の制作物を一つのブランド名に集約させることで、単なる趣味から「会社のような組織」としての体裁を整え、販売へとつなげる一連のプロセスは、個人クリエイターにとってのブランディング戦略を示唆している。",
-    "translations": {
-      "ja": {
-        "title": "個人開発で挑む「AI×3D文字」：言葉の壁を乗り越えブランド『CRAITE』立ち上げまでの試行錯誤と制作プロセス",
-        "summary": "個人開発者がAIを活用して3D文字デザインを制作し、ブランド「CRAITE」を立ち上げるまでの苦闘を語った。 AIへの指示が意図通りに伝わらない場面では、あえて手書きラフを導入して解像度を高めるなど、AI特有の曖昧さを人間側の工夫で補う手法が鍵となった。 バラバラだった個人の制作物を一つのブランド名に集約させることで、単なる趣味から「会社のような組織」としての体裁を整え、販売へとつなげる一連のプロセスは、個人クリエイターにとってのブランディング戦略を示唆している。"
-      },
-      "en": {
-        "title": "Building 'CRAITE': How a solo creator bridged the AI-to-3D gap to launch a cohesive design brand",
-        "summary": "A solo developer shares the journey of launching 'CRAITE,' a brand built around AI-generated 3D typography, detailing how they overcame severe miscommunication with AI models. When natural language prompts failed to capture the specific design intent, the creator switched to manual sketching as a workaround, successfully bridging the gap between imagination and AI rendering. By bundling fragmented side projects under one unified brand identity, the developer transitioned from hobbyist experimentation to professional storefront operations. For solo builders, this story highlights a vital lesson: when AI hits its creative limits, combining high-tech generation with tactile, manual refinement isn't just a patch—it's a deliberate, scalable workflow strategy for turning AI-assisted outputs into a legitimate, market-ready design business."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "画像生成"
-    ],
-    "created_at": "2026-12-27T17:03:58.036Z"
-  },
-  {
     "id": "art-1798391004485-apjje",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -8292,32 +8342,6 @@
     "created_at": "2026-12-27T13:33:12.825Z"
   },
   {
-    "id": "art-1798377494149-34kex",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.youtube.com/watch?v=NEU1LLmMOqw",
-    "published_at": "2026-12-27T12:46:59.000Z",
-    "og_image_url": null,
-    "title_ja": "ジェレミー・ハワードが解説する最新AI学習の裏側：大規模モデル開発に必要な分散並列計算とスケーリング戦略の全貌",
-    "summary_ja": "fast.ai創設者のジェレミー・ハワードが、現代のフロンティアAIモデルにおける学習プロセスを詳細に解説。 数百から数千のGPUを跨ぐ分散並列計算の仕組みや、大規模な計算クラスターにおけるネットワーク帯域とスケーリング効率の課題を解き明かす。 モデル開発を志すエンジニアにとって、計算資源の効率的運用とアーキテクチャのボトルネックを理解するための必見の講義である。",
-    "translations": {
-      "ja": {
-        "title": "ジェレミー・ハワードが解説する最新AI学習の裏側：大規模モデル開発に必要な分散並列計算とスケーリング戦略の全貌",
-        "summary": "fast.ai創設者のジェレミー・ハワードが、現代のフロンティアAIモデルにおける学習プロセスを詳細に解説。 数百から数千のGPUを跨ぐ分散並列計算の仕組みや、大規模な計算クラスターにおけるネットワーク帯域とスケーリング効率の課題を解き明かす。 モデル開発を志すエンジニアにとって、計算資源の効率的運用とアーキテクチャのボトルネックを理解するための必見の講義である。"
-      },
-      "en": {
-        "title": "Jeremy Howard deep dives into modern frontier AI training: How to manage parallel compute and scaling strategies at massive cluster scales",
-        "summary": "fast.ai founder Jeremy Howard breaks down the current state of frontier AI training, demystifying the complex reality of running massive-scale model development. He explains the nuances of distributed parallel computing across thousands of GPUs, detailing how teams manage interconnect bandwidth, synchronization overhead, and memory efficiency in large-scale data center clusters. The lecture is an essential resource for engineers looking to move beyond simple model fine-tuning; it provides a rigorous look at how infrastructure constraints actually dictate model architecture and training success today. For builders designing high-performance AI systems, understanding these distributed training bottlenecks is critical, as the hardware-software stack remains the most significant barrier to scaling large language models effectively in a competitive production environment."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-27T13:18:14.149Z"
-  },
-  {
     "id": "art-1798377487568-idq42",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -9079,32 +9103,6 @@
       "研究"
     ],
     "created_at": "2026-12-27T09:47:57.479Z"
-  },
-  {
-    "id": "art-1798363997203-rvcoq",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/code_penguin/items/78ea23348a54a55c5901",
-    "published_at": "2026-12-27T09:32:08.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM4Mzg2JTJGNDYxMGM3NTRlNjdmNDM4OTc2NTk5ZGM0NzJhNjU3NzZlZmY5MWEyMiUyRnhfbGFyZ2UucG5nJTNGMTc5NTg1MzIwMz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZmUxYTczYjVlODU5NGZkNThiNzYzYzNmN2M0Y2M4NjY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D7c8bfbe797ec8eaff25f208ff61bbf1e?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJTk3JUUzJTgzJUFCJUUzJTgzJUJDJUUzJTgzJThCJUUzJTgzJUIzJUUzJTgyJUIwJUUzJTgxJUE4JUUzJTgxJUFGJUVGJUJDJTlGJTIwQUklRTMlODMlQTIlRTMlODMlODclRTMlODMlQUIlRTMlODElQUUlRTQlQjglOEQlRTglQTYlODElRTMlODElQUElRTklODclOEQlRTMlODElQkYlRTMlODIlODQlRTYlQTclOEIlRTklODAlQTAlRTMlODIlOTIlRTUlODklOEElRTYlQjglOUIlRTMlODElOTklRTMlODIlOEIlRTQlQkIlOTUlRTclQjUlODQlRTMlODElQkYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0wYjBhM2ZjZGZmYTQyMDUyNzVkYWRlMTBkMzZjNDk1Mg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBjb2RlX3Blbmd1aW4mdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0wOTZlMmU3YTFhNjdjMWJiZTlhMjRmMjhiY2M4NTUxZA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=dfb433eefa9e8851b2316cbbaae05167",
-    "title_ja": "AI軽量化の要「プルーニング」の仕組みを解説：モデルの精度を維持しながら冗長な重みを削減し、推論コストを最適化する実践的手法",
-    "summary_ja": "AIモデルの軽量化手法「プルーニング（剪定）」は、ニューラルネットワーク内の寄与度が低い重みや冗長な結合を特定・除去する技術です。 量子化や知識蒸留と並び、モデルの小型化と推論速度の向上、ひいてはAPI利用コストの削減に直結します。 本稿では、重要度に基づいた重みの削除プロセスや、構造的プルーニングと非構造的プルーニングの違いを詳解します。 個人開発者がローカルLLMや商用APIモデルを効率的に運用し、推論の応答性を高めるための必須知識となるでしょう。",
-    "translations": {
-      "ja": {
-        "title": "AI軽量化の要「プルーニング」の仕組みを解説：モデルの精度を維持しながら冗長な重みを削減し、推論コストを最適化する実践的手法",
-        "summary": "AIモデルの軽量化手法「プルーニング（剪定）」は、ニューラルネットワーク内の寄与度が低い重みや冗長な結合を特定・除去する技術です。 量子化や知識蒸留と並び、モデルの小型化と推論速度の向上、ひいてはAPI利用コストの削減に直結します。 本稿では、重要度に基づいた重みの削除プロセスや、構造的プルーニングと非構造的プルーニングの違いを詳解します。 個人開発者がローカルLLMや商用APIモデルを効率的に運用し、推論の応答性を高めるための必須知識となるでしょう。"
-      },
-      "en": {
-        "title": "How Model Pruning Shrinks AI Overhead by Eliminating Redundant Weights to Optimize Inference Performance and Costs",
-        "summary": "Pruning represents a critical optimization technique for AI developers looking to shrink large neural networks by identifying and removing redundant weights or low-impact connections. Much like quantization and knowledge distillation, pruning is essential for reducing model size, accelerating inference speeds, and ultimately lowering API compute costs. This article breaks down the mechanics behind weight importance, contrasting unstructured pruning against structural pruning strategies. For builders deploying LLMs or deploying custom models, understanding these trade-offs is vital for balancing high model performance with resource efficiency. Pruning allows you to trim the fat off heavy architectures, ensuring your AI-powered applications remain responsive and cost-effective without sacrificing the accuracy necessary for reliable, production-grade user experiences in personal and commercial projects."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-27T09:33:17.203Z"
   },
   {
     "id": "art-1798363989320-dpb2e",
