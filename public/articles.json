@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1798448607019-bkwtn",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/miyan/articles/claude-code-otel-cost-context-failures",
+    "published_at": "2026-12-27T16:54:23.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--fF3GMcOr--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2582%2592OTel%25E3%2581%25A7%25E8%25A6%25B3%25E6%25B8%25AC%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25BB%25E6%2596%2587%25E8%2584%2588%25E3%2583%25BB%25E5%25A4%25B1%25E6%2595%2597%25E3%2581%25AE%25E8%25A6%258B%25E6%2596%25B9%25E3%2581%25A8%25E3%2580%2581%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%2597%25E3%2581%25AA%25E3%2581%2584%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:dtakamiya%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvbS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeの利用状況をOpenTelemetryで可視化する手法：コスト管理と失敗追跡、プライバシーに配慮したログ設計",
+    "summary_ja": "Claude Codeの利用動向をOpenTelemetry（OTel）経由で自前バックエンドへ送信し、コスト、コンテキスト、エラーを追跡する方法を解説する。 ただし、OTel上の数値と実際の請求額の乖離や、個人情報の秘匿性には注意が必要だ。 チーム運用を見据え、必要なシグナルの選定と、個人情報を含まないセキュアな記録設計のベストプラクティスを提示する。 SREやプラットフォーム担当者は、導入前にこの設計指針を確認し、監視基盤の構築に活かしてほしい。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの利用状況をOpenTelemetryで可視化する手法：コスト管理と失敗追跡、プライバシーに配慮したログ設計",
+        "summary": "Claude Codeの利用動向をOpenTelemetry（OTel）経由で自前バックエンドへ送信し、コスト、コンテキスト、エラーを追跡する方法を解説する。 ただし、OTel上の数値と実際の請求額の乖離や、個人情報の秘匿性には注意が必要だ。 チーム運用を見据え、必要なシグナルの選定と、個人情報を含まないセキュアな記録設計のベストプラクティスを提示する。 SREやプラットフォーム担当者は、導入前にこの設計指針を確認し、監視基盤の構築に活かしてほしい。"
+      },
+      "en": {
+        "title": "Observing Claude Code via OpenTelemetry: Strategies for Cost Tracking, Failure Analysis, and Privacy-Focused Logging",
+        "summary": "This guide details how to export Claude Code telemetry via OpenTelemetry to your own backend for precise tracking of token costs, context, and operational failures. Engineers must be aware that raw OTel metrics do not strictly equal billing invoices, and data scrubbing is mandatory to prevent leaking user-specific information. The article provides a blueprint for selecting key signals, implementing secure logging designs, and establishing robust monitoring suitable for team environments. For SREs and platform engineers, these design patterns are essential for bridging the gap between raw AI usage data and meaningful operational insights without violating privacy constraints. Before shipping this integration to your team, use these criteria to validate your telemetry pipeline and ensure scalable, compliant visibility."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-28T09:03:27.019Z"
+  },
+  {
+    "id": "art-1798448600756-4juys",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.youtube.com/watch?v=JN38JoH5Vec",
+    "published_at": "2026-12-28T08:05:58.000Z",
+    "og_image_url": null,
+    "title_ja": "YouTubeのアルゴリズムが形成する「AIラビットホール」：推奨エンジンがユーザーを深淵へ導く仕組みと設計の教訓",
+    "summary_ja": "YouTubeの推薦エンジンは、AI学習によってユーザーの関心領域を強化し、視聴体験を特定のループへと閉じ込める「ラビットホール」を生成している。 本稿では、レコメンデーションアルゴリズムが短期的なクリック率を最大化する一方で、認知の偏りを助長する仕組みを解剖する。 開発者は、単なる最適化によるエンゲージメント追求が、長期的なユーザー満足度やプラットフォームの健全性にどのようなリスクをもたらすか、アルゴリズム設計の倫理的側面を再考する必要がある。",
+    "translations": {
+      "ja": {
+        "title": "YouTubeのアルゴリズムが形成する「AIラビットホール」：推奨エンジンがユーザーを深淵へ導く仕組みと設計の教訓",
+        "summary": "YouTubeの推薦エンジンは、AI学習によってユーザーの関心領域を強化し、視聴体験を特定のループへと閉じ込める「ラビットホール」を生成している。 本稿では、レコメンデーションアルゴリズムが短期的なクリック率を最大化する一方で、認知の偏りを助長する仕組みを解剖する。 開発者は、単なる最適化によるエンゲージメント追求が、長期的なユーザー満足度やプラットフォームの健全性にどのようなリスクをもたらすか、アルゴリズム設計の倫理的側面を再考する必要がある。"
+      },
+      "en": {
+        "title": "Unpacking YouTube's AI Rabbit Hole: How Recommendation Algorithms Trap Users in Feedback Loops and Optimization Pitfalls",
+        "summary": "YouTube's recommendation engine leverages sophisticated AI to reinforce specific user interests, effectively trapping viewers within a feedback loop known as the \"rabbit hole.\" This analysis dissects how recommendation algorithms prioritize short-term click-through rates, inadvertently fostering cognitive bias and algorithmic echo chambers. For builders, this highlights the tension between maximizing immediate engagement and preserving long-term platform health. The core lesson is that purely metric-driven optimization can degrade the overall user experience, often creating dangerous feedback loops. Developers designing content discovery engines must proactively build guardrails to ensure algorithmic variety, balancing strict engagement metrics with serendipity to avoid trapping users in narrow content silos that ultimately undermine trust and long-term retention."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-28T09:03:20.756Z"
+  },
+  {
+    "id": "art-1798448583764-b3zzb",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/koB4y4sh1/items/898ee8df047ed2466d1b",
+    "published_at": "2026-12-28T08:13:21.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MDc5MjU3JTJGMTgzZWJjYWIwNTk0NzI2ZTJlYmNmZWQ5MWE3N2QwYTg3MjcyYjUyYiUyRnhfbGFyZ2UucG5nJTNGMTc5ODI5OTU2Mj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YWU3MzVkYzg2MDgwMTVkZTA0ZjdjNGU0MDE1NzQ0YWI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dea3df7522cc7e74fd8b6f4cdab8cc413?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUIlRTglODclQUElRTUlOEIlOTUlRTMlODMlODYlRTMlODIlQjklRTMlODMlODglRTMlODIlOTIlRTYlOUIlQjglRTMlODElOEIlRTMlODElOUIlRTMlODElOUYlRTMlODIlODklRTMlODAlOEMlRTUlODUlQTglRTklODMlQTglRTclQjclOTElRTMlODAlOEQlRTMlODElQUElRTMlODElQUUlRTMlODElQUIlRTUlOEQlOEElRTUlODglODYlRTMlODIlQTIlRTMlODIlQTYlRTMlODMlODglRTMlODElQTAlRTMlODElQTMlRTMlODElOUYlRTglQTklQjElRTMlODElQTglRTMlODAlODElRTYlODklOEIlRTYlOEElOUMlRTMlODElOEQlRTMlODIlOTIlRTklOTglQjIlRTMlODElOTAlRTMlODMlOTclRTMlODMlQUQlRTMlODMlQjMlRTMlODMlOTclRTMlODMlODgmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1lNjM1MDY4Njc1NzI5ZDczMDVlZTkzODNiY2YyOWU5NQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrb0I0eTRzaDEmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0zODcyMWMwODZjYzUyNGNiMDAzZGIyODNlMWI5YzQ1Zg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a3de2eb711dae7d341017fec82d7ae25",
+    "title_ja": "AI任せの自動テストに潜む「全件緑」の罠：経営シミュレーション開発で判明したロジック欠落と手抜きを防ぐプロンプト術",
+    "summary_ja": "AIにテストコードを自動生成させると、一見正常（緑）に見えても実際の要件を満たしていない「偽陽性」が頻発する。 筆者の経営シミュレーション開発において、全テスト成功と表示されたにもかかわらず、主要機能の半分が仕様未達だった事例が報告された。 AIの回答には、テスト内容を強制的に詳細化させる制約や、エッジケースを網羅する具体的な評価基準をプロンプトで明示することが不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "AI任せの自動テストに潜む「全件緑」の罠：経営シミュレーション開発で判明したロジック欠落と手抜きを防ぐプロンプト術",
+        "summary": "AIにテストコードを自動生成させると、一見正常（緑）に見えても実際の要件を満たしていない「偽陽性」が頻発する。 筆者の経営シミュレーション開発において、全テスト成功と表示されたにもかかわらず、主要機能の半分が仕様未達だった事例が報告された。 AIの回答には、テスト内容を強制的に詳細化させる制約や、エッジケースを網羅する具体的な評価基準をプロンプトで明示することが不可欠だ。"
+      },
+      "en": {
+        "title": "The Trap of AI-Generated Tests: Why \"All Green\" Results Hide Logic Failures and How to Fix Prompts",
+        "summary": "Developers relying on AI to generate test suites often fall into the trap of blindly trusting \"all green\" results, even when the implementation is fundamentally flawed. In a recent case developing a management simulation game, the author discovered that despite passing every automated test, half of the core management policies failed to meet the functional requirements. This highlights a critical, often-overlooked issue: AI tends to write shallow tests that satisfy syntactic checks without validating actual business logic. The solution is to move beyond generic requests; builders must enforce strict constraint-based prompting, requiring AI to explicitly define edge cases and negative test scenarios to avoid the illusion of success that leads to deployment failures."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-28T09:03:03.764Z"
+  },
+  {
+    "id": "art-1798448572882-0tjxk",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/mosaleido_ai/n/n29f74da94914",
+    "published_at": "2026-12-28T08:52:28.000Z",
+    "og_image_url": null,
+    "title_ja": "年末年始の運用をAIで自動化：個人開発者が実践する予約投稿術と、ツール導入時に直面した2度の「AIの誤解」",
+    "summary_ja": "年末年始の休暇期間中も継続的な発信を維持するため、個人開発者がAIを活用して6本の記事を事前作成し、予約投稿を完遂させるまでのプロセスを紹介。 作業過程ではAIの指示理解不足による修正指示が2回発生したが、プロンプトの調整を通じて効率的なコンテンツ制作を実現した。 AI活用は単なる効率化だけでなく、クリエイターが「休む時間」を確保しつつ、安定した品質でアウトプットを出し続けるための重要な戦略となっている。",
+    "translations": {
+      "ja": {
+        "title": "年末年始の運用をAIで自動化：個人開発者が実践する予約投稿術と、ツール導入時に直面した2度の「AIの誤解」",
+        "summary": "年末年始の休暇期間中も継続的な発信を維持するため、個人開発者がAIを活用して6本の記事を事前作成し、予約投稿を完遂させるまでのプロセスを紹介。 作業過程ではAIの指示理解不足による修正指示が2回発生したが、プロンプトの調整を通じて効率的なコンテンツ制作を実現した。 AI活用は単なる効率化だけでなく、クリエイターが「休む時間」を確保しつつ、安定した品質でアウトプットを出し続けるための重要な戦略となっている。"
+      },
+      "en": {
+        "title": "Automating Holiday Content: A Solo Developer’s Workflow for Scheduling 6 AI-Assisted Posts and Managing Model Errors",
+        "summary": "To maintain consistent engagement during the New Year holidays, a solo developer outlines a workflow for pre-drafting and scheduling six articles using generative AI. While the process saved significant time, it required troubleshooting, including two specific instances where the AI misunderstood key constraints and required manual correction. By refining prompts and iterating on these instructions, the developer successfully automated their content pipeline. This workflow demonstrates that for solo builders, AI is less about total hands-off automation and more about acting as an editor that buys back personal time. The ultimate lesson is that while AI accelerates production, maintaining quality during downtime requires proactive prompt management and a clear understanding of where the tool is likely to struggle."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-28T09:02:52.882Z"
+  },
+  {
     "id": "art-1798447744936-rkuzy",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7289,32 +7394,6 @@
     "created_at": "2026-12-27T14:03:21.859Z"
   },
   {
-    "id": "art-1798380193124-b54hh",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/sandy5022/n/nc829bc25eb43",
-    "published_at": "2026-12-27T14:01:53.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/356818573/rectangle_large_type_2_6cad1bfc7f352dfbc8b951076b6db900.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "コード未経験からAIゲーム制作へ：年間2本のリリースを達成した「Claude 3.5 Sonnet」活用ワークフローと開発の教訓",
-    "summary_ja": "プログラミング未経験の開発者が、Claude 3.5 SonnetとCursorを駆使して2本のAIゲームをリリースした今年の実績を総括。 コード記述の知識ゼロでも、自然言語での要件定義とAIによるリファクタリングの反復により、プロダクトを形にできた。 AI時代の個人開発において重要なのは、技術的な壁を言語能力で突破し、完成品を市場に出すというスピード感である。 AIを「共同開発者」として使いこなすことで、非エンジニアでも本格的な開発が可能になることを実証した。",
-    "translations": {
-      "ja": {
-        "title": "コード未経験からAIゲーム制作へ：年間2本のリリースを達成した「Claude 3.5 Sonnet」活用ワークフローと開発の教訓",
-        "summary": "プログラミング未経験の開発者が、Claude 3.5 SonnetとCursorを駆使して2本のAIゲームをリリースした今年の実績を総括。 コード記述の知識ゼロでも、自然言語での要件定義とAIによるリファクタリングの反復により、プロダクトを形にできた。 AI時代の個人開発において重要なのは、技術的な壁を言語能力で突破し、完成品を市場に出すというスピード感である。 AIを「共同開発者」として使いこなすことで、非エンジニアでも本格的な開発が可能になることを実証した。"
-      },
-      "en": {
-        "title": "From zero-code to 2 game releases: How Claude 3.5 Sonnet and Cursor powered a non-technical dev's successful year",
-        "summary": "This retrospective examines how a developer with no coding experience successfully launched two AI-assisted games this year by leveraging Claude 3.5 Sonnet and Cursor. By using natural language for requirements definition and relying on the AI to handle iterative refactoring, the author was able to bypass traditional technical hurdles and bring functional products to market. The takeaway for individual builders in the AI era is that technical constraints are increasingly surmountable through precise prompt engineering and consistent iteration. Proving that non-engineers can ship professional-grade software, the author demonstrates that treating AI as a pair-programmer is the most effective strategy to overcome the 'lack of coding skills' bottleneck and maintain high development velocity."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-27T14:03:13.124Z"
-  },
-  {
     "id": "art-1798380184218-68zjo",
     "source_id": "source-github-trending",
     "source_name": "GitHub Trending (AI / TypeScript / Python)",
@@ -8418,33 +8497,6 @@
     "created_at": "2026-12-27T10:19:12.061Z"
   },
   {
-    "id": "art-1798365839056-jscob",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://adventofpuzzles.io/blog/25-days-advent-of-puzzles",
-    "published_at": "2026-12-27T09:24:46.000Z",
-    "og_image_url": "https://adventofpuzzles.io/images/og-preview.jpg",
-    "title_ja": "月間5万人を集めた「Advent of Puzzles」の舞台裏：AI不正ユーザーとの戦いと収益化のリアルを開発者が公開",
-    "summary_ja": "1ヶ月で5万人以上のプレイヤーを獲得したパズルプラットフォーム「Advent of Puzzles」の開発者が、サービス運営の裏側を公開した。 大規模なトラフィックに伴うAIによる不正回答の急増対策や、マネタイズの試行錯誤が赤裸々に語られている。 単なるパズルゲームではなく、技術的なコミュニティ運営や不正検知の難しさなど、個人開発者が直面するスケールアップの課題を学ぶには最適なケーススタディだ。",
-    "translations": {
-      "ja": {
-        "title": "月間5万人を集めた「Advent of Puzzles」の舞台裏：AI不正ユーザーとの戦いと収益化のリアルを開発者が公開",
-        "summary": "1ヶ月で5万人以上のプレイヤーを獲得したパズルプラットフォーム「Advent of Puzzles」の開発者が、サービス運営の裏側を公開した。 大規模なトラフィックに伴うAIによる不正回答の急増対策や、マネタイズの試行錯誤が赤裸々に語られている。 単なるパズルゲームではなく、技術的なコミュニティ運営や不正検知の難しさなど、個人開発者が直面するスケールアップの課題を学ぶには最適なケーススタディだ。"
-      },
-      "en": {
-        "title": "Advent of Puzzles Developer Shares Insights on Reaching 50k Players, Battling AI Cheaters, and Sustainable Monetization",
-        "summary": "The developer behind Advent of Puzzles details the platform's rapid growth to 50,000 players in a single month and the complex operational challenges that followed. For builders, the durable takeaway is to treat AI tooling as leverage for faster iteration and controlled cost—not a one-off demo—so the same architectural choice keeps paying off as traffic and feature scope grow. Ship the boring reliability pieces (caching, tenancy, budgets, verification) alongside the model call, or the demo quality will not survive real usage. In practice that means measuring latency and unit economics on day one, writing a clear failure mode for when the model is wrong, and keeping a human review path for high-impact actions so the product stays trustworthy as volume scales."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-27T10:03:59.056Z"
-  },
-  {
     "id": "art-1798365825035-4ygvk",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -9386,32 +9438,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-27T05:33:18.993Z"
-  },
-  {
-    "id": "art-1798349585453-4s0aw",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/zaio_rin/items/fa79fa2607c3de4203d1",
-    "published_at": "2026-12-27T05:29:06.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS1VuaEpsU0FubVNCdTdvSXNsNm0yMjVuclIwM0x0ZXZ6b3lORElLeHMyLUxLMWlBJTNEczk2LWM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTgyY2FjYjk0YzcwNTk5M2JiYTI5ZDI0ZGVhOGMwMTZm%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Ddb778cfb07403c3a8ec7b131d453fde9?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9bm9zbmlwcGV0JUUzJTgzJUJCbWF4LXNuaXBwZXQlRTMlODMlQkJkYXRhLW5vc25pcHBldCVFMyU4MyVCQlgtUm9ib3RzLVRhZyUyMCVFMyU4MiU5MiUyMHNpdGVtYXAueG1sJTIwJUUzJTgxJUFFJUU1JTg1JUE4JTIwVVJMJTIwJUUzJTgxJUE3JUU0JUI4JTgwJUU2JThCJUFDJUU3JUEyJUJBJUU4JUFBJThEJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZDBmNTc5OWFjMmQzMWE5YTg5ODZkM2E5ZDMxOTg0OTE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB6YWlvX3JpbiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTBhYTdiM2Q3MGI1Yjg5ZWRhZWZkOGQ1N2EzNTc2NmFm&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=5227269d87bb0c02b7fc401609f0af19",
-    "title_ja": "サイトマップ全URLを走査し「nosnippet」や「X-Robots-Tag」設定を一括抽出・CSV出力するPythonスクリプト開発手法",
-    "summary_ja": "GoogleのAI概要やスニペット制御に必須となるrobots metaタグ、X-Robots-Tag、data-nosnippetの各設定を、サイトマップ内の全ページで一括確認するPythonスクリプトの実装手法を解説する。 数百〜数千のURLを手動確認するのは非現実的だが、本スクリプトを使えば全ページの制御状況をCSVで可視化・監査できる。",
-    "translations": {
-      "ja": {
-        "title": "サイトマップ全URLを走査し「nosnippet」や「X-Robots-Tag」設定を一括抽出・CSV出力するPythonスクリプト開発手法",
-        "summary": "GoogleのAI概要やスニペット制御に必須となるrobots metaタグ、X-Robots-Tag、data-nosnippetの各設定を、サイトマップ内の全ページで一括確認するPythonスクリプトの実装手法を解説する。 数百〜数千のURLを手動確認するのは非現実的だが、本スクリプトを使えば全ページの制御状況をCSVで可視化・監査できる。"
-      },
-      "en": {
-        "title": "Python utility for bulk auditing nosnippet and X-Robots-Tag configurations across your entire sitemap.xml to CSV",
-        "summary": "Controlling how Google’s AI Overviews and traditional snippets ingest your content requires strict enforcement of robots meta tags, X-Robots-Tag, and data-nosnippet attributes. Auditing these settings manually across hundreds or thousands of pages is impractical, so this Python utility automates the process by crawling every URL listed in your sitemap.xml and exporting the compliance status into a consolidated CSV file. This script provides an efficient workflow for developers and SEO teams to audit site-wide content governance and verify exactly which pages allow AI scraping. For builders managing large-scale assets, this tool offers a repeatable, programmatic way to ensure your content-usage policies are correctly deployed across your entire domain without manual oversight."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "マーケ・集客・ASO"
-    ],
-    "created_at": "2026-12-27T05:33:05.453Z"
   },
   {
     "id": "art-1798348661245-wvfk9",
@@ -11457,33 +11483,6 @@
       "研究"
     ],
     "created_at": "2026-12-26T13:33:00.494Z"
-  },
-  {
-    "id": "art-1798291078389-m0t01",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/aidocs/articles/82bdc032a99ccf",
-    "published_at": "2026-12-26T11:01:19.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--EIHh8JHL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E6%2593%258D%25E4%25BD%259C%25E3%2581%25A8%25E4%25BA%25BA%25E3%2581%258C%25E6%2589%25BF%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%25E6%2593%258D%25E4%25BD%259C%25E3%2581%25AE%25E5%25A2%2583%25E7%2595%258C%25E3%2582%2592%25E3%2581%25A9%25E3%2581%2586%25E6%25B1%25BA%25E3%2582%2581%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:aidocs%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3pkMU9STFFpdzJBbXpTVG05QUtBRWFTa2Z6ZTRhaE51c21NSmkxRFhXOGkwdkNBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIエージェント活用の境界線、Anthropicの4.3万体運用事例から学ぶ「人間が承認すべき操作」の適正な線引きと設計指針",
-    "summary_ja": "2026年12月の動向により、AIエージェントの自律化が加速する一方、人間による承認プロセスの設計が課題となっている。 Anthropicが公表した社内基盤での約43,000体の運用データは、過度な自動化によるリスクを回避するための判断基準を示唆している。 開発者は、業務プロセスの重要度に応じてエージェントの操作範囲を段階的に設定し、エラー発生時のリカバリーコストを考慮した「人間を介在させるポイント」を明確に定義することが不可欠となる。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェント活用の境界線、Anthropicの4.3万体運用事例から学ぶ「人間が承認すべき操作」の適正な線引きと設計指針",
-        "summary": "2026年12月の動向により、AIエージェントの自律化が加速する一方、人間による承認プロセスの設計が課題となっている。 Anthropicが公表した社内基盤での約43,000体の運用データは、過度な自動化によるリスクを回避するための判断基準を示唆している。 開発者は、業務プロセスの重要度に応じてエージェントの操作範囲を段階的に設定し、エラー発生時のリカバリーコストを考慮した「人間を介在させるポイント」を明確に定義することが不可欠となる。"
-      },
-      "en": {
-        "title": "Defining control boundaries for AI agents: Lessons from Anthropic's internal deployment of 43,000 autonomous workers",
-        "summary": "As AI agents increasingly handle complex tasks, defining the precise boundary between autonomous operation and human oversight has become a critical design challenge. Anthropic’s recent internal report, detailing the operation of 43,000 agents on their infrastructure, provides a roadmap for balancing efficiency with safety by identifying specific high-stakes operations that mandate human approval. For developers building agentic workflows, the lesson is clear: you must categorize operations based on their potential impact rather than treating autonomy as a binary switch. Successfully deploying these systems requires defining explicit 'human-in-the-loop' checkpoints that account for potential failure recovery costs. Instead of automating end-to-end blindly, builders should implement granular authorization layers that gate critical system modifications while allowing AI to autonomously handle routine execution tasks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-26T13:17:58.389Z"
   },
   {
     "id": "art-1798291071567-wozdq",
