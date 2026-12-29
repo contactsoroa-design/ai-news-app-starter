@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1798516108176-5gwax",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/mj1990/articles/bad8f34324b9b2",
+    "published_at": "2026-12-28T23:00:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--fq3GL3LI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%258C%25E5%2590%258C%25E3%2581%2598%25E7%25A8%25AE%25E9%25A1%259E%25E3%2581%25AE%25E3%2583%2590%25E3%2582%25B0%25E3%2582%2592%25E7%25B9%25B0%25E3%2582%258A%25E8%25BF%2594%25E3%2581%2599%25E3%2581%25AE%25E3%2581%25A7%25E3%2580%2581%25E7%259B%25B4%25E3%2581%2599%25E3%2581%259F%25E3%2581%25B3%25E3%2581%25AB%25E8%2587%25AA%25E5%258B%2595%25E3%2581%25AE%25E6%25A4%259C%25E6%259F%25BB%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:MJ%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYwYWVkY2QzNzEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AI開発で繰り返される「ダブルタップバグ」を撲滅、バグ修正と同時に自動テストを生成するワークフローの構築法",
+    "summary_ja": "AIエージェントによる開発では、特定のバグが別画面や別アプリで何度も再発する問題がある。 筆者はバグ修正の際、修正コードのみならず『同じ種類のバグを検出する自動テスト』までAIに生成させる手法を導入した。 修正漏れをAIのプロンプトで防ぐのではなく、テストコードという実体として残すことで、作業文脈がリセットされるAI開発環境下でもバグの再発を確実に防ぐことができる。 個人開発の生産性を維持しつつ品質を担保する現実的な戦略だ。",
+    "translations": {
+      "ja": {
+        "title": "AI開発で繰り返される「ダブルタップバグ」を撲滅、バグ修正と同時に自動テストを生成するワークフローの構築法",
+        "summary": "AIエージェントによる開発では、特定のバグが別画面や別アプリで何度も再発する問題がある。 筆者はバグ修正の際、修正コードのみならず『同じ種類のバグを検出する自動テスト』までAIに生成させる手法を導入した。 修正漏れをAIのプロンプトで防ぐのではなく、テストコードという実体として残すことで、作業文脈がリセットされるAI開発環境下でもバグの再発を確実に防ぐことができる。 個人開発の生産性を維持しつつ品質を担保する現実的な戦略だ。"
+      },
+      "en": {
+        "title": "How to automate testing when fixing bugs in AI-assisted development to prevent repetitive double-tap regressions",
+        "summary": "In AI-assisted mobile development, the same bug—such as a double-tap trigger opening duplicate screens—often reappears across different features because AI agents lack memory between sessions. To solve this, the author shifts from simply patching code to enforcing a workflow where every fix must include an automated test case designed to catch that specific regression. By treating the test suite as the 'source of truth' rather than relying on iterative prompts to remember previous fixes, developers can ensure quality remains high even as the AI context window resets. This methodology transforms bug fixing from a manual whack-a-mole game into a compounding asset that strengthens the codebase, effectively scaling quality control for solo developers building multiple apps."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-29T03:48:28.176Z"
+  },
+  {
+    "id": "art-1798516101864-wh4se",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/kamatec/articles/29edb895dde8ec",
+    "published_at": "2026-12-29T00:41:01.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--K_a4HKzH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB154%25E6%259C%25AC%25E3%2582%2592%25E6%25AD%25A3%25E8%25A6%258F%25E8%25A1%25A8%25E7%258F%25BE%25E3%2581%25A7%25E7%2582%25B9%25E6%25A4%259C%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E8%25AD%25A6%25E5%2591%258A%25E3%2581%25AE%25E7%25B4%25843%25E5%2589%25B2%25E3%2581%25AF%25E8%25AA%25A4%25E6%25A4%259C%25E5%2587%25BA%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kamatec%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjNmclNZQ2g2V0pfZl9zQWRSR1RmMXBTNDlQX21aQzZHM0dMMjlqLTFidXFaaUtBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeのスキル154本を正規表現でセルフ監査、警告の約3割が「誤検出」だった実態と安全な導入手法",
+    "summary_ja": "Claude Codeのスキルやプラグインは他者が作成したコードをローカルで実行する仕組みであるため、安全性確認が不可欠だ。 GitHub上の154本を正規表現で静的解析した結果、検出された警告の約3割が誤検出であることが判明した。 記事では、誤検出の具体的なパターン分析に加え、導入前にgrepコマンドで即座に脆弱性や不審な挙動をフィルタリングしてスクリーニングする具体的な検証手法を。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeのスキル154本を正規表現でセルフ監査、警告の約3割が「誤検出」だった実態と安全な導入手法",
+        "summary": "Claude Codeのスキルやプラグインは他者が作成したコードをローカルで実行する仕組みであるため、安全性確認が不可欠だ。 GitHub上の154本を正規表現で静的解析した結果、検出された警告の約3割が誤検出であることが判明した。 記事では、誤検出の具体的なパターン分析に加え、導入前にgrepコマンドで即座に脆弱性や不審な挙動をフィルタリングしてスクリーニングする具体的な検証手法を。"
+      },
+      "en": {
+        "title": "Auditing 154 Claude Code skills: Static analysis reveals 30% of security warnings were false positives",
+        "summary": "Since Claude Code skills execute third-party code directly on your local machine, vetting them before installation is crucial. This study performed a static analysis on 154 GitHub-hosted skills using regex patterns, discovering that roughly 30% of security warnings were actually false positives. The write-up categorizes common false detection patterns and provides a practical, automated workflow for builders using simple grep commands to scan codebases before integration. By implementing this basic screening layer, developers can distinguish between actual malicious patterns and harmless code structures. It serves as a necessary security baseline for anyone pulling community-developed extensions, ensuring that automated warnings do not block potentially useful tools while still maintaining a robust defense against execution risks."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-29T03:48:21.864Z"
+  },
+  {
+    "id": "art-1798516095606-btsel",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/xeje/items/963b4ec115a964cb3e6f",
+    "published_at": "2026-12-29T03:43:33.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MzA5MDM5JTJGNzllMzNjZmRhOTUxYTg3MTM0YmU0NjNkMDk2ZjNkZmNmMzJhMzIyYyUyRnhfbGFyZ2UucG5nJTNGMTc2NjE5OTgzMj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9M2RjMGQyZTQ0YTE3NzM1MzViNzhmN2VmNmViYzJkNjA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D59c79b6af9df1524dfb292b62820a5bc?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JThCJTk1JUU3JTk0JUJCQUklRTQlQjglOEQlRTglQTYlODElRTMlODMlQkIlRTclQjQlODQyMTBLQiVFMyU4MCU4MlRocmVlLmpzJUUzJTgxJUE3JUU3JUIyJTk4JUU1JTlDJTlGJUUzJTgyJUEyJUUzJTgzJThCJUUzJTgzJUExJUUzJTgyJTkyJUU2JThGJThGJUUzJTgxJThGY2xheW1hdGlvbiVFMyU4MSVBRSVFNCVCQiU5NSVFNyVCNSU4NCVFMyU4MSVCRiVFMyU4MSVBOCVFNiVCNSVCNyVFNSVBNCU5NiVFOSU5NiU4QiVFNyU5OSVCQSVFOCU4MCU4NSVFMyU4MSVBRSVFNiU5QyVBQyVFOSU5RiVCMyZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTliYjllNjIzYTgxNTkxNTFiODE0Y2I4ZWExZjc3NTFk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB4ZWplJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9Zjg5ZmYyNmU1NTdmYTliNGE2ZGI5NWUyMzlmN2U0MjA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=60916d1ac7eab3b337a4e92091314c14",
+    "title_ja": "動画AI不要、容量わずか210KBで粘土アニメを実現。Three.jsとSDF（符号付き距離関数）によるリアルタイム描画の手法と開発の最前線",
+    "summary_ja": "動画生成AIが普及する一方、微調整やループ再生、Web上でのリアルタイム描写といった課題は依然として残る。 本稿では、AIを一切使わずThree.jsとSDF（符号付き距離関数）を組み合わせることで、約210KBという極めて軽量かつインタラクティブな粘土アニメをWeb上で再現する技術を紹介する。 生成物の一部分のみを修正したり、シームレスなループを実装したりしたい開発者にとって、Webブラウザネイティブな手法は新たな選択肢となりうる。",
+    "translations": {
+      "ja": {
+        "title": "動画AI不要、容量わずか210KBで粘土アニメを実現。Three.jsとSDF（符号付き距離関数）によるリアルタイム描画の手法と開発の最前線",
+        "summary": "動画生成AIが普及する一方、微調整やループ再生、Web上でのリアルタイム描写といった課題は依然として残る。 本稿では、AIを一切使わずThree.jsとSDF（符号付き距離関数）を組み合わせることで、約210KBという極めて軽量かつインタラクティブな粘土アニメをWeb上で再現する技術を紹介する。 生成物の一部分のみを修正したり、シームレスなループを実装したりしたい開発者にとって、Webブラウザネイティブな手法は新たな選択肢となりうる。"
+      },
+      "en": {
+        "title": "Ditch Video AI: How Developers Use Three.js and SDFs to Build Lightweight, 210KB Real-Time Claymation for the Web",
+        "summary": "While generative AI video tools advance rapidly, they still struggle with granular editing, seamless looping, and real-time interactive rendering on websites. This article explores a clever alternative: using Three.js and Signed Distance Fields (SDFs) to create convincing claymation effects at just 210KB. By leveraging browser-native math instead of large-scale models, developers gain pixel-perfect control over every frame and animation loop. The practical takeaway for builders is that while AI video offers spectacle, mathematical rendering provides the predictability and performance needed for web-based UX. For those looking to integrate distinct, performant visuals without bloating their asset bundles, treating rendering as a code problem rather than a video file problem is a highly efficient strategy."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-29T03:48:15.606Z"
+  },
+  {
+    "id": "art-1798516086788-z6z6k",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/porkgorilla/n/n8b29ddec19e5",
+    "published_at": "2026-12-29T03:45:50.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/357680694/rectangle_large_type_2_8b66651121aec9630df228940550fd02.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "エンターキーを強打する快感を極限まで追求した個人開発ゲーム「カタカタ、タァン！」：シンプルすぎる操作と演出がSNSで話題に",
+    "summary_ja": "「カタカタ、タァン！ 」は、プログラマーやライターが日常的に行う『エンターキーを強く叩く』という動作そのものをゲーム化した異色の個人開発タイトルです。 複雑な操作やストーリーを一切排除し、キーを叩く快感と小気味よい演出だけに特化することで、ユーザーの没入感を最大化しています。 開発リソースを極限まで削ぎ落とし、単一の衝動的な行動をエンターテインメントに昇華させるというコンセプトは、ミニマリズムな個人開発の成功事例として参考になります。",
+    "translations": {
+      "ja": {
+        "title": "エンターキーを強打する快感を極限まで追求した個人開発ゲーム「カタカタ、タァン！」：シンプルすぎる操作と演出がSNSで話題に",
+        "summary": "「カタカタ、タァン！ 」は、プログラマーやライターが日常的に行う『エンターキーを強く叩く』という動作そのものをゲーム化した異色の個人開発タイトルです。 複雑な操作やストーリーを一切排除し、キーを叩く快感と小気味よい演出だけに特化することで、ユーザーの没入感を最大化しています。 開発リソースを極限まで削ぎ落とし、単一の衝動的な行動をエンターテインメントに昇華させるというコンセプトは、ミニマリズムな個人開発の成功事例として参考になります。"
+      },
+      "en": {
+        "title": "Katakata Taan!: Solo-developed browser game transforms the cathartic experience of smashing the 'Enter' key into pure, minimal entertainment",
+        "summary": "Katakata Taan! is an unconventional solo-developed project that gamifies the simple, universal impulse of forcefully slamming the 'Enter' key after completing a task. By stripping away all narrative complexity and game mechanics, the developer creates an experience entirely focused on the tactile satisfaction of the keystroke and polished visual feedback. The game proves that identifying a specific, relatable micro-moment and executing it with high-quality polish is often more effective than building feature-heavy software. For independent developers, this project serves as a masterclass in minimalism; it demonstrates how focusing on a single, core user interaction can drive engagement and viral potential without requiring massive development overhead or bloated feature sets."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-29T03:48:06.788Z"
+  },
+  {
     "id": "art-1798515165952-0bcq7",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -7867,32 +7971,6 @@
     "created_at": "2026-12-28T07:17:51.891Z"
   },
   {
-    "id": "art-1798442265574-n9cn1",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/toolcraftlabjp/n/n887b1240caaa",
-    "published_at": "2026-12-28T06:46:26.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/357172029/rectangle_large_type_2_c35eeaaa3e42e5bca55f8c4294a4a76b.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "個人開発を完走できないあなたへ。ログインや課金を捨てて週末2時間で「たった1つの核」だけを作るMVP極意とは？",
-    "summary_ja": "アプリ開発でログイン、通知、設定画面など機能が肥大化し、肝心のリリースまで辿り着けない個人開発者は多い。 開発を完走する秘訣は、見栄えの良い付帯機能を勇気を持って捨て、「誰が何に使うか」を検証するたった1つの核となる機能に絞り込むことだ。 週末2時間というタイトな制約を設けてMVPを定義すれば、迷走を防ぎ、最短で市場ニーズを確かめられる。 プロダクトを世に出すための最優先事項は「完成」であることを再認識しよう。",
-    "translations": {
-      "ja": {
-        "title": "個人開発を完走できないあなたへ。ログインや課金を捨てて週末2時間で「たった1つの核」だけを作るMVP極意とは？",
-        "summary": "アプリ開発でログイン、通知、設定画面など機能が肥大化し、肝心のリリースまで辿り着けない個人開発者は多い。 開発を完走する秘訣は、見栄えの良い付帯機能を勇気を持って捨て、「誰が何に使うか」を検証するたった1つの核となる機能に絞り込むことだ。 週末2時間というタイトな制約を設けてMVPを定義すれば、迷走を防ぎ、最短で市場ニーズを確かめられる。 プロダクトを世に出すための最優先事項は「完成」であることを再認識しよう。"
-      },
-      "en": {
-        "title": "How to Finish Personal Dev Projects: Slash Features and Define Your MVP in a 2-Hour Weekend Window",
-        "summary": "Many solo developers stall because they pile on secondary features like authentication, settings, and payment flows before the core product even works. The trap is confusing necessary infrastructure with actual value. To ship, you must ruthlessly eliminate everything except the single function that solves your user's specific problem. By artificially constraining development time to just two hours per weekend, you force yourself to define an MVP focused entirely on validating your core hypothesis rather than building a bloated app. If you cannot explain the product's value in a single sentence, it is too complex. Success isn't about building more; it’s about stripping away the noise to validate your concept fast."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-28T07:17:45.574Z"
-  },
-  {
     "id": "art-1798442256872-rd5bc",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -9137,32 +9215,6 @@
       "開発"
     ],
     "created_at": "2026-12-28T02:19:04.704Z"
-  },
-  {
-    "id": "art-1798423436758-0h88z",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/aakan/items/a95a14136fc5158bb101",
-    "published_at": "2026-12-28T01:58:52.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDQwNDEyMSUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc3ODA3MjY3ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTI1NGNkNzA1NjExMDNjZGE4MjVlMGM5MmM0MTM4MjA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D4ac52d34f7a0cc5509164774d8b64542?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTk2QUklMjBOZXdzJTIwJUUzJTgxJUJFJUUzJTgxJUE4JUUzJTgyJTgxJUUzJTgwJTk3JUU3JTk0JTlGJUU2JTg4JTkwQUklMjAlRTMlODMlOEIlRTMlODMlQTUlRTMlODMlQkMlRTMlODIlQjklRTMlODMlQUMlRTMlODMlOUQlRTMlODMlQkMlRTMlODMlODglMjAlRTIlODAlOTQlMjAyMDI2LTEyLTI4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZDg5NDRhN2RiNGNmMGZlMmFhOGM5ODIyOTYzNzgzMmQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhYWthbiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTQyYjM3ZjBmMTEwODUwNDFhNjRmYTlkODhlNGU3NmQx&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=cb729c70c38a42bcc8868c00a2e18aa0",
-    "title_ja": "AIエージェント開発の最新潮流：ローカルPCからKubernetesへワークロードを最適化する「AX」フレームワークや重要動向を総括",
-    "summary_ja": "2026年12月28日時点の生成AI主要ニュースでは、ローカル環境からKubernetesへAIエージェントのワークロードを宣言的に移行可能な新技術「AX」が脚光を浴びている。 これは開発者がインフラの複雑さを排除し、アプリをシームレスにスケールさせるための設計だ。 PC上のプロトタイプから本番運用へ移行する現在、こうしたポータブルなオーケストレーション環境の導入が、AIプロダクトの可用性を高める鍵となる。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェント開発の最新潮流：ローカルPCからKubernetesへワークロードを最適化する「AX」フレームワークや重要動向を総括",
-        "summary": "2026年12月28日時点の生成AI主要ニュースでは、ローカル環境からKubernetesへAIエージェントのワークロードを宣言的に移行可能な新技術「AX」が脚光を浴びている。 これは開発者がインフラの複雑さを排除し、アプリをシームレスにスケールさせるための設計だ。 PC上のプロトタイプから本番運用へ移行する現在、こうしたポータブルなオーケストレーション環境の導入が、AIプロダクトの可用性を高める鍵となる。"
-      },
-      "en": {
-        "title": "AI News Brief: The New 'AX' Framework Enables Seamless Agent Workload Deployment from Local Laptops to Kubernetes Clusters",
-        "summary": "The latest AI industry report highlights the emergence of the \"AX\" framework, a tool designed to let developers declaratively define and deploy AI agent workloads directly from local machines to Kubernetes clusters. By abstracting away infrastructure complexity, this technology aims to solve the persistent friction in scaling agentic workflows from initial prototyping on a laptop to production environments. For builders and AI engineers, moving beyond local-only experiments requires adopting these portable orchestration patterns to ensure reliability at scale. As agentic applications become more sophisticated, integrating infrastructure-agnostic tools like AX is no longer optional; it is becoming a fundamental requirement for teams aiming to maintain high throughput and low-latency performance in complex, distributed AI systems."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-28T02:03:56.758Z"
   },
   {
     "id": "art-1798423360623-zy5j5",
@@ -11160,33 +11212,6 @@
     "created_at": "2026-12-27T12:02:53.625Z"
   },
   {
-    "id": "art-1798371219589-8k6um",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/codyw38/articles/6df6dccd064cff",
-    "published_at": "2026-12-27T09:35:11.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--_In97-8j--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%258B%25B1%25E8%25AA%259E%25E5%259C%258F%25E3%2581%25AE%25E5%25A4%2596%25E3%2581%25AB%25E7%25AD%2594%25E3%2581%2588%25E3%2581%258C%25E3%2581%2582%25E3%2582%258B%25EF%25BC%259A%25E5%25B0%258F%25E8%25A6%258F%25E6%25A8%25A1%25E8%25A8%2580%25E8%25AA%259E%25E3%2581%25AE%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2582%2592AI%25E6%25A4%259C%25E7%25B4%25A2%25E3%2581%25AB%25E5%25BC%2595%25E7%2594%25A8%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E9%259D%2599%25E7%259A%2584%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E9%2581%258B%25E7%2594%25A8%25E3%2583%25A1%25E3%2583%25A2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Cody%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvYy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AI検索の引用元を狙う「中規模言語」特化戦略：ドイツ語化粧品チェッカーで検証した、DB不要の静的サイトによるニッチ市場開拓術",
-    "summary_ja": "英語圏の一次情報は飽和状態だが、ドイツ語やオランダ語などの「中規模言語」はAI検索の引用元となる構造化情報が不足している。 著者は実験としてDBを使わない静的サイトで化粧品成分チェッカーを構築し、AIに引用させることでトラフィックを獲得する手法を実践した。 ニッチな言語圏にターゲットを絞り、AIが学習・引用しやすい構造化された専門情報を投下することは、個人開発者がSEOや広告費をかけずに安定した流入を得るための現実的な生存戦略となる。",
-    "translations": {
-      "ja": {
-        "title": "AI検索の引用元を狙う「中規模言語」特化戦略：ドイツ語化粧品チェッカーで検証した、DB不要の静的サイトによるニッチ市場開拓術",
-        "summary": "英語圏の一次情報は飽和状態だが、ドイツ語やオランダ語などの「中規模言語」はAI検索の引用元となる構造化情報が不足している。 著者は実験としてDBを使わない静的サイトで化粧品成分チェッカーを構築し、AIに引用させることでトラフィックを獲得する手法を実践した。 ニッチな言語圏にターゲットを絞り、AIが学習・引用しやすい構造化された専門情報を投下することは、個人開発者がSEOや広告費をかけずに安定した流入を得るための現実的な生存戦略となる。"
-      },
-      "en": {
-        "title": "Targeting AI Search Citations via 'Mid-Scale' Languages: Lessons from Building a Static, Database-Free Cosmetic Checker for Niche Traffic",
-        "summary": "While English-language web content is heavily saturated, many 'mid-scale' languages like German or Dutch suffer from a lack of structured, high-quality primary data that AI search engines can cite. The author successfully exploited this gap by launching a simple, static cosmetic ingredient checker that functions without a database, deliberately positioning the site as an authoritative source for AI models like Perplexity and Google’s AI Overviews. This strategy proves that developers can bypass traditional SEO competition by populating underserved language markets with clean, structured expert data. For solo builders, creating specialized, non-dynamic tools in these niche languages serves as a highly effective, low-cost acquisition engine that reliably generates organic traffic through AI citations rather than traditional search rankings."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "マーケ・集客・ASO"
-    ],
-    "created_at": "2026-12-27T11:33:39.589Z"
-  },
-  {
     "id": "art-1798371138405-04kox",
     "source_id": "source-github-trending",
     "source_name": "GitHub Trending (AI / TypeScript / Python)",
@@ -11262,32 +11287,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-27T11:18:08.287Z"
-  },
-  {
-    "id": "art-1798366764356-sd8tv",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/secula/articles/276cc416b06f0d",
-    "published_at": "2026-12-27T09:50:38.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--7dXs6HeO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Bedrock%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:secula%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlhMTg3ZGU1MzkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AWS Bedrockの基礎をハンズオンで理解：ジオ機能とリージョン間分散処理の仕組みを試す初級者向けメモ",
-    "summary_ja": "AWS Bedrockを学習するにあたり、Terraformを使わずにコンソールから直接検証を行うハンズオン記録。 特に、複数リージョンを跨いで処理を最適化する「ジオ（Geography）」機能に焦点を当て、東京・大阪のリージョン間でリクエストが動的に振り分けられる仕組みを確認した。 クラウドインフラとしてのLLM利用においては、モデルの選択だけでなく、地理的要件に基づいたデータ処理範囲の設計が重要となる。",
-    "translations": {
-      "ja": {
-        "title": "AWS Bedrockの基礎をハンズオンで理解：ジオ機能とリージョン間分散処理の仕組みを試す初級者向けメモ",
-        "summary": "AWS Bedrockを学習するにあたり、Terraformを使わずにコンソールから直接検証を行うハンズオン記録。 特に、複数リージョンを跨いで処理を最適化する「ジオ（Geography）」機能に焦点を当て、東京・大阪のリージョン間でリクエストが動的に振り分けられる仕組みを確認した。 クラウドインフラとしてのLLM利用においては、モデルの選択だけでなく、地理的要件に基づいたデータ処理範囲の設計が重要となる。"
-      },
-      "en": {
-        "title": "Getting Started with AWS Bedrock: A Hands-on Deep Dive into Geography Features and Regional Request Distribution",
-        "summary": "This hands-on walkthrough explores the fundamentals of AWS Bedrock, prioritizing manual console verification over automated infrastructure-as-code tools like Terraform to build a deeper conceptual understanding. The analysis focuses on the Geography feature, which allows developers to constrain processing within specific regional boundaries—such as Tokyo and Osaka—ensuring requests are dynamically routed based on server availability. By testing these regional constraints, builders can learn how to balance performance and compliance requirements when deploying generative AI models. For those integrating Bedrock, understanding these geographic routing mechanisms is essential, as simple model selection alone is insufficient without managing where data is processed to optimize latency and meet strict regional residency requirements for sensitive production workloads."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-27T10:19:24.356Z"
   },
   {
     "id": "art-1798365818620-53u55",
