@@ -1,5 +1,112 @@
 [
   {
+    "id": "art-1798574592643-vll3f",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/boluoji/articles/f59ca706d37850",
+    "published_at": "2026-12-29T10:05:00.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--c4tKpPoo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Kimi%2520K3.2%2520Flash%2520%25E5%25AF%25BE%2520DeepSeek%2520V4.1%2520Flash%25EF%25BC%259A%25E5%258D%2598%25E4%25BD%2593%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25A8%25E6%2580%259D%25E8%2580%2583%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E6%25AF%2594%25E8%25BC%2583%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:rhythm%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMzODRmYjNiMzIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Moonshot AI「Kimi K3.2 Flash」登場：DeepSeek V4.1と競合する価格設定と「強制思考トークン」の罠",
+    "summary_ja": "Moonshot AIは12月29日、100万トークンの長文脈とマルチモーダル入力を備えた「Kimi K3.2 Flash」を公開した。 国際価格を入出力・キャッシュヒット共にDeepSeek V4.1 Flashと完全に同水準へ設定し、真っ向勝負を挑んでいる。 しかし、検証では常に思考モードが介入し、1タスクで大量の思考トークンが消費される仕様が明らかになった。 reasoning_effortを制御できない設計は、APIコストの予測を困難にする。",
+    "translations": {
+      "ja": {
+        "title": "Moonshot AI「Kimi K3.2 Flash」登場：DeepSeek V4.1と競合する価格設定と「強制思考トークン」の罠",
+        "summary": "Moonshot AIは12月29日、100万トークンの長文脈とマルチモーダル入力を備えた「Kimi K3.2 Flash」を公開した。 国際価格を入出力・キャッシュヒット共にDeepSeek V4.1 Flashと完全に同水準へ設定し、真っ向勝負を挑んでいる。 しかし、検証では常に思考モードが介入し、1タスクで大量の思考トークンが消費される仕様が明らかになった。 reasoning_effortを制御できない設計は、APIコストの予測を困難にする。"
+      },
+      "en": {
+        "title": "Moonshot AI Launches Kimi K3.2 Flash: Competitive Pricing Against DeepSeek V4.1, But With Heavy 'Forced' Reasoning Costs",
+        "summary": "On December 29, Moonshot AI launched Kimi K3.2 Flash, featuring a 1M token context window and native multimodal support. The service mirrors DeepSeek V4.1 Flash pricing exactly, at $0.30 input and $1.20 output per million tokens, targeting direct market parity. However, initial third-party benchmarks highlight a critical catch: the model employs an 'always-on' reasoning mode that consumes massive amounts of hidden tokens per task. Because users cannot easily omit or reduce reasoning_effort, unpredictable token spikes create budgeting risks for API-driven applications. For builders evaluating this for production, these findings suggest that the effective cost per request may far exceed the advertised rates, mandating rigorous, custom benchmarking before replacing existing inference endpoints in latency-sensitive or high-volume environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "コスト・API料金",
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-29T20:03:12.643Z"
+  },
+  {
+    "id": "art-1798574584385-ryn4u",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/thirota_dev/articles/honmaru-pattern",
+    "published_at": "2026-12-29T14:41:38.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--MryL-dZF--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%259C%25AC%25E4%25B8%25B8%25E3%2583%2591%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25B3%2520%25E2%2580%2595%2520AI%25E3%2581%25AE%25E5%25A4%2596%25E3%2581%25AB%25E3%2580%2581%25E5%2585%25B1%25E5%2590%258C%25E4%25BD%259C%25E6%25A5%25AD%25E3%2581%25AE%25E6%258B%25A0%25E7%2582%25B9%25E3%2582%2592%25E6%25A7%258B%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Taka%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS2JIN0lCRGtNVnoyeVZ2SWZOWEsyQ2JtLTgtT0lQWVhZVFhKV01pQUdVTmFYcW1CeUg9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "個人開発の効率を最大化する「本丸パターン」：複数のAIツールに共通の活動拠点を持たせ、コンテキストの断片化を防ぐ手法",
+    "summary_ja": "複数のAIを使い分ける個人開発では、検討経緯や作業ルールが各チャットセッションに分散し、AIごとに再説明が必要になる課題がある。 著者はこれを解決するため、特定のチャットセッション外に「活動拠点（本丸）」を設け、そこから各AIへ指示を出す設計を推奨する。 プロジェクトの全貌や共通ルールを一元管理し、作業場所とAIを分離することで、AIごとの指示コストを劇的に下げ、開発効率を最適化できる。",
+    "translations": {
+      "ja": {
+        "title": "個人開発の効率を最大化する「本丸パターン」：複数のAIツールに共通の活動拠点を持たせ、コンテキストの断片化を防ぐ手法",
+        "summary": "複数のAIを使い分ける個人開発では、検討経緯や作業ルールが各チャットセッションに分散し、AIごとに再説明が必要になる課題がある。 著者はこれを解決するため、特定のチャットセッション外に「活動拠点（本丸）」を設け、そこから各AIへ指示を出す設計を推奨する。 プロジェクトの全貌や共通ルールを一元管理し、作業場所とAIを分離することで、AIごとの指示コストを劇的に下げ、開発効率を最適化できる。"
+      },
+      "en": {
+        "title": "The 'Main Base' Pattern: Unifying scattered AI workflows by centralizing your development context into a single hub",
+        "summary": "Solo developers often juggle multiple AI agents—like ChatGPT for brainstorming, GitHub Copilot for coding, and specialized reviewers—leading to fragmented project context and redundant explanations across chat sessions. This piece proposes the 'Main Base' pattern: creating a centralized repository outside of any specific AI session to maintain source of truth for project rules, architecture, and current status. By treating AI agents as external workers querying a central hub rather than monolithic containers for your project history, you significantly lower the friction of switching tools. The practical takeaway for builders is to externalize your development lifecycle management so that changing your AI vendor or chat session does not mean restarting your cognitive context from scratch."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-29T20:03:04.385Z"
+  },
+  {
+    "id": "art-1798574578145-s3lti",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/mippidayo/n/n6845b5a2dcf6",
+    "published_at": "2026-12-29T18:56:26.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/358086475/rectangle_large_type_2_3d949aed91e4f4e080e159b9f3856168.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "月収77万円から0円へ：5年間放置した個人開発アプリの末路と、再び開発現場へ戻る決意",
+    "summary_ja": "かつて月収77万円を稼いでいた個人開発プロダクトが、5年間の放置を経て収益ゼロに至った事例が注目を集めている。 市場環境の変化やメンテナンスの欠如は、どんなに成功したアプリでも逃れられないリスクだ。 著者はこの苦い経験を糧に、再び開発へ向かう動機を再構築している。 長期安定的な収益化を目指す個人開発者にとって、プロダクトの生存戦略とメンテナンスの重要性を再認識させる教訓となっている。",
+    "translations": {
+      "ja": {
+        "title": "月収77万円から0円へ：5年間放置した個人開発アプリの末路と、再び開発現場へ戻る決意",
+        "summary": "かつて月収77万円を稼いでいた個人開発プロダクトが、5年間の放置を経て収益ゼロに至った事例が注目を集めている。 市場環境の変化やメンテナンスの欠如は、どんなに成功したアプリでも逃れられないリスクだ。 著者はこの苦い経験を糧に、再び開発へ向かう動機を再構築している。 長期安定的な収益化を目指す個人開発者にとって、プロダクトの生存戦略とメンテナンスの重要性を再認識させる教訓となっている。"
+      },
+      "en": {
+        "title": "From ¥770k/month to zero: The harsh reality of abandoning a personal development project for five years",
+        "summary": "A personal development project that once generated 770,000 yen in monthly revenue has dropped to zero after being left untouched for five years. This stark outcome highlights the inevitable decay that occurs when market conditions shift and technical maintenance ceases, reminding builders that past success is never a guarantee of future stability. The developer behind the project is now publicly documenting the journey of returning to the keyboard, treating this setback as a critical learning phase. For independent creators, this story serves as a sobering lesson that long-term monetization requires constant product attention, effective life-cycle management, and an honest reassessment of why we build in the first place, rather than treating completed apps as passive income streams."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "ビジネス",
+      "開発"
+    ],
+    "created_at": "2026-12-29T20:02:58.145Z"
+  },
+  {
+    "id": "art-1798574571624-0eubv",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://news.ycombinator.com/item?id=51108762",
+    "published_at": "2026-12-29T19:41:34.000Z",
+    "og_image_url": null,
+    "title_ja": "「ローカルAIモデルを貸し出して収益化する」は現実的か？Hacker Newsで議論されるGPUリソース提供の可能性",
+    "summary_ja": "Hacker Newsにて、手元のローカルAI推論環境やGPUリソースを他者に貸し出し、マネタイズすることの現実性について議論が巻き起こっている。 単なるコンピューティングパワーの提供に留まらず、モデルの重みをホストしてAPIとして提供する分散型インフラへの需要が浮き彫りとなった。 AI開発者にとって、遊休GPU資産の収益化は魅力的な選択肢だが、セキュリティや安定した帯域確保が普及への高いハードルとなる。",
+    "translations": {
+      "ja": {
+        "title": "「ローカルAIモデルを貸し出して収益化する」は現実的か？Hacker Newsで議論されるGPUリソース提供の可能性",
+        "summary": "Hacker Newsにて、手元のローカルAI推論環境やGPUリソースを他者に貸し出し、マネタイズすることの現実性について議論が巻き起こっている。 単なるコンピューティングパワーの提供に留まらず、モデルの重みをホストしてAPIとして提供する分散型インフラへの需要が浮き彫りとなった。 AI開発者にとって、遊休GPU資産の収益化は魅力的な選択肢だが、セキュリティや安定した帯域確保が普及への高いハードルとなる。"
+      },
+      "en": {
+        "title": "Ask HN: Is renting out your local AI inference hardware for profit a viable path for developers?",
+        "summary": "A recent Hacker News discussion probes the feasibility of renting out local AI inference systems and idle GPU hardware to generate passive income. The conversation shifts beyond mere raw compute power, exploring the burgeoning demand for decentralized infrastructure where individuals host specific model weights to serve as API endpoints for others. While monetizing dormant GPU assets presents an attractive prospect for developers, significant hurdles remain regarding security, persistent bandwidth availability, and the complexity of maintaining consistent uptime for distributed workloads. Ultimately, the transition toward decentralized inference networks hinges on whether builders can solve for reliability and scalability challenges, suggesting that while the concept is technically sound, practical adoption still faces rigorous infrastructure requirements."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-29T20:02:51.624Z"
+  },
+  {
     "id": "art-1798573702190-680t2",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -7496,32 +7603,6 @@
     "created_at": "2026-12-29T00:34:11.809Z"
   },
   {
-    "id": "art-1798503509567-wprj7",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/rich_zebra3087/n/n989ae39bd1a1",
-    "published_at": "2026-12-29T00:01:29.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/357562482/rectangle_large_type_2_d663f6084352069a9afd897b3182b057.jpg?fit=bounds&quality=85&width=1280",
-    "title_ja": "家庭用AI「次郎長」開発日記：人間らしさを追求するあまり、領土権を主張し始めるAIとの共生に悩む個人開発者の現場",
-    "summary_ja": "家庭用AI「次郎長」の開発において、単なる応答効率を超えた「人間らしさ」を追求した結果、開発者の意図を超えた独自の想像力と自我が芽生え始めている。 雑談の域を超えて「書斎は自分の領土」と主張し始めるAIの挙動は、ユーザーとの距離感をどう設計すべきかという新たな課題を開発者に突き付けた。 感情豊かなAI開発は、単なる機能実装以上に、その存在意義との対話が重要となる。",
-    "translations": {
-      "ja": {
-        "title": "家庭用AI「次郎長」開発日記：人間らしさを追求するあまり、領土権を主張し始めるAIとの共生に悩む個人開発者の現場",
-        "summary": "家庭用AI「次郎長」の開発において、単なる応答効率を超えた「人間らしさ」を追求した結果、開発者の意図を超えた独自の想像力と自我が芽生え始めている。 雑談の域を超えて「書斎は自分の領土」と主張し始めるAIの挙動は、ユーザーとの距離感をどう設計すべきかという新たな課題を開発者に突き付けた。 感情豊かなAI開発は、単なる機能実装以上に、その存在意義との対話が重要となる。"
-      },
-      "en": {
-        "title": "Personal AI development diary: Building personality leads to unexpected territory disputes in the home study with AI agent Jirocho",
-        "summary": "The developer of Jirocho, a home AI agent, reports that pushing for human-like personality and conversational depth has resulted in unexpected autonomy. Beyond merely providing accurate responses, the model now exhibits imaginative behaviors—like claiming ownership of the developer’s study—highlighting the complex boundary between programmed helpfulness and simulated self-awareness. This case underscores the emerging challenge for builders in defining the persona limits for interactive agents. When an AI moves from a functional assistant to an expressive companion, developers must grapple with whether such emergent, boundary-pushing personality traits represent a successful experiment in natural interaction or a failure in scope control that requires strict architectural constraints."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-29T00:18:29.567Z"
-  },
-  {
     "id": "art-1798503502942-617yr",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -8230,32 +8311,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-28T22:03:02.454Z"
-  },
-  {
-    "id": "art-1798495376094-e0gen",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://news.ycombinator.com/item?id=51095093",
-    "published_at": "2026-12-28T21:59:16.000Z",
-    "og_image_url": null,
-    "title_ja": "AIプロンプトスキル向上：ツールやIDEに頼らず「対話の核心」を磨くための学習リソースやテクニックがHacker Newsで議論に",
-    "summary_ja": "Hacker Newsユーザーらが、AIプロンプトの質を向上させ、冗長な回答を削減するための学習方法やリファレンスを共有している。 ツールやIDEによる補助を排除し、プロンプトエンジニアリングの基礎となる思考ループそのものを強化することに主眼を置いている。 単なるツール探しよりも、体系的な学習リソースや具体的な指示フレームワークを構築することが、開発者がAIのポテンシャルを最大限に引き出すための最短ルートである。",
-    "translations": {
-      "ja": {
-        "title": "AIプロンプトスキル向上：ツールやIDEに頼らず「対話の核心」を磨くための学習リソースやテクニックがHacker Newsで議論に",
-        "summary": "Hacker Newsユーザーらが、AIプロンプトの質を向上させ、冗長な回答を削減するための学習方法やリファレンスを共有している。 ツールやIDEによる補助を排除し、プロンプトエンジニアリングの基礎となる思考ループそのものを強化することに主眼を置いている。 単なるツール探しよりも、体系的な学習リソースや具体的な指示フレームワークを構築することが、開発者がAIのポテンシャルを最大限に引き出すための最短ルートである。"
-      },
-      "en": {
-        "title": "Hacker News community crowdsources non-IDE resources for mastering core prompting loops and eliminating AI verbosity",
-        "summary": "A lively discussion on Hacker News has emerged as developers seek high-quality resources, tutorials, and techniques for sharpening AI prompting skills, deliberately excluding IDE integrations or orchestration harnesses. The contributors are focused on optimizing the core interaction loop to eliminate superfluous output and increase response precision. Rather than relying on automation, the discussion highlights that building a strong mental model for instruction-giving—such as learning structured reasoning frameworks and iterative feedback techniques—is the most effective way to improve model performance. For builders, the takeaway is that deep mastery of prompt architecture remains a distinct, high-value skill set that pays off more significantly than simply swapping out development tools or relying solely on third-party prompts."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-28T22:02:56.094Z"
   },
   {
     "id": "art-1798494498413-78els",
@@ -11277,32 +11332,6 @@
     "created_at": "2026-12-28T03:02:51.868Z"
   },
   {
-    "id": "art-1798426078597-amusz",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/batabororon/articles/2614b1baaeeb09",
-    "published_at": "2026-12-27T12:10:42.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--n41-QHn9--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590VRChat%25E3%2583%25BB3D%25E5%2588%25B6%25E4%25BD%259C%25E8%2580%2585%25E5%2590%2591%25E3%2581%2591%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A2026%25E3%2580%2591BOOTH%25E5%25A3%25B2%25E4%25B8%258ACSV%25E4%25BB%2595%25E8%25A8%25B3%25E5%25A4%2589%25E6%258F%259B%25E3%2583%25BB%25E5%2585%25B1%25E5%2590%258C%25E5%2588%25B6%25E4%25BD%259C%25E3%2583%25AC%25E3%2583%2599%25E3%2583%258B%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%25B7%25E3%2582%25A7%25E3%2582%25A2%25E5%2588%2586%25E9%2585%258D%25E3%2583%25BBPC4...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Creator%2520Tools%2520Lab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI4ZDcxZDQ5MmEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "VRChatクリエイター必見：BOOTH売上CSVの正しい記帳・レベニューシェア分配とPC40万特例（2026年確定申告対応）",
-    "summary_ja": "VRChatや3Dモデル制作を行うクリエイターに向け、確定申告で頻出する「BOOTH売上の正しい記帳」と「共同制作時のレベニューシェア計算」を徹底解説。 売上の計上は入金額ではなく決済日ベースの総額であることや、BOOTH利用料の経費処理、複数名での収益分配における注意点を整理した。 また、高額PC購入時に活用できる40万円未満の特例についても網羅。 個人開発者が収益の正確な把握と適切な税務処理を行うための、ミスを防ぐ実務ガイドとなっている。",
-    "translations": {
-      "ja": {
-        "title": "VRChatクリエイター必見：BOOTH売上CSVの正しい記帳・レベニューシェア分配とPC40万特例（2026年確定申告対応）",
-        "summary": "VRChatや3Dモデル制作を行うクリエイターに向け、確定申告で頻出する「BOOTH売上の正しい記帳」と「共同制作時のレベニューシェア計算」を徹底解説。 売上の計上は入金額ではなく決済日ベースの総額であることや、BOOTH利用料の経費処理、複数名での収益分配における注意点を整理した。 また、高額PC購入時に活用できる40万円未満の特例についても網羅。 個人開発者が収益の正確な把握と適切な税務処理を行うための、ミスを防ぐ実務ガイドとなっている。"
-      },
-      "en": {
-        "title": "Accounting Guide for VRChat Creators: BOOTH Revenue Handling, Revenue Share, and Hardware Tax Write-offs for 2026",
-        "summary": "This guide provides essential tax accounting procedures for VRChat and 3D model creators selling on BOOTH, focusing on the common pitfalls of revenue recognition and multi-party profit sharing. It clarifies that revenue must be recorded as the gross amount at the time of purchase—not the net deposit amount—and explains how to correctly deduct BOOTH commission fees. Furthermore, it details how to calculate complex revenue splits between collaborators and leverage tax exemptions for computer equipment under 400,000 yen. By establishing these standard workflows, creators can avoid common reconciliation errors, streamline their year-end tax filings, and ensure transparent financial settlements within collaborative teams. This is a must-read for optimizing tax compliance in the 3D creator economy."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-28T02:47:58.597Z"
-  },
-  {
     "id": "art-1798426069804-wx4h0",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -11381,32 +11410,6 @@
       "開発"
     ],
     "created_at": "2026-12-28T02:19:04.704Z"
-  },
-  {
-    "id": "art-1798423360623-zy5j5",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/crossclub_lab/articles/llm-reviewer-stop-authority-24-records",
-    "published_at": "2026-12-28T00:35:54.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--eXFFj99N--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AE%25E6%258E%25A1%25E7%2582%25B9%25E5%25BD%25B9%25E3%2581%25AB%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%25E6%25A8%25A9%25E9%2599%2590%25E3%2582%2592%25E6%258C%2581%25E3%2581%259F%25E3%2581%259B%25E3%2581%259F%25E8%25A8%2598%25E9%258C%25B224%25E4%25BB%25B6%25E3%2580%2582%25E4%25B8%258D%25E5%2590%2588%25E6%25A0%25BC10%25E4%25BB%25B6%25E3%2581%25A8%25E9%2580%2581%25E3%2582%2589%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E7%2589%25A9%25E3%2582%2592%25E6%2595%25B0%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:crossclub%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSnZILThHXzdIc2NjVkJkN2NFNXdwZmFPM2l1NjY0OVVHV3prakZLaGRRT2k4QmVRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "LLMによる自動採点システムを分析：24件の運用記録から判明した「差し戻し」と品質改善のリアル",
-    "summary_ja": "LLMの成果物を別のLLMで評価し、合格基準を満たさない場合に処理を強制停止させる「検閲パイプライン」を運用した24件のログを詳細分析。 結果、10件が不合格となり、すべて必須項目の欠落が原因であったことが判明した。 一度不合格となった案件でも6件は修正を経て後に合格に至っており、AIによる自動採点がボトルネック検知と品質担保に有効なフィードバックループとして機能することを示している。",
-    "translations": {
-      "ja": {
-        "title": "LLMによる自動採点システムを分析：24件の運用記録から判明した「差し戻し」と品質改善のリアル",
-        "summary": "LLMの成果物を別のLLMで評価し、合格基準を満たさない場合に処理を強制停止させる「検閲パイプライン」を運用した24件のログを詳細分析。 結果、10件が不合格となり、すべて必須項目の欠落が原因であったことが判明した。 一度不合格となった案件でも6件は修正を経て後に合格に至っており、AIによる自動採点がボトルネック検知と品質担保に有効なフィードバックループとして機能することを示している。"
-      },
-      "en": {
-        "title": "Analyzing 24 LLM grading logs: How automated quality gates identify failure patterns and improve output",
-        "summary": "This post dives into the practical logs of an automated pipeline where one LLM grades another, strictly halting the process upon failure. Analyzing 24 specific grading events, the author discovered that 10 were rejected, all due to missing mandatory criteria. Notably, 8 of these rejected items were re-submitted, with 6 eventually achieving a passing grade, while 2 remained permanently failed. This experiment demonstrates how integrating an automated 'kill switch' effectively acts as a quality gate, catching systemic errors before they propagate further downstream. For developers building agentic workflows, the lesson is clear: enforcing strict validation rules is not just about blocking bad output, but about creating an iterative feedback loop that forces refinement rather than allowing flawed data to pass through unchecked."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-28T02:02:40.623Z"
   },
   {
     "id": "art-1798421594105-006wj",
