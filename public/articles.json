@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-1798587187534-bmmvu",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/aew2sbee/articles/claude-code-init",
+    "published_at": "2026-12-29T12:18:58.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--w_xDFye1--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%255BClaude%2520Code%255D%2520CLAUDE.md%25E3%2581%25AF%252Finit%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25EF%25BC%259F%25E6%2589%258B%25E6%259B%25B8%25E3%2581%258D%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25EF%25BC%259F%25E9%2581%2595%25E3%2581%2584%25E3%2581%25A8%25E4%25BD%25BF%25E3%2581%2584%25E5%2588%2586%25E3%2581%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25B5%25E3%2582%258B%25E3%2581%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU2YjE2NWEzMWUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeの「CLAUDE.md」最適化術：自動生成コマンド「/init」と手書き作成の使い分けを徹底解説",
+    "summary_ja": "AnthropicのClaude Codeで使用するプロジェクト指針「CLAUDE.md」は、自動生成コマンド「/init」と手書きのどちらで作成すべきか。 既存コードベースがある場合は/initで雛形を生成してから修正するのが効率的だが、初期段階のプロジェクトなら数行の手書きから育てるのがベストだ。 中身はただのMarkdownファイルであり、適宜メンテナンスすればAIの文脈理解が飛躍的に向上する。 開発者はこれらを使い分け、AIの出力精度を最適化すべきである。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの「CLAUDE.md」最適化術：自動生成コマンド「/init」と手書き作成の使い分けを徹底解説",
+        "summary": "AnthropicのClaude Codeで使用するプロジェクト指針「CLAUDE.md」は、自動生成コマンド「/init」と手書きのどちらで作成すべきか。 既存コードベースがある場合は/initで雛形を生成してから修正するのが効率的だが、初期段階のプロジェクトなら数行の手書きから育てるのがベストだ。 中身はただのMarkdownファイルであり、適宜メンテナンスすればAIの文脈理解が飛躍的に向上する。 開発者はこれらを使い分け、AIの出力精度を最適化すべきである。"
+      },
+      "en": {
+        "title": "Optimizing CLAUDE.md for Claude Code: When to use the /init command versus writing your own documentation",
+        "summary": "To effectively guide Claude Code, developers must maintain a CLAUDE.md file, but choosing how to start it matters significantly. You can trigger an automated boilerplate using the /init command or draft the file manually. The best practice depends on your project state: if you have an existing codebase, use /init to generate a structural baseline, then refine the contents; if you are starting from scratch, writing a few lines manually allows for more precise intent setting. Regardless of the method, the result is a standard Markdown file. By treating this file as a living document rather than a one-time setup, you ensure the AI maintains better context and higher accuracy throughout your build cycle."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-29T23:33:07.534Z"
+  },
+  {
+    "id": "art-1798587181092-3q3yv",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/malanka666/n/nd0e6b7f70077",
+    "published_at": "2026-12-29T22:58:08.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/347559523/rectangle_large_type_2_c5a485096df08ab648c185f0b7d22cb3.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "Claude Sonnet 5導入で遭遇した「思考トークンによるJSON出力切断」の罠とmax_tokens設定の重要性",
+    "summary_ja": "AIによるマッチングアプリ採点サービスにおいて、モデルをHaiku 4.5からSonnet 5へ移行した際、JSON出力が途中で切断される事象が発生した。 原因はSonnet 5の推論プロセス（思考）がmax_tokensの4096枠を全消費していたためであり、明示的な出力制御が必要となる。 本番投入前のテスト環境で不具合を検知できたことが幸いした。 AIエージェントやAPI連携システムを構築する開発者は、モデルの思考コストを考慮したトークン制限の設計が不可欠である。",
+    "translations": {
+      "ja": {
+        "title": "Claude Sonnet 5導入で遭遇した「思考トークンによるJSON出力切断」の罠とmax_tokens設定の重要性",
+        "summary": "AIによるマッチングアプリ採点サービスにおいて、モデルをHaiku 4.5からSonnet 5へ移行した際、JSON出力が途中で切断される事象が発生した。 原因はSonnet 5の推論プロセス（思考）がmax_tokensの4096枠を全消費していたためであり、明示的な出力制御が必要となる。 本番投入前のテスト環境で不具合を検知できたことが幸いした。 AIエージェントやAPI連携システムを構築する開発者は、モデルの思考コストを考慮したトークン制限の設計が不可欠である。"
+      },
+      "en": {
+        "title": "Caught in the Trap: Claude Sonnet 5's internal thinking processes causing JSON truncation by exhausting max_tokens",
+        "summary": "During a migration from Haiku 4.5 to Sonnet 5 for an AI-powered profile scoring service, the output JSON was consistently truncated mid-string. The root cause was that the model's internal thinking process consumed the entire 4096 max_tokens allowance before the actual JSON payload could be completed. This incident highlights the critical need for explicit output control when upgrading to models that utilize heavy inference chains. Fortunately, testing in a staging environment caught this failure before it impacted end users. For developers building AI agents or automated API pipelines, the key takeaway is that relying on default token limits is no longer sufficient; you must proactively account for the hidden 'thinking' overhead to prevent catastrophic production failures."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-29T23:33:01.092Z"
+  },
+  {
+    "id": "art-1798587174712-u6x19",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+    "published_at": "2026-12-29T23:29:26.000Z",
+    "og_image_url": null,
+    "title_ja": "オハイオ州立大学が挑む「AIファースト教育」の実験的導入と、大規模なAIカリキュラム変革が抱える教育現場の潜在的リスク",
+    "summary_ja": "オハイオ州立大学が全学生を対象とした大規模な「AIファースト」教育カリキュラムを導入し、AIツールを講義や研究に全面的に組み込んでいる。 この野心的な戦略は学生のスキル向上を狙う一方、AIの誤情報や学習への依存が教育の本質を損なうのではないかという懸念も呼んでいる。 教育機関における急速なAI導入は、効率化と批判的思考力の低下という諸刃の剣であり、技術活用と教育の質のバランスをどう取るかが今後のカリキュラム運用の重要な試金石となる。",
+    "translations": {
+      "ja": {
+        "title": "オハイオ州立大学が挑む「AIファースト教育」の実験的導入と、大規模なAIカリキュラム変革が抱える教育現場の潜在的リスク",
+        "summary": "オハイオ州立大学が全学生を対象とした大規模な「AIファースト」教育カリキュラムを導入し、AIツールを講義や研究に全面的に組み込んでいる。 この野心的な戦略は学生のスキル向上を狙う一方、AIの誤情報や学習への依存が教育の本質を損なうのではないかという懸念も呼んでいる。 教育機関における急速なAI導入は、効率化と批判的思考力の低下という諸刃の剣であり、技術活用と教育の質のバランスをどう取るかが今後のカリキュラム運用の重要な試金石となる。"
+      },
+      "en": {
+        "title": "Ohio State University pivots to an 'AI-first' curriculum, sparking debate over education efficacy and long-term academic risk",
+        "summary": "Ohio State University is aggressively integrating AI tools across its entire academic curriculum, mandating that students adopt AI-first workflows for coursework and research. While this initiative aims to prepare graduates for a technology-dominated workforce, it has ignited a fierce debate regarding the potential degradation of critical thinking and the risk of over-reliance on generative AI models. Critics warn that the push towards automation in education may fundamentally undermine human cognitive development, transforming how students interact with complex concepts. For academic leaders and builders in the education technology space, this transition serves as a high-stakes stress test, demonstrating that integrating advanced AI requires a deliberate balance between leveraging automation and maintaining pedagogical integrity."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-29T23:32:54.712Z"
+  },
+  {
+    "id": "art-1798587167646-z95xd",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+    "published_at": "2026-12-29T23:00:00.000Z",
+    "og_image_url": "https://image.itmedia.co.jp/business/articles/2612/30/cover_news017.jpg",
+    "title_ja": "ソフトバンクGや東京エレクトロンが語るAI特需の裏側―半導体市場の熱狂と供給不足、データセンター投資減速の懸念をどう乗り越えるか",
+    "summary_ja": "AIブームの影で半導体関連企業の戦略が分岐している。 東京エレクトロンや富士通、JSRなどのキーマンは、爆発的なAI需要の一方で浮上する供給不足や、将来的なデータセンター投資の減速といった市場の警戒感をいかに克服するかを論じた。 単なる「AI特需」という言葉に踊らされず、製造装置の進化やデータインフラの最適化といった技術的裏付けを武器に、持続的な収益モデルをどう構築するかが今後の勝敗を分ける。",
+    "translations": {
+      "ja": {
+        "title": "ソフトバンクGや東京エレクトロンが語るAI特需の裏側―半導体市場の熱狂と供給不足、データセンター投資減速の懸念をどう乗り越えるか",
+        "summary": "AIブームの影で半導体関連企業の戦略が分岐している。 東京エレクトロンや富士通、JSRなどのキーマンは、爆発的なAI需要の一方で浮上する供給不足や、将来的なデータセンター投資の減速といった市場の警戒感をいかに克服するかを論じた。 単なる「AI特需」という言葉に踊らされず、製造装置の進化やデータインフラの最適化といった技術的裏付けを武器に、持続的な収益モデルをどう構築するかが今後の勝敗を分ける。"
+      },
+      "en": {
+        "title": "SoftBank, Tokyo Electron, and Fujitsu leaders dissect the AI semiconductor boom, supply chain friction, and cooling data center investment risks",
+        "summary": "Leaders from companies like Tokyo Electron, Fujitsu, and JSR are navigating the complex reality behind the current AI semiconductor boom, balancing massive demand with looming structural challenges. While AI remains a powerful engine for growth, industry veterans are actively addressing critical supply chain bottlenecks and rising skepticism regarding the long-term sustainability of aggressive data center capital expenditure. The key takeaway is that industry winners will not simply ride the general AI wave; rather, they must focus on specialized manufacturing equipment advancements and data infrastructure optimization to survive market volatility. For builders and investors, this underscores that the real opportunity lies beyond the initial hype, requiring a shift toward resilient, technology-backed revenue models that can withstand potential infrastructure cooling."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "ビジネス",
+      "研究"
+    ],
+    "created_at": "2026-12-29T23:32:47.646Z"
+  },
+  {
     "id": "art-1798586299051-t6csg",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7370,32 +7474,6 @@
     "created_at": "2026-12-29T04:18:26.182Z"
   },
   {
-    "id": "art-1798517886415-c3y3h",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/rosy_drake9003/n/n9cd3fdc7a57e",
-    "published_at": "2026-12-29T04:16:08.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/357693696/rectangle_large_type_2_e2555ae970b03665f69ea7da76d1d715.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "言葉で3Dを作るAI時代の現実：モデル生成は容易だが「細部を制御する操作」の難しさが最大の壁である理由",
-    "summary_ja": "プロンプトだけで3Dモデルを生成できるAIツールが普及する一方、実際に創作活動で活用すると、イメージ通りの細部を制御することの難しさが依然として大きな障壁となっている。 単に形を作るだけでなく、複雑なシーンやキャラクターの細部を指示通りに配置・修正するには、依然として高度な操作スキルや工夫が必要だ。 AIは制作時間を短縮する強力な武器になるが、クリエイターが「操作の難しさ」を克服して意図を正確に反映させるためのワークフロー構築こそが、今求められている。",
-    "translations": {
-      "ja": {
-        "title": "言葉で3Dを作るAI時代の現実：モデル生成は容易だが「細部を制御する操作」の難しさが最大の壁である理由",
-        "summary": "プロンプトだけで3Dモデルを生成できるAIツールが普及する一方、実際に創作活動で活用すると、イメージ通りの細部を制御することの難しさが依然として大きな障壁となっている。 単に形を作るだけでなく、複雑なシーンやキャラクターの細部を指示通りに配置・修正するには、依然として高度な操作スキルや工夫が必要だ。 AIは制作時間を短縮する強力な武器になるが、クリエイターが「操作の難しさ」を克服して意図を正確に反映させるためのワークフロー構築こそが、今求められている。"
-      },
-      "en": {
-        "title": "Beyond simple prompts: Why mastering control in AI-powered 3D modeling remains the biggest hurdle for creators",
-        "summary": "As AI tools that generate 3D models from simple prompts become mainstream, creators are discovering that the true challenge is not generation, but the nuanced control required to iterate on complex details. While these models effectively create shapes, translating specific narrative or scene requirements into an accurate, usable asset still demands deep interaction with often unintuitive control schemes. AI acts as a powerful accelerator for 3D production, yet developers and creators must still bridge the gap between initial generation and precise execution. The real bottleneck is no longer creating geometry, but mastering the workflow to steer AI outputs accurately. For builders in this space, focusing on finer-grained manipulation interfaces is the critical next step to move beyond simple, one-off generation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "画像生成"
-    ],
-    "created_at": "2026-12-29T04:18:06.415Z"
-  },
-  {
     "id": "art-1798516997403-3gt5z",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -7813,32 +7891,6 @@
       "研究"
     ],
     "created_at": "2026-12-29T02:48:14.039Z"
-  },
-  {
-    "id": "art-1798512487363-13dee",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://news.ycombinator.com/item?id=51097872",
-    "published_at": "2026-12-29T02:11:21.000Z",
-    "og_image_url": null,
-    "title_ja": "AI活用を「誇り」として表明する運動「AI+」：生成AI時代における透明性とブランディングのあり方を問う議論",
-    "summary_ja": "Hacker Newsにて、生成AIを用いたサービスやコンテンツに対し、謝罪ではなく「誇り」を持ってAI使用を明示するためのバッジ「AI+」を導入するアイデアが提案された。 これは、ネガティブな文脈になりがちなAI利用の開示を、品質の保証や技術への積極的姿勢として再定義しようとする試みである。 AIとの協調が当たり前となる時代において、単なる義務としての開示から、開発者が自らのスタンスをブランドとして確立するための新しいコミュニケーション戦略となる可能性がある。",
-    "translations": {
-      "ja": {
-        "title": "AI活用を「誇り」として表明する運動「AI+」：生成AI時代における透明性とブランディングのあり方を問う議論",
-        "summary": "Hacker Newsにて、生成AIを用いたサービスやコンテンツに対し、謝罪ではなく「誇り」を持ってAI使用を明示するためのバッジ「AI+」を導入するアイデアが提案された。 これは、ネガティブな文脈になりがちなAI利用の開示を、品質の保証や技術への積極的姿勢として再定義しようとする試みである。 AIとの協調が当たり前となる時代において、単なる義務としての開示から、開発者が自らのスタンスをブランドとして確立するための新しいコミュニケーション戦略となる可能性がある。"
-      },
-      "en": {
-        "title": "Proposal for 'AI+' badge aims to transform AI disclosure from a defensive apology into a mark of pride",
-        "summary": "A discussion on Hacker News explores the creation of an 'AI+' badge, a branding initiative designed to declare AI usage with confidence rather than the typical apologetic or defensive tone currently prevalent in tech. The proposal aims to reframe AI disclosure not as a mandatory warning label, but as a stamp of technological competence and efficiency that users can trust. For builders, this signals a potential shift in how transparency is managed: rather than treating AI as a hidden engine that needs to be obscured, there is a growing appetite to wear AI integration as a badge of quality and modernization. As agentic workflows proliferate, establishing a clear brand identity around AI usage may soon become a vital competitive advantage for transparent, high-velocity development teams."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-29T02:48:07.363Z"
   },
   {
     "id": "art-1798511584469-rgo9c",
@@ -10931,32 +10983,6 @@
       "研究"
     ],
     "created_at": "2026-12-28T08:32:50.449Z"
-  },
-  {
-    "id": "art-1798445959145-ebqgj",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/manina_ai/articles/bf325daf39c377",
-    "published_at": "2026-12-27T19:18:53.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--K7hNw27u--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:7%25E3%2583%2589%25E3%2583%25AB%25E3%2581%25AEXIAO%2520ESP32S3%25E3%2581%25A7%25E3%2580%2581%25E8%2584%25B1%25E7%258D%2584%25E3%2581%259B%25E3%2581%259A%25E3%2581%25ABAI%25E3%2581%25ABiPhone%25E3%2582%2592%25E6%2593%258D%25E4%25BD%259C%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Manina%2520AI%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EwYjliYTZjM2MuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "7ドルのXIAO ESP32S3を活用し、脱獄や特殊ツールなしでiPhoneをAIエージェントに操作させるハードウェア基盤を構築",
-    "summary_ja": "Seeed Studioの約7ドルのマイコン「XIAO ESP32S3」を用い、iPhoneを脱獄やWebDriverAgentなしでAIに操作させる手法が公開された。 本手法では、ボードがAirPlayレシーバーとして画面を取得し、Bluetooth HIDデバイスとして入力をシミュレートすることで、素のiPhoneを操作可能なエージェントに変換する。",
-    "translations": {
-      "ja": {
-        "title": "7ドルのXIAO ESP32S3を活用し、脱獄や特殊ツールなしでiPhoneをAIエージェントに操作させるハードウェア基盤を構築",
-        "summary": "Seeed Studioの約7ドルのマイコン「XIAO ESP32S3」を用い、iPhoneを脱獄やWebDriverAgentなしでAIに操作させる手法が公開された。 本手法では、ボードがAirPlayレシーバーとして画面を取得し、Bluetooth HIDデバイスとして入力をシミュレートすることで、素のiPhoneを操作可能なエージェントに変換する。"
-      },
-      "en": {
-        "title": "Building a hardware bridge to control iPhones with AI using a $7 XIAO ESP32S3 without jailbreaking or Xcode",
-        "summary": "A new project demonstrates how to control a stock iPhone via an AI agent without needing jailbreaks, Xcode, or WebDriverAgent, relying instead on a $7 Seeed Studio XIAO ESP32S3 microcontroller. The hardware functions as an AirPlay receiver to capture the screen while acting as a Bluetooth HID device to transmit swipes and taps back to the phone. This physical-bridge approach effectively bypasses iOS sandboxing constraints, transforming standard handsets into accessible platforms for LLM-driven automation. For builders developing mobile agents, this experiment underscores the viability of external hardware controllers as a reliable, non-invasive workaround for integrating AI into closed mobile ecosystems without risking account bans or software instability."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-28T08:19:19.145Z"
   },
   {
     "id": "art-1798445952801-ayhud",
@@ -20187,33 +20213,6 @@
       "画像生成"
     ],
     "created_at": "2026-12-22T22:48:17.893Z"
-  },
-  {
-    "id": "art-1797979692033-8nujn",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
-    "published_at": "2026-12-22T22:00:00.000Z",
-    "og_image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/23/2000004316/10015697/2048",
-    "title_ja": "メタリアルが全社員に「作業禁止令」を導入、AI活用で人間に許されるのは3つの業務のみに限定",
-    "summary_ja": "メタリアルは、同社およびグループのロゼッタ全従業員を対象に「作業禁止令」を発令した。 定型的な事務作業や調整を徹底的に排除し、人間が担う業務を意思決定や戦略立案といった「3つの仕事」に厳格に限定することで、組織全体の生産性極大化を狙う。 単なるAI導入を超え、既存の業務プロセスを破壊してAIをネイティブ環境とする「AI経営」の実践例として、今後の組織設計に大きな示唆を与える取り組みだ。",
-    "translations": {
-      "ja": {
-        "title": "メタリアルが全社員に「作業禁止令」を導入、AI活用で人間に許されるのは3つの業務のみに限定",
-        "summary": "メタリアルは、同社およびグループのロゼッタ全従業員を対象に「作業禁止令」を発令した。 定型的な事務作業や調整を徹底的に排除し、人間が担う業務を意思決定や戦略立案といった「3つの仕事」に厳格に限定することで、組織全体の生産性極大化を狙う。 単なるAI導入を超え、既存の業務プロセスを破壊してAIをネイティブ環境とする「AI経営」の実践例として、今後の組織設計に大きな示唆を与える取り組みだ。"
-      },
-      "en": {
-        "title": "Metareal bans employees from performing manual tasks, restricting human work to only three core strategic pillars",
-        "summary": "Metareal has officially issued a strict \"work ban\" across its entire organization and subsidiary Rosetta, prohibiting employees from performing standard operational tasks. By mandating that human labor be exclusively reserved for three specific strategic domains—such as high-level decision making and strategic planning—the firm aims to force total reliance on AI for all other operational workflows. This radical restructuring goes beyond simple automation; it represents a push toward an \"AI-native management\" model, intentionally dismantling traditional task-based hierarchies. For tech organizations and builders, this case serves as a bold stress test on how aggressive AI integration can force companies to redefine the actual value of human capital in an increasingly automated enterprise landscape."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-22T22:48:12.033Z"
   },
   {
     "id": "art-1797979686170-uazbv",
