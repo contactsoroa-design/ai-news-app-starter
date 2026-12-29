@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1798529621456-43qwv",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/dawon/articles/0669d005c11f56",
+    "published_at": "2026-12-29T00:16:36.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--XXVp9Bol--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:MacBook%2520%25E3%2581%25AE%25E8%2593%258B%25E3%2582%2592%25E9%2596%2589%25E3%2581%2598%25E3%2581%25A6%2520Claude%2520Code%2520%25E3%2582%2592%25E5%25A4%259C%25E9%2596%2593%25E7%25A8%25BC%25E5%2583%258D%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E4%25BD%2595%25E3%2581%258C%25E6%25AD%25A2%25E3%2581%25BE%25E3%2582%258B%25E3%2581%258B%2520%25E2%2580%2594%2520pmset%2520%25E3%2581%25A8%25E6%2589%25BF%25E8%25AA%258D%25E5%25BE%2585%25E3%2581%25A1%25E3%2581%25AE...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Dawon%2520Lee%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS2RpXzhMTVdrQ3gtaHpWVFdvaUJZam1jcXVQcVRRbmRXaVExS0Rjb0d2ck9IY3FNa3Y9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "MacBookの蓋を閉じてClaude Codeを夜間稼働させる際の落とし穴：pmset設定とプロセス停止を防ぐための実測・技術対策まとめ",
+    "summary_ja": "MacBookの蓋を閉じた際にClaude Codeや長時間タスクが強制停止する原因は、macOSの省電力機能とリソース管理にある。 記事ではpmsetコマンドを用いてスリープ遷移のメカニズムを解説し、バックグラウンド処理を維持するための権限設定やフックの実装方法を検証している。 開発環境が勝手に休止しないための設定は、長時間実行タスクを安定運用する個人開発者にとって必須の知識だ。",
+    "translations": {
+      "ja": {
+        "title": "MacBookの蓋を閉じてClaude Codeを夜間稼働させる際の落とし穴：pmset設定とプロセス停止を防ぐための実測・技術対策まとめ",
+        "summary": "MacBookの蓋を閉じた際にClaude Codeや長時間タスクが強制停止する原因は、macOSの省電力機能とリソース管理にある。 記事ではpmsetコマンドを用いてスリープ遷移のメカニズムを解説し、バックグラウンド処理を維持するための権限設定やフックの実装方法を検証している。 開発環境が勝手に休止しないための設定は、長時間実行タスクを安定運用する個人開発者にとって必須の知識だ。"
+      },
+      "en": {
+        "title": "Debugging sleep-induced pauses: Why Claude Code stops when your MacBook lid closes and how to fix it via pmset",
+        "summary": "When running Claude Code or long-running agentic tasks on macOS, closing the lid often triggers aggressive system sleep or resource throttling that kills your active sessions. This technical breakdown investigates the specific macOS power management behaviors controlled by pmset, demonstrating why standard configurations halt terminal-based processes. It provides actionable command-line diagnostics to identify sleep triggers and offers a minimal implementation for permission request hooks to ensure your environment stays alive during overnight workloads. For builders running local LLM agents, mastering these power management layers is critical to preventing interrupted task queues. The guide serves as a practical manual for keeping high-compute developer sessions running reliably on Apple Silicon hardware without external wake-lock dependencies."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-29T07:33:41.456Z"
+  },
+  {
+    "id": "art-1798529614697-w0qvz",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.rnz.co.nz/life/screens/movies/hollywood-inches-towards-acceptance-of-ai",
+    "published_at": "2026-12-29T06:44:07.000Z",
+    "og_image_url": null,
+    "title_ja": "ハリウッドが生成AIを映画制作へ段階的に導入：制作効率化と視覚効果のコスト削減で広がる活用事例と法的課題",
+    "summary_ja": "ハリウッドは生成AI導入に対し慎重ながらも、映画制作の効率化や視覚効果の制作コスト削減を目的に活用が徐々に進んでいる。 脚本補助やポストプロダクションの時短ツールとして、AIは制作現場の必須装備となりつつある。 ただし、著作権や労働組合の規約遵守が最大の障壁だ。 AIを実装するエンジニアやクリエイターは、技術的な利便性だけでなく、法的・倫理的な境界線を定義し、作品の独自性を守るための運用設計が不可欠となる。",
+    "translations": {
+      "ja": {
+        "title": "ハリウッドが生成AIを映画制作へ段階的に導入：制作効率化と視覚効果のコスト削減で広がる活用事例と法的課題",
+        "summary": "ハリウッドは生成AI導入に対し慎重ながらも、映画制作の効率化や視覚効果の制作コスト削減を目的に活用が徐々に進んでいる。 脚本補助やポストプロダクションの時短ツールとして、AIは制作現場の必須装備となりつつある。 ただし、著作権や労働組合の規約遵守が最大の障壁だ。 AIを実装するエンジニアやクリエイターは、技術的な利便性だけでなく、法的・倫理的な境界線を定義し、作品の独自性を守るための運用設計が不可欠となる。"
+      },
+      "en": {
+        "title": "Hollywood is slowly embracing generative AI for film production workflows despite significant labor friction and ongoing copyright concerns",
+        "summary": "Hollywood is inching toward the adoption of generative AI, focusing primarily on accelerating film production workflows and cutting visual effects costs. While major studios remain cautious due to labor union friction and copyright legalities, generative models are rapidly becoming essential tools for script assistance and streamlining post-production tasks. For builders creating tools for this sector, the primary challenge is not just technical performance but navigating strict compliance with guild regulations and IP rights. Success in this industry requires more than mere capability; developers must prioritize tools that offer clear data provenance and legal safeguards. Navigating the delicate balance between automation efficiency and maintaining creative integrity remains the definitive hurdle for any software targeting high-end production pipelines today."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "動画",
+      "研究"
+    ],
+    "created_at": "2026-12-29T07:33:34.697Z"
+  },
+  {
+    "id": "art-1798529605058-hqcli",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/Peachmomo/items/ae6846d8d55e51f7ad8b",
+    "published_at": "2026-12-29T07:27:31.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkYxMTFmYWRmOTU4YjBkY2UyODUzZjUwY2ZhNjUzMzUwOT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MzBkNjU1NmE3ODJkYmMxYWNhYzEzYWY4ZWVjMTA5YjM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D950db36ec9372084a2eb4a2bbc63daff?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwJUU4JUFBJThEJUU1JUFFJTlBJUU4JUIzJTg3JUU2JUEwJUJDJUUzJTgxJUFGJUU1JTgwJThCJUU0JUJBJUJBJUUzJTgxJUE3JUUzJTgyJTgyJUU1JThGJTk3JUUzJTgxJTkxJUUzJTgyJTg5JUUzJTgyJThDJUUzJTgyJThCJUVGJUJDJTlGJUUzJTgwJTgwJUU1JThGJTk3JUU5JUE4JTkzJUU2JTlEJUExJUU0JUJCJUI2JUUzJTgzJUJCJUU3JTk0JUIzJUUzJTgxJTk3JUU4JUJFJUJDJUUzJTgxJUJGJUU2JTk2JUI5JUU2JUIzJTk1JUUzJTgzJUJCNSVFOCVBOSVBNiVFOSVBOCU5MyVFMyU4MSVBRSVFOSU4MSVCOCVFMyU4MSVCMyVFNiU5NiVCOSVFMyU4MCU5MCVFNSU4NSVBQyVFNSVCQyU4RiVFNiU4MyU4NSVFNSVBMCVCMSVFMyU4MSVBNyVFNiU5NSVCNCVFNyU5MCU4NiVFMyU4MCU5MSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTQ1OWYyMWZjMTFjYmNjM2IxODk4MDkzODJmMzVhOGQ1&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBQZWFjaG1vbW8mdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05MzQ0MGE2OTgzZjFiMWMxYmU5MzU2MTY5ZGIwYWViMg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=babbd13477b30f96907bc4320b495549",
+    "title_ja": "Anthropic「Claude認定資格」の個人受験ガイド：受験条件や申し込み手順、自分に適した5つの試験を選ぶためのポイントを解説",
+    "summary_ja": "Anthropicが提供するClaude認定資格は、個人開発者でも申し込みが可能だ。 本記事では、公式情報を基に受験条件や試験申し込みの手順を整理し、現在展開されている5種類の試験から自分に合ったものを選ぶための指針を解説する。 学習を始める前に前提条件を確認しておくことで、無駄な時間を避け、自身のスキルセットに最適な資格認定を目指すことが可能になる。 生成AIの専門性を証明したいエンジニアにとって、公式資格はキャリアの武器となる。",
+    "translations": {
+      "ja": {
+        "title": "Anthropic「Claude認定資格」の個人受験ガイド：受験条件や申し込み手順、自分に適した5つの試験を選ぶためのポイントを解説",
+        "summary": "Anthropicが提供するClaude認定資格は、個人開発者でも申し込みが可能だ。 本記事では、公式情報を基に受験条件や試験申し込みの手順を整理し、現在展開されている5種類の試験から自分に合ったものを選ぶための指針を解説する。 学習を始める前に前提条件を確認しておくことで、無駄な時間を避け、自身のスキルセットに最適な資格認定を目指すことが可能になる。 生成AIの専門性を証明したいエンジニアにとって、公式資格はキャリアの武器となる。"
+      },
+      "en": {
+        "title": "Guide to Anthropic’s Claude Certification: Registration steps, prerequisites, and how to choose from the 5 available exams for individual developers",
+        "summary": "Anthropic’s Claude certification program is fully open to individual developers, allowing anyone to formalize their expertise in the ecosystem. This guide synthesizes official documentation to clarify the specific prerequisites, registration workflows, and strategic differences between the five distinct certification tracks currently available. By validating these requirements before committing to a study path, candidates avoid wasted effort and ensure alignment between the exam and their specific skill sets. For developers aiming to build credibility in the rapidly evolving LLM landscape, obtaining an official certification offers a measurable competitive edge. Understanding the structure of these exams now is essential for those looking to position their AI capabilities effectively within the broader professional market."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-29T07:33:25.058Z"
+  },
+  {
+    "id": "art-1798529590031-g0s6t",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/xba_business/n/nc5c7b9a7fa33",
+    "published_at": "2026-12-29T07:31:17.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/354125669/rectangle_large_type_2_420590949c22622f25286f473a2ee7a0.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "AIゲーム開発で検証：DL数を維持するための新作リリース頻度は「14日」が限界線、開発ペースとマーケティングの最適解",
+    "summary_ja": "AIを活用したゲーム開発において、新作リリースを22日間停止した際に1日のダウンロード数が1,097件から98件まで急落した事例を分析。 5本のタイトル運用実績から、ダウンロードの勢いを維持するためのリリース間隔の限界線は「14日」であると判明した。 開発効率を保ちながら継続的に市場へ露出させるには、自ら作り続けるか、外注や買収を行うかの二択に迫られる。 個人開発者がマーケティングの波を止めないための現実的な運用戦略を示す。",
+    "translations": {
+      "ja": {
+        "title": "AIゲーム開発で検証：DL数を維持するための新作リリース頻度は「14日」が限界線、開発ペースとマーケティングの最適解",
+        "summary": "AIを活用したゲーム開発において、新作リリースを22日間停止した際に1日のダウンロード数が1,097件から98件まで急落した事例を分析。 5本のタイトル運用実績から、ダウンロードの勢いを維持するためのリリース間隔の限界線は「14日」であると判明した。 開発効率を保ちながら継続的に市場へ露出させるには、自ら作り続けるか、外注や買収を行うかの二択に迫られる。 個人開発者がマーケティングの波を止めないための現実的な運用戦略を示す。"
+      },
+      "en": {
+        "title": "The 14-day limit: Analyzing AI game release frequency to maintain consistent daily download volume",
+        "summary": "Recent testing in AI-assisted game development revealed that halting new title releases for 22 days caused daily downloads to crash from 1,097 to just 98. By analyzing data across five distinct titles, the author concludes that the absolute limit for maintaining momentum is a 14-day release cycle. The findings highlight the brutal reality of indie game marketing: once the flow of new content stops, visibility evaporates instantly. To avoid this sharp decline, developers are faced with a stark binary choice: either optimize personal build pipelines for an aggressive two-week cadence or strategically outsource/acquire content to bridge the gaps. For solo builders, this serves as a critical benchmark for sustainable product launch velocity in saturated markets."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "マーケ・集客・ASO",
+      "開発"
+    ],
+    "created_at": "2026-12-29T07:33:10.031Z"
+  },
+  {
     "id": "art-1798528697728-9k52h",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -7836,33 +7942,6 @@
     "created_at": "2026-12-28T11:03:11.389Z"
   },
   {
-    "id": "art-1798455785015-g0o8f",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/lush_viola1913/n/n079c0cdc08f9",
-    "published_at": "2026-12-28T10:46:54.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/357291550/rectangle_large_type_2_68798ee2943c027e4ae3e1393381e3b4.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "占いアプリのコンバージョン改善術：ユーザーを惹きつける「鑑定文サンプル」3選と訴求力強化のライティング戦略",
-    "summary_ja": "占いアプリ開発において、仕様書や機能説明だけではコンバージョンは生まれません。 本記事では、恋愛・仕事・2027年の運勢という3つのテーマで、ユーザーが課金したくなる具体的な鑑定文サンプルを公開します。 単なる自動生成ではなく、相談者の心に刺さる「具体策」を提示する構成の重要性を解説します。 個人開発者にとって、鑑定の「質」を証明するサンプル提示は、購入の迷いを払拭するための不可欠なマーケティング施策です。",
-    "translations": {
-      "ja": {
-        "title": "占いアプリのコンバージョン改善術：ユーザーを惹きつける「鑑定文サンプル」3選と訴求力強化のライティング戦略",
-        "summary": "占いアプリ開発において、仕様書や機能説明だけではコンバージョンは生まれません。 本記事では、恋愛・仕事・2027年の運勢という3つのテーマで、ユーザーが課金したくなる具体的な鑑定文サンプルを公開します。 単なる自動生成ではなく、相談者の心に刺さる「具体策」を提示する構成の重要性を解説します。 個人開発者にとって、鑑定の「質」を証明するサンプル提示は、購入の迷いを払拭するための不可欠なマーケティング施策です。"
-      },
-      "en": {
-        "title": "Boosting Divination App Conversions: How to Write Persuasive Reading Samples That Convert Users into Paid Subscribers",
-        "summary": "In the competitive space of divination apps, feature lists alone rarely drive conversions; potential users need to see the value in the output. This article presents three distinct appraisal samples—covering love, career, and future outlook—to demonstrate how high-quality, actionable advice transforms a generic output into a compelling service. The key takeaway for developers is that showcasing concrete examples of your reading style acts as a powerful marketing asset, directly addressing user hesitation before purchase. By shifting the focus from technical functionality to the emotional and practical resonance of the content itself, developers can significantly lower the barrier to entry and increase paid sign-ups for their AI-driven divination platforms."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "マーケ・集客・ASO",
-      "開発"
-    ],
-    "created_at": "2026-12-28T11:03:05.016Z"
-  },
-  {
     "id": "art-1798454891344-hd6or",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -8177,32 +8256,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-28T09:48:02.449Z"
-  },
-  {
-    "id": "art-1798451270533-oolx5",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://cloud.tencent.com/developer/article/2823677",
-    "published_at": "2026-12-28T09:38:59.000Z",
-    "og_image_url": "https://cloudcache.tencent-cloud.com/open_proj/proj_qcloud_v2/gateway/shareicons/cloud.png",
-    "title_ja": "次世代AIデザインを切り拓く「Nano Banana 3」が提示するAIワークフローとモデル統合の新たな設計アプローチ",
-    "summary_ja": "「Nano Banana 3」は、複雑化するAIデザインプロセスを効率化し、モデルの統合運用を簡素化するための次世代フレームワークだ。 本稿では、AIエージェントの構築やワークフロー設計において、従来の手法が抱えていたボトルネックをどう解消し、開発者の生産性を最大化するかに焦点を当てる。 AIモデルの切り替えやパラメータ調整を最適化したい個人開発者にとって、この設計思想は開発パイプラインを見直すための重要な指針となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "次世代AIデザインを切り拓く「Nano Banana 3」が提示するAIワークフローとモデル統合の新たな設計アプローチ",
-        "summary": "「Nano Banana 3」は、複雑化するAIデザインプロセスを効率化し、モデルの統合運用を簡素化するための次世代フレームワークだ。 本稿では、AIエージェントの構築やワークフロー設計において、従来の手法が抱えていたボトルネックをどう解消し、開発者の生産性を最大化するかに焦点を当てる。 AIモデルの切り替えやパラメータ調整を最適化したい個人開発者にとって、この設計思想は開発パイプラインを見直すための重要な指針となるだろう。"
-      },
-      "en": {
-        "title": "Exploring the next steps in AI design with the Nano Banana 3 framework for workflow optimization and model integration",
-        "summary": "Nano Banana 3 emerges as a pivotal framework designed to streamline complex AI design processes while simplifying the integration of heterogeneous models within a unified pipeline. The article details how this architectural shift resolves common bottlenecks found in traditional AI agent construction, allowing developers to scale their operations without incurring technical debt or excessive overhead. For individual developers looking to refine their workflows, this approach emphasizes optimizing model switching and parameter tuning to maximize efficiency. By adopting these design principles, builders can significantly improve their development cycle, ensuring their AI products remain both flexible and high-performing as they evolve. It serves as a crucial roadmap for anyone aiming to master modern, agile AI system design."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-28T09:47:50.533Z"
   },
   {
     "id": "art-1798450441321-10csh",
@@ -8888,32 +8941,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-28T06:33:20.312Z"
-  },
-  {
-    "id": "art-1798439572353-61mkp",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/Hideki_Tamae/items/c331c849d44c2baadd9a",
-    "published_at": "2026-12-28T06:25:13.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY4NjE4MTklMkZkMTFjOTk3Njk1YzJhMjllZGMyODE0NDExYTgwZmFhMjk4NjMxOGY5JTJGbGFyZ2UucG5nJTNGMTc4NjYzMjg0NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Yzg2ZGNkZGZhNWVjOWM4OGFiZDRmYWQyOTUwYTc0Yzk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3c05a654f042bcae6086e153002a07fe?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9NiUyRjEwJUUzJTgwJTgyJUU2JTk2JUIwJUUzJTgxJTk3JUUzJTgxJTg0JUU4JUE4JTk4JUU0JUJBJThCJUUzJTgzJThEJUUzJTgyJUJGJUUzJTgyJTkyJUU2JThFJUEyJUUzJTgxJTk3JUUzJTgxJUE2JUU3JTlCJUI0JUU4JUJGJTkxJUUzJTgxJUFFQUklRTYlQTUlQUQlRTclOTUlOEMlRTMlODMlOEIlRTMlODMlQTUlRTMlODMlQkMlRTMlODIlQjklRTMlODIlOTIxMCVFNCVCQiVCNiVFOCVBQSVCRiVFMyU4MSVCOSVFMyU4MSU5RiVFMyU4MiU4OSVFMyU4MCU4MSVFMyU4MSU5MyVFMyU4MSVBRSVFNiU5NSVCMCVFNSVBRCU5NyVFMyU4MSVBRiVFMyU4MSU5OSVFMyU4MSVBNyVFMyU4MSVBQiVFOCU4NyVBQSVFNSU4OCU4NiVFMyU4MSVBRSVFOSU4MSU4RSVFNSU4RSVCQiVFOCVBOCU5OCVFNCVCQSU4QiVFMyU4MSVBOCVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWIxYzNhZjRlNGRkNGM4NWViNDA2ODJhMmI3NjY5OTRk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBIaWRla2lfVGFtYWUmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xOThkYTFkYzQ3ZmNhMWVmNzA2Y2JiNmVkOWIzNThkNw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=423b8f91dc639e2eb63740bf0360f144",
-    "title_ja": "AI業界ニュースのネタ探し、リサーチした10件中6件が過去記事と重複：インプット過多な個人開発者が陥る「ネタ切れ」の境界線",
-    "summary_ja": "直近のAI業界ニュースを10件リサーチしたところ、6件がすでに過去の自著と内容が重複するという事態が発生した。 これはインプットの速さにアウトプットが追いついていない証拠であり、膨大な情報量に対して発信の差別化が難しくなっている現状を示している。 同じ領域で発信し続ける個人開発者は、速報性よりも「独自の視点や深掘り」で独自性を確保しなければ、読者に届くコンテンツを作り続けることは困難になる。",
-    "translations": {
-      "ja": {
-        "title": "AI業界ニュースのネタ探し、リサーチした10件中6件が過去記事と重複：インプット過多な個人開発者が陥る「ネタ切れ」の境界線",
-        "summary": "直近のAI業界ニュースを10件リサーチしたところ、6件がすでに過去の自著と内容が重複するという事態が発生した。 これはインプットの速さにアウトプットが追いついていない証拠であり、膨大な情報量に対して発信の差別化が難しくなっている現状を示している。 同じ領域で発信し続ける個人開発者は、速報性よりも「独自の視点や深掘り」で独自性を確保しなければ、読者に届くコンテンツを作り続けることは困難になる。"
-      },
-      "en": {
-        "title": "Caught in an AI news loop: Why 60% of my research for new articles is already recycled content",
-        "summary": "While hunting for fresh AI industry news, I discovered that 60% of my top research candidates were topics I had already covered in past articles. This high rate of overlap underscores the challenging reality for niche builders and content creators: the speed of AI development often outpaces our ability to produce differentiated analysis. When you operate in a high-velocity sector like AI, simply reporting news is insufficient because your audience is already saturated. To remain relevant, builders must pivot away from rapid-fire aggregation and toward unique synthesis or deeper technical perspectives that provide value beyond the initial headlines. Simply keeping pace with the industry is no longer enough to avoid content exhaustion and ensure your insights actually resonate with your audience."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-28T06:32:52.353Z"
   },
   {
     "id": "art-1798438756217-i9vg2",
@@ -10916,32 +10943,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-27T15:32:51.910Z"
-  },
-  {
-    "id": "art-1798384725109-8be21",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/linkedge/articles/24a4a36aebe5dc",
-    "published_at": "2026-12-27T10:36:57.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--mHKyPypo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590Claude%2520Code%25E3%2580%25912026%2520%25E5%25B9%25B4%25E3%2580%2581AI%2520%25E3%2581%25A7%25E9%2596%258B%25E7%2599%25BA%25E5%258A%25B9%25E7%258E%2587%25E3%2582%2592%25E4%25B8%258A%25E3%2581%2592%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E3%2582%2584%25E3%2581%25A3%25E3%2581%259F%25207%2520%25E3%2581%25A4%25E3%2581%25AE%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:RyoyaOkuma%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNmZmE4YTI1NWMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BEL%2526E%2520Group%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzhIN0k1TWtwTzN0SFJZOWQzRzVSdTVyVlpRVmI1MG5IWG1HWTdwdk5ublk4PXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "GitHub CopilotからClaude Codeへ。2026年の開発効率を劇的に高めた「AIネイティブ」な7つのワークフロー設計手法",
-    "summary_ja": "2024年のChatGPT、2025年のGitHub Copilotを経て、2026年にClaude Codeをフル活用して開発効率を飛躍させた実体験を共有する。 筆者が実践した「AIに依存しない」のではなく「AIの特性を活かしきる」7つの具体的アプローチを紹介。 AIをただのコード生成ツールとして使う段階を卒業し、自身の開発パイプラインに深く統合することで、プルリクエスト数で測れるほどの生産性向上を実現した。",
-    "translations": {
-      "ja": {
-        "title": "GitHub CopilotからClaude Codeへ。2026年の開発効率を劇的に高めた「AIネイティブ」な7つのワークフロー設計手法",
-        "summary": "2024年のChatGPT、2025年のGitHub Copilotを経て、2026年にClaude Codeをフル活用して開発効率を飛躍させた実体験を共有する。 筆者が実践した「AIに依存しない」のではなく「AIの特性を活かしきる」7つの具体的アプローチを紹介。 AIをただのコード生成ツールとして使う段階を卒業し、自身の開発パイプラインに深く統合することで、プルリクエスト数で測れるほどの生産性向上を実現した。"
-      },
-      "en": {
-        "title": "From GitHub Copilot to Claude Code: 7 AI-native workflow strategies that supercharged development productivity throughout 2026",
-        "summary": "Reflecting on three years of evolving AI adoption—from ChatGPT in 2024 to GitHub Copilot in 2025 and finally Claude Code in 2026—this article details seven actionable strategies that significantly boosted development throughput. Instead of viewing AI as a simple autocomplete tool, the author explains how to deeply integrate Claude Code into existing development pipelines to manage complex tasks effectively. The insights move beyond superficial prompts, focusing on structural workflow changes that turned AI agents into force multipliers for code generation and maintenance. By auditing how these shifts influenced pull request velocity, the piece provides a roadmap for developers looking to maximize their coding efficiency by adapting their engineering habits to the strengths of modern CLI-based AI coding assistants."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-27T15:18:45.109Z"
   },
   {
     "id": "art-1798383785793-rckgw",
