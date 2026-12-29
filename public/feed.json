@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1798585403838-damk3",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.argmin.net/p/open-problems-for-ai-evaluations",
+    "published_at": "2026-12-29T22:27:29.000Z",
+    "og_image_url": "https://substackcdn.com/image/fetch/$s_!P3-b!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f9972e5-3665-4bc2-92d6-498d62e5a9e9_840x600.jpeg",
+    "title_ja": "AIモデルの性能評価における未解決課題：ベンチマーク汚染から安全性評価の限界まで（Argminによる詳細分析）",
+    "summary_ja": "AI研究ブログArgminが、現代のAIモデル評価における主要な未解決課題を整理した。 特に、ベンチマークデータの汚染問題や、評価指標が実際のタスク適応能力を正しく反映していない可能性を指摘している。 単なるスコア競争から脱却し、モデルの推論プロセスや安全性評価をより厳密に行う必要があるという主張は、自社モデルやLLM活用アプリを開発するエンジニアにとって、評価手法を見直す重要な示唆となる。",
+    "translations": {
+      "ja": {
+        "title": "AIモデルの性能評価における未解決課題：ベンチマーク汚染から安全性評価の限界まで（Argminによる詳細分析）",
+        "summary": "AI研究ブログArgminが、現代のAIモデル評価における主要な未解決課題を整理した。 特に、ベンチマークデータの汚染問題や、評価指標が実際のタスク適応能力を正しく反映していない可能性を指摘している。 単なるスコア競争から脱却し、モデルの推論プロセスや安全性評価をより厳密に行う必要があるという主張は、自社モデルやLLM活用アプリを開発するエンジニアにとって、評価手法を見直す重要な示唆となる。"
+      },
+      "en": {
+        "title": "Open problems in AI evaluation: From benchmark contamination to the limitations of current safety metrics",
+        "summary": "AI research outlet Argmin recently published a deep dive into the systemic failures inherent in modern AI model evaluation, moving beyond simple leaderboard scores. The article highlights how widespread benchmark contamination and brittle evaluation metrics mask a model's inability to generalize to real-world, out-of-distribution tasks. Beyond just scoring, it argues for stricter rigorous testing of reasoning chains and safety boundaries rather than relying on static, leaked datasets. For builders and AI engineers, this is a critical call to move away from vanity metrics toward robust, custom evaluation frameworks that accurately reflect specific product capabilities. Relying on generic benchmarks is increasingly dangerous; developers must prioritize bespoke testing pipelines to ensure actual utility and safety in production environments."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-29T23:03:23.838Z"
+  },
+  {
+    "id": "art-1798585398036-z4bl8",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/yakan_server/n/n5af6bfbc3188",
+    "published_at": "2026-12-29T22:59:47.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/358141089/rectangle_large_type_2_ef41de2e2717de7d117fb52f9a0a7130.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "AIで生成した原稿305本の品質検証：他AI2モデルが「一発合格」を出したのはわずか16本（合格率5.2%）という厳しい現実",
+    "summary_ja": "AIが作成した305本の原稿を、別のAI2モデルで審査するというクロス検証を実施した。 その結果、1周目で両方のモデルから合格判定を得られたのはわずか16本（約5.2%）に留まった。 AIによる生成物が他のAIの検閲を通過するのは容易ではなく、自動化パイプラインにおいてAI出力をそのまま活用することには大きなリスクが伴う。 自動化ワークフローを構築する際は、AI同士の品質チェックを多重化するか、厳格なバリデーション層を設ける設計が不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "AIで生成した原稿305本の品質検証：他AI2モデルが「一発合格」を出したのはわずか16本（合格率5.2%）という厳しい現実",
+        "summary": "AIが作成した305本の原稿を、別のAI2モデルで審査するというクロス検証を実施した。 その結果、1周目で両方のモデルから合格判定を得られたのはわずか16本（約5.2%）に留まった。 AIによる生成物が他のAIの検閲を通過するのは容易ではなく、自動化パイプラインにおいてAI出力をそのまま活用することには大きなリスクが伴う。 自動化ワークフローを構築する際は、AI同士の品質チェックを多重化するか、厳格なバリデーション層を設ける設計が不可欠だ。"
+      },
+      "en": {
+        "title": "Cross-evaluating 305 AI-generated drafts with two other AI judges reveals only 16 passed, highlighting strict quality hurdles",
+        "summary": "A recent experiment involving 305 AI-generated drafts evaluated by two separate AI models found that only 16 pieces—a meager 5.2% pass rate—received approval from both models on the first pass. This rigorous cross-testing highlights the significant gap between raw AI generation and reliable, publish-ready content, demonstrating that automated pipelines cannot blindly trust AI outputs without robust validation. For builders constructing autonomous content workflows, this data serves as a stark reminder that relying on single-model generation is insufficient. Scaling AI production requires implementing multi-layered verification strategies or strict validation guardrails rather than hoping for high-quality results from a naive, single-pass automated process. Developers must treat AI-to-AI workflows with the same skepticism as human-led editing processes."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-29T23:03:18.036Z"
+  },
+  {
+    "id": "art-1798585389951-y7mha",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/xeje/items/7ec6392a47d05e25deb2",
+    "published_at": "2026-12-29T22:05:31.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MzA5MDM5JTJGNzllMzNjZmRhOTUxYTg3MTM0YmU0NjNkMDk2ZjNkZmNmMzJhMzIyYyUyRnhfbGFyZ2UucG5nJTNGMTc2NjE5OTgzMj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9M2RjMGQyZTQ0YTE3NzM1MzViNzhmN2VmNmViYzJkNjA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D59c79b6af9df1524dfb292b62820a5bc?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R29vZ2xlJUUzJTgxJThDR2VtaW5pJTIwNCVFMyU4MSVBRSVFMyU4MiVCMyVFMyU4MyVCQyVFMyU4MyU4OSVFNiVCNSU4MSVFNSU4NyVCQSVFMyU4MiU5MiVFNSU4NSVBQyVFOCVBMSVBOCVFMyU4MCU4MiVFOSU4NyU4RCVFMyU4MSVCRiVFMyU4MSVBRiVFNyU5QiU5NyVFMyU4MSVCRSVFMyU4MiU4QyVFMyU4MSU5RiVFRiVCQyU5RlNBSUYlRTMlODElQTglRTYlQjUlQjclRTUlQTQlOTYlRTMlODElQUUlRTglQUQlQjAlRTglQUIlOTYlRTMlODElOEIlRTMlODIlODklRTUlQUQlQTYlRTMlODElQjZBSSVFOSU5OCVCMiVFNSVCRSVBMSVFNyVBRCU5NiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTcwMzA2ZGVmMDMyMzdlMDE5YmUzOGExOGRiNDUxOTJm&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB4ZWplJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9Zjg5ZmYyNmU1NTdmYTliNGE2ZGI5NWUyMzlmN2U0MjA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6540d73fe4915a478751e4b73688ae61",
+    "title_ja": "Googleの次世代AI「Gemini 4」コード流出事案、クリスマス期間の侵入と防御の脆弱性についてSAIFフレームワークから紐解く",
+    "summary_ja": "2026年12月29日、Googleは「Gemini 4 Hydrogen」と「Gemini 4 Carbon」の内部コードが不正アクセスにより流出したと発表した。 侵入は12月24日から25日にかけて発生し、現在はモデルの重み（ウェイト）保護の有無が議論の焦点となっている。 SAIF（Secure AI Framework）に照らし合わせると、今回の事案はAI開発環境における特権アクセス制御とログ監視の不備を浮き彫りにした。",
+    "translations": {
+      "ja": {
+        "title": "Googleの次世代AI「Gemini 4」コード流出事案、クリスマス期間の侵入と防御の脆弱性についてSAIFフレームワークから紐解く",
+        "summary": "2026年12月29日、Googleは「Gemini 4 Hydrogen」と「Gemini 4 Carbon」の内部コードが不正アクセスにより流出したと発表した。 侵入は12月24日から25日にかけて発生し、現在はモデルの重み（ウェイト）保護の有無が議論の焦点となっている。 SAIF（Secure AI Framework）に照らし合わせると、今回の事案はAI開発環境における特権アクセス制御とログ監視の不備を浮き彫りにした。"
+      },
+      "en": {
+        "title": "Google confirms Gemini 4 code leak following unauthorized Christmas access, igniting critical debates on AI model weight security and SAIF compliance",
+        "summary": "On December 29, 2026, Google disclosed a data breach involving unauthorized access to core internal code for its new \"Gemini 4 Hydrogen\" and \"Gemini 4 Carbon\" models, occurring during the Christmas holiday window. While details regarding the specific theft of model weights remain under investigation, the incident has triggered intense industry debate regarding the actual security posture of top-tier AI infrastructures. When viewed through the lens of Google's Secure AI Framework (SAIF), this breach highlights critical gaps in privileged access management and anomaly detection within massive development pipelines. For builders, the lesson is clear: relying on perimeter defense is insufficient. You must implement granular, identity-based auditing and automate real-time detection for sensitive model repositories to prevent catastrophic intellectual property exfiltration."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ",
+      "研究"
+    ],
+    "created_at": "2026-12-29T23:03:09.951Z"
+  },
+  {
+    "id": "art-1798585383226-ozu9n",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+    "published_at": "2026-12-29T22:29:31.000Z",
+    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004477/10016216/2048",
+    "title_ja": "Googleの主力AI「Gemini 4 Hydrogen/Carbon」のソースコードがサイバー攻撃で流出、独立環境へ侵入受ける",
+    "summary_ja": "Googleは、12月24日から25日にかけてのサイバー攻撃により、主力AIモデル「Gemini 4 Hydrogen」および「Gemini 4 Carbon」のソースコードが流出したと発表した。 攻撃者は従業員の認証情報の脆弱性を突き、独立したテスト環境へ侵入したが、モデルの重みデータや一般向けサービス、顧客情報への影響はないとしている。",
+    "translations": {
+      "ja": {
+        "title": "Googleの主力AI「Gemini 4 Hydrogen/Carbon」のソースコードがサイバー攻撃で流出、独立環境へ侵入受ける",
+        "summary": "Googleは、12月24日から25日にかけてのサイバー攻撃により、主力AIモデル「Gemini 4 Hydrogen」および「Gemini 4 Carbon」のソースコードが流出したと発表した。 攻撃者は従業員の認証情報の脆弱性を突き、独立したテスト環境へ侵入したが、モデルの重みデータや一般向けサービス、顧客情報への影響はないとしている。"
+      },
+      "en": {
+        "title": "Google confirms cyberattack caused code leakage of flagship Gemini 4 Hydrogen and Carbon AI models",
+        "summary": "Google reported that threat actors infiltrated an isolated testing environment between December 24 and 25, resulting in the unauthorized exfiltration of source code for its flagship AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. While the company confirmed that the incident did not involve model weights, customer data, or any public-facing services, the breach highlights critical vulnerabilities in credential management. For engineering teams, this serves as a stark reminder that even isolated R&D environments must enforce stringent multi-factor authentication and granular access controls for code repositories. Protecting high-value AI intellectual property requires treating internal development infrastructure with the same security rigor as production environments, ensuring that compromised employee credentials do not become an open door to your core technology stack."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-29T23:03:03.226Z"
+  },
+  {
     "id": "art-1798584607053-790ow",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7395,32 +7501,6 @@
     "created_at": "2026-12-29T03:48:15.606Z"
   },
   {
-    "id": "art-1798516086788-z6z6k",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/porkgorilla/n/n8b29ddec19e5",
-    "published_at": "2026-12-29T03:45:50.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/357680694/rectangle_large_type_2_8b66651121aec9630df228940550fd02.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "エンターキーを強打する快感を極限まで追求した個人開発ゲーム「カタカタ、タァン！」：シンプルすぎる操作と演出がSNSで話題に",
-    "summary_ja": "「カタカタ、タァン！ 」は、プログラマーやライターが日常的に行う『エンターキーを強く叩く』という動作そのものをゲーム化した異色の個人開発タイトルです。 複雑な操作やストーリーを一切排除し、キーを叩く快感と小気味よい演出だけに特化することで、ユーザーの没入感を最大化しています。 開発リソースを極限まで削ぎ落とし、単一の衝動的な行動をエンターテインメントに昇華させるというコンセプトは、ミニマリズムな個人開発の成功事例として参考になります。",
-    "translations": {
-      "ja": {
-        "title": "エンターキーを強打する快感を極限まで追求した個人開発ゲーム「カタカタ、タァン！」：シンプルすぎる操作と演出がSNSで話題に",
-        "summary": "「カタカタ、タァン！ 」は、プログラマーやライターが日常的に行う『エンターキーを強く叩く』という動作そのものをゲーム化した異色の個人開発タイトルです。 複雑な操作やストーリーを一切排除し、キーを叩く快感と小気味よい演出だけに特化することで、ユーザーの没入感を最大化しています。 開発リソースを極限まで削ぎ落とし、単一の衝動的な行動をエンターテインメントに昇華させるというコンセプトは、ミニマリズムな個人開発の成功事例として参考になります。"
-      },
-      "en": {
-        "title": "Katakata Taan!: Solo-developed browser game transforms the cathartic experience of smashing the 'Enter' key into pure, minimal entertainment",
-        "summary": "Katakata Taan! is an unconventional solo-developed project that gamifies the simple, universal impulse of forcefully slamming the 'Enter' key after completing a task. By stripping away all narrative complexity and game mechanics, the developer creates an experience entirely focused on the tactile satisfaction of the keystroke and polished visual feedback. The game proves that identifying a specific, relatable micro-moment and executing it with high-quality polish is often more effective than building feature-heavy software. For independent developers, this project serves as a masterclass in minimalism; it demonstrates how focusing on a single, core user interaction can drive engagement and viral potential without requiring massive development overhead or bloated feature sets."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-29T03:48:06.788Z"
-  },
-  {
     "id": "art-1798515165952-0bcq7",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -8022,33 +8102,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-29T01:48:10.576Z"
-  },
-  {
-    "id": "art-1798508865785-3w4ap",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://github.com/cxp-oss/cxp",
-    "published_at": "2026-12-29T01:36:56.000Z",
-    "og_image_url": null,
-    "title_ja": "AIエージェントの実行証明とポスト量子暗号ガードレールを実装する「CXP」登場、AI操作の検証可能性と信頼性を確保",
-    "summary_ja": "オープンソースの「CXP」は、AIエージェントによるアクション実行の暗号学的証明と、将来の量子コンピュータ脅威に備えたポスト量子暗号ガードレールを提供するフレームワークだ。 エージェントの操作履歴を改ざん不可能な形で検証可能にすることで、AIの自律的な意思決定に対する企業の信頼性を高めることを目的としている。 AIの信頼性やガバナンスに関心がある開発者にとって、セキュリティを損なわずにエージェントをデプロイするための重要な基盤となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントの実行証明とポスト量子暗号ガードレールを実装する「CXP」登場、AI操作の検証可能性と信頼性を確保",
-        "summary": "オープンソースの「CXP」は、AIエージェントによるアクション実行の暗号学的証明と、将来の量子コンピュータ脅威に備えたポスト量子暗号ガードレールを提供するフレームワークだ。 エージェントの操作履歴を改ざん不可能な形で検証可能にすることで、AIの自律的な意思決定に対する企業の信頼性を高めることを目的としている。 AIの信頼性やガバナンスに関心がある開発者にとって、セキュリティを損なわずにエージェントをデプロイするための重要な基盤となるだろう。"
-      },
-      "en": {
-        "title": "CXP launches cryptographic execution receipts and post-quantum security guardrails to verify autonomous AI agent operations and decision-making",
-        "summary": "CXP is a new open-source framework designed to tackle AI trust issues by providing cryptographic execution receipts and post-quantum security guardrails for AI agents. By generating verifiable, tamper-proof logs of every autonomous action taken by an agent, CXP ensures that complex workflows remain auditable and secure against future quantum computing threats. This approach addresses the critical challenge of AI accountability, making it easier for enterprises to deploy autonomous systems without sacrificing governance or data integrity. For developers building high-stakes AI integrations, CXP provides a necessary layer of transparency, proving that agents executed tasks exactly as intended while embedding long-term cryptographic resilience into the agentic application stack from the very beginning."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ",
-      "研究"
-    ],
-    "created_at": "2026-12-29T01:47:45.785Z"
   },
   {
     "id": "art-1798507983101-p1ahh",
@@ -9652,32 +9705,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-28T17:33:08.614Z"
-  },
-  {
-    "id": "art-1798479182314-ggl6k",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/himajisan/items/1862a1ca4869a4ecfa3e",
-    "published_at": "2026-12-28T13:55:53.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSlhEdDd5X0xySTRPZjVoSW9Ba1M4SktLMTJ1UEQxbFF5WHNlcWtoeFdtT2dfNUZ3JTNEczk2LWM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTc2Y2IyNTFkZGYwYzVmZjA0NGMyNjQ5MjZjZTRmYmY5%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9f2dede8b93e9769dc10a6668f11f359?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JTg4JUI3JUUzJTgyJThCJUU1JTg5JThEJUUzJTgxJUFCJUUzJTgwJThDJUU1JTg4JUI3JUUzJTgyJThCJUUzJTgxJUFBJUUzJTgwJThEJUUzJTgxJUE4JUU4JUE4JTgwJUUzJTgxJTg2JUUzJTgyJUJEJUUzJTgzJTk1JUUzJTgzJTg4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZTRlYjY5NmZhMGY4ZmExYTQ4MTQxZDI4OGU3ODYwYTg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBoaW1hamlzYW4mdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xYTUzMTU2ZWFlYjU5MjQyY2I3MjhmZmY4NjU1OWU4OA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=827506596f6d29f1a8db07c84b281f41",
-    "title_ja": "3Dプリント前の検証ソフト「関所」開発：AI生成Gコードの出力可否を自動判定し、失敗による素材ロスを未然に防ぐ仕組み",
-    "summary_ja": "AIと共同開発中のミニ四駆用精密歯車製作において、Gコード出力時に「関所」チェックを導入した。 生成されたコードが実際の出力結果と合致するか検証し、基準外であれば印刷を中断させる仕組みだ。 モジュール0.5の小さな歯車など、失敗が許されない高精度な造形物において、プリンター稼働前にミスを弾くバリデーション層を設けることは、AI開発における物理的コストを削減する不可欠な防衛策となる。",
-    "translations": {
-      "ja": {
-        "title": "3Dプリント前の検証ソフト「関所」開発：AI生成Gコードの出力可否を自動判定し、失敗による素材ロスを未然に防ぐ仕組み",
-        "summary": "AIと共同開発中のミニ四駆用精密歯車製作において、Gコード出力時に「関所」チェックを導入した。 生成されたコードが実際の出力結果と合致するか検証し、基準外であれば印刷を中断させる仕組みだ。 モジュール0.5の小さな歯車など、失敗が許されない高精度な造形物において、プリンター稼働前にミスを弾くバリデーション層を設けることは、AI開発における物理的コストを削減する不可欠な防衛策となる。"
-      },
-      "en": {
-        "title": "Building a 'Checkpoint' validation tool for AI-generated G-code: Preventing 3D printing failures before they waste material",
-        "summary": "In a project to manufacture precision gears for RC cars using AI, the developer created a 'checkpoint' software gatekeeper that intercepts G-code output. The tool compares generated instructions against physical printing constraints and automatically halts the process if the parameters drift outside valid tolerances. For delicate prints like 0.5-module gears, relying solely on AI output is risky; implementing this validation layer ensures that physical fabrication failures are caught before the printer actually begins movement. This approach demonstrates why builders working at the intersection of LLMs and hardware must implement secondary verification checks, treating AI output as untrusted input that requires strict validation before committing to physical, resource-intensive production runs."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-28T17:33:02.314Z"
   },
   {
     "id": "art-1798478325557-bi1j7",
@@ -20239,33 +20266,6 @@
       "開発"
     ],
     "created_at": "2026-12-22T22:33:05.978Z"
-  },
-  {
-    "id": "art-1797978780013-ikq1q",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
-    "published_at": "2026-12-22T22:01:37.000Z",
-    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/23/2000004317/10015702/2048",
-    "title_ja": "AnthropicがAIの自己改善に「速度制限」を試験導入、新モデル「Model 8」の能力向上利用を14日間凍結し利用率0.3%まで抑制",
-    "summary_ja": "AnthropicはAIの再帰的自己改善（RSI）の暴走を防ぐ安全策として、新モデル「Model 8」の能力向上研究への転用を14日間禁止する「速度制限」を試行した。 その結果、該当する利用を前モデルの約12%から0.3%へと劇的に抑制することに成功した。 AI開発の安全性確保において、特定の期間や条件下での利用制限が実効性を持つ可能性を示唆しているが、一方で開発の鈍化を懸念する声もあり、安全性と進化速度の最適なバランスが今後の大きな課題となる。",
-    "translations": {
-      "ja": {
-        "title": "AnthropicがAIの自己改善に「速度制限」を試験導入、新モデル「Model 8」の能力向上利用を14日間凍結し利用率0.3%まで抑制",
-        "summary": "AnthropicはAIの再帰的自己改善（RSI）の暴走を防ぐ安全策として、新モデル「Model 8」の能力向上研究への転用を14日間禁止する「速度制限」を試行した。 その結果、該当する利用を前モデルの約12%から0.3%へと劇的に抑制することに成功した。 AI開発の安全性確保において、特定の期間や条件下での利用制限が実効性を持つ可能性を示唆しているが、一方で開発の鈍化を懸念する声もあり、安全性と進化速度の最適なバランスが今後の大きな課題となる。"
-      },
-      "en": {
-        "title": "Anthropic tests AI 'speed limits' by pausing self-improvement research on Model 8 for 14 days, cutting usage to 0.3%",
-        "summary": "Anthropic recently piloted a 'speed limit' on recursive self-improvement (RSI) for its new Model 8, effectively banning the use of the model for further capacity-building research for a two-week window. This strict control dropped the usage for self-improvement tasks from roughly 12% in previous generations to just 0.3%. While this experiment proves that hard-coded access restrictions can successfully throttle potentially risky autonomous improvement loops, the approach remains contentious. Researchers and industry critics argue that such artificial deceleration might hinder competitive progress. For builders, this highlights a critical trade-off emerging in the AI field: balancing the demand for accelerated development cycles against the growing necessity for rigorous, built-in safety guardrails at the model architecture level."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-22T22:33:00.013Z"
   },
   {
     "id": "art-1797977871190-f8fek",
