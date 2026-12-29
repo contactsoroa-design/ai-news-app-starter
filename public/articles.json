@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1798516997403-3gt5z",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/handesen/articles/aibuilt-rsm-claude-concurrency",
+    "published_at": "2026-12-29T01:30:15.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--fTlFAEAh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AF%25E5%2590%258C%25E6%2599%2582%25E3%2581%25AB%25E4%25BD%2595%25E6%259C%25AC%25E5%259B%259E%25E3%2581%259B%25E3%2582%258B%25E3%2581%258B%2520%25E2%2580%2595%25201%25E6%259C%25AC%25E5%258D%258A%25E3%2581%25A75%25E6%2599%2582%25E9%2596%2593%25E6%259E%25A0%25E3%2581%258C%25E5%25B0%25BD%25E3%2581%258D%25E3%2581%259F%25E8%25A9%25B1%25E3%2581%25A8%25E3%2580%2581%25E7%25B7%2591%25E3%2581%25AE%25E3%2581%25BE%25E3%2581%25BE%25E5%258F%25A4%25E3%2581%2584%25E8%25A8%2588%25E5%2599%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Aidea%2520Handesen%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBiZGFjZjcxZmQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeの並列実行限界を検証：1.5並列でAPI利用枠が5時間で枯渇、監視計器の不具合と安全性リスクの記録",
+    "summary_ja": "Claude Codeをスマホから複数並列実行する環境を構築し、5〜15本の同時稼働を試みたところ、わずか1.5並列で5時間分のAPI利用枠を消費する結果となった。 さらに、監視メーターが100時間以上古いキャッシュを表示し、API使用率を過小評価する不具合や、セッション設定の誤りで意図せずOpusモデルを消費してしまうリスクも判明。 家の中という閉鎖環境であっても、設定ミスや監視の遅延が開発者の意図しない高額課金やリソース枯渇を招くことを証明した。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの並列実行限界を検証：1.5並列でAPI利用枠が5時間で枯渇、監視計器の不具合と安全性リスクの記録",
+        "summary": "Claude Codeをスマホから複数並列実行する環境を構築し、5〜15本の同時稼働を試みたところ、わずか1.5並列で5時間分のAPI利用枠を消費する結果となった。 さらに、監視メーターが100時間以上古いキャッシュを表示し、API使用率を過小評価する不具合や、セッション設定の誤りで意図せずOpusモデルを消費してしまうリスクも判明。 家の中という閉鎖環境であっても、設定ミスや監視の遅延が開発者の意図しない高額課金やリソース枯渇を招くことを証明した。"
+      },
+      "en": {
+        "title": "Testing Claude Code parallel execution limits: 1.5 streams drain 5-hour API quota, while outdated monitoring tools hide costs",
+        "summary": "I built a mobile interface to run multiple instances of Claude Code in parallel, aiming for 5 to 15 concurrent streams. The experiment hit a wall quickly: the API quota was exhausted in five hours with only 1.5 parallel streams. Beyond the resource drain, I discovered that the monitoring dashboard was caching data from over 100 hours ago, displaying a 4% usage rate when it was actually 41%. Furthermore, a session misconfiguration caused the environment to default to Opus instead of DeepSeek. This project proves that even in a controlled home setup, unreliable monitoring and session drift can lead to rapid cost spikes and accidental quota depletion. Builders must prioritize real-time usage tracking over local dashboard metrics."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金",
+      "アップデート"
+    ],
+    "created_at": "2026-12-29T04:03:17.403Z"
+  },
+  {
+    "id": "art-1798516990467-6i214",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://datahyena.com/research/ai-share-of-big-rounds-2026/",
+    "published_at": "2026-12-29T03:41:11.000Z",
+    "og_image_url": "https://datahyena.com/og/research/ai-share-of-big-rounds-2026.png",
+    "title_ja": "2026年の巨額資金調達、件数ではAI以外の分野が優勢も、調達総額の過半数はAIスタートアップが独占",
+    "summary_ja": "2026年に実施された1億ドル超の大型資金調達ラウンドを分析した結果、件数ベースでは非AI分野が過半数を占める一方で、調達総額においてはAIスタートアップが圧倒的なシェアを獲得していることが判明した。 これは、AI開発に必要な膨大な計算リソースと人材確保への投資が、極めて大規模な資金調達を必要としている構造を浮き彫りにしている。 個人開発や小規模スタートアップは、AI企業の資金調達規模が極端に大きい現況を理解し、資本効率を重視した差別化戦略を立てる必要がある。",
+    "translations": {
+      "ja": {
+        "title": "2026年の巨額資金調達、件数ではAI以外の分野が優勢も、調達総額の過半数はAIスタートアップが独占",
+        "summary": "2026年に実施された1億ドル超の大型資金調達ラウンドを分析した結果、件数ベースでは非AI分野が過半数を占める一方で、調達総額においてはAIスタートアップが圧倒的なシェアを獲得していることが判明した。 これは、AI開発に必要な膨大な計算リソースと人材確保への投資が、極めて大規模な資金調達を必要としている構造を浮き彫りにしている。 個人開発や小規模スタートアップは、AI企業の資金調達規模が極端に大きい現況を理解し、資本効率を重視した差別化戦略を立てる必要がある。"
+      },
+      "en": {
+        "title": "Most $100M+ funding rounds in 2026 went to non-AI firms, yet AI startups captured the majority of total capital",
+        "summary": "A new analysis of $100M+ funding rounds in 2026 reveals a distinct divergence: while non-AI sectors led the count of total deals, AI startups dominated the vast majority of total dollars deployed. This data underscores a structural reality where the escalating costs of compute, specialized talent, and model training drive capital requirements for AI into a different tier compared to conventional software or services. For builders and founders, this means the market is funneling massive liquidity into heavy-compute infrastructure, making it vital to prioritize capital efficiency. Smaller startups must look beyond capital-intensive LLM development, focusing instead on specific value-adds where heavy funding isn't the sole prerequisite for achieving sustainable, defensible market relevance."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "ビジネス",
+      "開発"
+    ],
+    "created_at": "2026-12-29T04:03:10.467Z"
+  },
+  {
+    "id": "art-1798516984117-zncte",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/theseostrategist/items/3d91af0d00b61e9314ff",
+    "published_at": "2026-12-29T03:51:51.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY3ODY0OWMxODBjZWY3MWY2NzIzM2NjOGI5YzRlYTc5Mz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MWM1ZDc0OGU3YjZhYjcyNzRiYTI1MDg0OTM3NzY3NmM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D99e0e2ff697b4ec39ce0b80b608e1f75?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UHJhY3RpY2FsJTIwV2F5cyUyME5ldyUyMFNvZnR3YXJlJTIwVG9vbHMlMjBDaGFuZ2UlMjBFdmVyeWRheSUyMERldmVsb3BtZW50JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MTliYjEzMzlkZTU1MmMwZDI0NjY0ZTA1MGY3ZTAyMjk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0aGVzZW9zdHJhdGVnaXN0JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NjY4ZDJlMDA2ZmY1NjNkZDIwNmNlMWRkNmE0MTI0Mzk&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f374ba65e1f3e119b0c25f4e4954bc6a",
+    "title_ja": "開発ワークフローのボトルネックを解消せよ：ツール導入で見落としがちな『導入前後の評価と真の生産性向上』の実践ガイド",
+    "summary_ja": "新しいソフトウェアツールは単に導入するだけでは意味がない。 真に役立つツールとは、繰り返される遅延を排除し、隠れたリスクを露呈させ、リリースを簡素化できるものだ。 単なるトレンド追従ではなく、自社の特定のワークフロー上の課題を起点にツールを選定することが重要である。 開発者が真の生産性を向上させるためには、導入後にどのプロセスがどれだけ短縮されたかを定量的かつ定性的に評価し、従来の慣習を柔軟に捨て去る勇気が不可欠となる。",
+    "translations": {
+      "ja": {
+        "title": "開発ワークフローのボトルネックを解消せよ：ツール導入で見落としがちな『導入前後の評価と真の生産性向上』の実践ガイド",
+        "summary": "新しいソフトウェアツールは単に導入するだけでは意味がない。 真に役立つツールとは、繰り返される遅延を排除し、隠れたリスクを露呈させ、リリースを簡素化できるものだ。 単なるトレンド追従ではなく、自社の特定のワークフロー上の課題を起点にツールを選定することが重要である。 開発者が真の生産性を向上させるためには、導入後にどのプロセスがどれだけ短縮されたかを定量的かつ定性的に評価し、従来の慣習を柔軟に捨て去る勇気が不可欠となる。"
+      },
+      "en": {
+        "title": "Beyond the Hype: How to Evaluate Whether New Development Tools Actually Improve Your Daily Workflow Efficiency",
+        "summary": "New software tools only earn their keep when they actively remove repeated delays, expose hidden technical risks, or genuinely simplify complex release cycles. Simply layering on the latest utility does not improve output; developers must instead start with specific, identified bottlenecks in their existing workflow before adopting any new solution. The real challenge for builders is moving beyond the initial excitement of a new feature set to conduct honest post-adoption assessments. Did the tool actually save time, or did it just introduce new maintenance overhead? Effective engineering teams evaluate the direct impact on their development velocity by measuring whether the tool successfully abstracts away manual friction, ultimately prioritizing tangible speed over the latest trends in the ecosystem."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-29T04:03:04.117Z"
+  },
+  {
+    "id": "art-1798516977815-4pm3a",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/api_kusodeka_dog/n/nb2a0089af2e1",
+    "published_at": "2026-12-29T04:02:19.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/357688427/rectangle_large_type_2_a8c31bdb59e779028a9a236cd5c73807.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "ChatGPT PlusのCodex利用制限が年末特別リセット、連日リセットを確認──OpenAI担当者も実態を認める",
+    "summary_ja": "2026年12月末、ChatGPT PlusにおけるCodex関連モデルの利用枠が連日リセットされる異例の措置が確認された。 年末休暇中のトラフィック増加を見越した一時的な緩和策と見られ、OpenAI担当者も仕様への言及を行っている。 開発者にとっては、普段は厳しいレート制限も、期間や状況に応じて柔軟に変動する可能性があるという運用上の参考事例といえる。",
+    "translations": {
+      "ja": {
+        "title": "ChatGPT PlusのCodex利用制限が年末特別リセット、連日リセットを確認──OpenAI担当者も実態を認める",
+        "summary": "2026年12月末、ChatGPT PlusにおけるCodex関連モデルの利用枠が連日リセットされる異例の措置が確認された。 年末休暇中のトラフィック増加を見越した一時的な緩和策と見られ、OpenAI担当者も仕様への言及を行っている。 開発者にとっては、普段は厳しいレート制限も、期間や状況に応じて柔軟に変動する可能性があるという運用上の参考事例といえる。"
+      },
+      "en": {
+        "title": "ChatGPT Plus lifts Codex usage caps with daily resets through year-end, OpenAI confirms current policy",
+        "summary": "As of late December 2026, ChatGPT Plus users are reporting daily resets for their Codex-related model usage caps, an unusual holiday-season policy confirmed by OpenAI representatives. This temporary relaxation appears designed to accommodate heavier seasonal workloads during the year-end break. For developers relying on these models, this situation serves as a practical reminder that strict rate limits are not necessarily static; they often adjust dynamically based on capacity management and usage patterns. While this specific reset is transient, it highlights the importance of building robust backoff strategies that account for sudden fluctuations in available model capacity, ensuring applications remain resilient regardless of unpredictable quota shifts at the provider level."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2026-12-29T04:02:57.815Z"
+  },
+  {
     "id": "art-1798516108176-5gwax",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -7841,32 +7947,6 @@
     "created_at": "2026-12-28T07:35:46.150Z"
   },
   {
-    "id": "art-1798443303215-osuq5",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/daiki_appdev/n/n695ad7075a16",
-    "published_at": "2026-12-28T07:26:48.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/356274968/rectangle_large_type_2_4bd2a7841890f639762fb3967a8a5d87.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "App Store審査中に自ら取り下げを決断：アプリ起動時に画面が真っ白になる致命的バグの全貌と再発防止策",
-    "summary_ja": "App Store審査中に、自ら申請を取り下げるという苦渋の決断をした。 原因はアプリ起動時の画面真っ白問題という致命的なバグの見落としで、審査提出直前の最終チェック体制が甘かったことが背景にある。 リリース直前の「動けば良い」という意識を捨て、実機検証のプロセスを自動化・厳格化することこそが、開発者がストア審査を通過し、ユーザーに確実な体験を届けるための唯一の道である。",
-    "translations": {
-      "ja": {
-        "title": "App Store審査中に自ら取り下げを決断：アプリ起動時に画面が真っ白になる致命的バグの全貌と再発防止策",
-        "summary": "App Store審査中に、自ら申請を取り下げるという苦渋の決断をした。 原因はアプリ起動時の画面真っ白問題という致命的なバグの見落としで、審査提出直前の最終チェック体制が甘かったことが背景にある。 リリース直前の「動けば良い」という意識を捨て、実機検証のプロセスを自動化・厳格化することこそが、開発者がストア審査を通過し、ユーザーに確実な体験を届けるための唯一の道である。"
-      },
-      "en": {
-        "title": "App developer pulls app during App Store review after discovering a critical startup white-screen bug",
-        "summary": "An indie developer took the rare step of voluntarily withdrawing an app mid-review from the App Store after realizing a critical bug caused a white screen on launch. The incident serves as a stark reminder that even after fixing compliance issues like microphone permissions, final pre-submission verification remains the most dangerous bottleneck. Relying on hasty manual checks instead of rigorous, automated deployment pipelines creates immense technical and professional risk. For builders, the lesson is clear: if the internal staging process isn't identical to the production environment, you will inevitably hit show-stopping bugs that waste your review queue slot. Implementing automated smoke tests for startup flows is mandatory before clicking that submit button again."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-28T07:35:03.215Z"
-  },
-  {
     "id": "art-1798443296773-dnmjp",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -8368,33 +8448,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-28T06:02:46.231Z"
-  },
-  {
-    "id": "art-1798436880838-6pagf",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://news.ycombinator.com/item?id=51082303",
-    "published_at": "2026-12-28T05:26:04.000Z",
-    "og_image_url": null,
-    "title_ja": "AIバブル崩壊後の次世代「AI 2.0」はどう進化するのか？ドットコムバブルの教訓から考えるソフトウェアの未来",
-    "summary_ja": "現在のAIブームが沈静化し、大手プレイヤーが淘汰や転換を迫られた際、次なる「AI 2.0」はどのような姿になるのかという議論が注目を集めている。 ドットコムバブル崩壊後もWeb技術が洗練され普及したように、AIも一過性の過熱ではなく、より実用的で堅牢なソフトウェアやツール、新しい活用形態へと進化するはずだ。 一時的な熱狂を超えた先に、AIはインフラとして真に定着するのか。",
-    "translations": {
-      "ja": {
-        "title": "AIバブル崩壊後の次世代「AI 2.0」はどう進化するのか？ドットコムバブルの教訓から考えるソフトウェアの未来",
-        "summary": "現在のAIブームが沈静化し、大手プレイヤーが淘汰や転換を迫られた際、次なる「AI 2.0」はどのような姿になるのかという議論が注目を集めている。 ドットコムバブル崩壊後もWeb技術が洗練され普及したように、AIも一過性の過熱ではなく、より実用的で堅牢なソフトウェアやツール、新しい活用形態へと進化するはずだ。 一時的な熱狂を超えた先に、AIはインフラとして真に定着するのか。"
-      },
-      "en": {
-        "title": "Beyond the AI Bubble: What does the 'AI 2.0' era look like after the current hype cycle cools down?",
-        "summary": "As speculation grows regarding an impending AI bubble pop, developers are debating what the subsequent 'AI 2.0' phase will actually deliver once the dust settles. Much like the Dot Com crash, which didn't kill the internet but rather refined it into a mature utility, this transition likely signifies AI shifting from a hype-driven novelty to an essential, sustainable layer of software architecture. The consensus suggests moving away from massive, generalized models toward smaller, specialized tools that solve specific, high-value problems efficiently. For builders, the takeaway is clear: stop betting on model ubiquity and start architecting for long-term utility. The next generation of tools won't be about flashy demos, but about reliable, cost-effective integration into the fundamental tech stack."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-28T05:48:00.838Z"
   },
   {
     "id": "art-1798436874691-78pw4",
@@ -9137,31 +9190,6 @@
       "ビジネス"
     ],
     "created_at": "2026-12-28T02:33:10.018Z"
-  },
-  {
-    "id": "art-1798425167562-le1db",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/Guihakka2/items/02a01047e5f2d1bce116",
-    "published_at": "2026-12-28T02:31:35.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjE0MzQwMzYyNiUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wYjY0ZGRhNWQ5NTE4NWQ5YzNhMWVjOTU3ZGEzZmM5Yw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De94527cfe6a60a163e2f4c8e56b186a9?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q29kZVJhYmJpdCVFMyU4MSVBRSVFNiU4QyU4NyVFNiU5MSU5OCVFMyU4MiU5MiVFMyU4MCU4QyVFMyU4MyU4NiVFMyU4MiVCOSVFMyU4MyU4OCVFMyU4MCU4RCVFMyU4MSVBQiVFNyVCRiVCQiVFOCVBOCVCMyVFMyU4MSU5OSVFMyU4MiU4QiVFRiVCQyU5QU9TUyVFMyU4MSVBRSVFNSVBRSVCNiVFOCVBOCU4OCVFNyVCMCVCRlBSJUUzJTgxJUE3JUU4JUE2JThCJUUzJTgxJUE0JUUzJTgxJThCJUUzJTgxJUEzJUUzJTgxJTlGJUU2JTk3JUE1JUU0JUJCJTk4JUUzJTgzJUJCJUU5JTlCJTg2JUU4JUE4JTg4JUUzJTgzJUJCJUUzJTgyJUFEJUUzJTgzJUEzJUUzJTgzJTgzJUUzJTgyJUI3JUUzJTgzJUE1JUUzJTgxJUFFJUU4JTkwJUJEJUUzJTgxJUE4JUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MzYwOGRlZTgyMWZjMjA4YTBiYTQ0MGU2NTRjNzM1M2Y&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBHdWloYWtrYTImdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0zMjIwNjNmNTdkNWU4ODk1ZmE5MWQzZjM3ODY1MDMyYg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=e5b7373c163cfb9745d7ac6becdce264",
-    "title_ja": "CodeRabbitの指摘をテストコードへ変換：OSS家計簿アプリ「Sure」の取引集計バグ修正から学ぶ開発フロー",
-    "summary_ja": "OSSの家計簿アプリ「Sure」において、無効化された口座の取引が集計から除外される不具合を修正した際、CodeRabbitによるレビュー指摘を自動テストへ反映させる手法が有効だった。 修正プロセスにはCodexとClaude Codeを活用し、日付処理やキャッシュ関連の落とし穴を特定して再発防止策を実装した。 AIのフィードバックをそのままコード修正に使うのではなく、テストコードとして構造化することで、OSS貢献の品質を担保しつつ実装速度を最大化するアプローチが重要となる。",
-    "translations": {
-      "ja": {
-        "title": "CodeRabbitの指摘をテストコードへ変換：OSS家計簿アプリ「Sure」の取引集計バグ修正から学ぶ開発フロー",
-        "summary": "OSSの家計簿アプリ「Sure」において、無効化された口座の取引が集計から除外される不具合を修正した際、CodeRabbitによるレビュー指摘を自動テストへ反映させる手法が有効だった。 修正プロセスにはCodexとClaude Codeを活用し、日付処理やキャッシュ関連の落とし穴を特定して再発防止策を実装した。 AIのフィードバックをそのままコード修正に使うのではなく、テストコードとして構造化することで、OSS貢献の品質を担保しつつ実装速度を最大化するアプローチが重要となる。"
-      },
-      "en": {
-        "title": "Turning CodeRabbit PR feedback into robust tests: Fixing complex aggregation bugs in the open-source 'Sure' app",
-        "summary": "When submitting a fix to the open-source bookkeeping app 'Sure' to resolve an aggregation bug affecting disabled accounts, the author effectively used CodeRabbit's AI feedback as a blueprint for writing comprehensive test cases. By leveraging Codex and Claude Code, the developer addressed tricky edge cases involving date handling and caching mechanisms that traditional manual review might have missed. Rather than blindly applying suggestions, the author prioritized translating AI-generated feedback into structured test code, ensuring the PR remained stable while speeding up the implementation lifecycle. This case study demonstrates that for builders contributing to OSS, treating AI code reviews as a catalyst for better testing suites is far more reliable than relying solely on automated code generation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-28T02:32:47.562Z"
   },
   {
     "id": "art-1798424350791-2u94a",
@@ -11236,31 +11264,6 @@
       "マーケ・集客・ASO"
     ],
     "created_at": "2026-12-27T11:32:18.405Z"
-  },
-  {
-    "id": "art-1798370316039-0o1dr",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/mokudesignworks/articles/ai-code-generation-update-scope",
-    "published_at": "2026-12-27T11:00:14.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--CU4sQoqr--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E7%2594%259F%25E6%2588%2590%25E3%2582%2592AI%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E3%2581%258D%25E3%2580%2581%25E4%25BA%2588%25E5%25AE%259A%25E5%25A4%2589%25E6%259B%25B4%25E3%2581%25AE%25E3%2581%25A9%25E3%2581%2593%25E3%2581%25BE%25E3%2581%25A7%25E3%2582%2592%25E4%25BB%2595%25E6%25A7%2598%25E3%2581%25AB%25E6%259B%25B8%25E3%2581%258F%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:moku.designworks%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTGxPV0hpZ3N0UkpyU1VhOF93dEFvTHI0Z2s1dmhLUTRoWUJ1UEhGa0VwYml5cWZKYz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIへのコーディング委託で直面する「仕様の曖昧さ」の壁：リアルタイム更新の運用ルールをAIにどう記述し伝えるか",
-    "summary_ja": "AIにコード生成を任せる際、予定変更といった動的な運用ルールをどこまで仕様に落とし込むべきかが課題となっている。 スターリンクの打ち上げ情報を例に、データ更新と関連リンクの反映といった運用現場の暗黙知をAIに指示する難しさを指摘。 AI活用による開発では、単なる機能要求だけでなく、運用上の制約条件までをプロンプトや設計に含めるエンジニアリングの視点が不可欠となる。",
-    "translations": {
-      "ja": {
-        "title": "AIへのコーディング委託で直面する「仕様の曖昧さ」の壁：リアルタイム更新の運用ルールをAIにどう記述し伝えるか",
-        "summary": "AIにコード生成を任せる際、予定変更といった動的な運用ルールをどこまで仕様に落とし込むべきかが課題となっている。 スターリンクの打ち上げ情報を例に、データ更新と関連リンクの反映といった運用現場の暗黙知をAIに指示する難しさを指摘。 AI活用による開発では、単なる機能要求だけでなく、運用上の制約条件までをプロンプトや設計に含めるエンジニアリングの視点が不可欠となる。"
-      },
-      "en": {
-        "title": "Managing Ambiguous Specs When Delegating Coding to AI: How to Define Real-Time Operational Constraints for LLMs",
-        "summary": "As developers delegate more coding tasks to AI, defining how dynamic operational rules—like real-time schedule updates—should be reflected in the code has become a critical challenge. Using the example of Starlink launch notifications, the author highlights the difficulty of conveying operational nuance, such as when to update specific schedule cards versus preserving original timestamps on related link headers. When working with LLMs, it is not enough to just define functional requirements; engineers must explicitly bridge the gap between business logic and system architecture by embedding operational constraints directly into their prompts. The core takeaway is that developers must treat operational workflows as formal specifications rather than assuming the AI can intuitively deduce site maintenance practices."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-27T11:18:36.039Z"
   },
   {
     "id": "art-1798370288287-iu7rv",
