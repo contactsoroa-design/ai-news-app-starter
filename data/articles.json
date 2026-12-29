@@ -1,5 +1,108 @@
 [
   {
+    "id": "art-1798532308703-glkta",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.cloudanix.com/learn/ai-agents-are-using-your-cloud-credentials",
+    "published_at": "2026-12-29T08:06:35.000Z",
+    "og_image_url": "https://www.cloudanix.com/images/learn/ai-agents-are-using-your-cloud-credentials.webp",
+    "title_ja": "AIエージェントによるクラウド環境へのアクセス権限リスク、認証情報管理と監査ログの必須化で防ぐセキュリティ対策の要点",
+    "summary_ja": "AIエージェントがクラウドサービスへアクセスする際、過剰なIAM権限やハードコードされた認証情報が深刻なセキュリティリスクを引き起こしている。 特に、自動化プロセスが広範な環境権限を持つ場合、侵害時の被害が甚大になるため、最小権限の原則の適用とリアルタイムの監査ログ監視が不可欠だ。 開発者はエージェントをデプロイする前に、一時的な認証情報（STSなど）の使用と、不審な挙動を検知するガードレールの構築を優先すべきである。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントによるクラウド環境へのアクセス権限リスク、認証情報管理と監査ログの必須化で防ぐセキュリティ対策の要点",
+        "summary": "AIエージェントがクラウドサービスへアクセスする際、過剰なIAM権限やハードコードされた認証情報が深刻なセキュリティリスクを引き起こしている。 特に、自動化プロセスが広範な環境権限を持つ場合、侵害時の被害が甚大になるため、最小権限の原則の適用とリアルタイムの監査ログ監視が不可欠だ。 開発者はエージェントをデプロイする前に、一時的な認証情報（STSなど）の使用と、不審な挙動を検知するガードレールの構築を優先すべきである。"
+      },
+      "en": {
+        "title": "Managing AI agent security risks: Protecting cloud credentials, IAM permissions, and implementing strict audit logs for production",
+        "summary": "As AI agents increasingly interface with cloud environments, they introduce critical vulnerabilities stemming from hardcoded secrets and over-privileged IAM roles. If an automated agent holds broad administrative permissions, any compromise can result in catastrophic lateral movement across the entire infrastructure. This guide emphasizes that relying on static credentials is no longer sufficient; builders must shift to dynamic, short-lived tokens like AWS STS and mandate comprehensive audit logging for every agent action. For developers deploying autonomous systems, the priority is to apply the principle of least privilege while simultaneously building real-time monitoring guardrails to detect anomalous API calls. Securing the cloud layer requires treating AI agent access as a high-risk entry point requiring the same rigor as human privileged access."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "開発"
+    ],
+    "created_at": "2026-12-29T08:18:28.703Z"
+  },
+  {
+    "id": "art-1798532301725-d3aqk",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/educraftlab/items/91dcbdb79882be4f70af",
+    "published_at": "2026-12-29T08:10:18.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSTFqMDBndUNMLU1kSzE5V1NfTXN6cXNjWWhJcFI3M2k5Nmd5a21Rd3NLSFMtWldRJTNEczk2LWM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWJhY2U1YjgyNjZlZWM5M2I4NWFjZTcwYjBhYjc3YWM3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De93080296e761029e8e65d4390d94467?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R29vZ2xlJTIwRHJpdmUlRTUlODUlQjElRTYlOUMlODklRTMlODMlOTUlRTMlODIlQTklRTMlODMlQUIlRTMlODMlODAlRTMlODElQThzdGF0ZS5qc29uJUUzJTgxJUE3JUU0JUJEJTlDJUUzJTgyJThCJUUzJTgwJTgxJUU4JUE0JTg3JUU2JTk1JUIwQUklRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODglRTMlODElQUUlRTglQkIlQkQlRTklODclOEYlRTMlODIlQUElRTMlODMlQkMlRTMlODIlQjElRTMlODIlQjklRTMlODMlODglRTMlODMlQUMlRTMlODMlQkMlRTMlODIlQjclRTMlODMlQTclRTMlODMlQjMlRTglQTglQUQlRTglQTglODgmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hMDc0ODlkZDIxNjUwZWZkYjE2MGVhNzFkMjIyYTc3Mw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBlZHVjcmFmdGxhYiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWM3ZTRkYmIwMjYyZTFhZDllYzVlNTgxMmI5NTNjN2Rj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6a29e04ed0d78d7d374a81ddd6b421af",
+    "title_ja": "Google Driveとstate.jsonで構築する軽量AIエージェント・オーケストレーション、通知依存から脱却したタスク管理の仕組み",
+    "summary_ja": "複数のAIエージェントや自動化ジョブを連携させる際、メールや通知をキューとして使うのは未処理タスクの追跡が困難だ。 本記事では、Google Driveの共有フォルダをエージェント間の共有ストレージとし、JSON形式のステータスファイルでタスクの状態を厳密に管理する軽量なオーケストレーション手法を解説する。 複雑なミドルウェアを導入せずとも、ファイルベースの排他制御だけでエージェント連携を堅牢に保つ実用的なアーキテクチャだ。",
+    "translations": {
+      "ja": {
+        "title": "Google Driveとstate.jsonで構築する軽量AIエージェント・オーケストレーション、通知依存から脱却したタスク管理の仕組み",
+        "summary": "複数のAIエージェントや自動化ジョブを連携させる際、メールや通知をキューとして使うのは未処理タスクの追跡が困難だ。 本記事では、Google Driveの共有フォルダをエージェント間の共有ストレージとし、JSON形式のステータスファイルでタスクの状態を厳密に管理する軽量なオーケストレーション手法を解説する。 複雑なミドルウェアを導入せずとも、ファイルベースの排他制御だけでエージェント連携を堅牢に保つ実用的なアーキテクチャだ。"
+      },
+      "en": {
+        "title": "Building a Lightweight AI Agent Orchestration Layer Using Google Drive Shared Folders and State Files for Robust Task Management",
+        "summary": "Coordinating multiple AI agents or automated jobs through email alerts or chat notifications often creates a fragmented workflow where tracking pending tasks becomes impossible. This guide presents a streamlined alternative: using Google Drive shared folders as persistent storage, coupled with a central state.json file to maintain an immutable record of task progress. By implementing file-based mutual exclusion and polling, developers can achieve reliable cross-agent orchestration without deploying complex queue infrastructure or heavyweight middleware services. This design provides a pragmatic, low-overhead solution for managing agent state, ensuring that every task is tracked, validated, and completed, effectively decoupling your agent workflows from unreliable notification systems while keeping the architecture simple, accessible, and remarkably easy to debug during production deployment."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-29T08:18:21.725Z"
+  },
+  {
+    "id": "art-1798532295229-4ypn0",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/akichi2043/n/n45ccb2847be1",
+    "published_at": "2026-12-29T08:15:38.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/357806459/rectangle_large_type_2_690f952c59602482063d85b7785b3718.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "キャラデザのマンネリ化を打破するWebアプリ「キャラ衣装ガチャ」を開発、ランダム生成でアイデアのヒントを自動提案",
+    "summary_ja": "キャラクターデザインの際に、シルエットや配色のパターンが固定化して悩む課題を解決するため、Webアプリ「キャラ衣装ガチャ」を個人開発した。 ランダムに生成される衣装の組み合わせをヒントとして提示し、気に入った要素だけを抽出することで、ゼロからのデザイン構築を効率化する。 単なるツール開発に留まらず、自分の創作活動におけるボトルネックを解消する「身の丈に合った」小規模開発のアプローチとして有用だ。",
+    "translations": {
+      "ja": {
+        "title": "キャラデザのマンネリ化を打破するWebアプリ「キャラ衣装ガチャ」を開発、ランダム生成でアイデアのヒントを自動提案",
+        "summary": "キャラクターデザインの際に、シルエットや配色のパターンが固定化して悩む課題を解決するため、Webアプリ「キャラ衣装ガチャ」を個人開発した。 ランダムに生成される衣装の組み合わせをヒントとして提示し、気に入った要素だけを抽出することで、ゼロからのデザイン構築を効率化する。 単なるツール開発に留まらず、自分の創作活動におけるボトルネックを解消する「身の丈に合った」小規模開発のアプローチとして有用だ。"
+      },
+      "en": {
+        "title": "Developer builds 'Character Costume Gacha' web app to break design ruts via randomized character aesthetic suggestions",
+        "summary": "To overcome the common creative hurdle of repetitive character silhouettes and predictable color palettes, a developer built a web app called 'Character Costume Gacha.' The tool generates random outfit combinations, allowing users to pick and choose elements that resonate rather than struggling to brainstorm from scratch. By treating character design as a generative process, the tool significantly lowers the friction of initial concepting. This project serves as a practical reminder for builders that micro-SaaS tools or simple utilities solving a specific, recurring creative pain point can be more valuable than complex features. It highlights how focusing on personal workflow bottlenecks is often the most effective path toward creating useful, niche software that others will find immediately practical for their own creative pipelines."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-29T08:18:15.229Z"
+  },
+  {
+    "id": "art-1798532287590-7eq8a",
+    "source_id": "source-producthunt-ai",
+    "source_name": "Product Hunt (AI Category)",
+    "url": "https://www.producthunt.com/products/step-3-5-flash",
+    "published_at": "2026-12-29T03:06:07.000Z",
+    "og_image_url": null,
+    "title_ja": "StepFunが長時間のエンジニアリングタスクを自律完遂するAIコーディングエージェント「Step Code」を公開",
+    "summary_ja": "StepFun社は、長時間のソフトウェア開発タスクを自律的に完遂するためのコーディングエージェント「Step Code」をリリースした。 従来の一過性コード生成と異なり、複雑なリポジトリの修正や依存関係の管理など、時間のかかる作業を安定して処理することに特化している。 AIによるコード生成が普及する中で、今後は断片的な生成ではなく、プロジェクト全体の設計意図を維持しながら長期間のコンテキストを保持できるエージェントへのシフトが不可欠となる。",
+    "translations": {
+      "ja": {
+        "title": "StepFunが長時間のエンジニアリングタスクを自律完遂するAIコーディングエージェント「Step Code」を公開",
+        "summary": "StepFun社は、長時間のソフトウェア開発タスクを自律的に完遂するためのコーディングエージェント「Step Code」をリリースした。 従来の一過性コード生成と異なり、複雑なリポジトリの修正や依存関係の管理など、時間のかかる作業を安定して処理することに特化している。 AIによるコード生成が普及する中で、今後は断片的な生成ではなく、プロジェクト全体の設計意図を維持しながら長期間のコンテキストを保持できるエージェントへのシフトが不可欠となる。"
+      },
+      "en": {
+        "title": "StepFun Launches Step Code, a Specialized AI Engineering Agent Designed to Handle Complex and Long-Running Development Tasks",
+        "summary": "StepFun has officially unveiled Step Code, a new autonomous coding agent engineered specifically to tackle long-running software engineering tasks. Unlike typical LLM-based tools that focus on generating snippets or isolated functions, this agent maintains state across extended development sessions, allowing it to navigate complex repositories, manage intricate dependency updates, and execute multi-step logic without losing context. As AI-assisted coding evolves, the industry is shifting from one-off code generation to agents capable of executing end-to-end tasks with persistence. For builders, this signifies that reliability and long-term context retention are becoming the critical metrics for developer agents, moving beyond simple speed benchmarks to actual project-level completion."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2026-12-29T08:18:07.590Z"
+  },
+  {
     "id": "art-1798531382985-rm8mh",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7814,31 +7917,6 @@
     "created_at": "2026-12-28T11:47:50.687Z"
   },
   {
-    "id": "art-1798458462633-711dy",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/just_crocus563/n/na58233e925c5",
-    "published_at": "2026-12-28T11:46:52.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/357327973/rectangle_large_type_2_c2e417f5664c551e03b45de6d1cef0bd.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "「最初のボス」でプレイヤーが離脱する原因と対策：試験ではなく「授業」として戦闘の語彙を教え込む5ステップ設計術",
-    "summary_ja": "多くのゲームで最初のボスが「高すぎる壁」となり新規プレイヤーの離脱を招く主な理由は、操作や戦術の指導不足にある。 本稿では、最初のボスを単なる力試しではなく、予兆・防御・反撃の隙・フェーズ移行・攻撃手段という「戦闘の語彙」を教えるための「授業」として再定義する手法を解説する。 開発者は制作現場で陥りがちな難易度調整のミスを避け、プレイヤーが自然とゲームルールを学習できる構成を構築する必要がある。",
-    "translations": {
-      "ja": {
-        "title": "「最初のボス」でプレイヤーが離脱する原因と対策：試験ではなく「授業」として戦闘の語彙を教え込む5ステップ設計術",
-        "summary": "多くのゲームで最初のボスが「高すぎる壁」となり新規プレイヤーの離脱を招く主な理由は、操作や戦術の指導不足にある。 本稿では、最初のボスを単なる力試しではなく、予兆・防御・反撃の隙・フェーズ移行・攻撃手段という「戦闘の語彙」を教えるための「授業」として再定義する手法を解説する。 開発者は制作現場で陥りがちな難易度調整のミスを避け、プレイヤーが自然とゲームルールを学習できる構成を構築する必要がある。"
-      },
-      "en": {
-        "title": "How to design the first boss fight as a teaching moment instead of a difficulty spike for new players",
-        "summary": "The leading cause of player churn at the first boss fight is treating the encounter as a high-stakes exam rather than a structured learning environment. This guide argues that developers should reframe the initial boss as a classroom session that explicitly teaches five essential combat vocabularies: telegraphing, defensive maneuvers, counter-attack windows, phase transitions, and core offensive tools. By analyzing common failure patterns—such as poor pacing or lack of progressive challenge—builders can avoid the trap of overwhelming players with complexity. The core takeaway is that effective boss design must function as a tutorial, ensuring players master the game’s language before they are truly tested, thereby significantly improving retention during the critical early game phase."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-28T11:47:42.633Z"
-  },
-  {
     "id": "art-1798457579054-92a5t",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -8177,33 +8255,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-28T10:33:26.599Z"
-  },
-  {
-    "id": "art-1798453994125-rgb0d",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-    "published_at": "2026-12-28T10:28:05.000Z",
-    "og_image_url": null,
-    "title_ja": "Anthropicが生物学研究向け助成金プログラムを開始、AIによる科学的発見の加速と研究者の役割の変化に賛否両論",
-    "summary_ja": "Anthropicは、AIを活用した生物学研究を支援するための新たな助成金プログラムを開始した。 この取り組みは、AIが膨大なデータを解析し科学的発見を加速させる可能性を示す一方、人間がAIの指示に従う「ツール」へと変質する懸念も呼んでいる。 AI開発者が研究の方向性を左右する強力な主体となる中で、技術的な恩恵と倫理的な責任のバランスをどう取るべきか、今後のAI駆動型研究の在り方が問われている。",
-    "translations": {
-      "ja": {
-        "title": "Anthropicが生物学研究向け助成金プログラムを開始、AIによる科学的発見の加速と研究者の役割の変化に賛否両論",
-        "summary": "Anthropicは、AIを活用した生物学研究を支援するための新たな助成金プログラムを開始した。 この取り組みは、AIが膨大なデータを解析し科学的発見を加速させる可能性を示す一方、人間がAIの指示に従う「ツール」へと変質する懸念も呼んでいる。 AI開発者が研究の方向性を左右する強力な主体となる中で、技術的な恩恵と倫理的な責任のバランスをどう取るべきか、今後のAI駆動型研究の在り方が問われている。"
-      },
-      "en": {
-        "title": "Anthropic launches grant program for AI-driven biological research, sparking debate over accelerating discovery versus turning scientists into model tools",
-        "summary": "Anthropic has introduced a new grant program aimed at fueling biological research powered by artificial intelligence. While the initiative highlights the massive potential for AI to parse complex datasets and accelerate scientific breakthroughs, critics argue that this shift risks reducing human researchers to mere instruments serving AI models rather than intellectual drivers. As AI labs increasingly dictate the trajectory of academic research, the industry faces a growing ethical tension regarding the loss of human agency. For builders navigating the intersection of frontier AI and scientific inquiry, the core challenge is ensuring that powerful generative models remain augmentative tools for human discovery rather than black-box decision-makers that fundamentally reshape the purpose of scientific investigation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "ビジネス",
-      "アップデート"
-    ],
-    "created_at": "2026-12-28T10:33:14.125Z"
   },
   {
     "id": "art-1798453153773-c1c3o",
@@ -8835,32 +8886,6 @@
       "研究"
     ],
     "created_at": "2026-12-28T07:17:58.547Z"
-  },
-  {
-    "id": "art-1798442271890-q59lg",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/dayaa/items/3e95e662ce699884a131",
-    "published_at": "2026-12-28T07:16:49.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzNjc0NTE0JTJGYTE3MjlkOWViODJiYzQyMmVjN2M5Mzg3YmZhNWEyODJmYTZhMmI4YyUyRnhfbGFyZ2UucG5nJTNGMTc4NjM1Mzg2OT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YzgwMTc0ODMyMjhlZjBlMzYxN2VmNGQ2ZWIyMGU2NGM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D87a10c9da512d11cec3812bf747a9c22?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUI4JUUzJTgzJUE1JUUzJTgzJThCJUUzJTgyJUEyJUUzJTgyJUE4JUUzJTgzJUIzJUUzJTgyJUI4JUUzJTgzJThCJUUzJTgyJUEyJUUzJTgyJTkyJUU4JTgyJUIyJUUzJTgxJUE2JUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgxJUE4JUUzJTgxJUFGJUU0JUJEJTk1JUU0JUJBJThCJUUzJTgxJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NWJmNDMxZDA1Y2JiMWY2OTk0ZWNjZWFjYWYxY2M5MjA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBkYXlhYSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWZkNTU0MzdhMjZlYmRiNDM4OGQ1MDQwOTM5ZWEwNmUw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=27f1ba2359fb7006050fd2acdf8579e7",
-    "title_ja": "「ジュニアを採用しない」という短視眼的な採用戦略が招く、数年後の開発組織の深刻な人材不足と技術的負債の懸念",
-    "summary_ja": "コスト削減のためにジュニアエンジニアの採用を見送るトレンドが続いているが、これは将来的な開発現場の枯渇を招く危険な傾向である。 シニア層の供給過多と未経験層の減少という現在の歪な市場構造を放置すれば、長期的にチームの持続可能性は失われる。 現場を育てることは慈善活動ではなく、未来のリーダーシップと技術的な資産を確保するための戦略的投資であることを再認識すべきだ。",
-    "translations": {
-      "ja": {
-        "title": "「ジュニアを採用しない」という短視眼的な採用戦略が招く、数年後の開発組織の深刻な人材不足と技術的負債の懸念",
-        "summary": "コスト削減のためにジュニアエンジニアの採用を見送るトレンドが続いているが、これは将来的な開発現場の枯渇を招く危険な傾向である。 シニア層の供給過多と未経験層の減少という現在の歪な市場構造を放置すれば、長期的にチームの持続可能性は失われる。 現場を育てることは慈善活動ではなく、未来のリーダーシップと技術的な資産を確保するための戦略的投資であることを再認識すべきだ。"
-      },
-      "en": {
-        "title": "Why shunning junior engineering hires is a strategic failure that will cripple future tech team sustainability",
-        "summary": "The growing trend of bypassing junior engineering hires to save immediate costs is a myopic strategy that threatens the long-term health of development organizations. By focusing solely on seasoned talent, companies are exacerbating a market imbalance where senior roles are saturated while the pipeline for future engineers completely dries up. This creates a critical talent void that will haunt tech teams years down the line when mentorship-heavy roles are finally needed but cannot be filled. Viewing junior talent as an investment in future leadership rather than a training burden is essential for sustainable growth. For engineering managers, the lesson is clear: treating talent cultivation as a luxury rather than a core operational requirement is a recipe for inevitable technical and organizational decline."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-28T07:17:51.891Z"
   },
   {
     "id": "art-1798441368334-jgy84",
@@ -24016,32 +24041,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-21T08:03:25.468Z"
-  },
-  {
-    "id": "art-1797840195131-no52p",
-    "source_id": "source-producthunt-ai",
-    "source_name": "Product Hunt (AI Category)",
-    "url": "https://www.producthunt.com/products/raycast",
-    "published_at": "2026-12-20T18:44:55.000Z",
-    "og_image_url": null,
-    "title_ja": "Raycast、Claude CodeとCodexを統合した「Raycast Agents」を発表―AIによるコマンドライン操作をmacOSアプリで完結",
-    "summary_ja": "macOSランチャーのRaycastが、Claude CodeおよびCodexを直接アプリ内で実行できる「Raycast Agents」を公開した。 ターミナルを切り替えずにAIエージェントへコード作成やタスク実行を直接指示可能となり、開発ワークフローを効率化する。 単なるチャットボットではなく、実行環境をOSレベルで統合することで、コンテキストスイッチを最小化し、開発者が本来集中すべきコード記述への復帰を加速させる強力なツールとなる。",
-    "translations": {
-      "ja": {
-        "title": "Raycast、Claude CodeとCodexを統合した「Raycast Agents」を発表―AIによるコマンドライン操作をmacOSアプリで完結",
-        "summary": "macOSランチャーのRaycastが、Claude CodeおよびCodexを直接アプリ内で実行できる「Raycast Agents」を公開した。 ターミナルを切り替えずにAIエージェントへコード作成やタスク実行を直接指示可能となり、開発ワークフローを効率化する。 単なるチャットボットではなく、実行環境をOSレベルで統合することで、コンテキストスイッチを最小化し、開発者が本来集中すべきコード記述への復帰を加速させる強力なツールとなる。"
-      },
-      "en": {
-        "title": "Raycast launches Agents to run Claude Code and Codex directly inside your macOS development workflow",
-        "summary": "Raycast has introduced 'Raycast Agents,' a significant expansion that integrates AI coding assistants like Claude Code and Codex directly into its macOS launcher environment. By moving these agents from the command line into a native app interface, developers can execute coding tasks, debugging, and command execution without context-switching between terminal windows. This shift effectively bridges the gap between intent and execution, turning the launcher into an active development workspace rather than a simple search utility. For builders, this represents a new paradigm where the OS interface functions as the primary driver for AI agent interactions, drastically reducing the friction involved in managing terminal-based AI workflows while maintaining deep integration with your local project files."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-21T08:03:15.131Z"
   },
   {
     "id": "art-1797840184796-5v6zc",
