@@ -1,5 +1,32 @@
 [
   {
+    "id": "art-1798623156609-ti0tc",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/honeycomb/articles/three-way-ai-voice-speculative-eval",
+    "published_at": "2026-12-30T09:01:09.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--h5grBMx_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI2%25E4%25BD%2593%25E3%2581%25A8%25E3%2581%25AE3%25E4%25BA%25BA%25E9%259F%25B3%25E5%25A3%25B0%25E9%2580%259A%25E8%25A9%25B1%25E3%2581%25A7%25E3%2580%25812.1%25E7%25A7%2592%25E3%2581%25AE%25E7%259B%25B4%25E5%2588%2597%25E5%25BE%2585%25E3%2581%25A1%25E3%2582%25920ms%25E3%2581%25AB%25E9%259A%25A0%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Hanikamu%2520%25EF%25BD%259C%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%2588%25E3%2583%2583%25E3%2583%2597%25E5%25B8%25B8%25E9%25A7%2590...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M5NjBhOGI1YmIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Discord音声通話でAI2体と会話する際の「2.1秒の待ち時間」を0msに削減した仕組み、裏方の「会話ディレクター」と先読み処理の最適化",
+    "summary_ja": "個人開発のAIキャラクター2体との3人通話で発生した、会話ディレクター導入による毎ターン4.5秒以上の沈黙を解消した手法を解説。 サーバーの逐次処理による「2.1秒の直列待ち」を排除するため、AIの応答生成中に「次の台詞の選定」を並列処理させる先読みアルゴリズムを実装した。 API通信のボトルネックをいかに隠蔽するかというアーキテクチャの工夫は、リアルタイム性を重視するAI音声アプリ開発者にとって重要な知見となる。",
+    "translations": {
+      "ja": {
+        "title": "Discord音声通話でAI2体と会話する際の「2.1秒の待ち時間」を0msに削減した仕組み、裏方の「会話ディレクター」と先読み処理の最適化",
+        "summary": "個人開発のAIキャラクター2体との3人通話で発生した、会話ディレクター導入による毎ターン4.5秒以上の沈黙を解消した手法を解説。 サーバーの逐次処理による「2.1秒の直列待ち」を排除するため、AIの応答生成中に「次の台詞の選定」を並列処理させる先読みアルゴリズムを実装した。 API通信のボトルネックをいかに隠蔽するかというアーキテクチャの工夫は、リアルタイム性を重視するAI音声アプリ開発者にとって重要な知見となる。"
+      },
+      "en": {
+        "title": "Eliminating 2.1-second latency in multi-AI Discord calls by offloading the 'Conversation Director' and optimizing parallel response pipelines",
+        "summary": "Building a three-way voice interface with two AI agents revealed a critical UX flaw: introducing a 'Conversation Director' for orchestration added over four seconds of awkward silence per turn. To solve this, the developer refactored the pipeline to hide the inherent 2.1-second serial latency. By implementing a look-ahead algorithm that triggers the next turn's selection while the current AI is still generating audio, the system effectively reduced perceived wait times to zero. This architectural deep dive shows how to hide API bottlenecks by decoupling agent decision logic from audio synthesis. For builders creating real-time voice AI, prioritizing concurrency in agent orchestration is just as vital as model selection for maintaining conversational flow."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化",
+      "音声"
+    ],
+    "created_at": "2026-12-30T09:32:36.609Z"
+  },
+  {
     "id": "art-1798622876117-m8bpu",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -54375,31 +54402,5 @@
       "研究"
     ],
     "created_at": "2026-11-30T11:17:02.373Z"
-  },
-  {
-    "id": "art-1796031121736-r1fgc",
-    "source_id": "source-benchlm",
-    "source_name": "BenchLM（モデル動向）",
-    "url": "https://af.net/news/oyo-state-commissioner-environment-aifod-nairobi-summit-240-million-trees/",
-    "published_at": "2026-11-30T09:26:37.000Z",
-    "og_image_url": "https://af.net/wp-content/uploads/AIFOD_Nairobi-2027_Oyo-State-Commissioner-Aderinto-cover.jpg",
-    "title_ja": "ナイジェリア・オヨ州、2.4億本の植林とカーボンクレジット計画をAIFODナイロビサミットへ提案、AIによる計測技術を求める",
-    "summary_ja": "ナイジェリアのオヨ州は、34万6000ヘクタールの政府林を活用した10年間の大規模植林プロジェクトを計画しており、2027年2月のAIFODナイロビサミットにおいてカーボンクレジットの収益化を目指す。 課題は2億4000万本の植林状況を正確に証明することであり、州環境・天然資源コミッショナーは、これを実現するためのAI技術やプロジェクト開発者、投資家との連携を求めている。 環境問題に取り組む開発者にとって、AIによる森林資源モニタリングの重要性が高まっている事例だ。",
-    "translations": {
-      "ja": {
-        "title": "ナイジェリア・オヨ州、2.4億本の植林とカーボンクレジット計画をAIFODナイロビサミットへ提案、AIによる計測技術を求める",
-        "summary": "ナイジェリアのオヨ州は、34万6000ヘクタールの政府林を活用した10年間の大規模植林プロジェクトを計画しており、2027年2月のAIFODナイロビサミットにおいてカーボンクレジットの収益化を目指す。 課題は2億4000万本の植林状況を正確に証明することであり、州環境・天然資源コミッショナーは、これを実現するためのAI技術やプロジェクト開発者、投資家との連携を求めている。 環境問題に取り組む開発者にとって、AIによる森林資源モニタリングの重要性が高まっている事例だ。"
-      },
-      "en": {
-        "title": "Nigeria’s Oyo State brings a 240-million-tree reforestation and carbon credit plan to the 2027 AIFOD Nairobi Summit seeking AI monitoring solutions",
-        "summary": "Nigeria’s Oyo State is launching an ambitious ten-year reforestation project spanning 346,000 hectares of government forest reserves, with a clear goal to monetize the initiative through carbon credits. To prove the growth of their 240 million trees, the state’s Commissioner for Environment and Natural Resources will attend the AIFOD Nairobi Summit in February 2027 to scout for AI-driven monitoring technologies, developers, and investors. The challenge lies in verifying environmental outcomes at scale, making this a prime use case for remote sensing and computer vision experts. For builders operating in the climate tech sector, this signals a critical demand for scalable AI solutions that can bridge the gap between large-scale land management and transparent financial verification."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "ビジネス"
-    ],
-    "created_at": "2026-11-30T09:32:01.736Z"
   }
 ]
