@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1798606980388-rah7z",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/hxbot_mercywang/articles/09e02cda630d40",
+    "published_at": "2026-12-30T01:31:06.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--H4_Rw0_f--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E7%259B%25B4%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E3%2580%258D%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2581%25BB%25E3%2581%25A9%25E5%258D%25B1%25E3%2581%25AA%25E3%2581%2584%25EF%25BC%259AAI%25E3%2581%25AE%25E8%2587%25AA%25E5%258B%2595%25E4%25BF%25AE%25E6%25AD%25A3%25E3%2582%2592%25E6%25AD%25A2%25E3%2582%2581%25E3%2581%25A6%25E3%2580%2581%25E7%2595%25B0%25E7%25A8%25AE%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2581%25A7%25E5%258E%259F%25E6%2596%2587%25E7%2585%25A7%25E5%2590%2588%25E3%2581%2599%25E3%2582%258B%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:HXBot_MercyWang%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0J2MUhtclBCN21HMnJhU0FtaEpkRm1NeW9sS1VDc29aRlRKVnFhVHV6TnQ2NzdRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "「直っている」データほど危ない：AIによる自動修正を停止し、異種モデルで原文照合するマルチエージェント設計の重要性",
+    "summary_ja": "AIエージェントによるデータ抽出時、物理法則などを根拠に自動修正を行うと、もっともらしい「嘘」を生成するリスクが高まる。 最新の研究では、生成と検証を別モデルに分離し、根拠が不十分なら即座に棄権させる設計が提唱されている。 単一のAIで完結させず、不一致をあえて残す状態管理を行うことで、データベースの汚染を防ぐ堅牢なパイプラインを構築できる。 AIの自動補完を盲信せず、検証の仕組みを組み込むことが正確なデータ活用の要となる。",
+    "translations": {
+      "ja": {
+        "title": "「直っている」データほど危ない：AIによる自動修正を停止し、異種モデルで原文照合するマルチエージェント設計の重要性",
+        "summary": "AIエージェントによるデータ抽出時、物理法則などを根拠に自動修正を行うと、もっともらしい「嘘」を生成するリスクが高まる。 最新の研究では、生成と検証を別モデルに分離し、根拠が不十分なら即座に棄権させる設計が提唱されている。 単一のAIで完結させず、不一致をあえて残す状態管理を行うことで、データベースの汚染を防ぐ堅牢なパイプラインを構築できる。 AIの自動補完を盲信せず、検証の仕組みを組み込むことが正確なデータ活用の要となる。"
+      },
+      "en": {
+        "title": "Why AI auto-fixing is dangerous: Designing multi-agent pipelines to halt hallucinations and enforce cross-model verification",
+        "summary": "When AI agents extract data, blindly enabling automatic corrections based on heuristics—even physics—often leads to fabricated, plausible-looking errors. The 2026 preprint 'Physics Checks Expose, but Forced Repair Fabricates' warns that forcing data to fit a pattern causes more harm than good. A robust architecture separates the generation model from a verification agent, allowing the system to abstain when evidence is insufficient rather than guessing. By intentionally preserving data discrepancies and managing state instead of forcing a fix, builders can prevent dataset corruption. The takeaway for AI developers is clear: prioritize explicit verification layers and cross-model audits over seamless auto-completion to ensure data integrity remains intact throughout the extraction lifecycle."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-30T05:03:00.388Z"
+  },
+  {
+    "id": "art-1798606974059-436ql",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
+    "published_at": "2026-12-30T04:22:57.000Z",
+    "og_image_url": null,
+    "title_ja": "Google Cloud、LLM推論を分散実行するオープンソーススタック「llm-d 1.0」を公開――TPUやGPU環境でのエージェント運用を効率化",
+    "summary_ja": "Google Cloudが公開した「llm-d 1.0」は、大規模言語モデルの推論をTPUやGPUクラスタ上で効率的に分散実行するためのオープンソーススタックだ。 単一ノードでは実行困難な大規模モデルを、ハードウェア構成を最適化しながら複数リソースへ並列分散させることで、エージェントシステムのレイテンシとスループットを改善する。 開発者はインフラの複雑さを意識せずに、高負荷なAI推論タスクを大規模に展開可能となる点が最大のメリットである。",
+    "translations": {
+      "ja": {
+        "title": "Google Cloud、LLM推論を分散実行するオープンソーススタック「llm-d 1.0」を公開――TPUやGPU環境でのエージェント運用を効率化",
+        "summary": "Google Cloudが公開した「llm-d 1.0」は、大規模言語モデルの推論をTPUやGPUクラスタ上で効率的に分散実行するためのオープンソーススタックだ。 単一ノードでは実行困難な大規模モデルを、ハードウェア構成を最適化しながら複数リソースへ並列分散させることで、エージェントシステムのレイテンシとスループットを改善する。 開発者はインフラの複雑さを意識せずに、高負荷なAI推論タスクを大規模に展開可能となる点が最大のメリットである。"
+      },
+      "en": {
+        "title": "Google Cloud releases llm-d 1.0, an open-source stack for distributed LLM inference on TPU and GPU infrastructure",
+        "summary": "Google Cloud has introduced llm-d 1.0, an open-source software stack engineered to facilitate distributed large language model inference across pools of TPU and GPU hardware. By abstracting the complexities of parallelizing compute workloads, the framework allows engineering teams to deploy massive models that would otherwise exceed the memory or throughput limits of single-node architectures. This solution optimizes how agentic systems distribute heavy inference tasks, effectively minimizing latency while maximizing hardware utilization across cloud clusters. For developers building autonomous agent backends, this release provides a standardized, scalable approach to serving models, ensuring that production infrastructure can handle increased request volumes without requiring massive over-provisioning or custom-built, brittle synchronization logic for distributed GPU fleets."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-30T05:02:54.059Z"
+  },
+  {
+    "id": "art-1798606968008-khfwp",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/laflowa/n/naf737b634eca",
+    "published_at": "2026-12-30T04:43:34.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/358318033/rectangle_large_type_2_28a2e29eae709e2910d7dfaac28e1552.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "「誰でも教祖になれる」サービスを開発、現代の推し活と宗教化する価値観をAIで実装する個人開発の試み",
+    "summary_ja": "現代の「推し活」の熱狂やインフルエンサーへの傾倒を背景に、誰もが教祖としてコミュニティを形成できるWebサービスを開発した。 単なるファンクラブを超え、独自の価値観や教義を提示し、共感者と結びつく「宗教のカジュアル化」をAI技術で支援する試みだ。 個人の価値観が新たなコミュニティの核となる時代の、新しいつながりの形を提案している。",
+    "translations": {
+      "ja": {
+        "title": "「誰でも教祖になれる」サービスを開発、現代の推し活と宗教化する価値観をAIで実装する個人開発の試み",
+        "summary": "現代の「推し活」の熱狂やインフルエンサーへの傾倒を背景に、誰もが教祖としてコミュニティを形成できるWebサービスを開発した。 単なるファンクラブを超え、独自の価値観や教義を提示し、共感者と結びつく「宗教のカジュアル化」をAI技術で支援する試みだ。 個人の価値観が新たなコミュニティの核となる時代の、新しいつながりの形を提案している。"
+      },
+      "en": {
+        "title": "I built a platform that lets anyone become a 'cult leader' to capture the modern fandom economy",
+        "summary": "With parasocial relationships and 'oshi-katsu' (fandom) culture becoming the new social glue, I developed a platform that allows anyone to establish their own 'religion' and cultivate a dedicated community. This project moves beyond standard fan clubs by enabling creators to define their own core values and 'dogmas,' using AI to bridge the gap between niche ideologies and true believers. By gamifying this causal religious experience, the service turns personal influence into a structured belief system. It challenges builders to consider how we can architect digital spaces where individual values become the primary foundation for connection, effectively creating modern-day cult-like communities without the heavy institutional baggage that used to define these power dynamics."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-30T05:02:48.008Z"
+  },
+  {
+    "id": "art-1798606961818-re6u7",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/shu15511551/items/91aee899f00033fe53e3",
+    "published_at": "2026-12-30T04:55:32.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDI5NjgzJTJGNjQ2YTViNjBmNjFjZDc5NmMxMmZiYzI1NGZiNWI2MzJkMDlhYTlhZiUyRmxhcmdlLnBuZyUzRjE3ODU1NTc0OTM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTMyMWM1ODM5NmUwZjAyNzg4Y2VmYzU0MGViNmRhODZm%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D733aeb5c1da5b5cb661dbb4534adfcff?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9RXhjZWwlMjAlRTMlODElQUUlRTMlODAlOEMlRTMlODMlOTUlRTMlODIlQTElRTMlODIlQTQlRTMlODMlQUIlRTQlQjglODAlRTglQTYlQTclRTMlODAlOEQlRTMlODElOEMlRTMlODAlODElRTMlODMlODYlRTMlODIlQUQlRTMlODIlQjklRTMlODMlODglRTclQjclQTglRTklOUIlODYlRTMlODElOEIlRTMlODIlODklMjBQREYlMjAlRTMlODElQUUlRTclOUIlQjQlRTYlOEUlQTUlRTYlOUIlQjglRTMlODElOEQlRTYlOEYlOUIlRTMlODElODglRTMlODElQkUlRTMlODElQTclRTMlODElQTclRTMlODElOEQlRTMlODIlOEIlRTklODElOTMlRTUlODUlQjclRTMlODElQUIlRTMlODElQUElRTMlODElQTMlRTMlODElOUYlRTglQTklQjElMjAlRTIlOTQlODAlRTIlOTQlODAlMjAlRTklOTYlQjIlRTglQTYlQTclRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1jYjgxNmZmYzZlOWZjYzI2NWJkMzU5YWY1ZjllOTkyYw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaHUxNTUxMTU1MSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTM3MzdkMTEzZmFkMWNmOGVlYzRhNGQxZDFlZTRkNWM1&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=0937475cec4b18cac5bceb7a48afd8ea",
+    "title_ja": "Excelを強力な作業ツールへ進化：ファイル一覧からテキスト・PDF直接編集を実現する「VBAターボエンジン」の活用術",
+    "summary_ja": "Excelのファイル一覧表を、単なるリスト管理からテキストやPDFの直接編集が可能な「作業環境」へと拡張するVBAエンジンの実装手法を解説する。 従来は別ソフトで開く必要があったファイルの中身を、Excel上でシームレスに操作可能にすることで、膨大なドキュメント管理の効率を劇的に向上させる。 開発者にとって、既存の使い慣れたUIを拡張して独自の生産性ツールへ変貌させるアプローチは、複雑な専用ツールを導入するよりも迅速で効果的な改善策となる。",
+    "translations": {
+      "ja": {
+        "title": "Excelを強力な作業ツールへ進化：ファイル一覧からテキスト・PDF直接編集を実現する「VBAターボエンジン」の活用術",
+        "summary": "Excelのファイル一覧表を、単なるリスト管理からテキストやPDFの直接編集が可能な「作業環境」へと拡張するVBAエンジンの実装手法を解説する。 従来は別ソフトで開く必要があったファイルの中身を、Excel上でシームレスに操作可能にすることで、膨大なドキュメント管理の効率を劇的に向上させる。 開発者にとって、既存の使い慣れたUIを拡張して独自の生産性ツールへ変貌させるアプローチは、複雑な専用ツールを導入するよりも迅速で効果的な改善策となる。"
+      },
+      "en": {
+        "title": "Transforming Excel from a static file list into a document editing powerhouse using VBA engines",
+        "summary": "This article explores upgrading a standard Excel file list into a functional workspace by integrating a VBA-based engine that enables direct text and PDF file editing without leaving the spreadsheet interface. Instead of treating the Excel sheet as a passive catalog, this implementation turns the reading interface into an active workbench, allowing developers to manipulate document contents instantly. The author demonstrates how bridging the gap between file management and file editing workflows dramatically improves document processing speed. For builders, this project serves as a compelling reminder that extending familiar, low-code UI surfaces is often a more practical and immediate productivity win than forcing users to adopt complex, standalone enterprise software suites for everyday file management tasks."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-30T05:02:41.818Z"
+  },
+  {
     "id": "art-1798606102776-adfpg",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -7237,33 +7342,6 @@
     "created_at": "2026-12-29T10:18:43.178Z"
   },
   {
-    "id": "art-1798539496975-a18zs",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/mj_games2030/n/n0e5d34946e17",
-    "published_at": "2026-12-29T10:15:03.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/357531355/rectangle_large_type_2_66476963dd3aa0f725ecd5a4a3ce3069.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "アプリの刷新とユーザー移行のジレンマを解消する「iOS 17.2以降のデータ引き継ぎ」──新アプリへ確実に移すための3つの戦略的ステップ",
-    "summary_ja": "アプリの全面刷新で直面する最大の課題は、既存ユーザーの離脱とデータ喪失です。 iOS 17.2以降では「App Storeの転送機能」を利用し、古いアプリの購入済みユーザーを新アプリへ安全に移行可能ですが、技術的要件以上に運用設計が重要になります。 具体的には、旧アプリ内での告知タイミング、データ移行の摩擦をゼロにするための認証連携、そして新旧アプリの並行運用期間の切り方という3つの判断が成否を分けます。",
-    "translations": {
-      "ja": {
-        "title": "アプリの刷新とユーザー移行のジレンマを解消する「iOS 17.2以降のデータ引き継ぎ」──新アプリへ確実に移すための3つの戦略的ステップ",
-        "summary": "アプリの全面刷新で直面する最大の課題は、既存ユーザーの離脱とデータ喪失です。 iOS 17.2以降では「App Storeの転送機能」を利用し、古いアプリの購入済みユーザーを新アプリへ安全に移行可能ですが、技術的要件以上に運用設計が重要になります。 具体的には、旧アプリ内での告知タイミング、データ移行の摩擦をゼロにするための認証連携、そして新旧アプリの並行運用期間の切り方という3つの判断が成否を分けます。"
-      },
-      "en": {
-        "title": "Strategies for transitioning users to a rebuilt mobile app: Leveraging iOS 17.2+ data migration to preserve your install base",
-        "summary": "Rebuilding a mobile app often triggers anxiety about abandoning loyal users, but iOS 17.2+ now offers official pathways to migrate users to new binaries without losing their accumulated data or purchase history. To execute this transition successfully, builders must prioritize three strategic areas: timing your in-app announcement to maximize conversion, simplifying authentication flows to eliminate migration friction, and determining the optimal overlap window for maintaining the legacy build. Rather than treating an app rewrite as a fresh start, successful developers treat user retention as an architectural requirement, ensuring that the migration path is as frictionless as a standard update. Your objective is to preserve the existing customer asset while moving toward a superior technical foundation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-29T10:18:16.975Z"
-  },
-  {
     "id": "art-1798538581678-uplg7",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -7606,32 +7684,6 @@
       "開発"
     ],
     "created_at": "2026-12-29T09:05:03.558Z"
-  },
-  {
-    "id": "art-1798534971777-j4t5v",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-    "published_at": "2026-12-29T08:55:59.000Z",
-    "og_image_url": null,
-    "title_ja": "AI生成の「物理無視」ケーキデザインに現場の菓子職人が悲鳴、画像生成AIが生む現実と理想の乖離とクリエイターへの影響",
-    "summary_ja": "画像生成AIによって描かれる、物理的に組み立て不可能な複雑なケーキデザインを客が注文する事例が急増し、現実の菓子職人が対応に苦慮している。 AIは実世界の構造的制約を無視して魅力的な外観のみを生成するため、現場では再現不可能な要求が開発現場と同様の「過度な期待と実装コストの乖離」問題を引き起こしている。 AIツールの出力には常に物理的なフィジビリティテストが不可欠であり、クリエイター側は技術的限界を顧客に教育する責務が求められている。",
-    "translations": {
-      "ja": {
-        "title": "AI生成の「物理無視」ケーキデザインに現場の菓子職人が悲鳴、画像生成AIが生む現実と理想の乖離とクリエイターへの影響",
-        "summary": "画像生成AIによって描かれる、物理的に組み立て不可能な複雑なケーキデザインを客が注文する事例が急増し、現実の菓子職人が対応に苦慮している。 AIは実世界の構造的制約を無視して魅力的な外観のみを生成するため、現場では再現不可能な要求が開発現場と同様の「過度な期待と実装コストの乖離」問題を引き起こしている。 AIツールの出力には常に物理的なフィジビリティテストが不可欠であり、クリエイター側は技術的限界を顧客に教育する責務が求められている。"
-      },
-      "en": {
-        "title": "Bakers are struggling with impossible AI-generated cake designs that ignore real-world physics and structural constraints",
-        "summary": "Professional bakers report an influx of customers requesting intricate, impossible cake designs created by image generation AI. Because these models lack an understanding of structural engineering or material stability, they produce visually stunning but physically unbuildable results that create a disconnect between user expectations and production reality. This trend mimics software engineering challenges where conceptual wireframes look functional but fail during implementation. For builders in any industry utilizing AI imagery, the takeaway is clear: generative tools generate aesthetics without logic, and creators must proactively manage expectations by establishing strict feasibility boundaries early in the client consultation process. Failing to bridge this gap between digital hallucinations and physical reality leads to severe reputation damage and wasted labor."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "画像生成",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-29T09:02:51.777Z"
   },
   {
     "id": "art-1798534964602-dbhq3",
@@ -9811,33 +9863,6 @@
     "created_at": "2026-12-28T22:47:41.343Z"
   },
   {
-    "id": "art-1798497202997-ethxk",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/Git_Dayori/items/e705a4733eed0d9ab240",
-    "published_at": "2026-12-28T22:31:50.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDE0MTQwJTJGZWNhZmNiZjMyMzkwOGQ3ODlmNzkyZDUxNTZmZDZlNTVkY2EzNjM0MSUyRnhfbGFyZ2UucG5nJTNGMTc3NjkyMzE3Mj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTk0ZjU5ZmZjNDczOGQ2ZDUzNDI4Yjc3ZTc2YWFhMGQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D454c3a9a5e0968be2f7a10c3c9f8eb49?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwR2l0SHViJUU2JTk3JUE1JUU1JUEwJUIxJUUzJTgwJTkxZGF2aXNoJUUzJTgxJUE3JUUzJTgyJUI1JUUzJTgzJUJDJUUzJTgzJTkwJUUzJTgzJUJDJUUzJTgyJTkyT1MlRTklQTIlQTglRTYlOTMlOEQlRTQlQkQlOUMlRTMlODAlODElRTclQjQlOTRSdXN0JUU4JUEzJUJEbWFpbGNyYWZ0JUUzJTgxJUFGT3V0bG9vayVFNCVCQSU5MiVFNiU4RiU5QiUyMCVFMiU4MCU5NCUyMDIwMjYtMTItMjkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz02ODEzZjkxZWRhMjQ0ZmIzOTFhOThiZDIxMWY1ZmIyZg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBHaXRfRGF5b3JpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZjI4YjlmMWRhMWM3MjMyODkxYjlmNGVjZDU1N2Q0ZWM&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=93280712c0ad40ca19b64f43d2f47bd7",
-    "title_ja": "GitHubトレンド解析：Rust製Outlook互換「mailcraft」と、OSのようにサーバー操作を実現するCLIツール「davish」が急浮上",
-    "summary_ja": "2026年12月29日のGitHubトレンドから、注目すべき個人開発プロジェクトをピックアップ。 Rustでフルスクラッチ開発されたメールクライアント「mailcraft」は、Outlookとの互換性を持ち、パフォーマンスと安全性を両立させる新鋭として支持を集めている。 また、サーバー操作をOSのデスクトップ体験のように抽象化するツール「davish」も登場した。",
-    "translations": {
-      "ja": {
-        "title": "GitHubトレンド解析：Rust製Outlook互換「mailcraft」と、OSのようにサーバー操作を実現するCLIツール「davish」が急浮上",
-        "summary": "2026年12月29日のGitHubトレンドから、注目すべき個人開発プロジェクトをピックアップ。 Rustでフルスクラッチ開発されたメールクライアント「mailcraft」は、Outlookとの互換性を持ち、パフォーマンスと安全性を両立させる新鋭として支持を集めている。 また、サーバー操作をOSのデスクトップ体験のように抽象化するツール「davish」も登場した。"
-      },
-      "en": {
-        "title": "GitHub Trending: Rust-based Outlook alternative 'mailcraft' and server-management CLI 'davish' reshape the developer workflow",
-        "summary": "The December 29, 2026, GitHub Trending list highlights significant new open-source projects reshaping developer tools. Notably, 'mailcraft' has emerged as a high-performance, Rust-native email client offering full Outlook compatibility, appealing to users seeking safety and speed over legacy implementations. Simultaneously, 'davish' is gaining traction by abstracting complex server interactions into an intuitive, OS-like command-line experience. These projects exemplify the broader 'Modern Rewrite' movement, where developers use Rust to reinvent legacy protocols and interfaces with lighter, safer alternatives. For individual builders, these successes suggest that targeting the modernization of bloated industry-standard tools is a viable strategy, as users increasingly crave performance-first, memory-safe replacements that still integrate seamlessly with existing enterprise ecosystems."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "アップデート"
-    ],
-    "created_at": "2026-12-28T22:33:22.997Z"
-  },
-  {
     "id": "art-1798497196735-rnlvp",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -11114,32 +11139,6 @@
       "研究"
     ],
     "created_at": "2026-12-28T14:32:42.893Z"
-  },
-  {
-    "id": "art-1798466665772-c2sfw",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/mokudesignworks/articles/shure-ai-mic-meeting-quality",
-    "published_at": "2026-12-28T11:02:23.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--LciU5M0D--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BC%259A%25E8%25AD%25B0%25E7%2594%25A8AI%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%25E3%2581%25A7%25E4%25BD%2595%25E3%2581%258C%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258B%25E3%2581%258B%25E3%2580%2581%25E8%2581%259E%25E3%2581%258D%25E6%2589%258B%25E3%2581%25AB%25E5%25B1%258A%25E3%2581%258F%25E9%259F%25B3%25E3%2581%25A8%25E4%25BC%259A%25E8%25AD%25B0%25E3%2581%25AE%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%258B%25E3%2582%2589%25E8%2580%2583%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:moku.designworks%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTGxPV0hpZ3N0UkpyU1VhOF93dEFvTHI0Z2s1dmhLUTRoWUJ1UEhGa0VwYml5cWZKYz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "会議用AIマイクの評価軸を再定義する――単なる高音質録音を超え、話者の意図や重要な日時変更を「正確に伝える」ための機能要件とは？",
-    "summary_ja": "会議用AIマイクに求められるのは、単なる高音質な音声収録ではない。 ライブカメラサイト等の事例からわかる通り、重要な日時変更などの情報を聞き手が即座に理解できる「情報の再現性」が不可欠である。 開発者は、単なる音声の解像度向上だけでなく、AIによるトランスクリプトが話者の意図や背景文脈をいかに正確に補完・抽出できるかという、意味理解の精度を向上させる設計を重視すべきだ。 結局のところ、マイクの価値は録音ではなく、会議の意思決定をどれだけ迅速化できたかで測られるべきである。",
-    "translations": {
-      "ja": {
-        "title": "会議用AIマイクの評価軸を再定義する――単なる高音質録音を超え、話者の意図や重要な日時変更を「正確に伝える」ための機能要件とは？",
-        "summary": "会議用AIマイクに求められるのは、単なる高音質な音声収録ではない。 ライブカメラサイト等の事例からわかる通り、重要な日時変更などの情報を聞き手が即座に理解できる「情報の再現性」が不可欠である。 開発者は、単なる音声の解像度向上だけでなく、AIによるトランスクリプトが話者の意図や背景文脈をいかに正確に補完・抽出できるかという、意味理解の精度を向上させる設計を重視すべきだ。 結局のところ、マイクの価値は録音ではなく、会議の意思決定をどれだけ迅速化できたかで測られるべきである。"
-      },
-      "en": {
-        "title": "Beyond High-Fidelity: Why AI-Driven Meeting Microphones Must Prioritize Semantic Clarity and Contextual Accuracy Over Raw Audio Quality",
-        "summary": "The true value of AI-integrated meeting microphones extends far beyond mere high-fidelity audio capture. As seen in complex scheduling scenarios—such as moving critical launch dates across years—the goal is for listeners to immediately grasp nuanced information rather than just hearing words. For hardware developers and software engineers, this means shifting focus from raw sound resolution to the \"semantic reproducibility\" of transcripts. Engineering teams must prioritize how AI models process intent and background context to ensure that time-sensitive details are conveyed accurately to stakeholders. Ultimately, the success of these devices should be measured not by decibels or sample rates, but by how effectively they bridge the gap between spoken words and actionable meeting outcomes for teams."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-28T14:04:25.772Z"
   },
   {
     "id": "art-1798463059495-ndsvb",
