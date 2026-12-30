@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1798664608906-na55i",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/autoenglab/articles/ai-duplicate-fix-2min",
+    "published_at": "2026-12-30T12:00:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--HHIrhaek--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2%25E3%2581%25A4%25E3%2581%25AEAI%25E3%2581%258C%25E3%2580%2581%25E5%2590%258C%25E3%2581%2598%25E7%259B%25B4%25E3%2581%2597%25E3%2582%25922%25E5%2588%2586%25E5%25B7%25AE%25E3%2581%25A7PR%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:autoenglab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ5NzEwMDdiMjguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "複数AIセッション並行利用の落とし穴：同じ修正のPRが2分差で重複生成される事故と開発フローの改善策",
+    "summary_ja": "複数のAIエージェントを並行稼働させると開発効率は上がるが、今回は同一課題に対する修正PRが約2分差で重複生成される事故が発生した。 既存のPR一覧確認やメモ書きだけでは、AIが裏で作業中の競合を防げないことが判明した。 根本対策として、作業着手前にIssueやPRに「作業中（WIP）」の意思表示を強制するワークフローへの刷新が必要となる。 マルチAI開発環境における分業の限界と、衝突回避プロトコルの重要性を示唆する事例である。",
+    "translations": {
+      "ja": {
+        "title": "複数AIセッション並行利用の落とし穴：同じ修正のPRが2分差で重複生成される事故と開発フローの改善策",
+        "summary": "複数のAIエージェントを並行稼働させると開発効率は上がるが、今回は同一課題に対する修正PRが約2分差で重複生成される事故が発生した。 既存のPR一覧確認やメモ書きだけでは、AIが裏で作業中の競合を防げないことが判明した。 根本対策として、作業着手前にIssueやPRに「作業中（WIP）」の意思表示を強制するワークフローへの刷新が必要となる。 マルチAI開発環境における分業の限界と、衝突回避プロトコルの重要性を示唆する事例である。"
+      },
+      "en": {
+        "title": "The Multi-Agent Conflict: How Parallel AI Sessions Caused Duplicate Pull Requests for the Same Fix",
+        "summary": "Running multiple AI sessions in parallel boosts development speed, but it introduces the risk of race conditions where agents unwittingly duplicate work. A recent experiment revealed that two distinct AI sessions submitted fix PRs for the same issue just two minutes apart, highlighting that checking for open PRs is insufficient because the second agent was already working while the first PR was still in progress. Simple notes were not enough to signal intent, leading to a collision. The core takeaway is that developers must implement a strict 'WIP' claiming mechanism on issues before agents begin tasks. This case study underscores the critical need for explicit locking protocols in multi-AI development environments to avoid wasted compute and cognitive load."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-30T21:03:28.906Z"
+  },
+  {
+    "id": "art-1798664602857-vm9g5",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://mansubat.com/1173",
+    "published_at": "2026-12-30T17:43:15.000Z",
+    "og_image_url": "https://mansubat.com/photos/1173-share.jpg",
+    "title_ja": "AIが歴史学者の研究手法を再定義する—コーダーや数学者に続き、人文科学領域でも進行するAIによるパラダイムシフトの考察",
+    "summary_ja": "AI技術はすでにコーディングや数学といった論理的領域を変革したが、次は歴史学の分野に同様の波が押し寄せている。 膨大な一次資料のデジタル化やOCR解析、LLMによるパターンの抽出は、歴史家が何十年もかけていた分析を数分に短縮する可能性を秘めている。 これは単なる効率化ではなく、歴史の解釈や史実の再構築という核心部分における、知的なパラダイムシフトを意味する。",
+    "translations": {
+      "ja": {
+        "title": "AIが歴史学者の研究手法を再定義する—コーダーや数学者に続き、人文科学領域でも進行するAIによるパラダイムシフトの考察",
+        "summary": "AI技術はすでにコーディングや数学といった論理的領域を変革したが、次は歴史学の分野に同様の波が押し寄せている。 膨大な一次資料のデジタル化やOCR解析、LLMによるパターンの抽出は、歴史家が何十年もかけていた分析を数分に短縮する可能性を秘めている。 これは単なる効率化ではなく、歴史の解釈や史実の再構築という核心部分における、知的なパラダイムシフトを意味する。"
+      },
+      "en": {
+        "title": "AI Is Coming for Historians: Why AI Will Reshape Historical Research Just As It Changed Coding and Math",
+        "summary": "AI has already fundamentally reshaped coding and mathematics, but now it is poised to disrupt the humanities, starting with historical research. By leveraging LLMs to analyze massive troves of digitized primary sources and OCR data, researchers can execute pattern recognition tasks that previously consumed decades of archival work in mere minutes. This represents more than just productivity gains; it signals a profound intellectual paradigm shift in how historical facts are interpreted and reconstructed. As AI handles the heavy lifting of raw data synthesis, historians will be forced to pivot away from manual decryption and toward the role of hypothesis curators. For builders in the academic or data-science space, this suggests massive opportunities for tools that can parse and cross-reference unstructured historical archives."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-30T21:03:22.857Z"
+  },
+  {
+    "id": "art-1798664596839-oh6s1",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/quotidia/items/a295d533e5c8101b1b08",
+    "published_at": "2026-12-30T21:01:16.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDQzMzI3MSUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc3OTAwNzIzNT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YWY5NDIyNzdmMjZlOGJhMzVmYmZlY2IwOGU2ZWQ2NTA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df59d4b48280797c581d3f62880665fc3?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JTlCJUI4JUU5JTlEJUEyJUUzJTgxJUFFJUU0JUJGJTlEJUU4JUE4JUJDJUUzJTgxJUFBJUUzJTgxJTk3JUUzJTgxJUE3Q29kZXglRTMlODElQUIlRTclQTclOTglRTUlQUYlODYlRTglQjMlODclRTYlOTYlOTklRTMlODIlOTIlRTglQUElQUQlRTMlODElQkUlRTMlODElOUIlRTMlODAlODElRTQlQkYlOUQlRTglQUQlQjclRTUlOTElQkQlRTQlQkIlQTQlRTklODElOTUlRTUlOEYlOEQlRUYlQkMlOUElRTclQjElQjMlRTklODAlQTMlRTklODIlQTYlRTUlOUMlQjAlRTglQTMlODElRTMlODElQUUlRTYlQjElQkElRTUlQUUlOUElRTMlODElQUUlRTglQTYlODElRTclODIlQjklRTMlODElQTglRTMlODAlODElRTklODAlODAlRTMlODElOTElRTMlODIlODklRTMlODIlOEMlRTMlODElOUYlRTglQUIlOEIlRTYlQjElODImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1iZDgwYWU1YWQwNTZlNDc5YWZhN2U5NTdmMjM1ODdjOA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBxdW90aWRpYSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTRhNjI0NjUzMTU4ODhjZWUzZDIxNjI0N2Q4Y2JjZDY2&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=d3ccdd65787637043c84894251455135",
+    "title_ja": "Airbnbの秘密資料をAI「Codex」に入力し保護命令違反：米連邦地裁が下した制裁決定と、被告の主張が退けられた理由",
+    "summary_ja": "Airbnbとの裁判中、原告側の男性が相手方の機密文書を許可なくOpenAIのCodexに入力し、裁判所の保護命令に違反したとして制裁対象となった。 裁判所は、AIへの入力が機密保持契約や保護命令の「公開」に該当すると判断し、被告の抗弁を棄却した。 弁護士や個人の開発者が、生成AIツールに法廷資料や社外秘データを処理させる際のリスク管理とコンプライアンスの重要性を突きつける判例である。",
+    "translations": {
+      "ja": {
+        "title": "Airbnbの秘密資料をAI「Codex」に入力し保護命令違反：米連邦地裁が下した制裁決定と、被告の主張が退けられた理由",
+        "summary": "Airbnbとの裁判中、原告側の男性が相手方の機密文書を許可なくOpenAIのCodexに入力し、裁判所の保護命令に違反したとして制裁対象となった。 裁判所は、AIへの入力が機密保持契約や保護命令の「公開」に該当すると判断し、被告の抗弁を棄却した。 弁護士や個人の開発者が、生成AIツールに法廷資料や社外秘データを処理させる際のリスク管理とコンプライアンスの重要性を突きつける判例である。"
+      },
+      "en": {
+        "title": "Federal Court rules unauthorized AI input of confidential data violates protective order in Airbnb lawsuit",
+        "summary": "A U.S. federal court recently sanctioned a plaintiff for uploading confidential Airbnb documents into OpenAI’s Codex without authorization, ruling that the act constituted a direct violation of a court-issued protective order. The judge rejected the plaintiff's defense, affirming that processing sensitive legal documents through LLM APIs qualifies as unauthorized public disclosure, regardless of the user's intent to merely summarize or analyze text. For developers and legal professionals experimenting with AI-assisted research, this case serves as a stern warning: feeding private or legally privileged material into AI models is not a private sandbox but a breach of confidentiality. It underscores the critical necessity of vetting the data-handling policies of AI providers before automating analysis of non-public information."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "セキュリティ",
+      "ビジネス",
+      "開発"
+    ],
+    "created_at": "2026-12-30T21:03:16.839Z"
+  },
+  {
+    "id": "art-1798664590808-tx02e",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/lovely_macaw541/n/n046fbf18925e",
+    "published_at": "2026-12-30T20:31:11.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/358486741/rectangle_large_type_2_9f30b592252a97cafcda002ba0373f3f.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "AI開発サイト「あの家のこと」、年末の親との会話に不可欠な確認表の公開日設定で痛恨のミス",
+    "summary_ja": "親の老後や実家の管理について話し合うためのチェックリストを提供するサイト「あの家のこと」で、本来の需要時期を見誤るという初歩的なミスが発生した。 年末の帰省時に親と話せる貴重な機会を考慮し、公開日を1月8日に設定していたものの、これでは帰省後になってしまう。 リリーススケジュール管理においては、サービスの利用文脈（ユーザーの行動タイミング）を具体的にシミュレーションすることの重要性を痛感させる事例である。",
+    "translations": {
+      "ja": {
+        "title": "AI開発サイト「あの家のこと」、年末の親との会話に不可欠な確認表の公開日設定で痛恨のミス",
+        "summary": "親の老後や実家の管理について話し合うためのチェックリストを提供するサイト「あの家のこと」で、本来の需要時期を見誤るという初歩的なミスが発生した。 年末の帰省時に親と話せる貴重な機会を考慮し、公開日を1月8日に設定していたものの、これでは帰省後になってしまう。 リリーススケジュール管理においては、サービスの利用文脈（ユーザーの行動タイミング）を具体的にシミュレーションすることの重要性を痛感させる事例である。"
+      },
+      "en": {
+        "title": "Developer reveals launch timing blunder for AI-powered family care checklist app meant for holiday homecomings",
+        "summary": "The developer of \"Ano Ie no Koto,\" an AI-assisted site offering checklists for discussing aging parents and property management, recently confessed to a critical scheduling error. The platform was set to launch on January 8th, entirely missing the crucial December 30th homecoming window when users would actually be with their families. This serves as a cautionary tale for indie builders: technical perfection means little if your release date ignores the user's real-world behavioral context. Even for simple utility tools, aligning your deployment roadmap with the specific life events your product serves is as essential as the code itself. The lesson is clear: map your user's calendar before setting your release date."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2026-12-30T21:03:10.808Z"
+  },
+  {
     "id": "art-1798663773698-9cjc9",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -8528,32 +8633,6 @@
     "created_at": "2026-12-29T22:47:52.741Z"
   },
   {
-    "id": "art-1798583607490-tqa53",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html",
-    "published_at": "2026-12-29T22:24:25.000Z",
-    "og_image_url": "https://image.cnbcfm.com/api/v1/image/108578727-17985557641798555761-50542024622-1080pnbcnews.jpg?v=1798555763&w=1920&h=1080",
-    "title_ja": "Google、Gemini AIモデルのソースコード流出を認める：攻撃者による不正アクセスで重要知的財産が盗難被害に",
-    "summary_ja": "Googleは、Gemini AIモデルのソースコードが外部攻撃者によって不正に持ち出されたことを認めた。 AI開発の核心となるモデルの重みや学習基盤のコードが流出するリスクは極めて高く、競合他社への技術拡散や模倣リスクが懸念される。 エンジニアにとって、閉鎖的な開発環境であってもソースコードのアクセス制御、CI/CDパイプラインの保護、そして堅牢なログ監視がいかにAI時代のセキュリティの要であるかを改めて突きつけるインシデントとなった。",
-    "translations": {
-      "ja": {
-        "title": "Google、Gemini AIモデルのソースコード流出を認める：攻撃者による不正アクセスで重要知的財産が盗難被害に",
-        "summary": "Googleは、Gemini AIモデルのソースコードが外部攻撃者によって不正に持ち出されたことを認めた。 AI開発の核心となるモデルの重みや学習基盤のコードが流出するリスクは極めて高く、競合他社への技術拡散や模倣リスクが懸念される。 エンジニアにとって、閉鎖的な開発環境であってもソースコードのアクセス制御、CI/CDパイプラインの保護、そして堅牢なログ監視がいかにAI時代のセキュリティの要であるかを改めて突きつけるインシデントとなった。"
-      },
-      "en": {
-        "title": "Google confirms theft of two Gemini AI model codebases by external attackers in major security breach",
-        "summary": "Google has officially acknowledged that external attackers successfully exfiltrated source code associated with two of its Gemini AI models. This high-profile security breach highlights the severe risk facing modern AI labs, where the theft of model weights, training architecture, and core inference code can lead to immediate competitive dilution and rapid model replication. For developers and engineering leaders, this incident serves as a stark reminder that even within highly guarded environments, strict access controls for repositories, secured CI/CD pipelines, and rigorous audit logging are not merely optional best practices, but absolute requirements for protecting an organization's most critical intellectual property against increasingly sophisticated and persistent external threats in the LLM era."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "セキュリティ",
-      "開発"
-    ],
-    "created_at": "2026-12-29T22:33:27.490Z"
-  },
-  {
     "id": "art-1798583600177-15c1a",
     "source_id": "source-itmedia-ai",
     "source_name": "ITmedia AI＋",
@@ -10747,32 +10826,6 @@
     "created_at": "2026-12-29T11:48:05.518Z"
   },
   {
-    "id": "art-1798544009778-p1ve7",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/yam_asaki/items/05f4b28f4d5391dff471",
-    "published_at": "2026-12-29T11:29:41.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzNjMzMzIxJTJGZTZiMzA0NDJmMWNhMGFlMjQ5YzcwZjhjNzhhOGNkOTM4NDNiMzNiYiUyRmxhcmdlLnBuZyUzRjE3NjU3Mjk1NjI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWMzMjVlYWM3MWE2NDVlNjdmMTAzOWM0YWU3ZDNjMDQ0%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3c0b6c03129da2fc95895f89a3c149f2?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwTWFjJUUzJTgwJTkxJUU1JTg4JTlEJUUzJTgyJTgxJUUzJTgxJUE2R2VtaW5pJTIwQ0xJJUUzJTgyJTkyJUU0JUJEJUJGJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJUVGJUJDJTgxJUUzJTgyJUE0JUUzJTgzJUIzJUUzJTgyJUI5JUUzJTgzJTg4JUUzJTgzJUJDJUUzJTgzJUFCJUUzJTgxJThCJUUzJTgyJTg5JUU1JTg4JTlEJUU2JTlDJTlGJUU4JUE4JUFEJUU1JUFFJTlBJUUzJTgzJUJCJUU1JTg4JTlEJUU1JUJGJTgzJUU4JTgwJTg1JUUzJTgxJThDJUUzJTgxJUFGJUUzJTgxJUJFJUUzJTgyJThBJUUzJTgyJTg0JUUzJTgxJTk5JUUzJTgxJTg0NSVFMyU4MSVBNCVFMyU4MSVBRSVFMyU4MyU5RCVFMyU4MiVBNCVFMyU4MyVCMyVFMyU4MyU4OCVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTlmMGFlMjA4MDQ3ZDJiNDMzZjk4OGJmMzBlNDhhMDI2&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5YW1fYXNha2kmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1iYTBmMjE1NDBhNDczYmZjNjQ4ZDYzMGRkZjhkOGVlNg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=81b37b7ecc9fb2cd5296104bb9395561",
-    "title_ja": "MacでGemini CLIを活用！ローカルファイル操作を自動化する初期設定と開発効率を劇的に上げる5つの落とし穴と回避策",
-    "summary_ja": "MacのターミナルやVS Code環境で、Gemini APIを活用したCLIツールを導入し、AIにローカルファイルの読み書きを直接実行させる実用的な開発手法が注目されている。 本稿では、インストール手順から初期設定に加え、APIの仕様やトークン制限など、初心者が必ず直面する「5つのハマりポイント」を体系的に解説する。 AIエージェントによる開発フローの自動化を目指すエンジニアにとって、これらの罠を事前に回避し、環境構築をスムーズに進めるための必読ガイドとなるだろう。",
-    "translations": {
-      "ja": {
-        "title": "MacでGemini CLIを活用！ローカルファイル操作を自動化する初期設定と開発効率を劇的に上げる5つの落とし穴と回避策",
-        "summary": "MacのターミナルやVS Code環境で、Gemini APIを活用したCLIツールを導入し、AIにローカルファイルの読み書きを直接実行させる実用的な開発手法が注目されている。 本稿では、インストール手順から初期設定に加え、APIの仕様やトークン制限など、初心者が必ず直面する「5つのハマりポイント」を体系的に解説する。 AIエージェントによる開発フローの自動化を目指すエンジニアにとって、これらの罠を事前に回避し、環境構築をスムーズに進めるための必読ガイドとなるだろう。"
-      },
-      "en": {
-        "title": "Building with Gemini CLI on macOS: Essential Setup Guide and 5 Critical Pitfalls to Avoid for Seamless Local AI Integration",
-        "summary": "Integrating Gemini CLI into your macOS terminal or VS Code workflow unlocks a powerful AI agent capable of directly reading and writing local project files. This guide walks developers through the complete installation and configuration process, moving beyond basic setup to highlight five common stumbling blocks that frequently derail newcomers. From navigating specific API authentication quirks to managing token limits and context window constraints, understanding these roadblocks is essential for maintaining a stable development environment. For engineers aiming to automate their coding workflow with AI agents, mastering these specific CLI configuration nuances is the key to shifting from experimental usage to a reliable, efficiency-boosting development loop that genuinely accelerates your local build process."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-29T11:33:29.778Z"
-  },
-  {
     "id": "art-1798543993398-rp4d2",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -11714,32 +11767,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-29T03:48:28.176Z"
-  },
-  {
-    "id": "art-1798516101864-wh4se",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/kamatec/articles/29edb895dde8ec",
-    "published_at": "2026-12-29T00:41:01.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--K_a4HKzH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB154%25E6%259C%25AC%25E3%2582%2592%25E6%25AD%25A3%25E8%25A6%258F%25E8%25A1%25A8%25E7%258F%25BE%25E3%2581%25A7%25E7%2582%25B9%25E6%25A4%259C%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E8%25AD%25A6%25E5%2591%258A%25E3%2581%25AE%25E7%25B4%25843%25E5%2589%25B2%25E3%2581%25AF%25E8%25AA%25A4%25E6%25A4%259C%25E5%2587%25BA%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kamatec%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjNmclNZQ2g2V0pfZl9zQWRSR1RmMXBTNDlQX21aQzZHM0dMMjlqLTFidXFaaUtBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeのスキル154本を正規表現でセルフ監査、警告の約3割が「誤検出」だった実態と安全な導入手法",
-    "summary_ja": "Claude Codeのスキルやプラグインは他者が作成したコードをローカルで実行する仕組みであるため、安全性確認が不可欠だ。 GitHub上の154本を正規表現で静的解析した結果、検出された警告の約3割が誤検出であることが判明した。 記事では、誤検出の具体的なパターン分析に加え、導入前にgrepコマンドで即座に脆弱性や不審な挙動をフィルタリングしてスクリーニングする具体的な検証手法を。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeのスキル154本を正規表現でセルフ監査、警告の約3割が「誤検出」だった実態と安全な導入手法",
-        "summary": "Claude Codeのスキルやプラグインは他者が作成したコードをローカルで実行する仕組みであるため、安全性確認が不可欠だ。 GitHub上の154本を正規表現で静的解析した結果、検出された警告の約3割が誤検出であることが判明した。 記事では、誤検出の具体的なパターン分析に加え、導入前にgrepコマンドで即座に脆弱性や不審な挙動をフィルタリングしてスクリーニングする具体的な検証手法を。"
-      },
-      "en": {
-        "title": "Auditing 154 Claude Code skills: Static analysis reveals 30% of security warnings were false positives",
-        "summary": "Since Claude Code skills execute third-party code directly on your local machine, vetting them before installation is crucial. This study performed a static analysis on 154 GitHub-hosted skills using regex patterns, discovering that roughly 30% of security warnings were actually false positives. The write-up categorizes common false detection patterns and provides a practical, automated workflow for builders using simple grep commands to scan codebases before integration. By implementing this basic screening layer, developers can distinguish between actual malicious patterns and harmless code structures. It serves as a necessary security baseline for anyone pulling community-developed extensions, ensuring that automated warnings do not block potentially useful tools while still maintaining a robust defense against execution risks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-29T03:48:21.864Z"
   },
   {
     "id": "art-1798515165952-0bcq7",
@@ -54351,34 +54378,5 @@
       "開発"
     ],
     "created_at": "2026-11-30T21:47:03.585Z"
-  },
-  {
-    "id": "art-1796072523243-mjw12",
-    "source_id": "source-claude-platform",
-    "source_name": "Claude Platform Release Notes",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-new-projects-experience",
-    "published_at": "2026-11-30T00:00:00.000Z",
-    "og_image_url": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
-    "title_ja": "Anthropic、Claude Enterprise向けCompliance APIを強化——新プロジェクト機能への対応を開始",
-    "summary_ja": "Anthropicは、Claude Enterpriseのベータ版「新プロジェクト機能」に対応したCompliance APIの更新を発表した。 プロジェクト用エンドポイントが追加され、IDが「chan_」で始まるプロジェクトの取得や、新しいproject_idsフィルターを用いた特定プロジェクトのセッション絞り込みが可能となった。",
-    "translations": {
-      "ja": {
-        "title": "Anthropic、Claude Enterprise向けCompliance APIを強化——新プロジェクト機能への対応を開始",
-        "summary": "Anthropicは、Claude Enterpriseのベータ版「新プロジェクト機能」に対応したCompliance APIの更新を発表した。 プロジェクト用エンドポイントが追加され、IDが「chan_」で始まるプロジェクトの取得や、新しいproject_idsフィルターを用いた特定プロジェクトのセッション絞り込みが可能となった。"
-      },
-      "en": {
-        "title": "Anthropic updates Claude Enterprise Compliance API to support new project workspaces and session filtering",
-        "summary": "Anthropic has updated its Compliance API to integrate with the new projects experience now in beta for Claude Enterprise organizations. Developers can now programmatically interact with these projects, which are returned with an `is_coordinated: true` flag and unique IDs prefixed with `chan_`. A significant addition includes a new `project_ids[]` filter on remote session endpoints, allowing for precise retrieval of session data scoped to specific project workspaces. For engineering and security teams managing enterprise deployments, this update bridges the gap between collaborative AI workspaces and necessary compliance logging. It provides the granularity needed to enforce audit requirements across distributed teams, ensuring that project-level activity remains fully observable and exportable through your compliance infrastructure without compromising workflow visibility."
-      }
-    },
-    "tool_tags": [
-      "Claude"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-11-30T21:02:03.243Z"
   }
 ]
