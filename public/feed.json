@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1798687966352-718mm",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/kurikinton/articles/80471288f9381c",
+    "published_at": "2026-12-31T01:00:05.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--7ScCiYeQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AE%25E8%25A8%2598%25E6%2586%25B6%25E3%2581%25AF%25E5%25A2%2597%25E3%2582%2584%25E3%2581%2599%25E3%2582%2588%25E3%2582%258A%25E6%25A3%259A%25E5%258D%25B8%25E3%2581%2597%25E3%2581%258C%25E9%259B%25A3%25E3%2581%2597%25E3%2581%2584%25E3%2580%2582%25E6%25B6%2588%25E3%2581%2595%25E3%2581%259A%25E3%2581%25AB%25E3%2580%258C%25E5%2580%2599%25E8%25A3%259C%25E3%2580%258D%25E3%2581%25A0%25E3%2581%2591%25E5%2587%25BA%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E9%2581%258B%25E7%2594%25A8%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%258F%25E3%2582%258A%25E3%2581%258D%25E3%2582%2593%25E3%2581%25A8%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q2YTY2ZGM2OTcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIエージェントの「長期記憶」を適正化する手法：MEMORY.mdの棚卸しと削除せずに「候補」化する運用術",
+    "summary_ja": "個人開発者がMetaのMuseなどのAIエージェント運用で直面する「長期記憶の肥大化」と「古い情報の残留」という課題に対する解決策を提示。 記憶を物理的に削除するのではなく、MEMORY.md上で情報を「候補」としてタグ付け・分類する運用フローを導入することで、AIの文脈理解を維持しつつ精度を最適化した。 単に忘却させるのではなく、記憶の有効期限や矛盾を定期的に棚卸しすることが、パーソナルAIの質を高める開発の要諦となる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントの「長期記憶」を適正化する手法：MEMORY.mdの棚卸しと削除せずに「候補」化する運用術",
+        "summary": "個人開発者がMetaのMuseなどのAIエージェント運用で直面する「長期記憶の肥大化」と「古い情報の残留」という課題に対する解決策を提示。 記憶を物理的に削除するのではなく、MEMORY.md上で情報を「候補」としてタグ付け・分類する運用フローを導入することで、AIの文脈理解を維持しつつ精度を最適化した。 単に忘却させるのではなく、記憶の有効期限や矛盾を定期的に棚卸しすることが、パーソナルAIの質を高める開発の要諦となる。"
+      },
+      "en": {
+        "title": "Optimizing AI Agent 'Long-Term Memory': A System for Tagging Candidates Over Deletion to Manage Stale Context",
+        "summary": "Personal AI agents often suffer from memory bloat, where outdated preferences or completed projects degrade model performance. Rather than indiscriminately purging memory files (MEMORY.md), this builder approach involves systematically auditing entries to flag them as 'candidates' rather than active instructions. By categorizing memory based on validity, date, and relevance, the developer ensures the AI retains helpful context without clinging to obsolete constraints. This lifecycle management—treating AI memory like a database requiring regular garbage collection—prevents context pollution. For builders, the takeaway is that managing agent-side recall is less about raw storage capacity and more about rigorous pruning workflows that resolve contradictions before they infect the agent’s reasoning loop."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-31T03:32:46.352Z"
+  },
+  {
+    "id": "art-1798687960267-rokg2",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://gitverdict.dev/notes/bubblewrap-ai-review/",
+    "published_at": "2026-12-31T02:59:40.000Z",
+    "og_image_url": null,
+    "title_ja": "LinuxでAIコードレビューを安全に実行：bubblewrapとGitの「凍結」技術で読み取り専用環境を強制する手法",
+    "summary_ja": "AIコードレビューツールにリポジトリを渡す際、誤操作によるコード改変を防ぐことはセキュリティ上の最優先課題である。 本記事では、Linuxのサンドボックスツール「bubblewrap」と、Gitディレクトリを「frozen（凍結）」状態にする手法を組み合わせ、AIエージェントに対して完全に強制的な読み取り専用環境を提供する方法を解説する。",
+    "translations": {
+      "ja": {
+        "title": "LinuxでAIコードレビューを安全に実行：bubblewrapとGitの「凍結」技術で読み取り専用環境を強制する手法",
+        "summary": "AIコードレビューツールにリポジトリを渡す際、誤操作によるコード改変を防ぐことはセキュリティ上の最優先課題である。 本記事では、Linuxのサンドボックスツール「bubblewrap」と、Gitディレクトリを「frozen（凍結）」状態にする手法を組み合わせ、AIエージェントに対して完全に強制的な読み取り専用環境を提供する方法を解説する。"
+      },
+      "en": {
+        "title": "Enforcing read-only access for AI code reviewers on Linux using bubblewrap and frozen Git directories",
+        "summary": "When deploying AI code reviewers, preventing accidental code modification is critical for maintaining repository integrity. This article explores a robust security architecture that restricts AI agents to a strictly read-only environment on Linux using bubblewrap combined with frozen Git directories. By leveraging OS-level isolation rather than relying solely on application-layer permissions, the setup ensures that even an overzealous AI agent cannot alter or corrupt the filesystem. This approach demonstrates that developers can safely grant AI agents broad repository visibility without risking unwanted writes, providing a hardened template for anyone building autonomous coding pipelines. Implementing this sandbox strategy minimizes the threat vector inherent in granting write access to LLM-powered tools during automated code review workflows."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-31T03:32:40.267Z"
+  },
+  {
+    "id": "art-1798687953547-o9wde",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+    "published_at": "2026-12-31T03:00:00.000Z",
+    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/31/2000004461/830627/2048",
+    "title_ja": "ChatGPTとGoogle検索、学習効果が高いのはどっち？8日間の実験で検証した米大学研究チームの結果",
+    "summary_ja": "米ジョージア工科大学らの研究チームが、AIチャットボットと検索エンジンが学習効果に与える影響を比較調査した。 8日間の実験を通じて、AIは回答の即時性や対話による理解促進に優れる一方、検索エンジンは情報の真偽を自分で確かめる能動的な探索を促す傾向があることが判明した。 開発者や学習者はAIを「知識の要約」に使い、事実確認には検索を併用することで、効率的な学習体験を構築できることが示唆されている。",
+    "translations": {
+      "ja": {
+        "title": "ChatGPTとGoogle検索、学習効果が高いのはどっち？8日間の実験で検証した米大学研究チームの結果",
+        "summary": "米ジョージア工科大学らの研究チームが、AIチャットボットと検索エンジンが学習効果に与える影響を比較調査した。 8日間の実験を通じて、AIは回答の即時性や対話による理解促進に優れる一方、検索エンジンは情報の真偽を自分で確かめる能動的な探索を促す傾向があることが判明した。 開発者や学習者はAIを「知識の要約」に使い、事実確認には検索を併用することで、効率的な学習体験を構築できることが示唆されている。"
+      },
+      "en": {
+        "title": "Do ChatGPT or Google Search yield better learning outcomes? New university study compares AI vs. search engines",
+        "summary": "Researchers from Georgia Tech and the University of Michigan conducted an eight-day experiment comparing how AI chatbots and traditional search engines influence information seeking and learning outcomes. The study revealed that while AI excels at providing immediate, conversational explanations that boost initial understanding, search engines encourage a more active, critical evaluation of sources. The data suggests that AI reduces the cognitive friction of synthesizing complex topics, yet this convenience can sometimes bypass the deep processing required for retention. For developers and lifelong learners, the optimal strategy appears to be leveraging AI for rapid synthesis and summaries while maintaining traditional search habits to verify factual accuracy and ensure deeper engagement with the source material."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2026-12-31T03:32:33.547Z"
+  },
+  {
     "id": "art-1798687095407-xp0o0",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9101,32 +9179,6 @@
     "created_at": "2026-12-30T03:47:51.886Z"
   },
   {
-    "id": "art-1798602465705-nbgtq",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://github.com/SPLWare/SQLazy/blob/346e6f7d3ad981b6972791d872a94345aa3d167a/Auditing%20AI%20SQL%20Is%20Hard.%20Try%20This%20No-Login%20Site.md",
-    "published_at": "2026-12-30T03:17:37.000Z",
-    "og_image_url": null,
-    "title_ja": "AI生成SQLの監査を自動化する「SQLazy」登場、ログイン不要で複雑なクエリの正当性を瞬時に検証可能に",
-    "summary_ja": "AIが生成したSQLコードの監査負荷を軽減するため、GitHubで公開された「SQLazy」は、ログイン不要かつブラウザ完結でSQLの意図を可視化し、リスクを診断するツールだ。 生成AIによるクエリ作成は便利だが、デバッグやセキュリティチェックがボトルネックになりやすい。 SQLazyを活用することで、複雑なクエリの検証時間を短縮し、本番環境へのデプロイ前に安全性を確保するパイプラインを強化できる。",
-    "translations": {
-      "ja": {
-        "title": "AI生成SQLの監査を自動化する「SQLazy」登場、ログイン不要で複雑なクエリの正当性を瞬時に検証可能に",
-        "summary": "AIが生成したSQLコードの監査負荷を軽減するため、GitHubで公開された「SQLazy」は、ログイン不要かつブラウザ完結でSQLの意図を可視化し、リスクを診断するツールだ。 生成AIによるクエリ作成は便利だが、デバッグやセキュリティチェックがボトルネックになりやすい。 SQLazyを活用することで、複雑なクエリの検証時間を短縮し、本番環境へのデプロイ前に安全性を確保するパイプラインを強化できる。"
-      },
-      "en": {
-        "title": "SQLazy Launches as a No-Login Web Tool to Automate Auditing and Validate AI-Generated SQL Queries Instantly",
-        "summary": "SQLazy has emerged as an open-source, browser-based solution designed to tackle the notoriously difficult challenge of auditing SQL generated by AI models. Because AI code assistants often produce syntactically correct but logically flawed queries, developers frequently struggle with manual verification before deployment. This no-login utility allows engineers to rapidly visualize query intent, perform security checks, and validate logic without needing to create an account or move data off-device. For builders integrating AI agents into database workflows, SQLazy provides a crucial verification layer that helps catch edge-case bugs and performance bottlenecks early in the development lifecycle. By lowering the friction of manual code reviews, this tool streamlines the path from LLM-generated prototype to a secure, production-ready database schema."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ"
-    ],
-    "created_at": "2026-12-30T03:47:45.705Z"
-  },
-  {
     "id": "art-1798601592302-bl2mz",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -11507,32 +11559,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-29T13:48:50.709Z"
-  },
-  {
-    "id": "art-1798551261573-ad6ks",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/78k/articles/b319ba2d16b08a",
-    "published_at": "2026-12-29T12:44:49.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--02S1UMpf--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25B8%25E3%2581%25AE%25E9%25A0%25BC%25E3%2581%25BF%25E6%2596%25B9%25E3%2582%2592%25E5%259E%258B%25E3%2581%25AB%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A%25E8%25A6%258B%25E6%259C%25AC1%25E3%2581%25A4%25EF%25BC%258B%25E7%25AF%2584%25E5%259B%25B21%25E8%25A1%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:78k%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSTIzMGhxaVNVbXpSRjVzM2tBZTZ4TjhSVUhMSVhsNlJ2TmxKT0VLZHNqR3ZJam5ZdHk9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIへの指示出しを「型化」する手法：見本1つと範囲指定1行で出力のブレを劇的に抑えるテクニック",
-    "summary_ja": "AIへ仕事を依頼する際、「いい感じに」と丸投げせず、出力の形式を固定するための「型」を活用すると成果物が劇的に安定する。 具体的には、理想的な出力の見本を一つ提示することと、タスクの適用範囲を一行で定義することの2点だ。 これらを指示に組み込むだけで、AIの回答が想定から外れる事態を防げる。 漠然とした依頼を避け、具体的な制約と模範を与えることが、業務効率化と品質担保を両立させるAI活用の最短ルートとなる。",
-    "translations": {
-      "ja": {
-        "title": "AIへの指示出しを「型化」する手法：見本1つと範囲指定1行で出力のブレを劇的に抑えるテクニック",
-        "summary": "AIへ仕事を依頼する際、「いい感じに」と丸投げせず、出力の形式を固定するための「型」を活用すると成果物が劇的に安定する。 具体的には、理想的な出力の見本を一つ提示することと、タスクの適用範囲を一行で定義することの2点だ。 これらを指示に組み込むだけで、AIの回答が想定から外れる事態を防げる。 漠然とした依頼を避け、具体的な制約と模範を与えることが、業務効率化と品質担保を両立させるAI活用の最短ルートとなる。"
-      },
-      "en": {
-        "title": "Standardizing AI prompts with single-example templates and single-line scope definitions to stabilize output quality",
-        "summary": "When delegating tasks to LLMs, moving beyond vague requests toward standardized prompt templates is critical for stabilizing output consistency. The most effective approach involves two specific constraints: providing exactly one high-quality example of the desired output format and defining the task scope in a single, unambiguous line. By implementing these structural guidelines, developers prevent the common issue of erratic formatting and misalignment with project requirements. Relying on the AI to simply figure out the intent often leads to unpredictable results, whereas setting clear boundaries and structural models forces the model to adhere to the target style. This simple framing shift ensures that AI agents become predictable assets rather than sources of rework in daily production workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-29T13:34:21.574Z"
   },
   {
     "id": "art-1798549383679-vn2ph",
@@ -21807,33 +21833,6 @@
       "開発"
     ],
     "created_at": "2026-12-23T00:18:18.061Z"
-  },
-  {
-    "id": "art-1797985092217-3ks42",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
-    "published_at": "2026-12-22T22:00:00.000Z",
-    "og_image_url": "https://image.itmedia.co.jp/business/articles/2612/23/cover_news017.jpg",
-    "title_ja": "生成AIで急増するデータセンター電力需要の救世主となるか。核融合ベンチャーHelical Fusionと細田守監督が語る「エネルギーとAIの未来」",
-    "summary_ja": "生成AIの普及に伴い、2030年にはデータセンターの電力消費が倍増する予測の中、次世代エネルギー「核融合」が注目されている。 Helical Fusion社CEOの田口昂哉氏は、2030年代の実用化を目指す一方、単なる電力供給源に留まらない産業の転換点を説く。 細田守監督との対談を通じ、失敗が許容されるAI時代において、起業家がどのようにビジョンを描き、エネルギーインフラという壮大な課題に挑むべきか、その経営哲学が明らかになる。",
-    "translations": {
-      "ja": {
-        "title": "生成AIで急増するデータセンター電力需要の救世主となるか。核融合ベンチャーHelical Fusionと細田守監督が語る「エネルギーとAIの未来」",
-        "summary": "生成AIの普及に伴い、2030年にはデータセンターの電力消費が倍増する予測の中、次世代エネルギー「核融合」が注目されている。 Helical Fusion社CEOの田口昂哉氏は、2030年代の実用化を目指す一方、単なる電力供給源に留まらない産業の転換点を説く。 細田守監督との対談を通じ、失敗が許容されるAI時代において、起業家がどのようにビジョンを描き、エネルギーインフラという壮大な課題に挑むべきか、その経営哲学が明らかになる。"
-      },
-      "en": {
-        "title": "Can Nuclear Fusion Power the Exploding AI Data Center Demand? A Look at Helical Fusion's Energy Vision with Mamoru Hosoda",
-        "summary": "With global data center power consumption projected to double by 2030 due to rampant AI adoption, fusion energy is increasingly viewed as the ultimate solution. Helical Fusion CEO Takaya Taguchi, aiming for power generation demonstrations by the 2030s, argues that solving energy for data centers is just the beginning of a broader industrial shift. In a candid dialogue with acclaimed director Mamoru Hosoda, the discussion pivots to leadership in the AI age: how entrepreneurs can navigate high-stakes infrastructure challenges where failure was once fatal but now requires rapid, vision-driven iteration. For builders and founders, the core takeaway is that tackling foundational constraints like energy requires moving beyond efficiency toward fundamentally reimagining the future of human infrastructure."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-23T00:18:12.217Z"
   },
   {
     "id": "art-1797985085675-ny6rz",
