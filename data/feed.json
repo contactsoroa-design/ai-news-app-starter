@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1798680799372-32cyd",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/a1221/articles/astro-site-audit-script-hidden-breakages",
+    "published_at": "2026-12-30T22:12:23.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--PTKYbPzK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2585%25A8%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%2592%25E6%25A9%259F%25E6%25A2%25B0%25E6%25A4%259C%25E6%259F%25BB%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E7%259B%25AE%25E3%2581%25A7%25E3%2581%25AF%25E6%25B0%2597%25E3%2581%25A5%25E3%2581%2591%25E3%2581%25AA%25E3%2581%2584%25E5%25B4%25A9%25E3%2582%258C%25E3%2581%258C%25E5%2587%25BA%25E3%2581%25A6%25E3%2581%258D%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:devtoolkits.app%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZkY2RlMmQ0ZDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "600ページ規模の静的サイトをPlaywrightとaxeで自動巡回検査、目視限界を超えたアクセシビリティ崩れの検知事例",
+    "summary_ja": "DevToolKitsの開発者は、5言語600ページ規模の静的サイトの品質維持のため、Playwrightとaxe-coreを用いた全ページ自動検査スクリプトを導入した。 手動確認では見落としていたCSSの崩れやアクセシビリティ上の欠陥を機械的に検出し、開発フローに組み込むことに成功している。 単なる初期表示の確認だけでなく、ボタン押下などの動的な挙動を含めた網羅的な検証こそが、サイト成長に伴う技術負債の蓄積を防ぐ現実的な解となる。",
+    "translations": {
+      "ja": {
+        "title": "600ページ規模の静的サイトをPlaywrightとaxeで自動巡回検査、目視限界を超えたアクセシビリティ崩れの検知事例",
+        "summary": "DevToolKitsの開発者は、5言語600ページ規模の静的サイトの品質維持のため、Playwrightとaxe-coreを用いた全ページ自動検査スクリプトを導入した。 手動確認では見落としていたCSSの崩れやアクセシビリティ上の欠陥を機械的に検出し、開発フローに組み込むことに成功している。 単なる初期表示の確認だけでなく、ボタン押下などの動的な挙動を含めた網羅的な検証こそが、サイト成長に伴う技術負債の蓄積を防ぐ現実的な解となる。"
+      },
+      "en": {
+        "title": "Scaling static site quality: Automating visual and accessibility audits across 600+ pages with Playwright and axe",
+        "summary": "To maintain site integrity for a 600-page, five-language static project, the author implemented an automated auditing pipeline using Playwright and axe-core. By triggering a full site scan as part of the build process (npm run audit), the team successfully surfaced layout shifts and accessibility violations that human visual inspection consistently missed. The article highlights why checking only the initial page load is insufficient, demonstrating that robust automated tests covering dynamic interactions—like button states—are essential for scaling. For builders managing content-heavy sites, the practical lesson is that relying on manual verification is unsustainable; integrating programmatic quality checks into the CI pipeline is the only way to prevent technical debt from accumulating as the site structure expands."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-31T01:33:19.372Z"
+  },
+  {
+    "id": "art-1798680793109-j4uvw",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/amru1957/n/n58c9376391f0",
+    "published_at": "2026-12-31T01:15:12.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/358861056/rectangle_large_type_2_422b521aa7fdb900b98c1c3731d565e8.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "地図・GNSSデータにおける「前提条件」の重要性：六角形インデックスや地殻変動データから読み解く、正しい数値判断の技術",
+    "summary_ja": "Geoブログ第77回では、六角形空間インデックスや地震後の地殻変動、津波速度といったデータを取り上げ、「出力された数値が何を前提としているか」を確認する重要性を説いている。 地図データやGNSSの数値は往々にして情報の省略を含んでおり、前提条件を理解せずに数値を鵜呑みにすると、正しいデータから誤った結論を導きかねない。 開発者は、単にツールから得られた数値を信じるのではなく、そのデータがどのようなモデルに基づき、何を切り捨てているのかというメタ情報の理解を深める必要がある。",
+    "translations": {
+      "ja": {
+        "title": "地図・GNSSデータにおける「前提条件」の重要性：六角形インデックスや地殻変動データから読み解く、正しい数値判断の技術",
+        "summary": "Geoブログ第77回では、六角形空間インデックスや地震後の地殻変動、津波速度といったデータを取り上げ、「出力された数値が何を前提としているか」を確認する重要性を説いている。 地図データやGNSSの数値は往々にして情報の省略を含んでおり、前提条件を理解せずに数値を鵜呑みにすると、正しいデータから誤った結論を導きかねない。 開発者は、単にツールから得られた数値を信じるのではなく、そのデータがどのようなモデルに基づき、何を切り捨てているのかというメタ情報の理解を深める必要がある。"
+      },
+      "en": {
+        "title": "Critical Analysis of Geospatial Data: Why Understanding Assumptions in GNSS and Spatial Indexing Prevents Technical Misinterpretations",
+        "summary": "In this review of recent GeoBlog entries, the author examines three distinct cases—hexagonal spatial indexing, post-earthquake crustal deformation, and tsunami velocity modeling—to highlight a universal problem for data builders: trusting output numbers without verifying the underlying assumptions. Mapping and GNSS data often rely on specific simplifications, meaning that even mathematically accurate numbers can lead to disastrous architectural or analytical conclusions if the context of those simplifications is ignored. The practical takeaway for developers is that raw technical output must always be validated against its input parameters. Relying on abstracted metrics without understanding what was excluded during the calculation process is a recipe for error. Building reliable systems requires deep awareness of metadata and model boundaries before making decisions based on telemetry."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2026-12-31T01:33:13.109Z"
+  },
+  {
+    "id": "art-1798680785504-n0or3",
+    "source_id": "source-itmedia-ai",
+    "source_name": "ITmedia AI＋",
+    "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+    "published_at": "2026-12-31T01:00:00.000Z",
+    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/31/2000004474/10016195/2048",
+    "title_ja": "PC作業中のAI入力を加速する物理デバイス「SecondBrain VoicePad」検証—Genspark連携で音声と5ボタンがもたらす操作性",
+    "summary_ja": "PC作業でのAI活用を効率化するハードウェア「SecondBrain VoicePad」は、5つの物理ボタンとマイクを搭載し、音声入力や翻訳、会議の議事録作成をワンクリックで実行可能にする。 AI検索サービス「Genspark」と連携し、キーボードから手を離さずに複雑なタスクを処理できる点が特徴だ。 ボタン数以上の機能を割り当てるカスタマイズ性が今後の課題だが、PC作業のAI連携における入力の心理的・物理的ハードルを大きく下げる新たな選択肢となる。",
+    "translations": {
+      "ja": {
+        "title": "PC作業中のAI入力を加速する物理デバイス「SecondBrain VoicePad」検証—Genspark連携で音声と5ボタンがもたらす操作性",
+        "summary": "PC作業でのAI活用を効率化するハードウェア「SecondBrain VoicePad」は、5つの物理ボタンとマイクを搭載し、音声入力や翻訳、会議の議事録作成をワンクリックで実行可能にする。 AI検索サービス「Genspark」と連携し、キーボードから手を離さずに複雑なタスクを処理できる点が特徴だ。 ボタン数以上の機能を割り当てるカスタマイズ性が今後の課題だが、PC作業のAI連携における入力の心理的・物理的ハードルを大きく下げる新たな選択肢となる。"
+      },
+      "en": {
+        "title": "Testing SecondBrain VoicePad: A 5-button hardware controller that accelerates AI workflows on your desktop with Genspark integration",
+        "summary": "The SecondBrain VoicePad is a new hardware input device featuring five programmable buttons and a dedicated microphone designed to streamline AI interactions on desktop computers. By integrating directly with the AI search engine Genspark, it allows users to trigger voice commands, execute real-time translations, and generate meeting minutes without switching windows or typing on a keyboard. While the current challenge lies in button-mapping limitations given the sheer number of available functions, the device significantly reduces the friction of context-switching between productivity apps and AI agents. For power users and developers, this represents a practical shift toward physical shortcuts for high-frequency AI tasks, essentially turning voice and tactile inputs into first-class tools for digital workspace efficiency."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2026-12-31T01:33:05.504Z"
+  },
+  {
     "id": "art-1798679889448-19orr",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -11657,32 +11735,6 @@
     "created_at": "2026-12-29T10:48:09.681Z"
   },
   {
-    "id": "art-1798540383402-gnc8i",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/yhirose/articles/retarget-5k-imac-display",
-    "published_at": "2026-12-29T01:03:13.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--cNWkpri6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%259C%25A0%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F5K%2520iMac%25E3%2582%2592%25E3%2580%2581MacBook%25E3%2581%25AE%25E5%25A4%2596%25E9%2583%25A8%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25A4%25E3%2581%25AB%25E3%2581%2599%25E3%2582%258B%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yhirose%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFUWEFKd0JJWmZHTWhOUzhZZWtDWWFkTnVxRmhzdkx6U2V5RG5iV2NLRU89czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "2017年モデルの5K iMacをMacBookの外部ディスプレイへ。Thunderbolt経由で遅延なく接続する個人開発ツール「Retarget」を公開",
-    "summary_ja": "サポート終了した2017年型5K iMacをMacBook Proの外部ディスプレイとして活用できるツール「Retarget」が公開された。 Thunderboltケーブル1本で圧縮なしの画面転送を可能にし、iMac側のキーボードとマウスで操作もできる。 macOS 13以降が必要だが、高精細なRetinaディスプレイを捨てることなく再利用できるため、余った旧機種の有効活用策として非常に価値が高い。",
-    "translations": {
-      "ja": {
-        "title": "2017年モデルの5K iMacをMacBookの外部ディスプレイへ。Thunderbolt経由で遅延なく接続する個人開発ツール「Retarget」を公開",
-        "summary": "サポート終了した2017年型5K iMacをMacBook Proの外部ディスプレイとして活用できるツール「Retarget」が公開された。 Thunderboltケーブル1本で圧縮なしの画面転送を可能にし、iMac側のキーボードとマウスで操作もできる。 macOS 13以降が必要だが、高精細なRetinaディスプレイを捨てることなく再利用できるため、余った旧機種の有効活用策として非常に価値が高い。"
-      },
-      "en": {
-        "title": "Developer releases Retarget: Turn your 2017 5K iMac into a high-fidelity external display for modern MacBooks via Thunderbolt",
-        "summary": "A new open-source tool called Retarget allows owners of late-model 2017 5K iMacs to repurpose their legacy machines as dedicated external displays for modern MacBooks. By utilizing a single Thunderbolt cable, the software facilitates uncompressed screen streaming without visible latency, while simultaneously enabling users to control the host MacBook directly using the iMac’s own keyboard and mouse peripherals. While requiring macOS 13 or later, this utility offers a clever, cost-effective way for developers to breathe new life into high-resolution hardware that has otherwise reached its end-of-life status. For anyone with a retired 5K panel sitting on their desk, this project is a practical solution that prevents perfectly good display hardware from becoming electronic waste."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-29T10:33:03.402Z"
-  },
-  {
     "id": "art-1798540377108-7tqnd",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -21830,33 +21882,6 @@
       "開発"
     ],
     "created_at": "2026-12-23T00:17:59.760Z"
-  },
-  {
-    "id": "art-1797984170009-0pwrk",
-    "source_id": "source-itmedia-ai",
-    "source_name": "ITmedia AI＋",
-    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
-    "published_at": "2026-12-22T23:39:45.000Z",
-    "og_image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/23/2000004319/10015710/2048",
-    "title_ja": "OpenAI、全社内AI研究に「安全性審査」を義務化―実験停止やモデル出力停止を伴う厳格な運用実態を公開",
-    "summary_ja": "OpenAIは、全ての社内AI研究プロジェクトに対し、事前安全性審査「セーフティケース」の実施を義務付けている実態を公表した。 同社は、9月10日から約6週間にわたり大規模エージェント実験を停止し、9月から11月の間にモデル出力を少なくとも41回遮断するなど、極めて慎重な運用を行っている。 未公開モデル「IM2」の審査資料を一部公開したことで、AI開発における安全性評価の具体的なプロセスと、リスク管理の重要性が改めて浮き彫りとなった。",
-    "translations": {
-      "ja": {
-        "title": "OpenAI、全社内AI研究に「安全性審査」を義務化―実験停止やモデル出力停止を伴う厳格な運用実態を公開",
-        "summary": "OpenAIは、全ての社内AI研究プロジェクトに対し、事前安全性審査「セーフティケース」の実施を義務付けている実態を公表した。 同社は、9月10日から約6週間にわたり大規模エージェント実験を停止し、9月から11月の間にモデル出力を少なくとも41回遮断するなど、極めて慎重な運用を行っている。 未公開モデル「IM2」の審査資料を一部公開したことで、AI開発における安全性評価の具体的なプロセスと、リスク管理の重要性が改めて浮き彫りとなった。"
-      },
-      "en": {
-        "title": "OpenAI mandates safety reviews for all internal AI research, revealing strict experimental halts and output blocks",
-        "summary": "OpenAI has formalized a mandatory safety case review for every internal AI research initiative, offering a transparent look at its rigorous risk-mitigation operations. The company disclosed that it suspended large-scale agent experimentatio。 . For builders, the durable takeaway is to treat ChatGPT as leverage for faster iteration and controlled cost—not a one-off demo—so the same architectural choice keeps paying off as traffic and feature scope grow. Ship the boring reliability pieces (caching, tenancy, budgets, verification) alongside the model call, or the demo quality will not survive real usage. In practice that means measuring latency and unit economics on day one, writing a clear failure mode for when the model is wrong, and keeping a human review path for high-impact actions so the product stays trustworthy as volume scales."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "セキュリティ",
-      "開発"
-    ],
-    "created_at": "2026-12-23T00:02:50.010Z"
   },
   {
     "id": "art-1797982353873-n35ye",
@@ -54331,34 +54356,5 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-01T04:01:40.709Z"
-  },
-  {
-    "id": "art-1796088712614-byehq",
-    "source_id": "source-cloudflare-ai",
-    "source_name": "Cloudflare Workers AI / Blog",
-    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-    "published_at": "2026-12-01T01:04:14.000Z",
-    "og_image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJXW0E4RW71HTFT8ACHWK7.01M8QJXWCS3RQB5EK0Y3PXPZKR.png",
-    "title_ja": "Anthropicが耐量子計算機暗号の数学的安全性を再検証――既存の量子攻撃手法では宇宙の寿命より長い時間を要することが判明",
-    "summary_ja": "Anthropicの研究チームが、格子暗号に基づく現在の耐量子暗号の安全性に関する新たな数学的分析を公開した。 研究によると、提案された新しい攻撃手法を実行するには、現在存在しない量子コンピュータが必要であり、かつその計算時間は宇宙の寿命をも超えるため、既存の暗号化データや通信は依然として安全であると結論付けられた。 現段階では量子脅威を過度に懸念する必要はなく、現在の暗号標準の堅牢性は維持されている。",
-    "translations": {
-      "ja": {
-        "title": "Anthropicが耐量子計算機暗号の数学的安全性を再検証――既存の量子攻撃手法では宇宙の寿命より長い時間を要することが判明",
-        "summary": "Anthropicの研究チームが、格子暗号に基づく現在の耐量子暗号の安全性に関する新たな数学的分析を公開した。 研究によると、提案された新しい攻撃手法を実行するには、現在存在しない量子コンピュータが必要であり、かつその計算時間は宇宙の寿命をも超えるため、既存の暗号化データや通信は依然として安全であると結論付けられた。 現段階では量子脅威を過度に懸念する必要はなく、現在の暗号標準の堅牢性は維持されている。"
-      },
-      "en": {
-        "title": "Anthropic research confirms post-quantum cryptography remains secure against even the most advanced theoretical attacks",
-        "summary": "Anthropic has released a new mathematical analysis regarding the lattice-based problems that underpin modern post-quantum cryptography (PQC). The study demonstrates that even under the most efficient proposed attack scenarios, the requirements demand quantum computers that do not yet exist, with runtimes exceeding the remaining life of our galaxy. This confirms that current internet connections and encrypted data remain fundamentally secure against foreseeable quantum threats. For builders and security engineers, the core takeaway is that while post-quantum readiness is vital, the underlying math powering current standards like CRYSTALS-Kyber remains robust, and there is no imminent danger requiring an immediate emergency pivot away from established PQC frameworks in production environments today."
-      }
-    },
-    "tool_tags": [
-      "Cloudflare"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "セキュリティ",
-      "研究"
-    ],
-    "created_at": "2026-12-01T01:31:52.614Z"
   }
 ]
