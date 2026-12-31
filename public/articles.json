@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1798748307585-z1424",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://github.com/secondspecies02/RSI_SUNYATA",
+    "published_at": "2026-12-31T19:43:43.000Z",
+    "og_image_url": null,
+    "title_ja": "LLMのハルシネーションを抑制する「Rsi_sunyata」公開：再計算プロセスで回答の妥当性を検証し、不整合な出力をフィルタリング",
+    "summary_ja": "「Rsi_sunyata」は、LLMが生成した回答に対して即座に再計算プロセスを実行し、論理的な不整合や事実誤認がある場合に回答の表示を抑制する検証フレームワークだ。 計算ベースの回答検証をパイプラインに組み込むことで、推論の精度を担保しつつハルシネーションを効果的に排除できる。 開発者は、信頼性が求められるLLMアプリの出力ゲートとして導入を検討すべき手法である。",
+    "translations": {
+      "ja": {
+        "title": "LLMのハルシネーションを抑制する「Rsi_sunyata」公開：再計算プロセスで回答の妥当性を検証し、不整合な出力をフィルタリング",
+        "summary": "「Rsi_sunyata」は、LLMが生成した回答に対して即座に再計算プロセスを実行し、論理的な不整合や事実誤認がある場合に回答の表示を抑制する検証フレームワークだ。 計算ベースの回答検証をパイプラインに組み込むことで、推論の精度を担保しつつハルシネーションを効果的に排除できる。 開発者は、信頼性が求められるLLMアプリの出力ゲートとして導入を検討すべき手法である。"
+      },
+      "en": {
+        "title": "Rsi_sunyata framework launched to mitigate LLM hallucinations by withholding answers that fail automated recomputation verification steps",
+        "summary": "Rsi_sunyata is a new verification framework designed to combat LLM hallucinations by subjecting model outputs to an automated recomputation process. The system acts as a strict gatekeeper; if an LLM’s reasoning or factual claim fails to reconcile during this secondary computational check, the answer is withheld entirely rather than displayed to the user. By integrating this rigorous verification step into the inference pipeline, builders can ensure higher logical consistency and reduce the frequency of erroneous output in mission-critical applications. For developers shipping AI solutions, this approach provides a robust mechanism to maintain output integrity, suggesting that adding a computational validation layer is essential when building reliable agentic workflows where accuracy is not optional."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究",
+      "セキュリティ"
+    ],
+    "created_at": "2026-12-31T20:18:27.585Z"
+  },
+  {
+    "id": "art-1798748301466-l6go8",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/ai_lab_0358/articles/gemini-extensions-gemini-md",
+    "published_at": "2026-12-31T11:36:56.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--QF8H4OEZ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Gemini%2520CLI%25E3%2581%25AE%25E6%258B%25A1%25E5%25BC%25B5%25E6%25A9%259F%25E8%2583%25BD%25E3%2581%25A8GEMINI.md%25EF%25BD%259C%25E6%258B%25A1%25E5%25BC%25B5%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2581%25A8%25E6%258C%2587%25E7%25A4%25BA%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2581%25AE%25E9%259A%258E%25E5%25B1%25A4%25E3%2582%2592%25E5%2585%25AC%25E5%25BC%258F%25E3%2583%2589%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A7%25E6%2595%25B4%25E7%2590%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E9%2580%259F%25E5%25A0%25B1%25E3%2583%25A1%25E3%2583%25A2%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RmNWI5MWUwM2UuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Gemini CLIの拡張機能とGEMINI.mdの仕組み：プロンプトやMCPサーバーをパッケージ化して開発効率を最大化する設計指針",
+    "summary_ja": "Gemini CLIの拡張機能は、プロンプト・MCPサーバー・カスタムコマンドを単一パッケージ化できる仕組みです。 中核となる「gemini-extension.json」で定義を行い、各プロジェクトの「GEMINI.md」がグローバルからサブディレクトリまで階層的に結合されモデルへ送信される仕組みを採用しています。 ツールと指示を拡張機能で配布し、現場特有のコンテキストをGEMINI.mdで管理する役割分担が、開発フロー最適化の鍵となります。",
+    "translations": {
+      "ja": {
+        "title": "Gemini CLIの拡張機能とGEMINI.mdの仕組み：プロンプトやMCPサーバーをパッケージ化して開発効率を最大化する設計指針",
+        "summary": "Gemini CLIの拡張機能は、プロンプト・MCPサーバー・カスタムコマンドを単一パッケージ化できる仕組みです。 中核となる「gemini-extension.json」で定義を行い、各プロジェクトの「GEMINI.md」がグローバルからサブディレクトリまで階層的に結合されモデルへ送信される仕組みを採用しています。 ツールと指示を拡張機能で配布し、現場特有のコンテキストをGEMINI.mdで管理する役割分担が、開発フロー最適化の鍵となります。"
+      },
+      "en": {
+        "title": "Deep dive into Gemini CLI extensions and GEMINI.md: Architecting modular prompt bundles and hierarchical instruction files for better coding workflows",
+        "summary": "Gemini CLI extensions allow developers to bundle prompts, MCP servers, and custom commands into a unified package using the 'gemini-extension.json' manifest. Simultaneously, the 'GEMINI.md' file acts as a hierarchical instruction layer; the CLI aggregates these files from global, project, and subdirectory scopes before sending the combined instructions to the model. This separation of concerns is powerful: use extensions to distribute reusable tooling and core logic, and reserve 'GEMINI.md' files for capturing immediate, project-specific context. For builders and AI engineers, adopting this structure transforms how you manage complex prompts across large codebases, ensuring that relevant instructions always follow the developer’s current working directory without manual oversight or cluttering system prompts with irrelevant boilerplate."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2026-12-31T20:18:21.466Z"
+  },
+  {
+    "id": "art-1798748295315-w9dyr",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/yubisaki_lab/n/ndedb59c7859d",
+    "published_at": "2026-12-31T20:06:15.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/359345383/rectangle_large_type_2_4ff3f3e381816bdeac13efa5123b9511.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "個人開発の「指先試作室」が語る2025年の抱負：AI活用で加速するソロ開発の生産性と新たな挑戦のロードマップ",
+    "summary_ja": "「指先試作室」より、新年に向けた個人開発の展望と抱負が公開された。 生成AIを駆使し、プロトタイピングからリリースまでのサイクルを劇的に短縮する手法を強調。 開発者は単なるツール利用にとどまらず、プロダクトの価値を最大化する「つくり手」としての視点が重要だ。 2025年も変化の激しいAI領域で、試行錯誤を厭わず、市場のニーズを捉えたプロダクトを迅速に世に送り出す姿勢こそが、ソロ開発の成功を分かつ鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "個人開発の「指先試作室」が語る2025年の抱負：AI活用で加速するソロ開発の生産性と新たな挑戦のロードマップ",
+        "summary": "「指先試作室」より、新年に向けた個人開発の展望と抱負が公開された。 生成AIを駆使し、プロトタイピングからリリースまでのサイクルを劇的に短縮する手法を強調。 開発者は単なるツール利用にとどまらず、プロダクトの価値を最大化する「つくり手」としての視点が重要だ。 2025年も変化の激しいAI領域で、試行錯誤を厭わず、市場のニーズを捉えたプロダクトを迅速に世に送り出す姿勢こそが、ソロ開発の成功を分かつ鍵となる。"
+      },
+      "en": {
+        "title": "Yubisaki Shisakushitsu Discusses New Year Resolutions: Scaling Solo Development Productivity and Leveraging AI Tools for Faster Product Prototyping in 2025",
+        "summary": "In their latest New Year update, the indie development collective Yubisaki Shisakushitsu (Prototype Lab) shares their roadmap for personal development, emphasizing the pivotal role of generative AI in accelerating the full product lifecycle. They argue that successful solo builders in 2025 must evolve beyond mere tool consumption to act as strategic architects who maximize end-user value. The message underscores that as AI capabilities expand rapidly, the competitive edge for independent creators lies in rapid, iterative prototyping and a relentless focus on market-fit. For developers starting the year, the takeaway is clear: adopt agile workflows that prioritize speed-to-market while maintaining the flexibility to pivot based on real-world feedback loops."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2026-12-31T20:18:15.315Z"
+  },
+  {
+    "id": "art-1798748285539-x6jqb",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/the-wayward-home",
+    "published_at": "2026-12-30T13:44:36+00:00",
+    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/qaveqgodeg4jntzpzo844z9pud15",
+    "title_ja": "「The Wayward Home」開発記：場所を選ばない働き方でSaaSを成功に導いたソロ開発者が明かす、リモート環境での生産性と収益化の戦略",
+    "summary_ja": "旅先で開発を続けるソロエンジニアが、場所にとらわれない「The Wayward Home」というライフスタイルとビジネスの両立術を公開。 PC一台で世界を巡りながら、ニッチな課題を解決するSaaSを構築・運用する上での優先順位付けと、孤独な開発環境における生産性維持のメソッドが語られる。 リモートワークやデジタルノマドに関心を持つエンジニアにとって、持続可能な開発体制と収益化を両立する現実的なロードマップとして貴重な示唆が含まれている。",
+    "translations": {
+      "ja": {
+        "title": "「The Wayward Home」開発記：場所を選ばない働き方でSaaSを成功に導いたソロ開発者が明かす、リモート環境での生産性と収益化の戦略",
+        "summary": "旅先で開発を続けるソロエンジニアが、場所にとらわれない「The Wayward Home」というライフスタイルとビジネスの両立術を公開。 PC一台で世界を巡りながら、ニッチな課題を解決するSaaSを構築・運用する上での優先順位付けと、孤独な開発環境における生産性維持のメソッドが語られる。 リモートワークやデジタルノマドに関心を持つエンジニアにとって、持続可能な開発体制と収益化を両立する現実的なロードマップとして貴重な示唆が含まれている。"
+      },
+      "en": {
+        "title": "The Wayward Home: How one solo developer built a sustainable, portable SaaS while living a full-time digital nomad lifestyle",
+        "summary": "This solo developer chronicles the journey behind 'The Wayward Home,' detailing the strategic trade-offs required to build and scale a SaaS product while simultaneously living as a full-time digital nomad. The piece breaks down the specific workflows needed to maintain high-velocity development cycles on the road, emphasizing strict prioritization and asynchronous communication over traditional office-based sprints. For builders aspiring to design location-independent businesses, the lesson is clear: your stack must be portable, but your revenue model must be automated. By treating lifestyle constraints as design requirements rather than obstacles, solo founders can build more resilient, focused products that do not tether them to a single geography or a standard, high-overhead 9-to-5 schedule."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2026-12-31T20:18:05.539Z"
+  },
+  {
     "id": "art-1798747404993-6zhq2",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -10805,58 +10911,6 @@
     "created_at": "2026-12-30T15:04:11.926Z"
   },
   {
-    "id": "art-1798642069118-wwu03",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
-    "published_at": "2026-12-30T14:27:24.000Z",
-    "og_image_url": null,
-    "title_ja": "Meta AI部門長が「愚かな人間」を指す差別用語を使用し謝罪、生成AI開発の倫理とガバナンスに再び厳しい視線",
-    "summary_ja": "MetaのAI部門責任者であるアレクサンドル・ワン氏が、公式の場で「愚かな人間」を揶揄する差別的表現を使用し、公に謝罪した。 この失言は、生成AIの安全性や倫理的開発を主導する立場にあるトップの言動として、SNSやテックコミュニティで大きな波紋を広げている。 技術者がAIの倫理ガイドラインを策定する一方で、開発者コミュニティや企業のリーダー自身が、ユーザーや一般社会に対してどのようなリスペクトを持つべきかという本質的なガバナンスの問題を突きつけている。",
-    "translations": {
-      "ja": {
-        "title": "Meta AI部門長が「愚かな人間」を指す差別用語を使用し謝罪、生成AI開発の倫理とガバナンスに再び厳しい視線",
-        "summary": "MetaのAI部門責任者であるアレクサンドル・ワン氏が、公式の場で「愚かな人間」を揶揄する差別的表現を使用し、公に謝罪した。 この失言は、生成AIの安全性や倫理的開発を主導する立場にあるトップの言動として、SNSやテックコミュニティで大きな波紋を広げている。 技術者がAIの倫理ガイドラインを策定する一方で、開発者コミュニティや企業のリーダー自身が、ユーザーや一般社会に対してどのようなリスペクトを持つべきかという本質的なガバナンスの問題を突きつけている。"
-      },
-      "en": {
-        "title": "Meta AI chief apologizes for using a slur to describe 'stupid' humans, sparking renewed ethics debate",
-        "summary": "Meta AI head Alexandr Wang has issued a formal apology after using a derogatory slur to characterize humans as 'stupid' during a public exchange. This incident has triggered widespread backlash across tech communities, casting a shadow over the credibility of AI leadership responsible for setting ethical safety standards for generative models. When executives at the forefront of AGI development publicly demean the very user base they claim to serve, it undermines industry-wide efforts to prioritize responsible AI. For builders and AI leaders, this serves as a harsh reminder that technical alignment is only half the battle; institutional governance and cultural leadership are equally critical in preventing the alienation of the public from emerging artificial intelligence technologies."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "ビジネス",
-      "研究"
-    ],
-    "created_at": "2026-12-30T14:47:49.118Z"
-  },
-  {
-    "id": "art-1798641229031-rnw34",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://github.com/Gonzaa21/flowreplay",
-    "published_at": "2026-12-30T14:06:50.000Z",
-    "og_image_url": null,
-    "title_ja": "AIエージェントのツール呼び出しを記録・再現する「FlowReplay」が公開、デバッグと検証を劇的に効率化",
-    "summary_ja": "FlowReplayは、AIエージェントが実行した外部ツール呼び出しをシリアライズし、正確に再実行・再現するためのオープンソースライブラリです。 エージェントの推論プロセスにおける複雑なAPIコールを個別に切り出してテストできるため、開発中の予期せぬ失敗やデバッグの難易度を大幅に下げることができます。 複雑な推論チェーンを持つ自律型エージェントを構築する開発者にとって、開発効率を向上させる強力なツールとなるでしょう。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントのツール呼び出しを記録・再現する「FlowReplay」が公開、デバッグと検証を劇的に効率化",
-        "summary": "FlowReplayは、AIエージェントが実行した外部ツール呼び出しをシリアライズし、正確に再実行・再現するためのオープンソースライブラリです。 エージェントの推論プロセスにおける複雑なAPIコールを個別に切り出してテストできるため、開発中の予期せぬ失敗やデバッグの難易度を大幅に下げることができます。 複雑な推論チェーンを持つ自律型エージェントを構築する開発者にとって、開発効率を向上させる強力なツールとなるでしょう。"
-      },
-      "en": {
-        "title": "FlowReplay launches as a new tool for recording and replaying specific AI agent tool calls for debugging",
-        "summary": "FlowReplay has emerged as an essential open-source utility designed to serialize, record, and accurately replay the specific external tool calls triggered by AI agents during execution. By capturing these interactions, developers can isolate complex API calls within an agent's reasoning process and rerun them in a controlled environment, effectively eliminating the guesswork involved in debugging non-deterministic agent behaviors. This utility significantly lowers the barrier for troubleshooting complex reasoning chains, as builders no longer need to re-run entire prompt sequences to test a single faulty integration. For engineers currently scaling autonomous agent architectures, implementing this type of replay mechanism is a critical step toward ensuring system stability and reliability, turning opaque agent failures into actionable, reproducible test cases."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-30T14:33:49.031Z"
-  },
-  {
     "id": "art-1798641190890-8xcyp",
     "source_id": "source-context-dev",
     "source_name": "Context.dev Blog",
@@ -12198,32 +12252,6 @@
       "研究"
     ],
     "created_at": "2026-12-30T05:03:00.388Z"
-  },
-  {
-    "id": "art-1798605169001-r8fbu",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/taichiendoh/articles/eval-sampling-knowledge-base-decay-detection",
-    "published_at": "2026-12-29T21:13:24.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--1W0yCAax--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2585%25AC%25E9%2596%258B%25E5%2589%258D%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%2588%25E3%2581%25AE%25E6%25AC%25A1%25E3%2581%25AB%25E8%25A6%2581%25E3%2582%258B%25E3%2581%25AE%25E3%2581%25AF%25E3%2580%258C%25E5%25A2%2597%25E3%2581%2588%25E7%25B6%259A%25E3%2581%2591%25E3%2582%258B%25E3%2582%2582%25E3%2581%25AE%25E3%2581%25AE%25E5%25AE%259A%25E6%259C%259F%25E6%258E%25A1%25E7%2582%25B9%25E3%2580%258D%25E2%2580%2595%2520SKILL.md%25E3%2581%25AEeval%25E8%25A8%25AD%25E8%25A8%2588%25E3%2582%2592%25E3%2580%2581%25E8%2587%25AA%25E5%25B7%25B1%25E5%25A2%2597%25E6%25AE%2596%25E5%259E%258B%25E3%2583%258A%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B8%25E3%2583%2599%25E3%2583%25BC...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E9%2581%25A0%25E8%2597%25A4%25E5%25A4%25AA%25E4%25B8%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA1ZjNmMTY4MjUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Anthropic公式ツールで「SKILL.md」を評価する：自己増殖型LLMナレッジベースの品質劣化を防ぐ自動テスト基盤の作り方",
-    "summary_ja": "QiitaやZennで注目を集める「自動増殖するナレッジベース」構築において、懸念されるのは情報の品質劣化である。 Anthropic公式のskill-creatorは、evals/evals.jsonでテストケースを定義し、graderで出力を比較検証する評価サイクルを標準搭載している。 単にナレッジを蓄積するだけでなく、こうした「定期採点」の仕組みを組み込むことで、LLM Wikiの精度を長期的に維持する設計指針が重要だ。",
-    "translations": {
-      "ja": {
-        "title": "Anthropic公式ツールで「SKILL.md」を評価する：自己増殖型LLMナレッジベースの品質劣化を防ぐ自動テスト基盤の作り方",
-        "summary": "QiitaやZennで注目を集める「自動増殖するナレッジベース」構築において、懸念されるのは情報の品質劣化である。 Anthropic公式のskill-creatorは、evals/evals.jsonでテストケースを定義し、graderで出力を比較検証する評価サイクルを標準搭載している。 単にナレッジを蓄積するだけでなく、こうした「定期採点」の仕組みを組み込むことで、LLM Wikiの精度を長期的に維持する設計指針が重要だ。"
-      },
-      "en": {
-        "title": "Building Automated Eval Pipelines for Self-Growing LLM Knowledge Bases Using Anthropic’s Skill-Creator and SKILL.md",
-        "summary": "As developers increasingly build self-expanding knowledge bases with tools like Claude Code and Obsidian, the primary risk is knowledge degradation over time. Anthropic’s official skill-creator offers a robust solution by standardizing evaluation cycles through evals/evals.json and grading.json, which compare outputs with and without specific skills to ensure quality. By integrating these automated testing frameworks, builders can move beyond simple accumulation and implement 'periodic grading' to catch accuracy drifts early. This evaluation-first approach is critical for maintaining high-fidelity LLM Wikis that remain useful as they scale. For engineers, shifting from ad-hoc prompting to a structured, test-driven methodology for managing knowledge state is the key to creating sustainable, self-correcting AI systems that don't lose their edge."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-30T04:32:49.001Z"
   },
   {
     "id": "art-1798605156017-uru13",
@@ -54304,33 +54332,5 @@
       "開発"
     ],
     "created_at": "2026-12-01T20:32:09.451Z"
-  },
-  {
-    "id": "art-1796156225801-kozeu",
-    "source_id": "source-bolt",
-    "source_name": "Bolt.new Blog",
-    "url": "https://bolt.new/blog/the-four-stage-ai-product-development-cycle",
-    "published_at": "2026-12-01T00:00:00.000Z",
-    "og_image_url": "https://bolt.new/public-page-assets/media/solutions/the-four-stage-ai-product-development-cycle/4-stage-ai-product-development-cycle.webp",
-    "title_ja": "Bolt.newが提唱する「AI製品開発の4段階サイクル」：プロトタイプから本番運用へ至るエンジニアのための戦略的フレームワークを公開",
-    "summary_ja": "Bolt.newが公開したAI開発手法は、アイデアの着想から検証、機能の実装、そしてスケーリングに至るまでの4段階を定義している。 単なるプログラミングを超え、モデルの挙動を継続的に評価し、ユーザーフィードバックに基づいてコンテキストやプロンプトを洗練させるサイクルが不可欠だ。 AI時代においては、静的なコード開発ではなく、モデルの不確実性を管理し、実験的アプローチを製品開発フローに組み込むことが重要となる。",
-    "translations": {
-      "ja": {
-        "title": "Bolt.newが提唱する「AI製品開発の4段階サイクル」：プロトタイプから本番運用へ至るエンジニアのための戦略的フレームワークを公開",
-        "summary": "Bolt.newが公開したAI開発手法は、アイデアの着想から検証、機能の実装、そしてスケーリングに至るまでの4段階を定義している。 単なるプログラミングを超え、モデルの挙動を継続的に評価し、ユーザーフィードバックに基づいてコンテキストやプロンプトを洗練させるサイクルが不可欠だ。 AI時代においては、静的なコード開発ではなく、モデルの不確実性を管理し、実験的アプローチを製品開発フローに組み込むことが重要となる。"
-      },
-      "en": {
-        "title": "Bolt.new defines the four-stage AI product development cycle to help engineers move from prototype to production",
-        "summary": "Bolt.new has outlined a comprehensive four-stage framework designed to navigate the complexities of modern AI product development. The lifecycle begins with rapid prototyping to test hypotheses, moves through user validation and refinement, and culminates in scalable deployment. The core insight is that building with LLMs differs fundamentally from traditional software engineering; it requires developers to treat the model’s probabilistic output as a variable that demands continuous evaluation rather than static code. By formalizing this iterative cycle, engineers can systematically manage model uncertainty and integrate feedback loops directly into their workflow. For builders launching new AI tools, this structure provides a necessary roadmap to move beyond simple proof-of-concepts toward resilient, production-ready applications that effectively solve user problems."
-      }
-    },
-    "tool_tags": [
-      "Bolt"
-    ],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-01T20:17:05.801Z"
   }
 ]
