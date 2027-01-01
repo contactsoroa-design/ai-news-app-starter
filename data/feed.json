@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1798824786913-srfep",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/zguo/articles/3e3c18f8dd6d00",
+    "published_at": "2027-01-01T14:26:01.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--qJoQifHu--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%258A%2595%25E6%25A9%259F%25E7%259A%2584%25E3%2583%2587%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25924%25E3%2582%25B3%25E3%2582%25A2CPU%25E3%2581%25A7%25E6%25B8%25AC%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E4%25BF%25AE%25E6%25AD%25A3%25E3%2581%25AF1.5%25E3%2580%259C2.1%25E5%2580%258D%25E3%2580%2581%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E3%2583%25A1%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25AF0.64%25E5%2580%258D%25E3%2581%25A7%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ziyu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkNkRzhyTXU0anhYX2J0cGg0M0o2UUo2QURDemxhQWZySUprZm05NFdETDZlLTlHakc9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "投機的デコーディング、4コアCPUでの実測結果：コード生成は最大2.1倍高速化するも日本語メールは0.64倍に低下",
+    "summary_ja": "4コアのクラウドCPU環境で投機的デコーディングを検証した結果、コード修正タスクでは1.5〜2.1倍の推論高速化を実現した一方、日本語メールや英語の物語生成では逆に処理が4割程度遅延することが判明した。 小さなモデルが次トークンを予測し大きなモデルが検証する仕組みは、構造的で予測しやすいテキストには極めて有効だが、文脈のゆらぎが大きい自然言語処理ではオーバーヘッドが利益を上回る可能性がある。",
+    "translations": {
+      "ja": {
+        "title": "投機的デコーディング、4コアCPUでの実測結果：コード生成は最大2.1倍高速化するも日本語メールは0.64倍に低下",
+        "summary": "4コアのクラウドCPU環境で投機的デコーディングを検証した結果、コード修正タスクでは1.5〜2.1倍の推論高速化を実現した一方、日本語メールや英語の物語生成では逆に処理が4割程度遅延することが判明した。 小さなモデルが次トークンを予測し大きなモデルが検証する仕組みは、構造的で予測しやすいテキストには極めて有効だが、文脈のゆらぎが大きい自然言語処理ではオーバーヘッドが利益を上回る可能性がある。"
+      },
+      "en": {
+        "title": "Speculative decoding on 4-core CPUs: 2.1× speedup for coding, but 36% slowdown for Japanese emails",
+        "summary": "Benchmark tests of speculative decoding on a 4-core cloud CPU reveal a performance divide based on task structure. While code correction tasks saw latency improvements of 1.5× to 2.1×, processing Japanese emails and English narrative text actually regressed by roughly 40%. The mechanism relies on a smaller model predicting tokens for a larger model to verify; this pays off significantly when the output pattern is predictable, like code syntax, but introduces overhead that outweighs gains in free-flowing natural language. For engineers optimizing LLM inference, these results highlight that speculative decoding is not a universal speedup solution. You must rigorously profile your specific input data types to determine if the verification overhead is worth the potential latency savings."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2027-01-01T17:33:06.913Z"
+  },
+  {
+    "id": "art-1798824780610-n9j5y",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/fudacraft/articles/4d80da27e1e226",
+    "published_at": "2027-01-01T14:57:49.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--A_v3iV9R--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AE%25E3%2583%2590%25E3%2582%25A4%25E3%2583%2596%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E7%25B4%258410%25E6%2597%25A5%25E3%2583%25BB1%252C200%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AE%25E6%259C%25AC%25E7%2595%25AA%25E5%25AF%25BE%25E6%2588%25A6%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258A%25E5%2588%2587%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%258F%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2580%2581AI%25E9%2596%258B%25E7%2599%25BA%25E3%2581%258C%25E7%25A0%25B4%25E7%25B6%25BB%25E3%2581%2597%25E3%2581%25AA%25E3%2581%2584...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:FudaCraft%25E9%2596%258B%25E7%2599%25BA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQzYWY2Y2Y0ZTguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIコーディングで開発崩壊を防ぐ：10日間で1,200テストの実戦ゲームを作り切るために導入した4つの運用ルール",
+    "summary_ja": "「Vibe Coding」で試作は簡単でも、3日目以降に機能が複雑化し崩壊するのはAI開発の典型的な落とし穴だ。 本記事では、約10日・227コミットで1,200以上のテストを通す対戦カードゲームを完遂した経験に基づき、AIとの開発を破綻させないための4つの仕組みを紹介する。 仕様の忘却やバグの連鎖を防ぎ、プロダクトを確実にリリースまで導くためには、AIへの指示出しだけでなく、人間側の管理体制こそが最重要となる。",
+    "translations": {
+      "ja": {
+        "title": "AIコーディングで開発崩壊を防ぐ：10日間で1,200テストの実戦ゲームを作り切るために導入した4つの運用ルール",
+        "summary": "「Vibe Coding」で試作は簡単でも、3日目以降に機能が複雑化し崩壊するのはAI開発の典型的な落とし穴だ。 本記事では、約10日・227コミットで1,200以上のテストを通す対戦カードゲームを完遂した経験に基づき、AIとの開発を破綻させないための4つの仕組みを紹介する。 仕様の忘却やバグの連鎖を防ぎ、プロダクトを確実にリリースまで導くためには、AIへの指示出しだけでなく、人間側の管理体制こそが最重要となる。"
+      },
+      "en": {
+        "title": "Beyond Vibe Coding: 4 operational rules to ship a production-ready game with 1,200 tests in 10 days",
+        "summary": "While AI-assisted coding makes prototyping effortless, most projects inevitably collapse around the third day as complexity compounds. This breakdown explores how to escape the cycle of recurring bugs, forgotten specifications, and fragile patches by codifying four specific operational guardrails. Drawing on the successful 10-day build of a real-time card game involving 227 commits and over 1,200 passing tests, the analysis details how to maintain control when AI hallucinations threaten to derail feature consistency. The core takeaway is that shipping successfully with AI requires moving beyond simple prompts to establishing a rigorous management framework that prevents the project from self-destructing. For builders, this approach ensures that high-velocity AI coding results in a stable, production-ready release rather than an unmaintainable codebase."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化",
+      "アップデート"
+    ],
+    "created_at": "2027-01-01T17:33:00.610Z"
+  },
+  {
+    "id": "art-1798824774193-f2oer",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://hsph.harvard.edu/advanced-learning-academy/news/jevons-paradox/",
+    "published_at": "2027-01-01T17:27:08.000Z",
+    "og_image_url": null,
+    "title_ja": "AI効率化が消費を加速させる「ジェボンズのパラドックス」：AI普及に伴うエネルギー需要と社会課題への影響",
+    "summary_ja": "AIモデルの最適化により推論単価や計算コストが低下すると、かえって利用頻度が爆発的に増え、総エネルギー消費量や資源利用量が増大する「ジェボンズのパラドックス」がAI業界で深刻化している。 効率化が即座に環境負荷の低減を意味するわけではないという指摘は、開発者がAIのスケーリングを設計する上で重要な示唆を与える。 技術的な効率改善だけでなく、総需要の管理や持続可能なAI運用の全体像を捉えたシステム設計が今求められている。",
+    "translations": {
+      "ja": {
+        "title": "AI効率化が消費を加速させる「ジェボンズのパラドックス」：AI普及に伴うエネルギー需要と社会課題への影響",
+        "summary": "AIモデルの最適化により推論単価や計算コストが低下すると、かえって利用頻度が爆発的に増え、総エネルギー消費量や資源利用量が増大する「ジェボンズのパラドックス」がAI業界で深刻化している。 効率化が即座に環境負荷の低減を意味するわけではないという指摘は、開発者がAIのスケーリングを設計する上で重要な示唆を与える。 技術的な効率改善だけでなく、総需要の管理や持続可能なAI運用の全体像を捉えたシステム設計が今求められている。"
+      },
+      "en": {
+        "title": "The Jevons Paradox in AI: How efficiency gains are driving exponential energy consumption and societal challenges",
+        "summary": "As AI models become more computationally efficient and per-inference costs drop, a counterintuitive phenomenon known as the Jevons paradox is emerging: total energy consumption and resource utilization are actually surging rather than declining. The core mechanism here is that increased efficiency lowers the barrier for mass adoption, triggering an explosion in usage volume that far outpaces the savings from optimization. For developers and AI architects, this is a critical reality check: technical optimization cannot be viewed in isolation from systemic demand. Building sustainable AI products requires factoring in the long-term environmental and operational footprint, rather than solely celebrating per-token or per-inference efficiency gains. True sustainability relies on balancing rapid scaling with responsible, mindful resource management at every level of the stack."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "コスト・API料金",
+      "開発"
+    ],
+    "created_at": "2027-01-01T17:32:54.193Z"
+  },
+  {
+    "id": "art-1798824768132-b0f6l",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/aiworkflownotes/n/n4074641b8395",
+    "published_at": "2027-01-01T17:24:11.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/360093800/rectangle_large_type_2_197c792dc199022aa96bab35fa78d69b.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "実務でAIエージェントに自律実行させるための「3つの承認ゲート」チェックリスト、運用時のミスを防ぐ埋め込み型テンプレートを公開",
+    "summary_ja": "AIエージェントの実務導入で最大の障壁は、完了報告後の数値不一致だ。 承認ゲート、3本の実行ライン、エスカレーション設計を網羅した、AIに自己チェックさせるためのMarkdown形式チェックリストを公開する。 空欄があれば即差し戻すという「AIの言葉ではなく、出力された行だけを見る」運用ルールを徹底することで、人手による確認コストを最小化しつつ、自律型ワークフローの信頼性を担保できる。",
+    "translations": {
+      "ja": {
+        "title": "実務でAIエージェントに自律実行させるための「3つの承認ゲート」チェックリスト、運用時のミスを防ぐ埋め込み型テンプレートを公開",
+        "summary": "AIエージェントの実務導入で最大の障壁は、完了報告後の数値不一致だ。 承認ゲート、3本の実行ライン、エスカレーション設計を網羅した、AIに自己チェックさせるためのMarkdown形式チェックリストを公開する。 空欄があれば即差し戻すという「AIの言葉ではなく、出力された行だけを見る」運用ルールを徹底することで、人手による確認コストを最小化しつつ、自律型ワークフローの信頼性を担保できる。"
+      },
+      "en": {
+        "title": "How to secure autonomous AI agent workflows with three operational checklists for error-free execution and automated validation",
+        "summary": "The biggest risk when deploying AI agents isn't just failure, but the false report of success when the actual output data is misaligned. To solve this, this guide provides three essential, copy-pasteable Markdown checklists designed to be filled by the agent itself. The golden rule is simple: ignore the agent's prose and focus strictly on the lines it writes. If any blank remains in the checklist, the execution is automatically rejected. By mandating that agents validate their own work against these hard constraints, builders can minimize human oversight costs while ensuring the reliability of autonomous workflows. For developers, this provides a repeatable pattern to catch hallucinations before they impact downstream systems or revenue-critical operations."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2027-01-01T17:32:48.132Z"
+  },
+  {
     "id": "art-1798823915916-tz19w",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -10195,33 +10301,6 @@
     "created_at": "2026-12-31T13:18:34.366Z"
   },
   {
-    "id": "art-1798723091472-5w1v0",
-    "source_id": "source-hn",
-    "source_name": "Hacker News (Show HN / AI)",
-    "url": "https://dubroy.com/blog/a-home-cooked-ai-app/",
-    "published_at": "2026-12-31T13:04:53.000Z",
-    "og_image_url": null,
-    "title_ja": "HetznerとTailscaleを活用した「自作AIアプリ」のインフラ構成術：クラウド依存を脱却し低コストでセキュアなAI運用を実現する",
-    "summary_ja": "開発者のPatrick Dubroy氏が、HetznerのベアメタルサーバーとTailscaleを組み合わせ、クラウドプロバイダーに依存しない個人用AIアプリケーションのインフラを構築した事例を紹介。 LLMの推論APIだけでなく、自身のドキュメントやデータへのアクセス環境を安全かつ低コストに統合する設計を解説する。",
-    "translations": {
-      "ja": {
-        "title": "HetznerとTailscaleを活用した「自作AIアプリ」のインフラ構成術：クラウド依存を脱却し低コストでセキュアなAI運用を実現する",
-        "summary": "開発者のPatrick Dubroy氏が、HetznerのベアメタルサーバーとTailscaleを組み合わせ、クラウドプロバイダーに依存しない個人用AIアプリケーションのインフラを構築した事例を紹介。 LLMの推論APIだけでなく、自身のドキュメントやデータへのアクセス環境を安全かつ低コストに統合する設計を解説する。"
-      },
-      "en": {
-        "title": "Building a Self-Hosted AI App Stack on Hetzner and Tailscale for Independent, Low-Cost Infrastructure Management",
-        "summary": "Developer Patrick Dubroy details a strategy for hosting personal AI applications using Hetzner bare metal servers combined with Tailscale, effectively bypassing the complexities and costs of managed cloud platforms. The project demonstrates how to securely integrate LLM inference APIs with private document stores, creating a private, reliable environment that doesn't rely on major PaaS providers. By leveraging a VPN-linked architecture, he achieves a level of control and transparency that cloud-hosted solutions often obscure. For builders weary of platform lock-in and escalating cloud bills, this approach provides a robust template for self-hosting AI stacks while maintaining strict access controls. It serves as a practical blueprint for developers looking to move their AI infrastructure entirely in-house."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化",
-      "コスト・API料金"
-    ],
-    "created_at": "2026-12-31T13:18:11.472Z"
-  },
-  {
     "id": "art-1798722180570-ylbjj",
     "source_id": "source-ai-unraveled",
     "source_name": "AI Unraveled",
@@ -12670,33 +12749,6 @@
     "created_at": "2026-12-30T22:33:20.916Z"
   },
   {
-    "id": "art-1798669094378-agvpq",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/voidreign/articles/9291f7c8b8ee99",
-    "published_at": "2026-12-30T13:10:44.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--7Y4YyAds--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259EUI%25E5%25AE%259F%25E6%25A9%259F%25E6%25A4%259C%25E8%25A8%25BC%25EF%25BC%259AVeo%25203.1%2520Lite%25E9%25A6%2596%25E5%25B0%25BE%25E9%2580%25A3%25E7%25B5%2590%25E3%2581%25A80cr2K%25E6%258B%25A1%25E5%25A4%25A7%25EF%25BD%259C%25E7%2599%25BD%25E7%25B4%2599%25E3%2581%258B%25E3%2582%258912%25E7%25A7%2592%25E3%2582%25A2%25E3%2583%258B%25E3%2583%25A1%25E5%258B%2595%25E7%2594%25BB%25E3%2582%2592180%25E3%2582%25AF%25E3%2583%25AC%25E3%2582%25B8%25E3%2583%2583%25E3%2583%2588%25E3%2581%25A7...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BD%25E3%2583%25A9%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSVhtOXA5NEpXS2RmOG82SU5rd1FNWTR6aXhlNkpGMjFpeXVQY2EtNnNQbHNFN0dpcz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Veo 3.1 Lite実機検証：白紙から12秒の環境音つきアニメ動画を作成する手順とハマりどころ（クレジット消費0での2K高画質化含む）",
-    "summary_ja": "Googleの「Veo 3.1 Lite」を用い、白紙のキャンバスから12秒間の環境音つきアニメーションを生成するまでの全工程を検証した。 画像生成から0クレジットでの2K高解像度化、3カットの絵コンテ連結までを日本語UIで完結させている。 実運用において安全フィルタの回避やフレーム連結時の制約といった2つの注意点があるものの、単一のブラウザ画面内で一気通貫の動画制作フローを構築できる点は大きな利点だ。 開発者やクリエイターが実戦で活用するためのワークフローを解説する。",
-    "translations": {
-      "ja": {
-        "title": "Veo 3.1 Lite実機検証：白紙から12秒の環境音つきアニメ動画を作成する手順とハマりどころ（クレジット消費0での2K高画質化含む）",
-        "summary": "Googleの「Veo 3.1 Lite」を用い、白紙のキャンバスから12秒間の環境音つきアニメーションを生成するまでの全工程を検証した。 画像生成から0クレジットでの2K高解像度化、3カットの絵コンテ連結までを日本語UIで完結させている。 実運用において安全フィルタの回避やフレーム連結時の制約といった2つの注意点があるものの、単一のブラウザ画面内で一気通貫の動画制作フローを構築できる点は大きな利点だ。 開発者やクリエイターが実戦で活用するためのワークフローを解説する。"
-      },
-      "en": {
-        "title": "Hands-on with Veo 3.1 Lite: Building a 12-Second Animated Video with Ambient Sound from Scratch Including 0-Credit 2K Upscaling",
-        "summary": "This report details a complete, end-to-end workflow using Veo 3.1 Lite to create a 12-second animated video with synchronized ambient sound, starting from a blank canvas. The process covers image generation, zero-credit 2K upscaling, and stitching three storyboard cuts, all managed within a single Japanese-language browser interface. While the verification highlighted critical friction points—specifically navigating safety filters and managing constraints during frame bridging—the ability to execute a full video production pipeline in one environment is significant. For builders and creators, this walkthrough identifies the technical hurdles and necessary adjustments required to maximize efficiency in real-world deployments, moving beyond simple image generation into coherent, multi-cut video production with audio support."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "動画",
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-30T22:18:14.378Z"
-  },
-  {
     "id": "art-1798669088006-szhj4",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -12721,58 +12773,6 @@
       "コスト・API料金"
     ],
     "created_at": "2026-12-30T22:18:08.006Z"
-  },
-  {
-    "id": "art-1798668169357-kbq6e",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/konbu_love/articles/01efc2421d0aa5",
-    "published_at": "2026-12-30T10:57:53.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--rvW-k2RC--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A8%25E4%25BD%2595%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258A%25E3%2580%2581%25E4%25BD%2595%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2580%2581%25E4%25BD%2595%25E3%2582%2592%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2581%25A6%25E3%2581%258D%25E3%2581%259F%25E3%2581%258B%2520%25E2%2580%2595%2520%25E3%2581%2593%25E3%2582%2593%25E3%2581%25B6%25E3%2581%25AE%25E6%25B4%25BB%25E5%258B%2595%25E8%25A8%2598%25E9%258C%25B2%25E3%2583%25BB%25E7%25B7%258F%25E5%2590%2588%25E7%259B%25AE%25E6%25AC%25A1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2593%25E3%2582%2593%25E3%2581%25B6%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVjZDc1YWVmZGQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIと何を創り何を確かめたか：個人開発者こんぶの活動記録と、Claude Duetを活用したAI共創プロセスの全貌を公開",
-    "summary_ja": "個人開発者のこんぶ氏が、2026年9月から12月にかけてAIと共創した46本の記事と5本のスクラップをまとめた活動目次を公開した。 企画から実装、実機検証までをClaude DuetやChatGPT、Astra等のAIとどう分担し、どう対話を通じてプロダクトを洗練させたのか。 この記録は、AIを「道具」ではなく「開発のパートナー」として組み込み、個人開発で最大のアウトプットを出すための実践的なワークフローを提示している。",
-    "translations": {
-      "ja": {
-        "title": "AIと何を創り何を確かめたか：個人開発者こんぶの活動記録と、Claude Duetを活用したAI共創プロセスの全貌を公開",
-        "summary": "個人開発者のこんぶ氏が、2026年9月から12月にかけてAIと共創した46本の記事と5本のスクラップをまとめた活動目次を公開した。 企画から実装、実機検証までをClaude DuetやChatGPT、Astra等のAIとどう分担し、どう対話を通じてプロダクトを洗練させたのか。 この記録は、AIを「道具」ではなく「開発のパートナー」として組み込み、個人開発で最大のアウトプットを出すための実践的なワークフローを提示している。"
-      },
-      "en": {
-        "title": "Individual developer Konbu publishes a comprehensive log of 46 AI-driven projects built alongside Claude Duet and ChatGPT",
-        "summary": "Individual developer Konbu has released a consolidated index tracking 46 articles and 5 project scraps created between September and December 2026. This comprehensive archive details the specific division of labor between the human creator and AI agents like Claude Duet, ChatGPT, and Astra. From initial conceptualization and implementation to physical device verification, the log explains how iterative dialogue with LLMs refined each product. The record serves as a blueprint for individual builders, demonstrating how to treat AI not merely as a coding tool, but as an integrated development partner. By documenting this workflow, Konbu provides a practical, replicable strategy for maximizing output through strategic AI-human collaboration in solo software projects."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-30T22:02:49.357Z"
-  },
-  {
-    "id": "art-1798667283604-7ckka",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/tsuboikazuma/articles/da321253a8f41f",
-    "published_at": "2026-12-30T17:27:57.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--mvIOyxlq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E3%2581%25AF%25E3%2581%2598%25E3%2582%2581%25E3%2581%25AE%25E4%25B8%2580%25E6%25AD%25A9%25E3%2582%2592%25E3%2580%2591%25E6%259D%25B1%25E5%25A4%25A7%25E6%259D%25BE%25E5%25B0%25BE%25E7%25A0%2594%2520GCI%25202025%2520Summer%2520%25E4%25BF%25AE%25E4%25BA%2586%25E3%2581%25A8%25E3%2581%259D%25E3%2581%25AE%25E5%25BE%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%259D%25AA%25E4%25BA%2595%2520%25E4%25B8%2580%25E9%25A6%25AC%2520%257C%2520Kazuma%2520TSUBOI%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAwNzgyNzI0ZDcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "東大松尾研「GCI 2025 Summer」受講体験記：LLM活用とケモインフォマティクス研究者が得た実践的スキルとキャリアの展望",
-    "summary_ja": "横浜国立大学で材料科学×情報科学を研究する坪井一馬氏が、東大松尾研究室の「グローバル消費インテリジェンス（GCI）寄附講座」を受講した軌跡を公開。 同講座はLLMの実装やデータサイエンスの基礎から応用までを体系的に網羅しており、現在は大手製造業とのプロジェクトや自身の研究開発へその知見を応用している。 研究者や学生がAIエンジニアリングを学ぶ際、アカデミックな知識と実務的な実装スキルの橋渡しとして、本講座がいかに自身のキャリアの解像度を高めたかを詳細に振り返る。",
-    "translations": {
-      "ja": {
-        "title": "東大松尾研「GCI 2025 Summer」受講体験記：LLM活用とケモインフォマティクス研究者が得た実践的スキルとキャリアの展望",
-        "summary": "横浜国立大学で材料科学×情報科学を研究する坪井一馬氏が、東大松尾研究室の「グローバル消費インテリジェンス（GCI）寄附講座」を受講した軌跡を公開。 同講座はLLMの実装やデータサイエンスの基礎から応用までを体系的に網羅しており、現在は大手製造業とのプロジェクトや自身の研究開発へその知見を応用している。 研究者や学生がAIエンジニアリングを学ぶ際、アカデミックな知識と実務的な実装スキルの橋渡しとして、本講座がいかに自身のキャリアの解像度を高めたかを詳細に振り返る。"
-      },
-      "en": {
-        "title": "Inside the UTokyo Matsuo Lab's GCI Course: How a Chemoinformatics Researcher Leveraged LLMs to Bridge Academic Data Science with Industrial Projects",
-        "summary": "Kazuma Tsuboi, a researcher at Yokohama National University focusing on chemoinformatics and materials science, shares his experience completing the University of Tokyo's Matsuo Lab 'Global Consumer Intelligence' (GCI) course. This program offers a rigorous, systematic curriculum covering data science foundations and LLM implementation, serving as a critical bridge between theoretical research and real-world application. Tsuboi details how he now applies these technical insights to collaborative projects with major manufacturing firms and his own molecular structure generation research. For students and researchers looking to transition into AI engineering, his journey highlights the necessity of blending academic inquiry with hands-on technical skills to navigate the evolving tech landscape and sharpen one's career trajectory in the industry."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-30T21:48:03.604Z"
   },
   {
     "id": "art-1798662791505-99vkm",
