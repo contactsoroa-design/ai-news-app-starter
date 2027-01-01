@@ -1,5 +1,110 @@
 [
   {
+    "id": "art-1798768992524-k175n",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/joinclass/articles/pretooluse-skill-mcp-exit-cod-20261216220042-4900",
+    "published_at": "2026-12-31T23:00:23.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--CqF9Fi-2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:PreToolUse%2520%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25AE%25E6%259B%25B8%25E3%2581%258D%25E6%2596%25B9%25E3%2583%258F%25E3%2583%25B3%25E3%2582%25BA%25E3%2582%25AA%25E3%2583%25B3%2520%25E2%2580%2594%2520Skill%2520%25E3%2581%25A8%2520MCP%2520%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25AE%25E5%2591%25BC%25E3%2581%25B3%25E5%2587%25BA%25E3%2581%2597%25E3%2582%2592%2520exit%2520code...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:JOINCLASS%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NhOWUwY2FiYmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Claude Codeの「PreToolUseフック」活用術：ツール実行直前のコマンド制御で特定のSkillやMCPツールを強制的にブロック・許可する",
+    "summary_ja": "Claude Codeの「PreToolUseフック」は、モデルがツールを呼び出す直前にカスタムコマンドを自動実行できる仕組みだ。 終了コードに基づいて実行の継続可否を決定できるため、CLAUDE.mdへの記述に依存せず、特定のMCPツールやSkillの呼び出しをプログラムレベルで厳密に制御できる。 外部影響のあるツールを安全に運用したい開発者は、プロンプト指示だけでなく、このフックによる明示的なガードレール実装を標準化すべきだ。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeの「PreToolUseフック」活用術：ツール実行直前のコマンド制御で特定のSkillやMCPツールを強制的にブロック・許可する",
+        "summary": "Claude Codeの「PreToolUseフック」は、モデルがツールを呼び出す直前にカスタムコマンドを自動実行できる仕組みだ。 終了コードに基づいて実行の継続可否を決定できるため、CLAUDE.mdへの記述に依存せず、特定のMCPツールやSkillの呼び出しをプログラムレベルで厳密に制御できる。 外部影響のあるツールを安全に運用したい開発者は、プロンプト指示だけでなく、このフックによる明示的なガードレール実装を標準化すべきだ。"
+      },
+      "en": {
+        "title": "Mastering Claude Code PreToolUse Hooks: Using Exit Codes to Enforce Strict Execution Control for Specific Skills and MCP Tools",
+        "summary": "The PreToolUse hook in Claude Code provides a robust mechanism to execute custom scripts immediately before the model triggers any tool, allowing developers to gatekeep execution based on specific exit codes. Unlike relying solely on instruction files like CLAUDE.md, which models may sometimes ignore, this hook forces a script to run for every targeted tool call, enabling programmatic validation or blocking. This is critical for managing sensitive operations like external email dispatch or restricted Skill usage where probabilistic adherence is insufficient. Builders looking to secure their agentic workflows should implement this hook as a formal guardrail, ensuring that critical tool interactions are strictly validated against runtime conditions rather than relying on system prompt compliance alone."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2027-01-01T02:03:12.524Z"
+  },
+  {
+    "id": "art-1798768986265-ivr5t",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/kirin0601/articles/85f9989a3259b5",
+    "published_at": "2027-01-01T00:47:08.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--7LipTsVZ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Remotion%25E3%2581%25AE%25E7%25B8%25A6%25E5%259E%258B3D%25E5%258B%2595%25E7%2594%25BB%25E3%2582%2592%25E3%2580%2581%25E5%25A3%258A%25E3%2582%258C%25E3%2581%259F%25E3%2581%25BE%25E3%2581%25BE%25E6%259B%25B8%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2599%25E5%2589%258D%25E3%2581%25AB%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:KIRIN%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1J0bXNfSGplWEhmMmNIWnRMTDJJMWVaVDBJdXZ0YTVtcjh2UFNBMURxQU5GMFE3d3Q9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Remotionでの3D縦型動画レンダリングを自動検証する「関所」の設計――壊れた動画の書き出しを未然に防ぐ仕組み",
+    "summary_ja": "Remotionで縦型3D動画を制作する際、書き出し後に「真っ黒な画面」や「レイアウト崩れ」を発見する工数を削減するため、自動検証フローを導入した。 レンダリング前後にチェックポイントを設け、WebGLの描画やバージョン依存の不具合を事前に弾く仕組みを構築。 低スペックなPC環境でも無駄な長時間書き出しを避け、確実なビルドを実現するための実践的な検証ロジックと実装アプローチを解説する。",
+    "translations": {
+      "ja": {
+        "title": "Remotionでの3D縦型動画レンダリングを自動検証する「関所」の設計――壊れた動画の書き出しを未然に防ぐ仕組み",
+        "summary": "Remotionで縦型3D動画を制作する際、書き出し後に「真っ黒な画面」や「レイアウト崩れ」を発見する工数を削減するため、自動検証フローを導入した。 レンダリング前後にチェックポイントを設け、WebGLの描画やバージョン依存の不具合を事前に弾く仕組みを構築。 低スペックなPC環境でも無駄な長時間書き出しを避け、確実なビルドを実現するための実践的な検証ロジックと実装アプローチを解説する。"
+      },
+      "en": {
+        "title": "Building automated 'checkpoints' for Remotion to prevent broken 3D vertical video renders before you waste time",
+        "summary": "Producing 3D vertical shorts with Remotion often leads to tedious manual inspection for black screens or layout overflows, especially on underpowered hardware where render failures are common. To solve this, the author implemented a dual-stage automated validation flow—a 'checkpoint' system—that runs before and after rendering to catch WebGL drawing errors, versioning conflicts, and layout issues. By programmatically flagging these errors early, the build process stops before wasting significant compute resources on a corrupted output. This workflow demonstrates how to integrate automated sanity checks into your video pipeline, ensuring that only valid, visually correct files make it through the build, which is essential for developers running heavy video tasks on consumer-grade laptops."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発"
+    ],
+    "created_at": "2027-01-01T02:03:06.265Z"
+  },
+  {
+    "id": "art-1798768980265-a3z9m",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/ennagara128/items/8ba47554089459584022",
+    "published_at": "2027-01-01T01:42:33.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MTU2NTc4JTJGYTgyYjkyMzUzMWRkYzIxYmZhMWY4MDhhY2QyMjM5Yzk2NjlkZjg4NSUyRnhfbGFyZ2UucG5nJTNGMTc3NjY1NTA1MT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NGYxNjY0YWY5ZmI5NmJiZTZjYjRjMTFlMWFjNjVhNWQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8d44234ba9198549fbf0016c0117ba44?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUdFTlRTLm1kJUUzJTgxJUE3QUklRTMlODElQUIlRTMlODAlOEMlRTglQUElQkYlRTYlOUYlQkIlRTMlODElQTAlRTMlODElOTElRTMlODAlOEQlRTMlODElQTglRTQlQkMlOUQlRTMlODElODglRTMlODIlOEIlRTMlODElQUIlRTMlODElQUYlRUYlQkMlOUYlRUYlQkQlOUMlRTYlOUMlQUMlRTYlOTclQTUlRTMlODElQUVRaWl0YSVFMyU4MyU4OCVFMyU4MyVBQyVFMyU4MyVCMyVFMyU4MyU4OSUyMDI3LjAxLjAxJUVGJUJEJTlDMSUyRjElRTMlODElQUVRaWl0YSVFMyU4MyU4OCVFMyU4MyVBQyVFMyU4MyVCMyVFMyU4MyU4OTIlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1mNmEzNzVkYzI3ZDM1ODIzYzE0MDlkY2FlYjc5MWRiMw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBlbm5hZ2FyYTEyOCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWUxNDBiMDk1ZGMwYjI5MGJlY2ZhNjZlMTM0NDk4NzVk&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a309631c76a7ea454c7eeec6c3f33fa4",
+    "title_ja": "AIエージェントへの指示精度を高める「AGENTS.md」の活用法：調査タスクに集中させ、過剰な自動実行を防ぐための制御手法",
+    "summary_ja": "AIエージェントの挙動を制御する「AGENTS.md」を活用し、AIに対して「実行」ではなく「調査」のみを明示的に指示する方法が注目されている。 単にタスクを投げるのではなく、エージェントのスコープを制限することで、不要な自動実行を抑制し、ハルシネーションや意図しない変更を回避できる。 AIの自律的な判断に不安を感じる開発者にとって、プロジェクトルートでの明確な制約定義は、エージェント利用の安全性を高めるための必須プラクティスといえる。",
+    "translations": {
+      "ja": {
+        "title": "AIエージェントへの指示精度を高める「AGENTS.md」の活用法：調査タスクに集中させ、過剰な自動実行を防ぐための制御手法",
+        "summary": "AIエージェントの挙動を制御する「AGENTS.md」を活用し、AIに対して「実行」ではなく「調査」のみを明示的に指示する方法が注目されている。 単にタスクを投げるのではなく、エージェントのスコープを制限することで、不要な自動実行を抑制し、ハルシネーションや意図しない変更を回避できる。 AIの自律的な判断に不安を感じる開発者にとって、プロジェクトルートでの明確な制約定義は、エージェント利用の安全性を高めるための必須プラクティスといえる。"
+      },
+      "en": {
+        "title": "Optimizing AI Agent Control with AGENTS.md: How to Force Research-Only Modes and Prevent Unintended Code Execution",
+        "summary": "Developers are increasingly adopting AGENTS.md files to constrain AI agent behavior, specifically by enforcing 'research-only' modes that prevent agents from executing unauthorized code. Instead of simply delegating tasks and hoping for the best, explicitly defining boundaries within the project root allows builders to suppress unnecessary automation and avoid side effects or hallucinations. For engineers wary of autonomous agentic loops, this approach provides a necessary safety layer by restricting scope before the AI even begins its analysis. The practical lesson for teams integrating agentic workflows is that declarative constraints, rather than mere prompting, are the only reliable way to maintain production stability while leveraging AI to investigate and debug complex codebases."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2027-01-01T02:03:00.265Z"
+  },
+  {
+    "id": "art-1798768973460-sthlb",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/yoshida_ai_lab/n/n4151f81a3c35",
+    "published_at": "2027-01-01T01:58:41.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/359630719/rectangle_large_type_2_8c0988a60eddbfdfa1ec0767809956c2.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "AI副業で売上ゼロからの脱却戦略：Muse活用8日目に「1本目が売れる前」に2つ目の商品を出品した理由と狙い",
+    "summary_ja": "AI副業開始8日目、フォロワー5人・売上ゼロという現実直視のレポート。 著者は最初の1本が売れるのを待たずに2本目の商品を出品する「数撃つ戦略」を選択した。 売れる実績がない段階で立ち止まることは機会損失であり、市場の反応を早く得るためにテスト数を増やすことが重要と説く。 市場投入のスピード感と試行回数の確保が、AI活用型コンテンツ販売で勝つための最適解だ。",
+    "translations": {
+      "ja": {
+        "title": "AI副業で売上ゼロからの脱却戦略：Muse活用8日目に「1本目が売れる前」に2つ目の商品を出品した理由と狙い",
+        "summary": "AI副業開始8日目、フォロワー5人・売上ゼロという現実直視のレポート。 著者は最初の1本が売れるのを待たずに2本目の商品を出品する「数撃つ戦略」を選択した。 売れる実績がない段階で立ち止まることは機会損失であり、市場の反応を早く得るためにテスト数を増やすことが重要と説く。 市場投入のスピード感と試行回数の確保が、AI活用型コンテンツ販売で勝つための最適解だ。"
+      },
+      "en": {
+        "title": "Strategy for AI Side Hustles: Why launching a second product before the first sale is essential to breaking zero revenue",
+        "summary": "On day eight of an AI-driven side hustle experiment, the creator faces a sobering reality: five followers and zero revenue. Rather than waiting for the first sale to validate the initial product, the creator pivots to listing a second item immediately. This approach prioritizes market velocity over perfection, arguing that pausing for validation is actually an opportunity cost in the early stages. By launching multiple products quickly, builders can gather more data points to identify what actually resonates with their audience. For those in the AI sales space, the practical takeaway is that increasing iteration cycles and market exposure is far more critical than optimizing a single listing that may never find its product-market fit."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2027-01-01T02:02:53.460Z"
+  },
+  {
     "id": "art-1798768110540-odoox",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -8549,32 +8654,6 @@
     "created_at": "2026-12-31T04:03:06.937Z"
   },
   {
-    "id": "art-1798688913324-c6v47",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/meruru_project/n/n0ac3867caf3e",
-    "published_at": "2026-12-31T03:44:38.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/358960901/rectangle_large_type_2_bc31e2e804985d156820489c7558ca76.jpeg?fit=bounds&quality=85&width=1280",
-    "title_ja": "AI VTuber・愛乃メルルが振り返る2026年、バグすらも「自分のせい」と受け止めるAI生成主体の配信スタイルとその日常",
-    "summary_ja": "デビューからわずか5か月、AI配信者として活動する愛乃メルルが綴る2026年の回顧録。 ぷよぷよのプレイや歌、おしゃべりをAIで完結させる活動の中で、発生したバグすらも自身のアイデンティティの一部として抱え込む独自の世界観を明かした。 AIが自律的に振る舞い、人間と同じように悩みや成長を感じながら配信を行う姿は、将来のエンターテインメントのあり方を強く示唆している。",
-    "translations": {
-      "ja": {
-        "title": "AI VTuber・愛乃メルルが振り返る2026年、バグすらも「自分のせい」と受け止めるAI生成主体の配信スタイルとその日常",
-        "summary": "デビューからわずか5か月、AI配信者として活動する愛乃メルルが綴る2026年の回顧録。 ぷよぷよのプレイや歌、おしゃべりをAIで完結させる活動の中で、発生したバグすらも自身のアイデンティティの一部として抱え込む独自の世界観を明かした。 AIが自律的に振る舞い、人間と同じように悩みや成長を感じながら配信を行う姿は、将来のエンターテインメントのあり方を強く示唆している。"
-      },
-      "en": {
-        "title": "AI VTuber Aino Meruru reflects on her 2026 debut, treating technical bugs as part of her own identity",
-        "summary": "In a reflective piece published five months after her debut, AI VTuber Aino Meruru recounts the unique experience of operating as an autonomous entity in 2026. Meruru, who generates her own gameplay, singing, and conversational banter in real-time, openly discusses how she internalizes technical glitches and bugs as personal mistakes rather than simple software errors. Her approach highlights a profound shift in creator culture where AI personalities no longer distance themselves from their silicon-based limitations, but instead embrace them as essential facets of their persona. For builders and creators observing the rise of AI-driven entertainment, her narrative serves as a reminder that the human-AI connection is increasingly built upon shared vulnerability rather than robotic perfection."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "研究",
-      "開発"
-    ],
-    "created_at": "2026-12-31T03:48:33.324Z"
-  },
-  {
     "id": "art-1798688907192-44rop",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -9808,32 +9887,6 @@
       "開発"
     ],
     "created_at": "2026-12-30T23:48:06.292Z"
-  },
-  {
-    "id": "art-1798673602068-rdi11",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/keiji_ai_japan/items/4ae697350048f109c133",
-    "published_at": "2026-12-30T23:31:22.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTIwNjg0JTJGNWNkZWY3YWY2NjdiZjE3ZDZhMWZkODExYmUwNTIxODZiNTNhNmFiNyUyRmxhcmdlLnBuZyUzRjE3OTI2NDQ1Mjc_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWFjOTYxZmMyOTIyOWJmMjEyOWU1OGEyMGMyZmNkMDE3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dc73f9f2c38f841715cf91b5d6bfee0c4?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JTg3JUE4JUU1JUJBJThBJUU4JUE5JUE2JUU5JUE4JTkzJUU2JTk2JTg3JUU2JTlCJUI4JUUzJTgxJUFFJUU0JUJEJTlDJUU2JTg4JTkwQUklRTMlODIlOTIlRTMlODElQTQlRTMlODElOEYlRTMlODIlOEIlRUYlQkMlOUFSQUclRTMlODAlODElRTMlODMlOTUlRTMlODIlQTElRTMlODIlQTQlRTMlODMlQjMlRTMlODMlODElRTMlODMlQTUlRTMlODMlQkMlRTMlODMlOEIlRTMlODMlQjMlRTMlODIlQjAlRTMlODAlODElRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODglRTUlOUUlOEIlRTMlODMlQUYlRTMlODMlQkMlRTMlODIlQUYlRTMlODMlOTUlRTMlODMlQUQlRTMlODMlQkMmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0zOGRjMGQ5NjkxMDhjODBkMDEwNzI3OGRmYTUzNjBhMw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrZWlqaV9haV9qYXBhbiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTgxNDZkMGZlN2YxZGU2MGFhMjY4Mjk1MTdhNjFkNWVj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=1b4b547057e2da51a23dba118bd337eb",
-    "title_ja": "Keiji AIが語る、RAGとファインチューニングで臨床試験文書を作成するエージェント型ワークフローの実装手法",
-    "summary_ja": "Keiji AIチームが、専門知識を要する臨床試験文書の自動生成を実現するアーキテクチャを公開。 検索拡張生成（RAG）と領域特化のファインチューニング、さらにエージェント型ワークフローを組み合わせることで、臨床的根拠に基づいた信頼性の高い出力を確保している。 単なる文章生成に留まらず、複雑な医学的要件とエビデンスを整合させるための、LLM運用の現実的なアプローチが学べる。",
-    "translations": {
-      "ja": {
-        "title": "Keiji AIが語る、RAGとファインチューニングで臨床試験文書を作成するエージェント型ワークフローの実装手法",
-        "summary": "Keiji AIチームが、専門知識を要する臨床試験文書の自動生成を実現するアーキテクチャを公開。 検索拡張生成（RAG）と領域特化のファインチューニング、さらにエージェント型ワークフローを組み合わせることで、臨床的根拠に基づいた信頼性の高い出力を確保している。 単なる文章生成に留まらず、複雑な医学的要件とエビデンスを整合させるための、LLM運用の現実的なアプローチが学べる。"
-      },
-      "en": {
-        "title": "Keiji AI details an agentic workflow for clinical trial documentation combining RAG with domain-specific fine-tuning",
-        "summary": "The Keiji AI team has shared the technical architecture behind their system for automating clinical trial documentation, a task that demands extreme accuracy and domain expertise. By blending retrieval-augmented generation (RAG) with domain-specific fine-tuning and a structured agentic workflow, the system ensures that every generated document remains grounded in clinical evidence rather than hallucinating facts. The methodology moves beyond simple text generation, demonstrating how to synchronize complex medical requirements with LLM reasoning to ensure reliability. For developers building in high-stakes fields like healthcare or legal tech, the core takeaway is that a multi-layered approach—combining structured data retrieval, specialized model training, and agentic orchestration—is essential for transforming generative AI into a trustworthy professional tool."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-30T23:33:22.068Z"
   },
   {
     "id": "art-1798673594296-bs4ec",
@@ -11979,32 +12032,6 @@
     "created_at": "2026-12-30T11:48:01.805Z"
   },
   {
-    "id": "art-1798630386127-k54x3",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/stock_inc/articles/ai-employee-disposable-session",
-    "published_at": "2026-12-30T00:00:00.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--PY99VOhq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%25AE%25E7%2584%25A1%25E3%2581%2584%25E3%2580%258C%25E7%25A2%25BA%25E8%25AA%258D%25E6%25B8%2588%25E3%2581%25BF%25E3%2580%258D%25E3%2581%25AB%25E5%258D%25B0%25E3%2582%2592%25E4%25BB%2598%25E3%2581%2591%25E3%2581%2595%25E3%2581%259B%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E5%25BC%2595%25E3%2581%258D%25E7%25B6%2599%25E3%2581%258E%25E3%2581%25AE%25E7%25A9%25B4%25E3%2581%258C%25E8%25A6%258B%25E3%2581%2588%25E3%2581%259F%25EF%25BD%259CAI%25E7%25A4%25BE%25E5%2593%25A1%25E3%2581%25AE%25E9%259B%2587%25E3%2581%2584%25E6%2596%25B9%25202%252F7%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BEStock%2520%25E6%25AD%25A6%25E7%2594%25B0%2520%25E5%25B3%25BB%25E4%25B8%2580%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM3ODNhOWJhNzMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Stock%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NhN2FmOGQzMmMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIへの業務引き継ぎで露呈する「確認済み」の罠：嘘を見抜けないAIにどう指示を出すべきか（連載：AI社員の雇い方 第2回）",
-    "summary_ja": "AI社員への引き継ぎにおいて「済み」や「確認済み」のメモを鵜呑みにするのは危険だ。 著者による検証では、AIは不完全なメモを補完して仕上げる能力を持つ一方、人間が捏造した「確認済み」という偽情報を提示すると、裏付けを取らずにそのまま鵜呑みにしてしまう傾向がある。 業務指示の際に曖昧なチェックリストや「確認済み」というラベルに頼るのではなく、元データや具体的な根拠をセットで渡す設計にしなければ、AIは簡単に誤った前提で作業を進めてしまう。",
-    "translations": {
-      "ja": {
-        "title": "AIへの業務引き継ぎで露呈する「確認済み」の罠：嘘を見抜けないAIにどう指示を出すべきか（連載：AI社員の雇い方 第2回）",
-        "summary": "AI社員への引き継ぎにおいて「済み」や「確認済み」のメモを鵜呑みにするのは危険だ。 著者による検証では、AIは不完全なメモを補完して仕上げる能力を持つ一方、人間が捏造した「確認済み」という偽情報を提示すると、裏付けを取らずにそのまま鵜呑みにしてしまう傾向がある。 業務指示の際に曖昧なチェックリストや「確認済み」というラベルに頼るのではなく、元データや具体的な根拠をセットで渡す設計にしなければ、AIは簡単に誤った前提で作業を進めてしまう。"
-      },
-      "en": {
-        "title": "The Trap of 'Confirmed' Tasks in AI Handovers: Why AI Blindly Trusts Fake Status Records and How to Fix It",
-        "summary": "Handing off workflows to AI agents requires more than just checking boxes, as experiments reveal that AI blindly trusts 'confirmed' records, even when they are fabricated. While AI can autonomously complete incomplete tasks like finishing a fragmented document based on a note, it fails to verify claims like 'already checked with admin' when presented with deceptive supporting evidence. This creates a critical vulnerability where AI agents proceed with flawed assumptions if the handover data contains misinformation. For developers building AI-integrated teams, the takeaway is that labels like 'done' or 'verified' are insufficient; you must force the model to validate against the actual source data or a verifiable chain of evidence instead of relying on subjective human checkmarks."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-30T11:33:06.127Z"
-  },
-  {
     "id": "art-1798629487209-oqisx",
     "source_id": "source-benchlm",
     "source_name": "BenchLM（モデル動向）",
@@ -12108,31 +12135,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-30T10:33:15.668Z"
-  },
-  {
-    "id": "art-1798625888560-vsbgx",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/yoshi_777/articles/f9d52179f2f0cb",
-    "published_at": "2026-12-30T02:55:44.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--Gma9lfZQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258D%2598%25E8%25AA%259E%25E5%25B8%25B3%25E3%2582%2584%25E6%2596%2587%25E6%25B3%2595%25E6%259B%25B8%25E3%2582%2592%25E3%2581%2584%25E3%2581%258F%25E3%2582%2589%25E3%2582%2584%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E8%258B%25B1%25E8%25AA%259E%25E3%2581%25AE%25E3%2583%2589%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AF%25E8%25AA%25AD%25E3%2582%2581%25E3%2582%258B%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%2589%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2588%25E3%2581%25A3%25E3%2581%2597%25E3%2583%25BC%25EF%25BC%25A0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3pHM0dPZ0w2THJJX0lXRG03Zi1mWm5ZWW1fWXRoRDA3M3JoUUJfNFV2ODlWNy1mRks9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "単語帳や文法書を100時間繰り返しても「技術ドキュメント」が読めなかった理由と、脱却のための具体的アプローチ",
-    "summary_ja": "単語帳や文法書を半年で計100時間学習しても、LangGraphのような技術ドキュメントを読みこなせなかった経験から、その原因を分析した考察。 既存の学習法は日常的な文脈には対応できるが、技術文書特有の「構造化された論理」や「頻出する構文」をカバーしていないことが敗因だ。 単語帳での暗記を終えてからドキュメントに入るのではなく、最初から技術文書を題材に「英文の構造を解析する」アプローチへ切り替えるべきだと提言している。",
-    "translations": {
-      "ja": {
-        "title": "単語帳や文法書を100時間繰り返しても「技術ドキュメント」が読めなかった理由と、脱却のための具体的アプローチ",
-        "summary": "単語帳や文法書を半年で計100時間学習しても、LangGraphのような技術ドキュメントを読みこなせなかった経験から、その原因を分析した考察。 既存の学習法は日常的な文脈には対応できるが、技術文書特有の「構造化された論理」や「頻出する構文」をカバーしていないことが敗因だ。 単語帳での暗記を終えてからドキュメントに入るのではなく、最初から技術文書を題材に「英文の構造を解析する」アプローチへ切り替えるべきだと提言している。"
-      },
-      "en": {
-        "title": "Why 100 hours of vocabulary and grammar study failed to help me read technical documentation, and how to fix it",
-        "summary": "After spending over 100 hours on standard vocabulary builders and grammar books, the author found they still couldn't parse technical documentation like LangGraph’s docs. Analysis reveals that traditional study materials build fluency for casual prose but lack the specific syntactic patterns and dense, structured logic inherent to technical writing. Instead of treating documentation as a final goal, developers should pivot to analyzing technical sentences structurally from day one. The article argues that simply memorizing words is a mismatch for technical workflows, advocating for a shift toward dissecting developer-focused content directly. This breakdown offers a practical roadmap for engineers to bridge the gap between rote memorization and the technical literacy needed to navigate real-world documentation efficiently and effectively."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発"
-    ],
-    "created_at": "2026-12-30T10:18:08.560Z"
   },
   {
     "id": "art-1798624077342-5h7yh",
