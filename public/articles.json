@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1798770785437-0w335",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/phi_proto_lab/articles/5a07362d02530f",
+    "published_at": "2026-12-31T17:54:21.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--taY3aX0p--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%259C%2580%25E4%25B8%258A%25E4%25BD%258DLLM%25E3%2581%258C%25E8%25A6%258B%25E9%2580%2583%25E3%2581%25992%25E3%2581%25A4%25E3%2581%25AE%25E7%25BD%25A0%25EF%25BC%2588.resolve%2528%2529%25E3%2581%25A8allow_reuse_address%25EF%25BC%2589%25E2%2580%2594Clean-Room...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:phi-protocol-lab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdmYWU1NDk2NjkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "最上位LLMも陥る「コード監査の罠」—.resolve()とallow_reuse_address等の既定値不備を見逃す構造的課題と対策",
+    "summary_ja": "最上位LLMであっても、生コードを投げるだけの監査では、一見正しそうな防御コードに騙されたり、標準ライブラリの既定値に関する深い文脈を見落としたりする致命的な脆弱性を見逃すことが多い。 特に`.resolve()`のパス解決やソケット通信の再利用設定など、コード外の仕様や既定値が鍵となる箇所はAIの盲点になりやすい。 AIにコードレビューを任せる際は、単なる読み込みではなく、仕様の前提条件や環境依存の定数を明示的に入力する「クリーンルーム監査」的なアプローチが必須である。",
+    "translations": {
+      "ja": {
+        "title": "最上位LLMも陥る「コード監査の罠」—.resolve()とallow_reuse_address等の既定値不備を見逃す構造的課題と対策",
+        "summary": "最上位LLMであっても、生コードを投げるだけの監査では、一見正しそうな防御コードに騙されたり、標準ライブラリの既定値に関する深い文脈を見落としたりする致命的な脆弱性を見逃すことが多い。 特に`.resolve()`のパス解決やソケット通信の再利用設定など、コード外の仕様や既定値が鍵となる箇所はAIの盲点になりやすい。 AIにコードレビューを任せる際は、単なる読み込みではなく、仕様の前提条件や環境依存の定数を明示的に入力する「クリーンルーム監査」的なアプローチが必須である。"
+      },
+      "en": {
+        "title": "Top-Tier LLMs Fail Code Audits: Why Ignoring Library Defaults and Socket Logic Creates Critical Security Blind Spots",
+        "summary": "Even the most powerful LLMs consistently fail to spot security vulnerabilities when auditing raw codebases, often getting fooled by superficially robust defensive patterns or missing critical context regarding standard library defaults. Specific technical pitfalls like `.resolve()` path handling and socket `allow_reuse_address` configurations frequently evade AI detection because models struggle to recall implicit runtime environment values that aren't explicitly visible in the submitted snippet. Relying solely on AI to review code without grounding it in environment-specific configurations is dangerous. For builders, the key is adopting a 'clean-room' auditing strategy: rather than dumping raw code, explicitly define architectural constraints, library versions, and assumed environment states to force the model to acknowledge dependencies that it otherwise glosses over."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2027-01-01T02:33:05.437Z"
+  },
+  {
+    "id": "art-1798770779190-j147f",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/cosoado/articles/article-backlog-refill-before-empty",
+    "published_at": "2027-01-01T00:04:51.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--FvCdzND3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A8%2598%25E4%25BA%258B%25E3%2581%25AE%25E8%2587%25AA%25E5%258B%2595%25E6%258A%2595%25E7%25A8%25BF%25E3%2581%258C%25E3%2583%258D%25E3%2582%25BF%25E5%2588%2587%25E3%2582%258C%25E3%2581%25A7%252035%2520%25E6%2597%25A5%25E6%25AD%25A2%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%259A%25E6%25AE%258B%25E6%2595%25B0%25E3%2581%25AE%25E7%259B%25A3%25E8%25A6%2596%25E3%2581%25A8%25E8%25A3%259C%25E5%2585%2585%25E3%2582%2592%25E5%2588%2586%25E3%2581%2591%25E3%2581%25A6%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2593%25E3%2581%259D%25E3%2581%2582%25E3%2581%25A9%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAwZTU0YWEwN2EuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "自動投稿Botが「ネタ切れ」で35日間停止した件：記事残数の監視と補充ロジックを分離して運用を自動化した裏側",
+    "summary_ja": "個人開発のZenn自動投稿Botが、障害ではなく「ストック切れ」により35日間稼働停止した。 当初は残数監視と補充処理が一貫していたため、候補が尽きるとそのまま停止する設計だった。 今回、残数を確認するプロセスと不足時に記事候補を追加するプロセスを分離し、トリガーを分けることで属人的な管理から脱却した。 APIや自動化ツールを運用する際、監視と実行を単一ロジックに詰め込むのではなく、状態管理を切り出すことが安定稼働の要となる。",
+    "translations": {
+      "ja": {
+        "title": "自動投稿Botが「ネタ切れ」で35日間停止した件：記事残数の監視と補充ロジックを分離して運用を自動化した裏側",
+        "summary": "個人開発のZenn自動投稿Botが、障害ではなく「ストック切れ」により35日間稼働停止した。 当初は残数監視と補充処理が一貫していたため、候補が尽きるとそのまま停止する設計だった。 今回、残数を確認するプロセスと不足時に記事候補を追加するプロセスを分離し、トリガーを分けることで属人的な管理から脱却した。 APIや自動化ツールを運用する際、監視と実行を単一ロジックに詰め込むのではなく、状態管理を切り出すことが安定稼働の要となる。"
+      },
+      "en": {
+        "title": "Automated Posting Bot Stalled for 35 Days: Decoupling Content Monitoring from Replenishment Logic to Solve Content Exhaustion",
+        "summary": "A personal Zenn automated posting bot recently ceased operations for 35 days, not due to an outage, but because the content backlog hit zero. The original script conflated article tracking with replenishment, ensuring that once the queue was empty, the bot simply stopped. The developer resolved this by decoupling the monitoring logic from the content refilling process, allowing the system to verify stock and trigger generation independently. For builders managing automated workflows, this case highlights that bundling status checks with task execution is a fragile anti-pattern. By separating state management from execution, developers can ensure persistent reliability even when specific input resources run dry, turning simple cron jobs into truly self-sustaining systems."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化"
+    ],
+    "created_at": "2027-01-01T02:32:59.190Z"
+  },
+  {
+    "id": "art-1798770772939-px0d3",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/maedaic/n/n4087ff71416b",
+    "published_at": "2027-01-01T02:28:48.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/359641804/rectangle_large_type_2_ac945da6dd4d3d7aebdb39c6ecdce2f4.jpeg?fit=bounds&quality=85&width=1280",
+    "title_ja": "個人開発の地図アプリ「SHIKI MAP」公開1か月の記録——本業の受託開発よりも先に趣味のプロジェクトが動き出した理由",
+    "summary_ja": "本業で企業のExcel・スプレッドシート支援を行う開発者が、趣味で制作した地図アプリ「SHIKI MAP」を公開した。 リリースから1か月、本業の受託案件よりも個人開発の地図の方が先にユーザーを獲得し、動き出しているという。 市場のニーズに合わせたツール構築と、趣味の延長で迅速にリリースした試行錯誤のプロセスが、結果的に本業以上の反応を引き出している。 個人開発において、自分の熱量を乗せたプロダクトがいかに早く市場検証へ繋がるかを示す興味深いケーススタディである。",
+    "translations": {
+      "ja": {
+        "title": "個人開発の地図アプリ「SHIKI MAP」公開1か月の記録——本業の受託開発よりも先に趣味のプロジェクトが動き出した理由",
+        "summary": "本業で企業のExcel・スプレッドシート支援を行う開発者が、趣味で制作した地図アプリ「SHIKI MAP」を公開した。 リリースから1か月、本業の受託案件よりも個人開発の地図の方が先にユーザーを獲得し、動き出しているという。 市場のニーズに合わせたツール構築と、趣味の延長で迅速にリリースした試行錯誤のプロセスが、結果的に本業以上の反応を引き出している。 個人開発において、自分の熱量を乗せたプロダクトがいかに早く市場検証へ繋がるかを示す興味深いケーススタディである。"
+      },
+      "en": {
+        "title": "Developer finds side project ‘SHIKI MAP’ gained traction faster than professional client work within one month of launch",
+        "summary": "A developer who specializes in Excel and spreadsheet consulting for small businesses launched a side project, a map application called SHIKI MAP, and documented his first month of results. Surprisingly, the personal project is gaining users and momentum much faster than his professional consulting engagements. This case study highlights how rapidly launching a product fueled by personal passion can outperform planned client work in terms of market validation and immediate feedback. For solo builders, the lesson is clear: when you bypass corporate bloat and ship something you actually enjoy using, the market often responds more quickly than it does to professional services. It serves as a reminder to prioritize building in public and shipping fast."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2027-01-01T02:32:52.939Z"
+  },
+  {
+    "id": "art-1798770766010-x6oal",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/aakan/items/695f14b4cbcf3de2ecc2",
+    "published_at": "2027-01-01T02:31:37.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDQwNDEyMSUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc3ODA3MjY3ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTI1NGNkNzA1NjExMDNjZGE4MjVlMGM5MmM0MTM4MjA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D4ac52d34f7a0cc5509164774d8b64542?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTk2QUklMjBOZXdzJTIwJUUzJTgxJUJFJUUzJTgxJUE4JUUzJTgyJTgxJUUzJTgwJTk3JUU3JTk0JTlGJUU2JTg4JTkwQUklMjAlRTMlODMlOEIlRTMlODMlQTUlRTMlODMlQkMlRTMlODIlQjklRTMlODMlQUMlRTMlODMlOUQlRTMlODMlQkMlRTMlODMlODglMjAlRTIlODAlOTQlMjAyMDI3LTAxLTAxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NjY0ODJiNDVkZjRhZmVlNTQzMDIzZGUyOWI3MWI2YTA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhYWthbiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTQyYjM3ZjBmMTEwODUwNDFhNjRmYTlkODhlNGU3NmQx&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=4a93e9b385fb1d903fbcd645aa4ef1f0",
+    "title_ja": "【生成AI技術レポート】ハイブリッドMoEモデルの分散サービング最適化、SGLangとTorchTPUによる推論高速化技術が登場",
+    "summary_ja": "生成AIの最新トレンドを網羅するニュースレポートが公開され、特にハイブリッドMoEモデルにおける分散型サービング技術が注目を集めている。 SGLangとTorchTPUを組み合わせることで、推論プロセスを大幅に効率化し、複雑なモデル構造でも低遅延なレスポンスを実現可能にした。 計算リソースが逼迫する大規模モデル運用において、この種のハードウェア最適化とソフトウェア設計の組み合わせは、推論コスト削減とUX向上のために不可欠な技術アプローチとなる。",
+    "translations": {
+      "ja": {
+        "title": "【生成AI技術レポート】ハイブリッドMoEモデルの分散サービング最適化、SGLangとTorchTPUによる推論高速化技術が登場",
+        "summary": "生成AIの最新トレンドを網羅するニュースレポートが公開され、特にハイブリッドMoEモデルにおける分散型サービング技術が注目を集めている。 SGLangとTorchTPUを組み合わせることで、推論プロセスを大幅に効率化し、複雑なモデル構造でも低遅延なレスポンスを実現可能にした。 計算リソースが逼迫する大規模モデル運用において、この種のハードウェア最適化とソフトウェア設計の組み合わせは、推論コスト削減とUX向上のために不可欠な技術アプローチとなる。"
+      },
+      "en": {
+        "title": "New Report Highlights Hybrid MoE Distributed Serving Optimization Using SGLang and TorchTPU for Faster Generative AI Inference",
+        "summary": "A new industry report covering recent generative AI developments focuses on advanced distributed serving techniques for hybrid Mixture-of-Experts (MoE) models. By integrating SGLang with TorchTPU, engineers can now significantly accelerate inference processes and achieve low-latency responses even with highly complex model architectures. As compute resources become a major bottleneck for large-scale deployments, this synergy between hardware-aware software design and efficient serving layers proves essential. For builders managing heavy production loads, the practical takeaway is that optimizing the serving pipeline—rather than just the model size—is the most effective way to simultaneously cut operational costs and stabilize application performance during traffic spikes."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "アップデート",
+      "開発",
+      "コスト・API料金"
+    ],
+    "created_at": "2027-01-01T02:32:46.010Z"
+  },
+  {
     "id": "art-1798769896901-wug18",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -8570,32 +8676,6 @@
     "created_at": "2026-12-31T04:17:58.726Z"
   },
   {
-    "id": "art-1798690672670-n9eoy",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/tk_takeuchi/n/nd3fa6e2a59ca",
-    "published_at": "2026-12-31T04:16:53.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/358979922/rectangle_large_type_2_f5a6c3cd674e681acd2d08008925614e.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "AIを相棒に片づけを加速する：音声会話で「分ける・戻す・終える」を自動化する実践的メソッドとメンタル構築術",
-    "summary_ja": "音声AIを「片づけの相棒」として活用し、手にとったモノの処遇を声に出して判断するだけで、作業の停滞を防ぐ手法を解説する。 モノを分ける基準の言語化から、収納場所の確定、さらには作業終了の合図をAIと共有することで、脳のリソースを減らさずに効率的な整理が可能になる。 単なる作業代行ではなく、AIとの対話によって迷いを排除し、意思決定の負荷を軽減する「思考のパートナー」としてのAI活用法を提案する。 個人開発者が日々の集中力を最大化するための、実用的なライフハックである。",
-    "translations": {
-      "ja": {
-        "title": "AIを相棒に片づけを加速する：音声会話で「分ける・戻す・終える」を自動化する実践的メソッドとメンタル構築術",
-        "summary": "音声AIを「片づけの相棒」として活用し、手にとったモノの処遇を声に出して判断するだけで、作業の停滞を防ぐ手法を解説する。 モノを分ける基準の言語化から、収納場所の確定、さらには作業終了の合図をAIと共有することで、脳のリソースを減らさずに効率的な整理が可能になる。 単なる作業代行ではなく、AIとの対話によって迷いを排除し、意思決定の負荷を軽減する「思考のパートナー」としてのAI活用法を提案する。 個人開発者が日々の集中力を最大化するための、実用的なライフハックである。"
-      },
-      "en": {
-        "title": "Boosting productivity with conversational AI: How to use voice interactions to declutter efficiently by delegating decision-making processes",
-        "summary": "This article details how to turn conversational AI into an effective 'organizing partner' by vocalizing decisions about every item you handle, which drastically prevents mental bottlenecks during decluttering sessions. By verbalizing your criteria for discarding, donating, or organizing items, and establishing clear workflows for storage locations and final 'stop' signals, you offload the cognitive weight of decision-making onto the AI. This approach transforms the AI from a mere chatbot into a dedicated accountability partner that enforces focus and eliminates hesitation. For builders struggling with decision fatigue, integrating these structured voice routines with AI is a practical hack to maintain momentum and reclaim mental clarity, demonstrating how verbal feedback loops can optimize everyday life beyond technical development workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "ビジネス"
-    ],
-    "created_at": "2026-12-31T04:17:52.670Z"
-  },
-  {
     "id": "art-1798690665116-hj263",
     "source_id": "source-devin",
     "source_name": "Devin Release Notes",
@@ -9834,32 +9914,6 @@
       "研究"
     ],
     "created_at": "2026-12-31T00:03:10.859Z"
-  },
-  {
-    "id": "art-1798675376255-1lqea",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/naoyukiyamax/items/17cd7da5c913e2b66b7a",
-    "published_at": "2026-12-30T23:59:39.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSTZCT3VIRi05U2ltTVM1dTRHdzhFcEpQemU5LVhad1piLUl6REdibFRBTmt2ckdCMUMxdyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz00NDZkYzNkMzU5OWE3OTEyYWNiZWM5ZTk3ODNhMmU2NA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D7011f45b6895bf80433eea4efc6b332c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JUFDJUFDMSVFOCVBOSVCMSVFRiVCRCU5QyVFNSVCOCVCOCVFNiU5OSU4MiVFOCVBMSVBOCVFNyVBNCVCQSVFMyU4MSVBRSVFMyU4MiVCRiVFMyU4MyU5NiVFMyU4MyVBQyVFMyU4MyU4MyVFMyU4MyU4OCVFMyU4MCU4MSVFNSU4NSU4NSVFOSU5QiVCQiVFMyU4MSU5NyVFMyU4MSVBMyVFMyU4MSVCMSVFMyU4MSVBQSVFMyU4MSU5NyVFMyU4MSU4QyVFNiU4MCU5NiVFMyU4MSU4QiVFMyU4MSVBMyVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWMyODI0ZjUwMDVjZjExYTUzNDNiYTUxYWRjMzg5MWM1&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBuYW95dWtpeWFtYXgmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05NzQwMTMxYmRmY2FiNjMwZjBkOTk1ZDcyOTFhYzI2Yw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=424c4a5ec4c51974b58db7b30c45b3c1",
-    "title_ja": "旧型Androidタブレットを常時表示の情報パネルとして再利用する際の「充電しっぱなし」問題に対するハードウェア制御による解決策",
-    "summary_ja": "捨てられなかった古いAndroidタブレットを時計や天気、家電制御用の情報パネルとして復活させる際、最大の懸念は常時充電によるバッテリー劣化だ。 本稿では、スマートプラグを活用してバッテリー残量に応じた自動充放電制御を実装することで、過充電を回避しつつ24時間稼働を維持するテクニックを解説する。 常時稼働させるハードウェアの寿命を延ばすための、スマートホーム化の重要な知見となる。",
-    "translations": {
-      "ja": {
-        "title": "旧型Androidタブレットを常時表示の情報パネルとして再利用する際の「充電しっぱなし」問題に対するハードウェア制御による解決策",
-        "summary": "捨てられなかった古いAndroidタブレットを時計や天気、家電制御用の情報パネルとして復活させる際、最大の懸念は常時充電によるバッテリー劣化だ。 本稿では、スマートプラグを活用してバッテリー残量に応じた自動充放電制御を実装することで、過充電を回避しつつ24時間稼働を維持するテクニックを解説する。 常時稼働させるハードウェアの寿命を延ばすための、スマートホーム化の重要な知見となる。"
-      },
-      "en": {
-        "title": "Solving the 'Always-On' Charging Problem When Reusing Old Android Tablets as Smart Home Dashboard Displays",
-        "summary": "Reviving an aging Android tablet as a permanent dashboard for weather, time, and home automation is a popular maker project, yet constant charging creates significant battery degradation anxiety. This guide details a reliable solution using smart plugs to implement automated power cycling based on battery levels, effectively preventing overcharging while ensuring 24/7 uptime for your display. Rather than relying on software hacks or leaving the device vulnerable to thermal stress, leveraging external power control provides a robust way to extend the hardware's lifespan. For developers building home dashboards, mastering these physical power management techniques is just as critical as the UI implementation to ensure your DIY projects remain operational for years to come."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-31T00:02:56.255Z"
   },
   {
     "id": "art-1798674499934-x7etw",
@@ -12006,32 +12060,6 @@
     "created_at": "2026-12-30T12:18:07.324Z"
   },
   {
-    "id": "art-1798632195333-4lv4x",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/volcane/articles/2a8de5d0cbf0f8",
-    "published_at": "2026-12-29T23:41:50.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--jOjmRaH3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AF%25E9%2595%25B7%25E3%2581%2584%25E4%25BC%259A%25E8%25A9%25B1%25E3%2582%2592%25E3%2581%25A9%25E3%2581%2586%25E8%25A6%259A%25E3%2581%2588%25E3%2582%258B%25EF%25BC%259F%2520Dot%25E3%2583%25BBMuse%25E3%2583%25BBGemini%2520Context%2520Hub%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%25B4%25E3%2582%25A9%25E3%2583%25AB%25E3%2582%25AF%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2JlNTA0NWM4NDMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "AIエージェントの長期記憶設計：OpenAI「Dot」とMeta「Muse」から学ぶコンテキスト管理とGemini Context Hubの実践",
-    "summary_ja": "AIエージェントにおいて、LLMのコンテキストウィンドウ上限を超える会話履歴をどう管理するかは開発上の重要課題です。 OpenAIのDotやMetaのMuseの技術設計を紐解くと、外部記憶や情報の階層化が鍵であることが分かります。 本稿では、チャット履歴の分散を補完するために構築した「Gemini Context Hub」の実装例を交え、長期間の対話でも文脈を維持する効率的なアーキテクチャの構築手法を。",
-    "translations": {
-      "ja": {
-        "title": "AIエージェントの長期記憶設計：OpenAI「Dot」とMeta「Muse」から学ぶコンテキスト管理とGemini Context Hubの実践",
-        "summary": "AIエージェントにおいて、LLMのコンテキストウィンドウ上限を超える会話履歴をどう管理するかは開発上の重要課題です。 OpenAIのDotやMetaのMuseの技術設計を紐解くと、外部記憶や情報の階層化が鍵であることが分かります。 本稿では、チャット履歴の分散を補完するために構築した「Gemini Context Hub」の実装例を交え、長期間の対話でも文脈を維持する効率的なアーキテクチャの構築手法を。"
-      },
-      "en": {
-        "title": "Architecting Long-Term Memory for AI Agents: Context Management Lessons from OpenAI Dot, Meta Muse, and Custom Gemini Context Hubs",
-        "summary": "As AI agents become daily companions, developers face a critical wall: the LLM context window limit. Managing conversations that span days or weeks requires sophisticated context handling beyond mere stacking. By analyzing the internals of OpenAI’s Dot and Meta’s Muse, it becomes clear that tiered memory and efficient state retrieval are essential for sustained interaction. This piece explores these architectural patterns, detailing a custom implementation called \"Gemini Context Hub\" designed to bridge conversation fragmentation. For developers building persistent agents, the practical takeaway is shifting from simple buffer history to structured context hubs that dynamically inject relevant history into the LLM, ensuring seamless continuity without hitting token limits during complex, long-running agent workflows."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "研究"
-    ],
-    "created_at": "2026-12-30T12:03:15.333Z"
-  },
-  {
     "id": "art-1798631281805-4sdsn",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -12135,32 +12163,6 @@
       "アップデート"
     ],
     "created_at": "2026-12-30T10:47:46.525Z"
-  },
-  {
-    "id": "art-1798626795668-fsa0z",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/yoru_build/articles/98975bd0a27632",
-    "published_at": "2026-12-30T04:15:11.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--qzv-oLFE--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Python%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB19%25E6%259C%25AC%25E3%2581%258C%25E7%259B%25B4%25E4%25B8%258B%25E3%2581%25AB%25E4%25B8%25A6%25E3%2582%2593%25E3%2581%25A7%25E3%2581%2584%25E3%2581%259F%25EF%25BC%259A%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25AB%25E3%2583%2580%25E6%2595%25B4%25E7%2590%2586%25E3%2581%25A8%25E5%2588%25A4%25E6%2596%25AD%25E3%2583%25AD%25E3%2582%25B0%25E3%2581%25AE%25E5%2588%2597%25E8%25BF%25BD%25E5%258A%25A0%25EF%25BC%2588%25E8%2587%25AA%25E5%258B%2595%25E5%25A3%25B2%25E8%25B2%25B7%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2588%25E3%2582%258B%25E3%2583%2593%25E3%2583%25AB%25E3%2583%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NiZTFmNTU5NmUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "個人開発の自動売買システムにおけるPythonファイル整理術：フォルダ分離と判断ログのデータ構造拡張（13列から15列へ）",
-    "summary_ja": "自動売買システムの開発において、ルートディレクトリに乱雑に並んでいた19本のPythonファイルを役割別にフォルダへ分割整理し、保守性を改善した。 同時に、判断ログのデータ構造を13列から15列へ拡張し、より詳細な意思決定プロセスの可視化を実現した。 リファクタリングにおいて最も重要なのは、古いデータと新しい設計が混在する移行期にいかに整合性を保つかという点である。",
-    "translations": {
-      "ja": {
-        "title": "個人開発の自動売買システムにおけるPythonファイル整理術：フォルダ分離と判断ログのデータ構造拡張（13列から15列へ）",
-        "summary": "自動売買システムの開発において、ルートディレクトリに乱雑に並んでいた19本のPythonファイルを役割別にフォルダへ分割整理し、保守性を改善した。 同時に、判断ログのデータ構造を13列から15列へ拡張し、より詳細な意思決定プロセスの可視化を実現した。 リファクタリングにおいて最も重要なのは、古いデータと新しい設計が混在する移行期にいかに整合性を保つかという点である。"
-      },
-      "en": {
-        "title": "Refactoring automated trading systems: Reorganizing Python file structures and expanding decision logging data from 13 to 15 columns",
-        "summary": "Managing a trading bot project with 19 Python files dumped in the root directory creates inevitable chaos, leading to inconsistencies between design documentation and actual code placement. This update tackles technical debt by sorting scripts into functional folders, significantly cleaning up the codebase. Beyond simple organization, the project also upgraded the decision-making log schema from 13 to 15 columns, adding critical depth to trackable performance data. The core challenge during this transition wasn't just physical file movement, but deciding which historical logs remain credible against the new data structure. For individual builders, this refactoring highlights a universal lesson: keeping a codebase scalable requires not just cleaning up files, but strictly defining the 'source of truth' for your logs during schema migrations."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-30T10:33:15.668Z"
   },
   {
     "id": "art-1798624077342-5h7yh",
