@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1798774397888-6iunb",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/kotiyoko_lab/articles/fake-green-external-harness-design",
+    "published_at": "2027-01-01T02:08:18.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--E7QeC8Wb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E5%258B%2595%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588PASS%25E3%2581%25A7%25E3%2582%2582%25E5%25AE%259F%25E7%2594%25BB%25E9%259D%25A2%25E3%2581%25AF%25E5%25A3%258A%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E2%2580%2594%25E2%2580%2594%25E3%2580%258C%25E8%25A6%258B%25E3%2581%259B%25E3%2581%258B%25E3%2581%2591%25E3%2581%25AE%25E5%2590%2588%25E6%25A0%25BC%25E3%2580%258D%25E3%2582%2592%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%25E5%25A4%2596%25E9%2583%25A8%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kotiyoko%25E6%2589%2580%25E9%2595%25B7%25EF%25BD%259C%25E3%2581%2593%25E3%2581%25A1%25E3%2582%2589%25E6%25A8%25AA%25E6%25B5%259CAI%25E7%25A0%2594%25E7%25A9%25B6%25E6%2589%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFiODViZDQ5MGUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "自動テストが「成功」でも画面が壊れる——「見せかけの合格（Fake Green）」を防ぐ外部ハーネスと検証設計の勘所",
+    "summary_ja": "テストが終了コード0で通過しても、UIや集計結果が崩れている「見せかけの合格（Fake Green）」は、自動化運用の最大の落とし穴だ。 本稿では、スクリプト実行後の出力を解析する外部ハーネスを設計し、状態の一貫性を多層的に監視する手法を詳述する。 単なるコード実行の成功判定に依存せず、最終的な成果物（HTMLやCSV）の構造を検証する仕組みこそが、信頼性の高いエージェント基盤を構築する鍵となる。",
+    "translations": {
+      "ja": {
+        "title": "自動テストが「成功」でも画面が壊れる——「見せかけの合格（Fake Green）」を防ぐ外部ハーネスと検証設計の勘所",
+        "summary": "テストが終了コード0で通過しても、UIや集計結果が崩れている「見せかけの合格（Fake Green）」は、自動化運用の最大の落とし穴だ。 本稿では、スクリプト実行後の出力を解析する外部ハーネスを設計し、状態の一貫性を多層的に監視する手法を詳述する。 単なるコード実行の成功判定に依存せず、最終的な成果物（HTMLやCSV）の構造を検証する仕組みこそが、信頼性の高いエージェント基盤を構築する鍵となる。"
+      },
+      "en": {
+        "title": "Beyond Fake Green: Architecting external test harnesses to detect silent failures in automated agentic workflows",
+        "summary": "Automated tests that exit with code 0 while the actual UI or output data remains corrupted create a dangerous \"Fake Green\" trap in agentic workflows. This article dissects how relying solely on execution success masks deep structural failures in the final artifacts, like malformed HTML or corrupted CSVs. Instead of trusting internal exit codes, developers must design external harnesses that strictly validate state consistency across multiple layers. The piece outlines four failure patterns observed in real-world spreadsheet and agent environments, demonstrating why verifying the actual payload is more critical than validating the script execution itself. For builders, the takeaway is clear: stop treating script completion as truth and implement rigorous downstream validation hooks to catch silent regression."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2027-01-01T03:33:17.888Z"
+  },
+  {
+    "id": "art-1798774391669-336rt",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/arima_dev_lab/articles/chrome-trend-watcher",
+    "published_at": "2027-01-01T02:27:55.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--cmRbqrGu--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2589%25E3%2581%25AE%25E6%2580%25A5%25E4%25B8%258A%25E6%2598%2587%25E3%2583%25AF%25E3%2583%25BC%25E3%2583%2589%25E3%2582%2592%25E5%25B8%25B8%25E3%2581%25AB%25E8%25A1%25A8%25E7%25A4%25BA%25E3%2581%2599%25E3%2582%258BChrome%25E6%258B%25A1%25E5%25BC%25B5%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%2588Side%2520Panel%25EF%25BC%258BDocument%2520...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ahill%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgyZDU1N2I5ZTMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "Googleトレンドを常時監視するChrome拡張「Trend Watcher」開発記：サイドパネル活用とRSS更新検知の仕組み",
+    "summary_ja": "Googleトレンドの急上昇ワードをサイドパネルに常時表示し、新着トレンドを通知するChrome拡張「Trend Watcher」を開発した。 公式APIではなくRSSフィードを解析し、検索急増の判定ロジックと通知のグルーピングを実装することで、効率的な情報収集を実現。 取得失敗時のエラーハンドリングやブラウザのサイドパネル・Document PiPを活用したUX構築など、個人開発におけるChrome拡張の実装ノウハウが凝縮されている。",
+    "translations": {
+      "ja": {
+        "title": "Googleトレンドを常時監視するChrome拡張「Trend Watcher」開発記：サイドパネル活用とRSS更新検知の仕組み",
+        "summary": "Googleトレンドの急上昇ワードをサイドパネルに常時表示し、新着トレンドを通知するChrome拡張「Trend Watcher」を開発した。 公式APIではなくRSSフィードを解析し、検索急増の判定ロジックと通知のグルーピングを実装することで、効率的な情報収集を実現。 取得失敗時のエラーハンドリングやブラウザのサイドパネル・Document PiPを活用したUX構築など、個人開発におけるChrome拡張の実装ノウハウが凝縮されている。"
+      },
+      "en": {
+        "title": "Building 'Trend Watcher': A Chrome Extension That Monitors Google Trends Using Side Panels and RSS Integration",
+        "summary": "To streamline news consumption, I built Trend Watcher, a Chrome extension that embeds live Google Trends data directly into the browser side panel with intelligent push notifications. Instead of relying on the limited official API, I parsed RSS feeds to track emerging topics, implementing custom logic to detect sudden spikes in search volume and aggregate multiple alerts effectively. The implementation addresses key engineering challenges for personal projects, including robust error handling for failed data fetches, managing update frequency, and leveraging Document Picture-in-Picture for a seamless user experience. This guide provides a technical deep dive into building persistent, non-intrusive browser utilities that help developers stay informed without the clutter of traditional news aggregators."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2027-01-01T03:33:11.669Z"
+  },
+  {
+    "id": "art-1798774385502-0g9hb",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/Nekorock/items/1abfbfc8feeff1e9bd03",
+    "published_at": "2027-01-01T03:31:20.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzOTc2MTAxJTJGMTg4YTYwNWI4MTcwMzUwOWE5Zjk2MTcyNzc0MjhiZGE1NDY3MDkyZiUyRnhfbGFyZ2UucG5nJTNGMTczNTgxMDAyND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MTY0ZmVhNTlhNmE3NGNjMDBmMzdmZTUzNDc1MzgwMGM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd4309c9df09802385caf5acdd41edd4a?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUUlRTMlODMlQTElRTMlODMlQTIlRTMlODElQUIlRTMlODAlOEMlRTYlOUMlODAlRTklODclOEQlRTglQTYlODElRTMlODAlOEQlRTMlODElOEMyOCVFNSU4MCU4QiVFMyU4MSU4MiVFMyU4MiU4QSVFMyU4MCU4MTEwJUU1JTgwJThCJUUzJTgxJUFGJUU4JUFBJUFEJUUzJTgxJUJFJUUzJTgyJThDJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgxJUFBJUUzJTgxJThCJUUzJTgxJUEzJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OWQxNTVhOTIxNjRhOTRmMTcxOWJjMDgwZTk5YjVjMzQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBOZWtvcm9jayZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWYzZjBiMGI5MzE3MDYzOWVlN2FiNmU2ZGIzYWUwNzYy&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=8cda297489255e3545683b92c29227d5",
+    "title_ja": "Claude Codeのシステムプロンプトの罠：415行の指示中「最重要」が28個も存在し、10個が完全に無視されていた実態",
+    "summary_ja": "Claude Codeのシステムプロンプトを整理した際、415行中「最重要」との記載が28箇所もあり、実際にはそのうち10個の指示がAIに認識されていないことが判明した。 特定の指示が過度に強調されると優先順位が相殺される「プロンプトの過密化」が原因だ。 開発者は指示を闇雲に追加するのではなく、重要な制約のみを厳選し、文脈を整理することでAIの忠実度を高める必要がある。",
+    "translations": {
+      "ja": {
+        "title": "Claude Codeのシステムプロンプトの罠：415行の指示中「最重要」が28個も存在し、10個が完全に無視されていた実態",
+        "summary": "Claude Codeのシステムプロンプトを整理した際、415行中「最重要」との記載が28箇所もあり、実際にはそのうち10個の指示がAIに認識されていないことが判明した。 特定の指示が過度に強調されると優先順位が相殺される「プロンプトの過密化」が原因だ。 開発者は指示を闇雲に追加するのではなく、重要な制約のみを厳選し、文脈を整理することでAIの忠実度を高める必要がある。"
+      },
+      "en": {
+        "title": "The Claude Code system prompt trap: Overusing 'Critical' tags makes your AI miss 10 out of 28 core instructions",
+        "summary": "A deep dive into Claude Code system prompts revealed a critical oversight: among 415 lines of instructions, 28 were tagged as \"most important,\" yet the model completely ignored 10 of them. This demonstrates a classic case of prompt dilution, where labeling everything as essential ultimately means nothing is prioritized, causing the AI to lose track of key constraints like output length or reporting formats. For builders managing complex AI agent configurations, the lesson is clear: instruction bloat isn't just inefficient; it breaks consistency. Instead of stacking endless directives, you must ruthlessly curate, condense, and prioritize your system prompts to ensure the model actually respects the core logic governing your agent's behavior and output."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2027-01-01T03:33:05.502Z"
+  },
+  {
     "id": "art-1798773506280-9kxun",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -12003,33 +12081,6 @@
     "created_at": "2026-12-30T13:32:52.455Z"
   },
   {
-    "id": "art-1798637566309-02u6m",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/ke_ji/articles/google-security-saif",
-    "published_at": "2026-12-30T13:30:05.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--gFqfMZBp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%25E3%2581%25AE%25E3%2580%258CSAIF%25EF%25BC%2588Secure%2520AI%2520Framework%25EF%25BC%2589%25E3%2580%258D%25E3%2582%2592%25E3%2581%2596%25E3%2581%25A3%25E3%2581%258F%25E3%2582%258A%25E6%2595%25B4%25E7%2590%2586%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2591%25E3%2583%25BC%25E3%2581%2598%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSVNManJvb0NSN0JIMWpuM28wdW9BaVhlWkUyYTBuY2ROaU5iWXdlWW5UNnlTNF80d3M9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Googleの「Secure AI Framework（SAIF）」とは？Geminiの不正流出を教訓にAIシステムを堅牢化するセキュリティ標準の全貌",
-    "summary_ja": "Googleが公開したSecure AI Framework（SAIF）は、GeminiなどのAI開発において発生する新たな脆弱性や脅威に対抗するためのセキュリティの枠組みだ。 従来のシステムとは異なるAI特有の攻撃手法を考慮し、開発ライフサイクル全体でリスクを最小化する設計指針が示されている。",
-    "translations": {
-      "ja": {
-        "title": "Googleの「Secure AI Framework（SAIF）」とは？Geminiの不正流出を教訓にAIシステムを堅牢化するセキュリティ標準の全貌",
-        "summary": "Googleが公開したSecure AI Framework（SAIF）は、GeminiなどのAI開発において発生する新たな脆弱性や脅威に対抗するためのセキュリティの枠組みだ。 従来のシステムとは異なるAI特有の攻撃手法を考慮し、開発ライフサイクル全体でリスクを最小化する設計指針が示されている。"
-      },
-      "en": {
-        "title": "Google's Secure AI Framework (SAIF) Explained: Strengthening AI System Defenses Following Recent Gemini Data Exposure Incidents",
-        "summary": "Google's Secure AI Framework (SAIF) provides a structured security methodology designed specifically to address unique vulnerabilities and threats inherent in modern AI development, such as the unauthorized data leaks recently seen with Gemini. Unlike traditional security models, SAIF focuses on the entire AI development lifecycle, offering concrete guidelines to minimize risk at every stage—from data ingestion and model training to inference. Given that even global tech giants now face sophisticated AI-specific exploits, this framework serves as a critical blueprint for individual developers and startups to build more resilient AI architectures. For builders, adopting these standard security postures is no longer optional but an essential step in safeguarding AI-powered applications against increasingly complex, evolving digital threats."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "セキュリティ",
-      "研究"
-    ],
-    "created_at": "2026-12-30T13:32:46.309Z"
-  },
-  {
     "id": "art-1798636677599-6g5c1",
     "source_id": "source-zenn-indie",
     "source_name": "Zenn (個人開発 × AI)",
@@ -12136,33 +12187,6 @@
       "開発"
     ],
     "created_at": "2026-12-30T12:32:46.818Z"
-  },
-  {
-    "id": "art-1798633087324-l0inn",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/yassan_lab/articles/1f4fa81b7cb31a",
-    "published_at": "2026-12-30T09:00:06.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--0MrOVlu---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A8%25E3%2582%25B5%25E3%2583%2583%25E3%2582%25AB%25E3%2583%25BC%25E3%2581%25AE%25E8%25A9%25B1%25E3%2581%258C%25E3%2581%2597%25E3%2581%259F%25E3%2581%258F%25E3%2581%25A6%25E3%2580%2581%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E5%2588%2586%25E6%259E%2590%25E3%2581%258B%25E3%2582%2589%25E5%258B%2595%25E7%2594%25BB%25E6%259B%25B8%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2581%25BE%25E3%2581%25A7%25E3%2582%2584%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:TOKYO%2520OVERLAY%25E3%2581%25AE%25E4%25B8%25AD%25E3%2581%25AE%25E4%25BA%25BA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NlZjA1NTIzODguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "FC東京×AIのYouTubeチャンネル「TOKYO OVERLAY」運用記：SportMonks API活用と動画自動生成パイプラインの構築",
-    "summary_ja": "FC東京ファンである個人開発者が、AIとの対話を軸にしたYouTubeチャンネル「TOKYO OVERLAY」を立ち上げ、Jリーグの試合データを自動処理して動画生成する仕組みを構築した。 SportMonks APIで取得した試合データにLLMで文脈を持たせることで、AIと人間がサッカーを語り合う独自のコンテンツを自動生成している。 単なる雑談AIを超え、専門的な外部データを統合することで、ファンエンゲージメントを高めるテック活用の一例と言える。",
-    "translations": {
-      "ja": {
-        "title": "FC東京×AIのYouTubeチャンネル「TOKYO OVERLAY」運用記：SportMonks API活用と動画自動生成パイプラインの構築",
-        "summary": "FC東京ファンである個人開発者が、AIとの対話を軸にしたYouTubeチャンネル「TOKYO OVERLAY」を立ち上げ、Jリーグの試合データを自動処理して動画生成する仕組みを構築した。 SportMonks APIで取得した試合データにLLMで文脈を持たせることで、AIと人間がサッカーを語り合う独自のコンテンツを自動生成している。 単なる雑談AIを超え、専門的な外部データを統合することで、ファンエンゲージメントを高めるテック活用の一例と言える。"
-      },
-      "en": {
-        "title": "How TOKYO OVERLAY uses SportMonks API and AI-driven video pipelines to automate FC Tokyo soccer analysis content",
-        "summary": "A solo developer and passionate FC Tokyo supporter launched the YouTube channel 'TOKYO OVERLAY' to create AI-human commentary videos using automated data pipelines. By integrating SportMonks API for real-time J-League match data, the project pipes structured game statistics into an LLM to generate contextual, high-quality dialogue between AI agents. This approach moves beyond generic chatbot interactions by grounding the AI in specific domain expertise, creating a unique media format that resonates with niche sports fans. For builders, this project serves as a practical blueprint for how to combine external data APIs with LLM orchestration to transform raw stats into compelling, fully automated video content, demonstrating the power of domain-specific AI applications."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "動画"
-    ],
-    "created_at": "2026-12-30T12:18:07.324Z"
   },
   {
     "id": "art-1798629487209-oqisx",
@@ -54302,33 +54326,5 @@
       "アップデート"
     ],
     "created_at": "2026-12-02T03:47:17.566Z"
-  },
-  {
-    "id": "art-1796182360979-7m9pc",
-    "source_id": "source-devin",
-    "source_name": "Devin Release Notes",
-    "url": "https://docs.devin.ai/release-notes/overview#december-1-2026",
-    "published_at": "2026-12-02T03:21:39.000Z",
-    "og_image_url": "https://cognitionai.mintlify.site/_mintlify/api/og/v2?division=Release+Notes&title=Recent+Updates&description=The+latest+Devin+updates%3A+recently+released+features%2C+improvements%2C+and+bug+fixes+across+the+product%2C+updated+with+each+release.&theme=660261457ca6e27cb1fc400c&signature=74c43ac4ce25b35fd2e421a9108bb1ba4f604562b3beec7145c934f7fc680b10",
-    "title_ja": "Devinのセッションエディタが進化、スラッシュメニュー内のスキル表示が「短縮名＋フォルダ」形式になり視認性が大幅向上",
-    "summary_ja": "Devinのセッション作成用スラッシュメニューにて、スキルの表示形式がアップデートされた。 これまでは長いファイルパスが表示されていたが、今後は短縮名とワークスペースのフォルダ名が優先的に表示されるようになり、開発中の操作性が改善された。 完全なパスはホバーすることで確認可能だ。 煩雑なUIを整理し、必要な情報へ即座にアクセスさせるこの工夫は、AIコーディングツールにおいて思考のコンテキストを維持するための重要なUX改善と言える。",
-    "translations": {
-      "ja": {
-        "title": "Devinのセッションエディタが進化、スラッシュメニュー内のスキル表示が「短縮名＋フォルダ」形式になり視認性が大幅向上",
-        "summary": "Devinのセッション作成用スラッシュメニューにて、スキルの表示形式がアップデートされた。 これまでは長いファイルパスが表示されていたが、今後は短縮名とワークスペースのフォルダ名が優先的に表示されるようになり、開発中の操作性が改善された。 完全なパスはホバーすることで確認可能だ。 煩雑なUIを整理し、必要な情報へ即座にアクセスさせるこの工夫は、AIコーディングツールにおいて思考のコンテキストを維持するための重要なUX改善と言える。"
-      },
-      "en": {
-        "title": "Devin updates session composer slash menu with cleaner skill labels, displaying short names and workspace folders instead of full paths",
-        "summary": "Devin has rolled out a UI refinement for its session composer’s slash menu, shifting from cumbersome, lengthy file paths to a cleaner, at-a-glance format. Skills now display their short names paired with the relevant workspace folder, making it significantly easier to identify tools within a complex project architecture. Users can still view the full, absolute file path by simply hovering over any entry, ensuring that critical debugging information remains accessible when needed. This update demonstrates how reducing cognitive load in AI coding interfaces directly benefits developer velocity. By prioritizing legible labels over raw technical paths, the platform allows engineers to focus on execution rather than deciphering file hierarchies during fast-paced development sessions."
-      }
-    },
-    "tool_tags": [
-      "Devin"
-    ],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-02T03:32:40.979Z"
   }
 ]
