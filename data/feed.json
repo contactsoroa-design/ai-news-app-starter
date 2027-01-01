@@ -1,5 +1,111 @@
 [
   {
+    "id": "art-1798776187264-9yvtc",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/pochiai/articles/b096045ed8a7aa",
+    "published_at": "2027-01-01T02:26:22.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--5RsVun3T--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2590%258C%25E3%2581%2598%25E7%2590%2586%25E7%2594%25B1%25E3%2581%25A74%25E5%259B%259E%25E5%258D%25B4%25E4%25B8%258B%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%25E3%2580%2582%25E5%258E%259F%25E5%259B%25A0%25E3%2581%25AF%25E3%2580%2581%25E6%258F%2590%25E5%2587%25BA%25E3%2581%2597%25E3%2581%259F%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25ABAPI%25E3%2582%25AD%25E3%2583%25BC%25E3%2581%258C%25E5%2585%25A5%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25AA%25E3%2581%2584%25E3%2581%2593%25E3%2581%25A8%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:PochiAI%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFhMzkxZWM2YmUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "App Store審査で4回却下、原因は.ipaへのAPIキー埋め込み失敗。Expoビルドの最終確認を怠った教訓",
+    "summary_ja": "Expoで開発したiOSアプリがAppleの審査でGuideline 2.1(b)により4回連続で却下された。 原因はビルドプロセスで課金APIキーが.ipaファイルに正しく組み込まれておらず、機能が動作していなかったことだった。 コード修正ではなく、最終的な配布用ビルドの中身をコマンド1行で検証すべきだったと反省している。 リリース作業では、想定外の構成ミスを防ぐため、提出前に成果物を実機相当の環境で自ら確認する工程が不可欠だ。",
+    "translations": {
+      "ja": {
+        "title": "App Store審査で4回却下、原因は.ipaへのAPIキー埋め込み失敗。Expoビルドの最終確認を怠った教訓",
+        "summary": "Expoで開発したiOSアプリがAppleの審査でGuideline 2.1(b)により4回連続で却下された。 原因はビルドプロセスで課金APIキーが.ipaファイルに正しく組み込まれておらず、機能が動作していなかったことだった。 コード修正ではなく、最終的な配布用ビルドの中身をコマンド1行で検証すべきだったと反省している。 リリース作業では、想定外の構成ミスを防ぐため、提出前に成果物を実機相当の環境で自ら確認する工程が不可欠だ。"
+      },
+      "en": {
+        "title": "Rejected 4 times by App Store: A lesson on verifying API key inclusion in your final .ipa build",
+        "summary": "An Expo-based iOS app faced four consecutive rejections under Guideline 2.1(b) because, unbeknownst to the developer, critical billing API keys were missing from the production .ipa file. Despite debugging the codebase and admin panels, the issue persisted simply because the keys never made it into the distributed binary. The hard lesson learned is that assuming the build process worked is a mistake; developers should always inspect the final artifact with a simple terminal command before submission. Instead of guessing why features like purchase buttons fail silently, builders must treat binary verification as a mandatory step in the release pipeline to avoid the frustrating, repetitive loop of App Store review rejections."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "個人開発・収益化",
+      "課金・ペイウォール"
+    ],
+    "created_at": "2027-01-01T04:03:07.264Z"
+  },
+  {
+    "id": "art-1798776181206-c6lb1",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/holiday_josys/n/n2f9c4e428ad8",
+    "published_at": "2027-01-01T03:31:40.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/359680169/rectangle_large_type_2_fea56b53a56209fe00dde0df59c7d959.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "元旦も情シス開発：測量データと空撮写真からAIで土地の図面を自動生成するアプリの個人開発に挑戦中",
+    "summary_ja": "本業で情報システム担当を務める開発者が、年始休暇を利用して「測量点と上空からの撮影写真をもとにAIで土地の図面を自動生成する」アプリの個人開発に着手した。 手作業による作図プロセスをAIで効率化し、土地管理や図面作成業務の自動化を目指している。 プログラミングで業務改善を試みる情シスエンジニアにとって、既存ツールの代替や独自のAIワークフロー構築は、実務と開発の知見を融合させる絶好の機会となる。",
+    "translations": {
+      "ja": {
+        "title": "元旦も情シス開発：測量データと空撮写真からAIで土地の図面を自動生成するアプリの個人開発に挑戦中",
+        "summary": "本業で情報システム担当を務める開発者が、年始休暇を利用して「測量点と上空からの撮影写真をもとにAIで土地の図面を自動生成する」アプリの個人開発に着手した。 手作業による作図プロセスをAIで効率化し、土地管理や図面作成業務の自動化を目指している。 プログラミングで業務改善を試みる情シスエンジニアにとって、既存ツールの代替や独自のAIワークフロー構築は、実務と開発の知見を融合させる絶好の機会となる。"
+      },
+      "en": {
+        "title": "Building a custom AI tool to automate land diagram generation from field measurements and aerial photos",
+        "summary": "An IT infrastructure engineer is spending the New Year holidays building a custom application designed to automatically generate detailed land diagrams from basic surveying data and top-down aerial photography. By leveraging AI to convert raw measurements and visual inputs into structured architectural drawings, the developer aims to eliminate the tedious manual drafting process typically required for land surveying. This project serves as a practical example for builders looking to automate specialized workflows by bridging the gap between field data collection and generative AI processing. For those working in operations, it highlights how applying bespoke software engineering to specific, domain-heavy problems can unlock significant efficiency gains that general-purpose tools often fail to address effectively."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2027-01-01T04:03:01.206Z"
+  },
+  {
+    "id": "art-1798776174799-v9sac",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/alibabacloud-sa/items/459af2524d3e08c48a8c",
+    "published_at": "2027-01-01T03:48:25.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzOTYyNDgwJTJGY2M1MTE0ODFkYjBkMTkwMzY1ZTVkM2U5NGIzODU1YWUwOGIzN2JmNCUyRnhfbGFyZ2UucG5nJTNGMTczNjEyOTA2Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MTQzYTk5NThlMWM1ZjdlM2Y5MzFiMWZmNzQ5MDgxNGQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D18345f34f4eadf7b9e54921d992b03e6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UXdlbi1JbWFnZS0zLjUlRUYlQkMlOUElRTclOTQlOUYlRTYlODglOTAlRTMlODElOEIlRTMlODIlODkxMDAlRTUlOUIlOUUlRTclOUIlQUUlRTMlODElQUUlRTclQjclQTglRTklOUIlODYlRTMlODElQkUlRTMlODElQTcmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0xNGM5NGIxYmVmZmM0NTMyN2I3YWVmY2Y0Zjk3ZjM4Ng&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhbGliYWJhY2xvdWQtc2EmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hYmMyNTFjZWM3MzgwMjQ5MjY0NzI1MjRmNDJmZWQyYQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=cd05c82683f2b9288a59e095fdb955ae",
+    "title_ja": "Alibabaの新モデル「Qwen-Image-3.5」登場：高度な画像生成と100回連続の反復編集機能で複雑な視覚表現を洗練",
+    "summary_ja": "Alibaba ATHが発表した画像生成・編集モデル「Qwen-Image-3.5」は、単なる生成に留まらず、最大100回に及ぶ反復的な編集プロセスを強力にサポートする。 一局の将棋の盤面が変化するような動的なシーン変化や、キャラクターの服装を一枚ずつ正確に変えるといった複雑な要求に対し、高精度な追従性を発揮する。 生成AIを「一度切り」で使うのではなく、細かな調整を繰り返すワークフローが必要な開発者にとって、この連続編集能力は新たな可能性となる。",
+    "translations": {
+      "ja": {
+        "title": "Alibabaの新モデル「Qwen-Image-3.5」登場：高度な画像生成と100回連続の反復編集機能で複雑な視覚表現を洗練",
+        "summary": "Alibaba ATHが発表した画像生成・編集モデル「Qwen-Image-3.5」は、単なる生成に留まらず、最大100回に及ぶ反復的な編集プロセスを強力にサポートする。 一局の将棋の盤面が変化するような動的なシーン変化や、キャラクターの服装を一枚ずつ正確に変えるといった複雑な要求に対し、高精度な追従性を発揮する。 生成AIを「一度切り」で使うのではなく、細かな調整を繰り返すワークフローが必要な開発者にとって、この連続編集能力は新たな可能性となる。"
+      },
+      "en": {
+        "title": "Alibaba launches Qwen-Image-3.5, an image model designed for high-fidelity generation and up to 100 iterative edits",
+        "summary": "Alibaba ATH just unveiled Qwen-Image-3.5, a sophisticated model optimized not just for initial image synthesis but for maintaining coherence across a massive 100-step iterative editing workflow. The model excels at handling complex sequential tasks, such as tracking a chess game’s progression across environments or systematically altering specific attire on characters while keeping the underlying subject intact. For developers building creative tools or agentic pipelines, this focus on reliable multi-turn edits represents a major shift away from one-shot prompting. By enabling precise, iterative refinement, Qwen-Image-3.5 allows builders to implement deep creative workflows where the AI continuously adapts to user feedback without losing style or structural consistency, making it a powerful engine for advanced visual design applications."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "画像生成",
+      "開発",
+      "アップデート"
+    ],
+    "created_at": "2027-01-01T04:02:54.799Z"
+  },
+  {
+    "id": "art-1798776168370-8o2x0",
+    "source_id": "source-hn",
+    "source_name": "Hacker News (Show HN / AI)",
+    "url": "https://www.youtube.com/watch?v=eaedq1Jl2fc",
+    "published_at": "2027-01-01T03:03:58.000Z",
+    "og_image_url": null,
+    "title_ja": "2022年当時の予測から振り返る「5年後のAIプログラミング」：抽象化の極致とコード生成AIがもたらす開発スタイルの変容",
+    "summary_ja": "2022年のAIプログラミングに関する考察動画では、AIがコード生成を自動化し、エンジニアは実装の細部から解放される未来が予測された。 単なるコードの自動補完を超え、高レベルなシステム設計や要件定義が開発の主戦場となるパラダイムシフトが提唱されている。 現在、Cursor等のツールが普及する中で、開発者は「コードを書く技術」以上に「要件をAIに指示・検証する技術」への適応が、生産性を最大化するための必須スキルとなっている。",
+    "translations": {
+      "ja": {
+        "title": "2022年当時の予測から振り返る「5年後のAIプログラミング」：抽象化の極致とコード生成AIがもたらす開発スタイルの変容",
+        "summary": "2022年のAIプログラミングに関する考察動画では、AIがコード生成を自動化し、エンジニアは実装の細部から解放される未来が予測された。 単なるコードの自動補完を超え、高レベルなシステム設計や要件定義が開発の主戦場となるパラダイムシフトが提唱されている。 現在、Cursor等のツールが普及する中で、開発者は「コードを書く技術」以上に「要件をAIに指示・検証する技術」への適応が、生産性を最大化するための必須スキルとなっている。"
+      },
+      "en": {
+        "title": "Reflecting on 2022 predictions for the future of AI programming: From code generation to high-level architectural abstraction",
+        "summary": "A 2022 analysis on the future of AI programming predicted a radical shift where AI automates routine coding, freeing engineers to focus on architectural design and system requirements. This evolution moves development beyond simple autocomplete, positioning high-level orchestration as the primary value add for creators. As we now see with tools like Cursor, the paradigm has shifted dramatically; engineers must pivot away from syntax-heavy manual labor toward mastering the art of intent-based prompting and systematic verification. For modern builders, the takeaway is clear: the ability to structure complex business logic into clear, verify-able instructions for AI models is now more critical to productivity than maintaining deep mastery over low-level implementation details."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "研究"
+    ],
+    "created_at": "2027-01-01T04:02:48.370Z"
+  },
+  {
     "id": "art-1798775313243-aaqbb",
     "source_id": "source-hn",
     "source_name": "Hacker News (Show HN / AI)",
@@ -8828,33 +8934,6 @@
     "created_at": "2026-12-31T05:18:18.437Z"
   },
   {
-    "id": "art-1798693399066-evtgt",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/tailtomy/n/ne7a7bcd14595",
-    "published_at": "2026-12-31T04:29:32.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/358987993/rectangle_large_type_2_2849c471c251f8ed7bb826b191a310e1.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "ゲームのフルオート周回を効率化するブラウザ「Tailtomy Browser v0.2」登場、ながらプレイの快適な環境を実現",
-    "summary_ja": "Tailtomy Browser v0.2は、放置系ゲームやフルオート戦闘中に別の作業を効率化するための特化型ブラウザだ。 戦闘の進捗を横目に別のゲームを動かしたり、ブラウジングをしたりといった「ながらプレイ」を快適にする機能を搭載。 単なる多重起動ではなく、リソース消費を抑えつつバックグラウンド処理を最適化する設計が、ゲーム周回に時間を割く個人開発者やゲーマーの作業効率を劇的に向上させる。",
-    "translations": {
-      "ja": {
-        "title": "ゲームのフルオート周回を効率化するブラウザ「Tailtomy Browser v0.2」登場、ながらプレイの快適な環境を実現",
-        "summary": "Tailtomy Browser v0.2は、放置系ゲームやフルオート戦闘中に別の作業を効率化するための特化型ブラウザだ。 戦闘の進捗を横目に別のゲームを動かしたり、ブラウジングをしたりといった「ながらプレイ」を快適にする機能を搭載。 単なる多重起動ではなく、リソース消費を抑えつつバックグラウンド処理を最適化する設計が、ゲーム周回に時間を割く個人開発者やゲーマーの作業効率を劇的に向上させる。"
-      },
-      "en": {
-        "title": "Tailtomy Browser v0.2 Launches Specialized Features to Optimize Full-Auto Gaming Sessions While Multitasking",
-        "summary": "Tailtomy Browser v0.2 introduces a specialized environment for users who rely on full-auto idle games, allowing them to effectively multitask while combat runs in the background. By optimizing resource consumption and background process management, the browser enables players to monitor game progress—like checking enemy HP levels—without sacrificing performance for other active tasks or browser windows. This isn't just a standard wrapper; the deliberate design focuses on the pain points of long-running sessions, helping gamers and solo developers manage multiple idle titles simultaneously. For builders, this release highlights the growing demand for low-footprint, specialized browser wrappers that enhance productivity during tedious, repetitive digital tasks rather than relying on bloated general-purpose browsers."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-31T05:03:19.066Z"
-  },
-  {
     "id": "art-1798693393116-3g23k",
     "source_id": "source-qiita",
     "source_name": "Qiita (AI・個人開発)",
@@ -9570,32 +9649,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-31T02:48:15.388Z"
-  },
-  {
-    "id": "art-1798684371284-7eedg",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/xdaily/items/93ee4dd57f506d269fb8",
-    "published_at": "2026-12-31T02:17:35.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM1NjU2JTJGYzM4MWVkNGM1NjE2ZjQ3NjE1MjA4ZjhkZGMzYWE3YzNlYmUxM2U5YyUyRmxhcmdlLnBuZyUzRjE3OTUxNjM2MzE_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWVlNDY2NGRhZGU0MjQ2ZWE0NWE4OGIzODRiZTIyODU3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D36d6bd4348e0232ae26876c343af13eb?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UXdlbi1JbWFnZS0zLjUlMjAlRTMlODElQTglMjBRd2VuLUF1ZGlvLTQlMjAlRTclQjMlQkIlRTUlODglOTclRTMlODIlOTIlRTUlODUlQUMlRTklOTYlOEIlRTMlODElQUElRTMlODElQTklRTMlODAlODExMiUyRjMxJTIwJUUzJTgxJUFFJTIwQUklMjAlRTMlODMlOEIlRTMlODMlQTUlRTMlODMlQkMlRTMlODIlQjkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1lN2MzNTc0ZjdhOGFlMGUwMjg0ODNmM2UxOWE3ZjNhYQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB4ZGFpbHkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xNjdmOGQ3MDdkMjliNjYzMTQwNmRjNmU5NTFkNDk2MQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=90c9ced647bb2fce406a7a807aa2e03a",
-    "title_ja": "AlibabaがQwen-Image-3.5とQwen-Audio-4を公開：最新マルチモーダルモデルの性能向上と開発者向けエコシステム展開",
-    "summary_ja": "Alibabaは最新のマルチモーダルAIモデル「Qwen-Image-3.5」および「Qwen-Audio-4」シリーズを公開した。 画像生成・編集やオーディオ処理能力が大幅に強化されており、高度なタスクをこなすための推論エンジンとしての実用性が高まっている。 これらのモデルはAPI経由で利用可能なため、独自のAIアプリを構築する開発者にとっては、既存のツールチェーンに組み込むことで実装効率とクオリティを底上げする強力な選択肢となるだろう。",
-    "translations": {
-      "ja": {
-        "title": "AlibabaがQwen-Image-3.5とQwen-Audio-4を公開：最新マルチモーダルモデルの性能向上と開発者向けエコシステム展開",
-        "summary": "Alibabaは最新のマルチモーダルAIモデル「Qwen-Image-3.5」および「Qwen-Audio-4」シリーズを公開した。 画像生成・編集やオーディオ処理能力が大幅に強化されており、高度なタスクをこなすための推論エンジンとしての実用性が高まっている。 これらのモデルはAPI経由で利用可能なため、独自のAIアプリを構築する開発者にとっては、既存のツールチェーンに組み込むことで実装効率とクオリティを底上げする強力な選択肢となるだろう。"
-      },
-      "en": {
-        "title": "Alibaba Unveils Qwen-Image-3.5 and Qwen-Audio-4 Models: Scaling Multimodal Capabilities and Performance for AI Developers",
-        "summary": "Alibaba has officially released its latest generation of multimodal AI models, specifically the Qwen-Image-3.5 image generation and editing suite, alongside the highly capable Qwen-Audio-4 series. These models introduce significant advancements in generative fidelity and audio processing accuracy, positioning them as high-performance engines for complex reasoning and creative tasks. By providing these models via API, Alibaba is enabling developers to integrate state-of-the-art visual and auditory intelligence directly into their production workflows. For those building custom AI applications, these releases represent a critical opportunity to replace or augment existing pipelines, ultimately driving higher output quality and feature density in next-generation applications while leveraging Alibaba's robust infrastructure for scalable development and rapid deployment."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "アップデート",
-      "開発"
-    ],
-    "created_at": "2026-12-31T02:32:51.284Z"
   },
   {
     "id": "art-1798684365190-0k645",
@@ -12080,58 +12133,6 @@
       "セキュリティ"
     ],
     "created_at": "2026-12-30T13:47:41.306Z"
-  },
-  {
-    "id": "art-1798637572455-1hcys",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/orca_forge/articles/oss-zero-stars-counted-visitors",
-    "published_at": "2026-12-30T13:10:52.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--n0qdK_91--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GitHub%25E3%2581%25AEOSS%25E3%2580%2581%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC0%25E3%2581%25A7%25E3%2582%2582clone%2520178%25E5%259B%259E%25E3%2580%2582traffic%2520API%25E3%2581%25A7%25E9%2596%25B2%25E8%25A6%25A76%25E5%259B%259E%25E3%2583%25BB3%25E4%25BA%25BA%25E3%2582%2592%25E7%25A2%25BA%25E8%25AA%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:orca_forge%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkZTE5OTg2ODguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "GitHubリポジトリの謎、スター0でもクローン178回発生。Traffic APIで分析した閲覧数と実態の乖離について",
-    "summary_ja": "GitHubの個人開発リポジトリにおいて、スター0かつ閲覧数6回（閲覧者3人）にもかかわらず、クローン数が178回に達する現象をTraffic APIで調査した。 クローンと実際の閲覧数には明確な乖離があり、この数字だけでユーザーの関心度やリポジトリの健全性を測ることは困難である。 開発者は、GitHubの「クローン」という指標が必ずしもアクティブな利用や閲覧者の興味を直接的に反映しないことを理解しておく必要がある。",
-    "translations": {
-      "ja": {
-        "title": "GitHubリポジトリの謎、スター0でもクローン178回発生。Traffic APIで分析した閲覧数と実態の乖離について",
-        "summary": "GitHubの個人開発リポジトリにおいて、スター0かつ閲覧数6回（閲覧者3人）にもかかわらず、クローン数が178回に達する現象をTraffic APIで調査した。 クローンと実際の閲覧数には明確な乖離があり、この数字だけでユーザーの関心度やリポジトリの健全性を測ることは困難である。 開発者は、GitHubの「クローン」という指標が必ずしもアクティブな利用や閲覧者の興味を直接的に反映しないことを理解しておく必要がある。"
-      },
-      "en": {
-        "title": "GitHub repo mystery: 178 clones with zero stars and just 3 unique visitors via Traffic API",
-        "summary": "A GitHub personal project recently exhibited a strange discrepancy: 178 total clones recorded against only six views and three unique visitors, despite having zero stars. By pulling data from the official GitHub Traffic API, the author highlights the critical gap between raw clone counts and actual repository interest or traffic. This serves as a cautionary tale for builders: clone counts do not equate to engagement, as they can be inflated by automated scripts, CI/CD pipelines, or bot activity. Relying solely on public-facing clone metrics to gauge developer interest is often misleading, and developers should look toward deeper engagement indicators like stars, issues, or forks to understand if their open-source project is actually gaining real-world traction."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-30T13:32:52.455Z"
-  },
-  {
-    "id": "art-1798636677599-6g5c1",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/zero_0r0/articles/9b5dab64823332",
-    "published_at": "2026-12-30T00:33:02.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--YN8B90mi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590AI%25C3%2597%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2580%2591%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2581%25AB%25E6%2585%25A3%25E3%2582%258C%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E6%2595%2599%25E6%259D%2590%25E3%2582%2592AI%25E3%2581%25AB%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2584%25E3%2580%2581%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A6%25E5%2585%25AC%25E9%2596%258B%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BC%25E3%2583%25AD%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE2MGRkYmVhOTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "シェーダー学習サイト「シェーダー道場」をClaudeで爆速開発！プログラミング未経験者がAI活用でWebサイトを立ち上げるまでの全プロセス",
-    "summary_ja": "Unity向けシェーダー学習サイト「シェーダー道場」の全開発工程をClaudeを活用して構築した。 GLSLの練習問題作成からサイト実装まで、Web開発の専門知識が乏しい個人がAIとの対話のみでプロジェクトを完遂させた。 AIを単なるコード生成機ではなく「技術的なメンター」として使い倒すことで、個人の学習体験を公開可能なプロダクトへ昇華させる手法を示した好事例である。",
-    "translations": {
-      "ja": {
-        "title": "シェーダー学習サイト「シェーダー道場」をClaudeで爆速開発！プログラミング未経験者がAI活用でWebサイトを立ち上げるまでの全プロセス",
-        "summary": "Unity向けシェーダー学習サイト「シェーダー道場」の全開発工程をClaudeを活用して構築した。 GLSLの練習問題作成からサイト実装まで、Web開発の専門知識が乏しい個人がAIとの対話のみでプロジェクトを完遂させた。 AIを単なるコード生成機ではなく「技術的なメンター」として使い倒すことで、個人の学習体験を公開可能なプロダクトへ昇華させる手法を示した好事例である。"
-      },
-      "en": {
-        "title": "Building 'Shader Dojo' with Claude: How a Non-Expert Used AI Mentorship to Launch a Functional Web Learning Platform",
-        "summary": "The developer behind 'Shader Dojo'—a platform for practicing GLSL before moving to Unity—used Claude to handle nearly every aspect of site creation despite lacking prior web development experience. By leveraging the AI not just as a code generator but as an iterative technical mentor, the creator successfully turned personal study notes into a public-facing educational product. The project demonstrates how builders can overcome skill gaps by outsourcing both the content creation of coding challenges and the underlying site implementation to LLMs. For solo developers, the practical takeaway is that AI allows you to bridge the divide between learning a new domain and actually shipping a functional tool for others to use."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2026-12-30T13:17:57.599Z"
   },
   {
     "id": "art-1798636046814-4t9g9",
