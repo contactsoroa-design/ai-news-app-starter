@@ -1,5 +1,84 @@
 [
   {
+    "id": "art-1798886882154-mg1z0",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/shisakunote/n/nd1ee454aa3ae",
+    "published_at": "2027-01-02T10:30:45.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/359967134/rectangle_large_type_2_2e3f8fbf5f1e05a05ca957ba16d6d6f0.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "AIによるテストコード自動生成の落とし穴：実装の誤りを検知する「あえて不正解を用意する」検証戦略とは",
+    "summary_ja": "AIにテストコードを生成させる際、全てのテストがパスすると安心しがちだが、テスト自体に欠陥があり、誤った実装を見逃している可能性がある。 これを防ぐために、実装をわざと壊してテストが確実に失敗するかを確認する「ミューテーションテスト」的なアプローチが有効だ。 AIを信頼しすぎず、期待値を別の根拠で構築し、テストの質を担保する多重防衛線が必要となる。",
+    "translations": {
+      "ja": {
+        "title": "AIによるテストコード自動生成の落とし穴：実装の誤りを検知する「あえて不正解を用意する」検証戦略とは",
+        "summary": "AIにテストコードを生成させる際、全てのテストがパスすると安心しがちだが、テスト自体に欠陥があり、誤った実装を見逃している可能性がある。 これを防ぐために、実装をわざと壊してテストが確実に失敗するかを確認する「ミューテーションテスト」的なアプローチが有効だ。 AIを信頼しすぎず、期待値を別の根拠で構築し、テストの質を担保する多重防衛線が必要となる。"
+      },
+      "en": {
+        "title": "Don't trust your AI-generated tests: The 'deliberate failure' strategy to verify your test suite’s integrity",
+        "summary": "When developers rely on AI to generate test suites, a green-light result often provides a false sense of security; if the test itself is flawed, it might pass regardless of how broken the actual implementation is. To avoid this, engineers should treat AI-generated tests with skepticism by deliberately introducing bugs into the implementation to see if the tests actually fail as expected. This approach mirrors mutation testing and ensures that the test suite is capable of catching regressions. Builders must remember that test expectations should be derived from independent logic rather than the AI that wrote the code. Verifying the verifier is an essential step in maintaining a robust CI pipeline for AI-assisted development projects."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発"
+    ],
+    "created_at": "2027-01-02T10:48:02.154Z"
+  },
+  {
+    "id": "art-1798886876123-lh8jr",
+    "source_id": "source-qiita",
+    "source_name": "Qiita (AI・個人開発)",
+    "url": "https://qiita.com/code_penguin/items/6cf6514432d27695a753",
+    "published_at": "2027-01-02T10:35:05.000Z",
+    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM4Mzg2JTJGNDYxMGM3NTRlNjdmNDM4OTc2NTk5ZGM0NzJhNjU3NzZlZmY5MWEyMiUyRnhfbGFyZ2UucG5nJTNGMTc5NTg1MzIwMz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZmUxYTczYjVlODU5NGZkNThiNzYzYzNmN2M0Y2M4NjY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D7c8bfbe797ec8eaff25f208ff61bbf1e?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UHJlZml4JTIwQ2FjaGluZyVFMyU4MSVBOCVFMyU4MSVBRiVFRiVCQyU5RiUyMCVFNSU5MCU4QyVFMyU4MSU5OCVFNCVCQiU5NSVFNiVBNyU5OCVFNiU5QiVCOCVFMyU4MSVBNyVFMyU4MiU4MiVFMyU4MCU4MSVFOCVCMyVBQSVFNSU5NSU4RiVFMyU4MiU5MiVFNSU4NSU4OCVFMyU4MSVBQiVFNiU5QiVCOCVFMyU4MSU4RiVFMyU4MSVBOCVFNSU4NiU4RCVFOCVBOCU4OCVFNyVBRSU5NyVFMyU4MSU4QyVFNSVBMiU5NyVFMyU4MSU4OCVFMyU4MiU4QiVFNyU5MCU4NiVFNyU5NCVCMSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWU1MGY0ZjMzYjQ1NDU1ZmQxMDNkMDJiMzJhM2M2MDI5&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBjb2RlX3Blbmd1aW4mdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0wOTZlMmU3YTFhNjdjMWJiZTlhMjRmMjhiY2M4NTUxZA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=dbe7d0c31e9f691d459014656ea54cf2",
+    "title_ja": "LLMのPrefix Caching最適化：共通プロンプトを先頭に配置すべき技術的理由とコスト削減の仕組み",
+    "summary_ja": "LLMが入力の共通部分をキャッシュする「Prefix Caching」は、仕様書など長文プロンプトの再利用に極めて有効だ。 しかし、システムプロンプトや共通仕様を先に読み込ませず、質問文を先頭に配置すると、モデルはトークン列の不一致と見なしてキャッシュを破棄し、フル計算をやり直す。 APIコストとレスポンス速度を最適化するには、変動する質問文を後ろに、固定のコンテキストを前方に配置する「入力順序の設計」が開発者の必須スキルとなる。",
+    "translations": {
+      "ja": {
+        "title": "LLMのPrefix Caching最適化：共通プロンプトを先頭に配置すべき技術的理由とコスト削減の仕組み",
+        "summary": "LLMが入力の共通部分をキャッシュする「Prefix Caching」は、仕様書など長文プロンプトの再利用に極めて有効だ。 しかし、システムプロンプトや共通仕様を先に読み込ませず、質問文を先頭に配置すると、モデルはトークン列の不一致と見なしてキャッシュを破棄し、フル計算をやり直す。 APIコストとレスポンス速度を最適化するには、変動する質問文を後ろに、固定のコンテキストを前方に配置する「入力順序の設計」が開発者の必須スキルとなる。"
+      },
+      "en": {
+        "title": "Mastering LLM Prefix Caching: Why Ordering Your Prompts Matters for Token Efficiency and API Costs",
+        "summary": "Prefix Caching allows LLMs to reuse computed hidden states for shared input segments, significantly speeding up interactions and slashing token costs. However, developers often inadvertently invalidate this cache by placing unique questions before the shared context, causing the model to treat the entire prompt as a new sequence and recompute everything from scratch. To maximize efficiency, you must front-load your static documentation and system instructions while appending variable user queries at the end. This simple shift ensures that the expensive initial prompt processing is cached, allowing subsequent queries to run at a fraction of the cost and latency. For builders scaling LLM apps, optimizing input ordering is no longer optional; it is a fundamental architectural requirement for cost-effective inference."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "コスト・API料金",
+      "アップデート"
+    ],
+    "created_at": "2027-01-02T10:47:56.123Z"
+  },
+  {
+    "id": "art-1798886868476-9rze6",
+    "source_id": "source-starterstory",
+    "source_name": "Starter Story (Solo Developer)",
+    "url": "https://www.starterstory.com/stories/how-we-re-building-a-super-fast-productivity-app-got-into-yc",
+    "published_at": "2027-01-01T20:12:56+00:00",
+    "og_image_url": "https://d1coqmn8qm80r4.cloudfront.net/7q77h1hnfevr62k9c0hcpke5m775",
+    "title_ja": "YC採択の裏側：生産性アプリのパフォーマンスを極限まで高めるための「超高速化」開発戦略とグロース手法",
+    "summary_ja": "Yコンビネーターに採択された個人開発者が、ユーザー体験を決定づける「超高速な生産性アプリ」の構築哲学を公開した。 単なる機能追加ではなく、UIレスポンスをミリ秒単位で削り出し、技術スタックの最適化によって競合との差別化を図る手法は、初期プロダクトの急成長を支える要となる。 市場への製品投入（PMF）においては、速度こそが最強の機能であり、エンジニアリングへの執着がユーザーの定着率を劇的に変える要因だと説いている。",
+    "translations": {
+      "ja": {
+        "title": "YC採択の裏側：生産性アプリのパフォーマンスを極限まで高めるための「超高速化」開発戦略とグロース手法",
+        "summary": "Yコンビネーターに採択された個人開発者が、ユーザー体験を決定づける「超高速な生産性アプリ」の構築哲学を公開した。 単なる機能追加ではなく、UIレスポンスをミリ秒単位で削り出し、技術スタックの最適化によって競合との差別化を図る手法は、初期プロダクトの急成長を支える要となる。 市場への製品投入（PMF）においては、速度こそが最強の機能であり、エンジニアリングへの執着がユーザーの定着率を劇的に変える要因だと説いている。"
+      },
+      "en": {
+        "title": "Inside the YC selection: How extreme engineering focus on speed helped build a winning productivity app",
+        "summary": "A solo founder accepted into YC details how an obsessive focus on performance and raw speed served as the core growth engine for their productivity app. Instead of merely stacking features, the team prioritized trimming UI response times to the millisecond, arguing that technical optimization is the ultimate differentiator in a crowded market. The piece breaks down why this engineering-first approach was instrumental in securing their YC spot and driving early user retention. For builders, the takeaway is that at the MVP stage, speed isn't just a technical metric—it is the primary product feature that dictates whether your tool feels like a disposable utility or an indispensable part of a user's daily workflow."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発",
+      "ビジネス"
+    ],
+    "created_at": "2027-01-02T10:47:48.476Z"
+  },
+  {
     "id": "art-1798886003145-ll0tu",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -8255,32 +8334,6 @@
     "created_at": "2027-01-01T13:18:12.104Z"
   },
   {
-    "id": "art-1798809485994-5vias",
-    "source_id": "source-note-ai",
-    "source_name": "note (AI・個人開発マガジン)",
-    "url": "https://note.com/soundofmiles/n/na340cf09926b",
-    "published_at": "2027-01-01T13:12:09.000Z",
-    "og_image_url": "https://assets.st-note.com/production/uploads/images/359990096/rectangle_large_type_2_377e29c897a1b96a049d0b6396b40413.png?fit=bounds&quality=85&width=1280",
-    "title_ja": "自作キーボードプロジェクトの再始動：長期開発の停滞を乗り越え、ハードウェア開発を完遂するための現実的なロードマップとマインドセット",
-    "summary_ja": "長期間停滞していた自作キーボード開発プロジェクトを再起動するにあたり、作者は完璧主義を捨て、まずは動くプロトタイプを迅速に形にすることへ方針を転換した。 ハードウェア開発では複雑な機能追加よりも、まずはキー入力というコア体験の磨き込みと、確実に製造へつなげるための段階的な設計見直しが重要となる。 技術的な行き詰まりを感じた際は、一度スコープを縮小し、小さくとも確実に「形にする」という成功体験を積み重ねることが、個人開発を完走するための最も確実な道筋である。",
-    "translations": {
-      "ja": {
-        "title": "自作キーボードプロジェクトの再始動：長期開発の停滞を乗り越え、ハードウェア開発を完遂するための現実的なロードマップとマインドセット",
-        "summary": "長期間停滞していた自作キーボード開発プロジェクトを再起動するにあたり、作者は完璧主義を捨て、まずは動くプロトタイプを迅速に形にすることへ方針を転換した。 ハードウェア開発では複雑な機能追加よりも、まずはキー入力というコア体験の磨き込みと、確実に製造へつなげるための段階的な設計見直しが重要となる。 技術的な行き詰まりを感じた際は、一度スコープを縮小し、小さくとも確実に「形にする」という成功体験を積み重ねることが、個人開発を完走するための最も確実な道筋である。"
-      },
-      "en": {
-        "title": "Restarting a stalled DIY mechanical keyboard project: A practical roadmap for overcoming hardware development fatigue and shipping your first prototype",
-        "summary": "The author documents the journey of restarting a long-stalled mechanical keyboard project by intentionally shifting focus from perfectionism to shipping a functional, minimal prototype. Hardware development often suffers from scope creep, so the key takeaway is to prioritize the core input experience over unnecessary complexity and to implement a structured, iterative design process to ensure manufacturing viability. When technical momentum dies, the strategy should be to drastically reduce the feature set, focusing on small, achievable wins that build confidence. For individual builders, the lesson is that continuous, incremental progress on core mechanics is vastly more important than conceptual completeness, as shipping a tangible, working product is the only way to break the cycle of stagnation."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "個人開発・収益化"
-    ],
-    "created_at": "2027-01-01T13:18:05.994Z"
-  },
-  {
     "id": "art-1798809478065-qo3ck",
     "source_id": "source-zenn",
     "source_name": "Zenn (AI・LLMトピック)",
@@ -9956,33 +10009,6 @@
       "ビジネス"
     ],
     "created_at": "2027-01-01T07:32:50.391Z"
-  },
-  {
-    "id": "art-1798788757884-oq0c3",
-    "source_id": "source-qiita",
-    "source_name": "Qiita (AI・個人開発)",
-    "url": "https://qiita.com/Yamada_dx/items/aa867ed0a4549ec1889c",
-    "published_at": "2027-01-01T07:02:34.000Z",
-    "og_image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MTgzMjYxJTJGYTIyZjMwN2YxMGJmZTM1M2QxZGU2MzQwMWNhZmRmZDMxMmJhMzZjNCUyRnhfbGFyZ2UucG5nJTNGMTc5ODQzNjEzMD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTEyNzNiY2EwMjVjNjMxZGFiMzM5YjQxNDhhN2RkMGY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dad41f046e53e347ea43260d6e457f6a9?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU5JTg3JTkxJUU4JTlFJThEU0UlRTMlODElOEMlRTUlOEIlOTUlRTclOTQlQkIlRTclOTQlOUYlRTYlODglOTBBSSVFMyU4MCU4Q0tsaW5nJTIwQUklRTMlODAlOEQlRTMlODIlOTIlRTglQTclQTYlRTMlODElQTMlRTMlODElQTYlRTMlODElQkYlRTMlODElOUYlRTMlODAlODIlRTMlODMlOUQlRTMlODIlQjElRTMlODMlQTIlRTMlODMlQjMlRTMlODMlOTAlRTMlODMlODglRTMlODMlQUIlRTMlODElQTglRTglOTElOTclRTQlQkQlOUMlRTYlQTglQTklRTMlODElQUUlRTglQTklQjEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz05MDZjOGVkNGJhZTc1MzhiZjlhM2YyMjIzZTIyOTY3Mw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZYW1hZGFfZHgmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1mMjYzNWRmN2ZlNzc0MDA3Y2Q3ODRiN2FlOGFlNzQ0Mw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=fd361dd89dba6fd2232e25d5b8492fc4",
-    "title_ja": "動画生成AI「Kling AI」の実力検証：金融SEが語る生成動画におけるキャラクター著作権と法務リスクの考察",
-    "summary_ja": "元金融SEが動画生成AI「Kling AI」を検証し、ポケモンバトル風動画の生成を通じてその実力と法的課題を論考した。 精巧なキャラクター生成が可能になる一方で、既存IPを用いた動画生成には著作権侵害のリスクが伴う。 AI開発者や個人クリエイターにとって、表現の自由と権利保護のバランスをどう取るべきか、法務的な知見を踏まえた慎重な設計が不可欠である。",
-    "translations": {
-      "ja": {
-        "title": "動画生成AI「Kling AI」の実力検証：金融SEが語る生成動画におけるキャラクター著作権と法務リスクの考察",
-        "summary": "元金融SEが動画生成AI「Kling AI」を検証し、ポケモンバトル風動画の生成を通じてその実力と法的課題を論考した。 精巧なキャラクター生成が可能になる一方で、既存IPを用いた動画生成には著作権侵害のリスクが伴う。 AI開発者や個人クリエイターにとって、表現の自由と権利保護のバランスをどう取るべきか、法務的な知見を踏まえた慎重な設計が不可欠である。"
-      },
-      "en": {
-        "title": "Financial Engineer tests Kling AI: Evaluating video generation capabilities and legal copyright risks with copyrighted characters",
-        "summary": "A former financial systems engineer explored the capabilities of Kling AI by generating Pokémon-style battle scenes, prompting a critical discussion on the legal implications for creators. While the tool demonstrates remarkable power in generating high-fidelity characters and complex motion, it simultaneously highlights significant copyright infringement risks when using established intellectual property. For developers and individual creators, the experiment serves as a stark reminder that while AI lowers the barrier to high-quality video production, navigating the gray area between creative expression and legal liability is a mandatory skill. The builder's takeaway is clear: as generative capabilities accelerate, integrating a robust legal framework into one's content strategy is just as crucial as optimizing the AI prompt pipeline."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "動画",
-      "研究",
-      "個人開発・収益化"
-    ],
-    "created_at": "2027-01-01T07:32:37.884Z"
   },
   {
     "id": "art-1798788750890-omsmt",
@@ -12957,32 +12983,6 @@
       "開発"
     ],
     "created_at": "2026-12-31T09:48:08.567Z"
-  },
-  {
-    "id": "art-1798709577374-ehni5",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/sbox/articles/add31f582618b1",
-    "published_at": "2026-12-31T01:28:09.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--b97IDrSh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BB%2596%25E3%2581%25AE%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E9%2596%2589%25E3%2581%2598%25E3%2581%259A%25E3%2581%25AB%25E9%259F%25B3%25E5%25A3%25B0%25E5%2585%25A5%25E5%258A%259B%25E3%2583%25BBOCR%25E3%2583%25BB%25E7%25BF%25BB%25E8%25A8%25B3%25E3%2583%25BB%25E3%2583%25A1%25E3%2583%25A2%25E3%2582%2592%25E3%2581%2593%25E3%2581%25AA%25E3%2581%2599Android%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2583%25AC%25E3%2582%25A4%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2580%258CSideKit%25E3%2580%258D%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:skizo%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhmOGFlNjIxMGQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Androidアプリの切り替えストレスを解消するオーバーレイツール「SideKit」を開発、OCR・音声入力・定型文を画面上に常駐化",
-    "summary_ja": "スマホ作業中のアプリ切り替えによる中断を解消するため、画面上に常駐してOCR、翻訳、音声入力、定型文入力を可能にするAndroid用オーバーレイアプリ「SideKit」を個人開発した。 見た目の洗練さよりも、日常的に使う小道具を1か所に集約して即座に呼び出せる利便性を最優先に設計。 個人のペインポイントを技術で解決し、UIフローを最適化するツール開発の好例といえる。",
-    "translations": {
-      "ja": {
-        "title": "Androidアプリの切り替えストレスを解消するオーバーレイツール「SideKit」を開発、OCR・音声入力・定型文を画面上に常駐化",
-        "summary": "スマホ作業中のアプリ切り替えによる中断を解消するため、画面上に常駐してOCR、翻訳、音声入力、定型文入力を可能にするAndroid用オーバーレイアプリ「SideKit」を個人開発した。 見た目の洗練さよりも、日常的に使う小道具を1か所に集約して即座に呼び出せる利便性を最優先に設計。 個人のペインポイントを技術で解決し、UIフローを最適化するツール開発の好例といえる。"
-      },
-      "en": {
-        "title": "Developer builds SideKit, an Android overlay utility that integrates OCR, voice notes, and translation without switching apps",
-        "summary": "To eliminate the friction of constantly context-switching between mobile apps during research or daily tasks, the creator built SideKit, an Android overlay tool that keeps essential utilities accessible directly on top of the active screen. The app bundles key features—including screen capture, OCR, translation, voice memo recording, and quick-paste snippet templates—into a single persistent interface. Rather than focusing on aesthetic complexity, the design prioritizes immediate accessibility for everyday micro-tasks. For individual developers, this project demonstrates how effectively solving a specific, recurring pain point in one's personal workflow can lead to creating highly functional, user-centric software, effectively reclaiming lost productivity time by optimizing the standard UI interaction flow on mobile devices."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発"
-    ],
-    "created_at": "2026-12-31T09:32:57.374Z"
   },
   {
     "id": "art-1798707750229-k6ggz",
