@@ -1,5 +1,83 @@
 [
   {
+    "id": "art-1798868898408-gq3ct",
+    "source_id": "source-zenn",
+    "source_name": "Zenn (AI・LLMトピック)",
+    "url": "https://zenn.dev/hxbot_mercywang/articles/fadb9faa77b338",
+    "published_at": "2027-01-02T01:42:18.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--dQwuQsVY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25A2%25BA%25E8%25AA%258D%25E3%2583%2580%25E3%2582%25A4%25E3%2582%25A2%25E3%2583%25AD%25E3%2582%25B0%25E3%2582%2592%25E5%2587%25BA%25E3%2581%2597%25E3%2581%259F%25E5%25BE%258C%25E3%2581%25AB%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B8%25E3%2581%258C%25E5%25A4%2589%25E3%2582%258F%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2589%25EF%25BC%259A%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E6%2589%25BF%25E8%25AA%258D%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:HXBot_MercyWang%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0J2MUhtclBCN21HMnJhU0FtaEpkRm1NeW9sS1VDc29aRlRKVnFhVHV6TnQ2NzdRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "AIブラウザエージェントの誤操作を防ぐ「承認」設計：状態不整合を回避し、特定の画面操作に対する一度限りの許可を保証する技術",
+    "summary_ja": "AIブラウザエージェントが「削除確認」を表示した後、背後のリストが更新された場合に発生する誤操作問題を解説。 単純な真偽値による承認管理は、画面状態の不整合を招く危険がある。 本稿では、特定の画面状態とセッションを紐づけ、操作に対して一度限りの「条件付き承認」を発行する設計手法を提案。 エージェント開発において、安全性は単なる権限付与ではなく、操作の寿命とコンテキスト管理に依存することを強調している。",
+    "translations": {
+      "ja": {
+        "title": "AIブラウザエージェントの誤操作を防ぐ「承認」設計：状態不整合を回避し、特定の画面操作に対する一度限りの許可を保証する技術",
+        "summary": "AIブラウザエージェントが「削除確認」を表示した後、背後のリストが更新された場合に発生する誤操作問題を解説。 単純な真偽値による承認管理は、画面状態の不整合を招く危険がある。 本稿では、特定の画面状態とセッションを紐づけ、操作に対して一度限りの「条件付き承認」を発行する設計手法を提案。 エージェント開発において、安全性は単なる権限付与ではなく、操作の寿命とコンテキスト管理に依存することを強調している。"
+      },
+      "en": {
+        "title": "Building safer AI browser agents: Designing one-time authorization tokens to prevent race conditions during UI state changes",
+        "summary": "When an AI browser agent prompts a user for confirmation, a race condition often occurs if the underlying data updates while the user is still deliberating. Storing authorization as a simple boolean flag is dangerous because it cannot track whether the page content still matches the initial request. This guide proposes a robust design where approvals are cryptographically bound to specific session states and unique UI snapshots, effectively issuing one-time permissions for individual actions. By ensuring authorization expires if the page state drifts, developers can safely manage AI-driven deletions or modifications. For builders scaling agent workflows, the key takeaway is that safety relies on tightly coupling approval tokens to the ephemeral context of the screen rather than broad user permissions."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "開発",
+      "セキュリティ"
+    ],
+    "created_at": "2027-01-02T05:48:18.408Z"
+  },
+  {
+    "id": "art-1798868892350-5uj89",
+    "source_id": "source-zenn-indie",
+    "source_name": "Zenn (個人開発 × AI)",
+    "url": "https://zenn.dev/marukusu/articles/silent-data-quality-failure-2026",
+    "published_at": "2027-01-02T03:00:06.000Z",
+    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--uZHGyDLB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2587%25A6%25E7%2590%2586%25E3%2582%25A8%25E3%2583%25A9%25E3%2583%25BC0%25E4%25BB%25B6%25E3%2580%2582%25E3%2581%259D%25E3%2582%258C%25E3%2581%25A7%25E3%2582%2582PER%25E3%2583%25BBPBR%25E3%2581%25AE%25E8%25A9%2595%25E4%25BE%25A1%25E7%25B5%2590%25E6%259E%259C%25E3%2581%258C1%252C278%25E4%25BB%25B6%25E3%2581%2599%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25A7%25E6%25AC%25A0%25E8%2590%25BD%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BE%25E3%2582%258B%25E3%2581%258F%25E3%2581%2599%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RlZjdlNjkxMTcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "title_ja": "処理成功でもデータは空：AI開発チームを率いる個人開発者が直面した「PER/PBR欠落」の教訓",
+    "summary_ja": "日本株投資支援システムを開発中、20営業日分の分析結果を集計したところ、1,278銘柄すべてでPERとPBRの評価が欠落していることが発覚した。 システム自体は「処理正常終了」を報告していたため、エラー検知をすり抜けるサイレント障害となった。 個人開発者がAIエージェント4人を束ねてシステムを作る際、単なるプログラム実行の成否だけでなく、アウトプットの妥当性まで自動テストの監視対象に組み込む重要性を物語る貴重な事例だ。",
+    "translations": {
+      "ja": {
+        "title": "処理成功でもデータは空：AI開発チームを率いる個人開発者が直面した「PER/PBR欠落」の教訓",
+        "summary": "日本株投資支援システムを開発中、20営業日分の分析結果を集計したところ、1,278銘柄すべてでPERとPBRの評価が欠落していることが発覚した。 システム自体は「処理正常終了」を報告していたため、エラー検知をすり抜けるサイレント障害となった。 個人開発者がAIエージェント4人を束ねてシステムを作る際、単なるプログラム実行の成否だけでなく、アウトプットの妥当性まで自動テストの監視対象に組み込む重要性を物語る貴重な事例だ。"
+      },
+      "en": {
+        "title": "Silent Failures in AI-Driven Stock Analysis: How 1,278 Data Points Went Missing Despite Successful Execution",
+        "summary": "While building an AI-powered investment decision system, the developer discovered a critical silent failure: despite the system reporting 0 processing errors and successful completion, all 1,278 stock evaluations were missing PER and PBR data. By automating the management of four AI agents, the developer inadvertently created a blind spot where system-level success logs masked the fact that logic models failed to produce actual output. This case serves as a stark reminder for solo builders: verifying successful execution is insufficient. Developers must implement rigorous output validation tests that check not just for crashes, but for the existence and sanity of the returned data. Relying on AI agents necessitates building proactive observability layers to detect anomalies before they result in empty reports."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "個人開発・収益化",
+      "開発"
+    ],
+    "created_at": "2027-01-02T05:48:12.350Z"
+  },
+  {
+    "id": "art-1798868886030-tbbmm",
+    "source_id": "source-note-ai",
+    "source_name": "note (AI・個人開発マガジン)",
+    "url": "https://note.com/gensnotes/n/n988d27bd9ff2",
+    "published_at": "2027-01-02T05:46:38.000Z",
+    "og_image_url": "https://assets.st-note.com/production/uploads/images/360365083/rectangle_large_type_2_a64ccc7c6709efcb6c301ba0d2512600.png?fit=bounds&quality=85&width=1280",
+    "title_ja": "STRUCTURE HEDRON始動：時空間の物理構造をデータ化して解析する新たなプロジェクトが2027年1月に本格始動",
+    "summary_ja": "2027年1月、時空間の物理構造をデータとして捉え解析する新プロジェクト「STRUCTURE HEDRON」が立ち上がった。 現実世界の物理現象や時空の歪みを数値データへと変換し、その構造を可視化・モデリングすることで、物理学とデータサイエンスの境界領域を切り拓く狙いだ。 既存の物理モデルでは捉えきれなかった空間の深層情報をデジタル化し、新たな解析指標を確立することは、今後の研究開発や産業応用における基盤技術となる可能性がある。",
+    "translations": {
+      "ja": {
+        "title": "STRUCTURE HEDRON始動：時空間の物理構造をデータ化して解析する新たなプロジェクトが2027年1月に本格始動",
+        "summary": "2027年1月、時空間の物理構造をデータとして捉え解析する新プロジェクト「STRUCTURE HEDRON」が立ち上がった。 現実世界の物理現象や時空の歪みを数値データへと変換し、その構造を可視化・モデリングすることで、物理学とデータサイエンスの境界領域を切り拓く狙いだ。 既存の物理モデルでは捉えきれなかった空間の深層情報をデジタル化し、新たな解析指標を確立することは、今後の研究開発や産業応用における基盤技術となる可能性がある。"
+      },
+      "en": {
+        "title": "STRUCTURE HEDRON Launches: New Project Aims to Digitize and Analyze Spatiotemporal Physical Structures in 2027",
+        "summary": "Starting in January 2027, the new initiative STRUCTURE HEDRON has officially launched to transform the physical structures of spacetime into actionable data. By converting complex physical phenomena and spatial distortions into numerical formats, the team seeks to visualize and model aspects of reality that were previously beyond the reach of standard data science. This ambitious effort to digitize deep spatial information aims to bridge the gap between theoretical physics and applied digital modeling. For developers and researchers, establishing these new analytical metrics represents a foundational shift in how we might conceptualize physical simulations. The project suggests that as we digitize more fundamental aspects of our universe, we create the necessary scaffolding for future breakthroughs in simulation-driven engineering and scientific discovery."
+      }
+    },
+    "tool_tags": [],
+    "genre_tags": [
+      "研究",
+      "開発"
+    ],
+    "created_at": "2027-01-02T05:48:06.030Z"
+  },
+  {
     "id": "art-1798868015660-3xo2j",
     "source_id": "source-note-ai",
     "source_name": "note (AI・個人開発マガジン)",
@@ -12330,32 +12408,6 @@
     "created_at": "2026-12-31T11:47:46.806Z"
   },
   {
-    "id": "art-1798716769409-ct5jl",
-    "source_id": "source-zenn",
-    "source_name": "Zenn (AI・LLMトピック)",
-    "url": "https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7",
-    "published_at": "2026-12-31T00:33:53.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--uacGRTbK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25BB%2583%25E6%25AD%25A2%25E3%2581%2597%25E3%2581%259F%25E6%25B1%25BA%25E3%2581%25BE%25E3%2582%258A%25E3%2581%258C1%25E8%25A1%258C%25E6%25AE%258B%25E3%2581%25A3%25E3%2581%259F%25E7%25A2%25BA%25E8%25AA%258D%25E5%25BD%25B9%25E3%2581%25AF%25E3%2580%2581%25E8%25A9%25A6%25E9%25A8%2593%25E3%2581%25A712%25E5%259B%259E%25E4%25B8%25AD12%25E5%259B%259E%25E3%2581%25BE%25E3%2581%25A1%25E3%2581%258C%25E3%2581%2588%25E3%2581%259F%25EF%25BD%259C%25E3%2582%25B5%25E3%2583%2596%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E6%258C%2587%25E7%25A4%25BA%25E3%2581%25AE%25E7%2582%25B9%25E6%25A4%259C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E5%25AE%259F%25E7%2594%25A8%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM0ZDBlNGFjZWMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "Claude Codeのサブエージェントによる検証、古いルールを排除しきれず12回中12回誤判定した事例と再発防止の仕組み",
-    "summary_ja": "小さな物販・メディア運営会社がClaude Codeのサブエージェントに報告書の確認役を任せた際、廃止した古い決まりがプロンプト内に1行残っていただけで、適合するはずの報告を12回中12回「不適合」と誤判定する事態が発生した。 最新のルール資料を優先する記述があったにもかかわらず、古い指示が優先されてしまうという「プロンプト内の死に体ルール」の危険性が浮き彫りになった。",
-    "translations": {
-      "ja": {
-        "title": "Claude Codeのサブエージェントによる検証、古いルールを排除しきれず12回中12回誤判定した事例と再発防止の仕組み",
-        "summary": "小さな物販・メディア運営会社がClaude Codeのサブエージェントに報告書の確認役を任せた際、廃止した古い決まりがプロンプト内に1行残っていただけで、適合するはずの報告を12回中12回「不適合」と誤判定する事態が発生した。 最新のルール資料を優先する記述があったにもかかわらず、古い指示が優先されてしまうという「プロンプト内の死に体ルール」の危険性が浮き彫りになった。"
-      },
-      "en": {
-        "title": "How a single leftover instruction in Claude Code caused 12 consecutive false negatives in AI-driven compliance checks",
-        "summary": "A small media and e-commerce firm utilized a Claude Code sub-agent as a compliance reviewer, but discovered a critical failure: a single outdated instruction left in the prompt caused the model to incorrectly reject compliant reports 12 out of 12 times. Even with explicit documentation provided to override older rules, the agent prioritized the stale line, resulting in consistent false negatives. This experiment highlights the severe risk of \"dead code\" in system prompts, where outdated instructions override current policy documentation regardless of priority settings. For builders deploying AI agents in production workflows, the lesson is clear: treating prompt maintenance like software testing is vital. You must implement automated scripts to identify and purge obsolete instructions to prevent silent failures in automated reasoning."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-31T11:32:49.409Z"
-  },
-  {
     "id": "art-1798715886264-qcub0",
     "source_id": "source-firecrawl",
     "source_name": "Firecrawl Releases / Blog",
@@ -13562,33 +13614,6 @@
       "個人開発・収益化"
     ],
     "created_at": "2026-12-31T03:03:25.135Z"
-  },
-  {
-    "id": "art-1798685376908-kxs82",
-    "source_id": "source-zenn-indie",
-    "source_name": "Zenn (個人開発 × AI)",
-    "url": "https://zenn.dev/fightnome/articles/60bc2354c28b60",
-    "published_at": "2026-12-30T14:18:53.000Z",
-    "og_image_url": "https://res.cloudinary.com/zenn/image/upload/s--e7Ack4he--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2589%2593%25E6%2592%2583%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AB%25E3%2580%2581YouTube%25E3%2582%2584Instagram%25E3%2581%25AE%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25AF%25E3%2582%2592%25E5%2585%25B1%25E6%259C%2589%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2588%25E3%2581%258B%25E3%2582%2589%25E4%25BF%259D%25E5%25AD%2598%25E3%2581%2599%25E3%2582%258B%25E6%25A9%259F%25E8%2583%25BD%25E3%2582%2592%25E5%2585%25A5%25E3%2582%258C%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:FightNome%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvZi5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "title_ja": "打撃練習アプリ「FightNome」にYouTube動画保存機能を実装：iOS共有シート連携で気になったコンビネーションを即座にストック可能に",
-    "summary_ja": "ボクシング等の自主練中に見つけた動画を忘れないよう、打撃トレーニングアプリ「FightNome」のiOS版に共有シート経由のリンク保存機能を実装した。 Share Extensionを活用し、YouTubeやInstagramのリンクをアプリ内に直接ストック可能にすることで、後から練習メニューへスムーズに反映できる。 Info.plistの設定やリンク受け取り時の最適化といった、iOSの共有機能を活用した開発の実践知を解説する。",
-    "translations": {
-      "ja": {
-        "title": "打撃練習アプリ「FightNome」にYouTube動画保存機能を実装：iOS共有シート連携で気になったコンビネーションを即座にストック可能に",
-        "summary": "ボクシング等の自主練中に見つけた動画を忘れないよう、打撃トレーニングアプリ「FightNome」のiOS版に共有シート経由のリンク保存機能を実装した。 Share Extensionを活用し、YouTubeやInstagramのリンクをアプリ内に直接ストック可能にすることで、後から練習メニューへスムーズに反映できる。 Info.plistの設定やリンク受け取り時の最適化といった、iOSの共有機能を活用した開発の実践知を解説する。"
-      },
-      "en": {
-        "title": "Building a Share Extension for FightNome: Enabling iOS users to instantly save YouTube and Instagram clips directly into their training app",
-        "summary": "To solve the problem of losing track of inspiring boxing combinations found on social media, the developer behind the FightNome training app implemented a Share Extension for iOS. This feature allows users to save YouTube and Instagram links directly into the app from the system share sheet, ensuring that training ideas remain accessible for future practice sessions. The technical write-up details the specific Info.plist configurations and data handling logic required to intercept these links effectively. For solo developers building utility apps, this integration demonstrates how to lower the friction between content discovery and core functionality, turning a passive browsing experience into an actionable part of a user's daily training routine."
-      }
-    },
-    "tool_tags": [],
-    "genre_tags": [
-      "個人開発・収益化",
-      "開発",
-      "アップデート"
-    ],
-    "created_at": "2026-12-31T02:49:36.908Z"
   },
   {
     "id": "art-1798683496473-07k6t",
@@ -54206,33 +54231,5 @@
       "アップデート"
     ],
     "created_at": "2026-12-03T06:02:05.284Z"
-  },
-  {
-    "id": "art-1796276812482-avxlt",
-    "source_id": "source-context-dev",
-    "source_name": "Context.dev Blog",
-    "url": "https://www.context.dev/blog/best-sitemap-crawlers-and-parsers-2026",
-    "published_at": "2026-12-02",
-    "og_image_url": "https://www.context.dev/api/og?variant=post&title=Best+Sitemap+Crawling+APIs+in+2027%3A+6+APIs+Compared+on+Features+and+Price&highlight=6+APIs+Compared+on+Features+and+Price&collection=blog&minutes=15",
-    "title_ja": "2026年版：サイトマップクローラー＆パーサーの選び方とベストツール選定ガイド——SEO最適化からデータ抽出までを網羅",
-    "summary_ja": "Context.devが公開した2026年版サイトマップクローラー・パーサーの選定ガイドでは、数千ページの巨大サイトでも高速かつ安定してURL情報を抽出できる主要ツールを徹底比較。 単なるリンク収集だけでなく、HTML解析や動的レンダリングとの組み合わせが、現代のWebインデックス構築には不可欠だ。 エンジニアは、APIコストや実行速度のバランスを考慮し、目的のデータ構造に合わせた最適なライブラリを選択すべきである。",
-    "translations": {
-      "ja": {
-        "title": "2026年版：サイトマップクローラー＆パーサーの選び方とベストツール選定ガイド——SEO最適化からデータ抽出までを網羅",
-        "summary": "Context.devが公開した2026年版サイトマップクローラー・パーサーの選定ガイドでは、数千ページの巨大サイトでも高速かつ安定してURL情報を抽出できる主要ツールを徹底比較。 単なるリンク収集だけでなく、HTML解析や動的レンダリングとの組み合わせが、現代のWebインデックス構築には不可欠だ。 エンジニアは、APIコストや実行速度のバランスを考慮し、目的のデータ構造に合わせた最適なライブラリを選択すべきである。"
-      },
-      "en": {
-        "title": "Best Sitemap Crawlers and Parsers for 2026: Evaluating Performance and Scalability for Modern Web Data Extraction",
-        "summary": "Context.dev’s latest deep dive into 2026 sitemap crawlers and parsers outlines the critical trade-offs engineers face when scaling data ingestion for massive web architectures. The guide highlights top-tier tools capable of handling thousands of pages, emphasizing that modern web indexing requires more than simple link traversal—it demands robust HTML parsing and seamless integration with dynamic rendering pipelines. For developers, the choice between managed crawling services and custom-built libraries should hinge on API overhead, parsing latency, and the specific data structures needed for downstream ingestion. Ultimately, selecting the right crawler is not just about raw throughput; it is about choosing a toolset that balances maintenance effort with high-fidelity, actionable data extraction for your specific search and analytics workloads."
-      }
-    },
-    "tool_tags": [
-      "Context.dev"
-    ],
-    "genre_tags": [
-      "開発",
-      "マーケ・集客・ASO"
-    ],
-    "created_at": "2026-12-03T05:46:52.482Z"
   }
 ]
